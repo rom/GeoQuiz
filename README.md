@@ -12,7 +12,18 @@ Owlington and his tiny globe friend Globby.
   borders, landscapes, landmarks, population, records and more. Questions are
   generated from the data, so a game rarely repeats: 212 countries, about 2600
   cities, 387 physical features, 126 landmarks, 820 hand-written
-  bilingual trivia questions and 576 photo subjects.
+  bilingual trivia questions, 576 photo subjects and over 800 airports,
+  airlines, vehicle makers, metros, trains, composers, painters, writers,
+  festivals, dances, national symbols and tourist sights.
+* **Climate** — real average temperatures (1991–2020) for 379 cities and
+  205 countries, plus summer water temperatures of lakes: "Which city is
+  coldest in January?", "When is it warmest in Sydney?", "Guess the July
+  average in Stockholm", in °C or °F.
+* **Transport, tourism, culture and national facts** — airport codes, flag
+  carriers, which metro opened first, famous trains and boats; the most
+  visited countries and holiday experiences; composers, painters, paintings
+  and where they hang, writers, festivals and dances; national flowers,
+  trees, instruments, sports and mottos.
 * **Photo questions** — "What is this?" and "Where does this come from?"
   with freely licensed Wikimedia Commons photos of minerals and metals,
   drinks, baking, dishes, pets, animals, plants, vehicles, houses,

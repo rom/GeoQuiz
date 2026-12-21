@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Fetch photos for the quiz from Wikipedia / Wikimedia Commons.
 
-For every curated item with a "wiki" title (landmarks, animals, foods and the
-photo set in pictures.json) the lead image of the English Wikipedia article
+For every curated item with a "wiki" title (landmarks, animals, foods, the
+photo set in pictures.json and the items_*.json entries marked "photo") the lead image of the English Wikipedia article
 is looked up, its author and licence are read from Commons, a ~560 px wide
 copy is saved as WebP in web/img/<dir>/<id>.webp, and the attribution goes to
 web/data/credits.json (keyed "<dir>/<id>").
@@ -14,7 +14,7 @@ item may name a Commons file in "image" to use instead of the lead image.
 The Wikimedia APIs rate-limit hard, so lookups are batched (50 titles per
 request) and every 429 is answered by waiting as long as Retry-After asks.
 
-Usage: python3 tools/fetch-images.py [--force] [--only landmarks|animals|food|pictures] [--ids a,b] [--missing]
+Usage: python3 tools/fetch-images.py [--force] [--only landmarks|animals|food|pictures|items] [--ids a,b] [--missing]
 
 --missing only lists the items that have no photo yet (with their Wikipedia
 title), without contacting any server. A photo can also be added by hand:
@@ -24,6 +24,7 @@ under "<dir>/<id>".
 Needs Pillow (pip install pillow).
 """
 import argparse
+import glob
 import html
 import io
 import json
@@ -38,7 +39,7 @@ import urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CURATED = os.path.join(ROOT, "internal", "data", "curated")
 WEB = os.path.join(ROOT, "web")
-SETS = [("landmarks", "landmarks.json"), ("animals", "animals.json"), ("food", "foods.json"), ("pictures", "pictures.json")]
+SETS = [("landmarks", "landmarks.json"), ("animals", "animals.json"), ("food", "foods.json"), ("pictures", "pictures.json"), ("items", "items_*.json")]
 UA = "quiz-image-fetch/1.0 (open-source geography quiz; low volume)"
 WIDTH = 560
 BUCKET = 960  # an allowed Wikimedia thumbnail width (https://w.wiki/GHai), scaled down locally
@@ -164,12 +165,16 @@ def main():
     for d, fname in SETS:
         if a.only and a.only != d:
             continue
-        path = os.path.join(CURATED, fname)
-        if not os.path.exists(path):
+        entries = []
+        for path in sorted(glob.glob(os.path.join(CURATED, fname))):
+            entries += json.load(open(path, encoding="utf-8"))
+        if not entries:
             continue
         os.makedirs(os.path.join(WEB, "img", d), exist_ok=True)
-        for x in json.load(open(path, encoding="utf-8")):
+        for x in entries:
             if not x.get("wiki") or (ids is not None and x["id"] not in ids):
+                continue
+            if d == "items" and not x.get("photo"):  # only items that are asked with a photo
                 continue
             have = any(os.path.exists(os.path.join(WEB, "img", d, x["id"] + e)) for e in (".webp", ".jpg", ".png"))
             # a photo is replaced when the item names a different Commons file than the one credited

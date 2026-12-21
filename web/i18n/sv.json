@@ -223,7 +223,7 @@
  "cat.cities": "Städer",
  "cat.landmarks": "Sevärdheter",
  "cat.records": "Rekord",
- "cat.infrastructure": "Infrastruktur",
+ "cat.infrastructure": "Transport",
  "cat.history": "Historia",
  "cat.culture": "Kultur",
  "cat.language": "Språk",
@@ -235,6 +235,8 @@
  "cat.flags": "Flaggor",
  "cat.maps": "Kartor",
  "cat.oddities": "Kuriosa",
+ "cat.national": "Nationella fakta",
+ "cat.tourism": "Turism",
  "credit.photo": "Foto",
  "credit.map": "Kartdata",
  "common.back": "Tillbaka"

@@ -12,7 +12,9 @@ map tiles of the configured provider.
 | Map tiles | [OpenFreeMap](https://openfreemap.org/) / [OpenMapTiles](https://openmaptiles.org/), [Protomaps](https://protomaps.com/), [OpenStreetMap](https://www.openstreetmap.org/copyright) | © OpenStreetMap contributors (ODbL); attribution shown on the map |
 | Fonts | Fredoka, Nunito (Google Fonts) | SIL Open Font License 1.1 (`web/fonts/OFL-*.txt`) |
 | Photos (optional) | Wikimedia Commons, via `tools/fetch-images.py` | Free licences only (CC0, public domain, CC BY, CC BY-SA); author and licence in `web/data/credits.json`, shown under each photo |
-| Physical features, landmarks, animals, foods, photo subjects, country facts, trivia | Written for GeoQuiz from general reference knowledge | Same licence as GeoQuiz |
+| Physical features, landmarks, animals, foods, photo subjects, item sets, lake temperatures, country facts, trivia | Written for GeoQuiz from general reference knowledge | Same licence as GeoQuiz |
+| City temperatures | Climate tables of English Wikipedia city articles (mostly 1991–2020 normals from national weather services), via `tools/fetch-climate.py` | CC BY-SA 4.0 (Wikipedia) |
+| Country temperatures | World Bank Climate Change Knowledge Portal (CRU, 1991–2020), via Wikipedia's "List of countries by average yearly temperature" | CC BY 4.0 (World Bank), CC BY-SA 4.0 (Wikipedia) |
 | Sandbox code | [arcadelauncher](https://github.com/rom/arcadelauncher) `internal/sandbox` | GPL-3.0 |
 
 Music, sound effects, characters and cutscenes are generated in code
@@ -30,6 +32,8 @@ image files.
 | `internal/data/curated/animals.json` | 69 animals with native countries and national-animal status |
 | `internal/data/curated/foods.json` | 76 national dishes |
 | `internal/data/curated/pictures.json` | 576 photo subjects in thirteen sets (minerals and metals, drinks, baking, food, pets, animals, plants, vehicles, houses and buildings, artefacts, musical instruments, clothing, sports) with English and Swedish names, a country where one fits, fame 1–5 and a fact; used by the "What is this?" and "Where does this come from?" photo questions. `ask` says which of the two an item may be used for (photos that show the name on a label are only asked "where from"); `image` names a Commons file when the article's lead image is not free or not a good picture of the subject |
+| `internal/data/curated/climate.json` | monthly mean temperatures (°C) of 379 cities with their weather station, yearly means of 205 countries, and typical summer surface temperatures of 32 lakes (written by hand; only compared when they differ by 4 °C or more). Rebuild the city and country parts with `make climate` |
+| `internal/data/curated/items_*.json` | bilingual item sets, each tied to a country: transport (airports with IATA codes, airlines, vehicle makers, metros with opening years, trains, boats), culture (composers, painters, paintings and the city they hang in, writers, festivals with their month, dances), national symbols (flowers, sports, instruments, trees) and tourism (sights and experiences, international arrivals in 2019). Items marked `photo` with a `wiki` title get a photo in `web/img/items/` |
 | `internal/data/curated/countryfacts.json` | currency, languages, driving side, calling code, TLD, time zones, national day, longest railway … for 172 countries |
 | `internal/data/curated/trivia_*.json` | 820 hand-written bilingual questions with four options, difficulty, category, scope tags and an explanatory fact |
 | `web/data/countries.geojson` | simplified outlines for the map layers and offline mode |

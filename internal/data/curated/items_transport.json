@@ -1,0 +1,6061 @@
+[
+ {
+  "id": "airport_atl",
+  "set": "airport",
+  "name": {
+   "en": "Hartsfield–Jackson Atlanta International Airport",
+   "sv": "Hartsfield–Jackson Atlanta International Airport"
+  },
+  "country": "US",
+  "city": {
+   "en": "Atlanta",
+   "sv": "Atlanta"
+  },
+  "code": "ATL",
+  "fame": 1,
+  "fact": {
+   "en": "For many years it has been the world's busiest airport, with around 100 million passengers a year.",
+   "sv": "I många år har den varit världens mest trafikerade flygplats, med runt 100 miljoner passagerare per år."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_dxb",
+  "set": "airport",
+  "name": {
+   "en": "Dubai International Airport",
+   "sv": "Dubais internationella flygplats"
+  },
+  "country": "AE",
+  "city": {
+   "en": "Dubai",
+   "sv": "Dubai"
+  },
+  "code": "DXB",
+  "year": 1960,
+  "fame": 1,
+  "fact": {
+   "en": "No airport in the world has more international passengers than Dubai's.",
+   "sv": "Ingen flygplats i världen har fler internationella passagerare än Dubais."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_lhr",
+  "set": "airport",
+  "name": {
+   "en": "Heathrow Airport",
+   "sv": "London-Heathrow flygplats"
+  },
+  "country": "GB",
+  "city": {
+   "en": "London",
+   "sv": "London"
+  },
+  "code": "LHR",
+  "year": 1946,
+  "fame": 1,
+  "fact": {
+   "en": "Heathrow is London's biggest airport, but London has five other international airports too.",
+   "sv": "Heathrow är Londons största flygplats, men London har ytterligare fem internationella flygplatser."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_cdg",
+  "set": "airport",
+  "name": {
+   "en": "Paris Charles de Gaulle Airport",
+   "sv": "Paris-Charles de Gaulle flygplats"
+  },
+  "country": "FR",
+  "city": {
+   "en": "Paris",
+   "sv": "Paris"
+  },
+  "code": "CDG",
+  "year": 1974,
+  "fame": 1,
+  "fact": {
+   "en": "It is named after Charles de Gaulle, the French general and president. Its round Terminal 1 looks like a giant camembert.",
+   "sv": "Den är uppkallad efter den franske generalen och presidenten Charles de Gaulle. Den runda Terminal 1 liknar en jättelik camembert."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_lax",
+  "set": "airport",
+  "name": {
+   "en": "Los Angeles International Airport",
+   "sv": "Los Angeles internationella flygplats"
+  },
+  "country": "US",
+  "city": {
+   "en": "Los Angeles",
+   "sv": "Los Angeles"
+  },
+  "code": "LAX",
+  "fame": 1,
+  "fact": {
+   "en": "The X in LAX is just filler: airport codes became three letters long, so the old code LA got an X added.",
+   "sv": "X:et i LAX är bara utfyllnad: flygplatskoder blev tre bokstäver långa, så den gamla koden LA fick ett X."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_ord",
+  "set": "airport",
+  "name": {
+   "en": "O'Hare International Airport",
+   "sv": "O'Hare internationella flygplats"
+  },
+  "country": "US",
+  "city": {
+   "en": "Chicago",
+   "sv": "Chicago"
+  },
+  "code": "ORD",
+  "fame": 2,
+  "fact": {
+   "en": "The code ORD comes from Orchard Field, the airport's old name from when it was an aircraft factory site.",
+   "sv": "Koden ORD kommer från Orchard Field, flygplatsens gamla namn från när den var en flygplansfabrik."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_jfk",
+  "set": "airport",
+  "name": {
+   "en": "John F. Kennedy International Airport",
+   "sv": "John F. Kennedy internationella flygplats"
+  },
+  "country": "US",
+  "city": {
+   "en": "New York",
+   "sv": "New York"
+  },
+  "code": "JFK",
+  "year": 1948,
+  "fame": 1,
+  "fact": {
+   "en": "It opened as Idlewild Airport and was renamed after President John F. Kennedy in 1963.",
+   "sv": "Den öppnade som Idlewild Airport och döptes om efter president John F. Kennedy 1963."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_hnd",
+  "set": "airport",
+  "name": {
+   "en": "Tokyo Haneda Airport",
+   "sv": "Tokyo-Haneda flygplats"
+  },
+  "country": "JP",
+  "city": {
+   "en": "Tokyo",
+   "sv": "Tokyo"
+  },
+  "code": "HND",
+  "year": 1931,
+  "fame": 1,
+  "fact": {
+   "en": "Haneda is one of the world's busiest airports and lies right on Tokyo Bay.",
+   "sv": "Haneda är en av världens mest trafikerade flygplatser och ligger precis vid Tokyobukten."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_nrt",
+  "set": "airport",
+  "name": {
+   "en": "Narita International Airport",
+   "sv": "Naritas internationella flygplats"
+  },
+  "country": "JP",
+  "city": {
+   "en": "Tokyo",
+   "sv": "Tokyo"
+  },
+  "code": "NRT",
+  "year": 1978,
+  "fame": 3,
+  "fact": {
+   "en": "Narita lies about 60 km from central Tokyo, so many travellers take a fast train into the city.",
+   "sv": "Narita ligger cirka 6 mil från centrala Tokyo, så många resenärer tar snabbtåg in till staden."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_pek",
+  "set": "airport",
+  "name": {
+   "en": "Beijing Capital International Airport",
+   "sv": "Pekings internationella flygplats"
+  },
+  "country": "CN",
+  "city": {
+   "en": "Beijing",
+   "sv": "Peking"
+  },
+  "code": "PEK",
+  "year": 1958,
+  "fame": 2,
+  "fact": {
+   "en": "Its huge Terminal 3 was built for the 2008 Olympic Games and has a roof shaped like a dragon.",
+   "sv": "Den enorma Terminal 3 byggdes till OS 2008 och har ett tak format som en drake."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_pkx",
+  "set": "airport",
+  "name": {
+   "en": "Beijing Daxing International Airport",
+   "sv": "Peking-Daxings internationella flygplats"
+  },
+  "country": "CN",
+  "city": {
+   "en": "Beijing",
+   "sv": "Peking"
+  },
+  "code": "PKX",
+  "year": 2019,
+  "fame": 3,
+  "fact": {
+   "en": "Seen from above, the terminal looks like a giant starfish.",
+   "sv": "Sedd ovanifrån ser terminalen ut som en jättelik sjöstjärna."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_pvg",
+  "set": "airport",
+  "name": {
+   "en": "Shanghai Pudong International Airport",
+   "sv": "Shanghai-Pudongs internationella flygplats"
+  },
+  "country": "CN",
+  "city": {
+   "en": "Shanghai",
+   "sv": "Shanghai"
+  },
+  "code": "PVG",
+  "year": 1999,
+  "fame": 3,
+  "fact": {
+   "en": "A maglev train connects the airport with the city at speeds of up to 300 km/h.",
+   "sv": "Ett magnettåg förbinder flygplatsen med staden i upp till 300 km/h."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_hkg",
+  "set": "airport",
+  "name": {
+   "en": "Hong Kong International Airport",
+   "sv": "Hongkongs internationella flygplats"
+  },
+  "country": "HK",
+  "city": {
+   "en": "Hong Kong",
+   "sv": "Hongkong"
+  },
+  "code": "HKG",
+  "year": 1998,
+  "fame": 1,
+  "fact": {
+   "en": "It was built on an artificial island made by flattening and extending the island of Chek Lap Kok.",
+   "sv": "Den byggdes på en konstgjord ö, skapad genom att ön Chek Lap Kok planades ut och byggdes ut."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_sin",
+  "set": "airport",
+  "name": {
+   "en": "Singapore Changi Airport",
+   "sv": "Singapore-Changi flygplats"
+  },
+  "country": "SG",
+  "city": {
+   "en": "Singapore",
+   "sv": "Singapore"
+  },
+  "code": "SIN",
+  "year": 1981,
+  "fame": 1,
+  "fact": {
+   "en": "Changi has a 40-metre indoor waterfall, the Rain Vortex, the tallest indoor waterfall in the world.",
+   "sv": "Changi har ett 40 meter högt vattenfall inomhus, Rain Vortex, världens högsta inomhusvattenfall."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_icn",
+  "set": "airport",
+  "name": {
+   "en": "Incheon International Airport",
+   "sv": "Incheons internationella flygplats"
+  },
+  "country": "KR",
+  "city": {
+   "en": "Seoul",
+   "sv": "Seoul"
+  },
+  "code": "ICN",
+  "year": 2001,
+  "fame": 3,
+  "fact": {
+   "en": "It lies on an island west of Seoul and is often voted one of the best airports in the world.",
+   "sv": "Den ligger på en ö väster om Seoul och röstas ofta fram som en av världens bästa flygplatser."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_bkk",
+  "set": "airport",
+  "name": {
+   "en": "Suvarnabhumi Airport",
+   "sv": "Suvarnabhumi flygplats"
+  },
+  "country": "TH",
+  "city": {
+   "en": "Bangkok",
+   "sv": "Bangkok"
+  },
+  "code": "BKK",
+  "year": 2006,
+  "fame": 2,
+  "fact": {
+   "en": "Suvarnabhumi means 'golden land' in Thai.",
+   "sv": "Suvarnabhumi betyder 'det gyllene landet' på thailändska."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_del",
+  "set": "airport",
+  "name": {
+   "en": "Indira Gandhi International Airport",
+   "sv": "Indira Gandhis internationella flygplats"
+  },
+  "country": "IN",
+  "city": {
+   "en": "New Delhi",
+   "sv": "New Delhi"
+  },
+  "code": "DEL",
+  "fame": 3,
+  "fact": {
+   "en": "It is India's busiest airport and is named after the country's first female prime minister.",
+   "sv": "Det är Indiens mest trafikerade flygplats och den är uppkallad efter landets första kvinnliga premiärminister."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_bom",
+  "set": "airport",
+  "name": {
+   "en": "Chhatrapati Shivaji Maharaj International Airport",
+   "sv": "Chhatrapati Shivaji Maharajs internationella flygplats"
+  },
+  "country": "IN",
+  "city": {
+   "en": "Mumbai",
+   "sv": "Mumbai"
+  },
+  "code": "BOM",
+  "fame": 3,
+  "fact": {
+   "en": "The code BOM comes from Bombay, the city's old name.",
+   "sv": "Koden BOM kommer från Bombay, stadens gamla namn."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_ist",
+  "set": "airport",
+  "name": {
+   "en": "Istanbul Airport",
+   "sv": "Istanbuls flygplats"
+  },
+  "country": "TR",
+  "city": {
+   "en": "Istanbul",
+   "sv": "Istanbul"
+  },
+  "code": "IST",
+  "year": 2018,
+  "fame": 1,
+  "fact": {
+   "en": "It was built to be one of the largest airports in the world and replaced Atatürk Airport.",
+   "sv": "Den byggdes för att bli en av världens största flygplatser och ersatte Atatürkflygplatsen."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_ams",
+  "set": "airport",
+  "name": {
+   "en": "Amsterdam Airport Schiphol",
+   "sv": "Amsterdam-Schiphol flygplats"
+  },
+  "country": "NL",
+  "city": {
+   "en": "Amsterdam",
+   "sv": "Amsterdam"
+  },
+  "code": "AMS",
+  "year": 1916,
+  "fame": 1,
+  "fact": {
+   "en": "Schiphol lies about 3 metres below sea level, on land that used to be a lake.",
+   "sv": "Schiphol ligger ungefär 3 meter under havsytan, på mark som tidigare var en sjö."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_fra",
+  "set": "airport",
+  "name": {
+   "en": "Frankfurt Airport",
+   "sv": "Frankfurts flygplats"
+  },
+  "country": "DE",
+  "city": {
+   "en": "Frankfurt",
+   "sv": "Frankfurt am Main"
+  },
+  "code": "FRA",
+  "fame": 1,
+  "fact": {
+   "en": "It is Germany's busiest airport and the main hub of Lufthansa.",
+   "sv": "Det är Tysklands mest trafikerade flygplats och Lufthansas viktigaste nav."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_muc",
+  "set": "airport",
+  "name": {
+   "en": "Munich Airport",
+   "sv": "Münchens flygplats"
+  },
+  "country": "DE",
+  "city": {
+   "en": "Munich",
+   "sv": "München"
+  },
+  "code": "MUC",
+  "year": 1992,
+  "fame": 3,
+  "fact": {
+   "en": "Munich Airport even has its own brewery.",
+   "sv": "Münchens flygplats har till och med ett eget bryggeri."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_ber",
+  "set": "airport",
+  "name": {
+   "en": "Berlin Brandenburg Airport",
+   "sv": "Berlin-Brandenburgs flygplats"
+  },
+  "country": "DE",
+  "city": {
+   "en": "Berlin",
+   "sv": "Berlin"
+  },
+  "code": "BER",
+  "year": 2020,
+  "fame": 2,
+  "fact": {
+   "en": "It opened nine years later than planned after many building problems.",
+   "sv": "Den öppnade nio år senare än planerat efter många byggproblem."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_mad",
+  "set": "airport",
+  "name": {
+   "en": "Adolfo Suárez Madrid–Barajas Airport",
+   "sv": "Madrid-Barajas flygplats"
+  },
+  "country": "ES",
+  "city": {
+   "en": "Madrid",
+   "sv": "Madrid"
+  },
+  "code": "MAD",
+  "fame": 2,
+  "fact": {
+   "en": "Terminal 4 has a wavy bamboo-lined roof held up by colourful pillars.",
+   "sv": "Terminal 4 har ett vågigt tak klätt med bambu som bärs upp av färgglada pelare."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_bcn",
+  "set": "airport",
+  "name": {
+   "en": "Josep Tarradellas Barcelona–El Prat Airport",
+   "sv": "Barcelona-El Prat flygplats"
+  },
+  "country": "ES",
+  "city": {
+   "en": "Barcelona",
+   "sv": "Barcelona"
+  },
+  "code": "BCN",
+  "fame": 2,
+  "fact": {
+   "en": "Planes often take off right over the Mediterranean Sea.",
+   "sv": "Planen lyfter ofta rakt ut över Medelhavet."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_fco",
+  "set": "airport",
+  "name": {
+   "en": "Leonardo da Vinci–Fiumicino Airport",
+   "sv": "Rom-Fiumicino flygplats"
+  },
+  "country": "IT",
+  "city": {
+   "en": "Rome",
+   "sv": "Rom"
+  },
+  "code": "FCO",
+  "year": 1961,
+  "fame": 2,
+  "fact": {
+   "en": "It is named after Leonardo da Vinci, who drew flying machines 500 years ago.",
+   "sv": "Den är uppkallad efter Leonardo da Vinci, som ritade flygmaskiner för 500 år sedan."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_zrh",
+  "set": "airport",
+  "name": {
+   "en": "Zurich Airport",
+   "sv": "Zürichs flygplats"
+  },
+  "country": "CH",
+  "city": {
+   "en": "Zurich",
+   "sv": "Zürich"
+  },
+  "code": "ZRH",
+  "fame": 2,
+  "fact": {
+   "en": "Switzerland's biggest airport has its own underground shuttle train between terminals.",
+   "sv": "Schweiz största flygplats har ett eget underjordiskt pendeltåg mellan terminalerna."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_vie",
+  "set": "airport",
+  "name": {
+   "en": "Vienna International Airport",
+   "sv": "Wiens internationella flygplats"
+  },
+  "country": "AT",
+  "city": {
+   "en": "Vienna",
+   "sv": "Wien"
+  },
+  "code": "VIE",
+  "fame": 2,
+  "fact": {
+   "en": "Vienna Airport lies in Schwechat, just outside the city.",
+   "sv": "Wiens flygplats ligger i Schwechat, strax utanför staden."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_cph",
+  "set": "airport",
+  "name": {
+   "en": "Copenhagen Airport",
+   "sv": "Köpenhamns flygplats"
+  },
+  "country": "DK",
+  "city": {
+   "en": "Copenhagen",
+   "sv": "Köpenhamn"
+  },
+  "code": "CPH",
+  "year": 1925,
+  "fame": 1,
+  "fact": {
+   "en": "Opened in 1925, Kastrup is one of the oldest airports in the world and the biggest in the Nordic countries.",
+   "sv": "Kastrup öppnade 1925 och är en av världens äldsta flygplatser och Nordens största."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_osl",
+  "set": "airport",
+  "name": {
+   "en": "Oslo Airport, Gardermoen",
+   "sv": "Oslo flygplats Gardermoen"
+  },
+  "country": "NO",
+  "city": {
+   "en": "Oslo",
+   "sv": "Oslo"
+  },
+  "code": "OSL",
+  "year": 1998,
+  "fame": 2,
+  "fact": {
+   "en": "Gardermoen lies about 50 km north of Oslo and is reached quickly by the Flytoget airport train.",
+   "sv": "Gardermoen ligger cirka 5 mil norr om Oslo och nås snabbt med flygtåget Flytoget."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_hel",
+  "set": "airport",
+  "name": {
+   "en": "Helsinki Airport",
+   "sv": "Helsingfors-Vanda flygplats"
+  },
+  "country": "FI",
+  "city": {
+   "en": "Helsinki",
+   "sv": "Helsingfors"
+  },
+  "code": "HEL",
+  "year": 1952,
+  "fame": 2,
+  "fact": {
+   "en": "It opened in 1952, in time for the Olympic Games in Helsinki.",
+   "sv": "Den öppnade 1952, lagom till de olympiska spelen i Helsingfors."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_kef",
+  "set": "airport",
+  "name": {
+   "en": "Keflavík International Airport",
+   "sv": "Keflavíks internationella flygplats"
+  },
+  "country": "IS",
+  "city": {
+   "en": "Reykjavík",
+   "sv": "Reykjavik"
+  },
+  "code": "KEF",
+  "fame": 2,
+  "fact": {
+   "en": "Iceland's main international airport lies about 50 km from Reykjavík, on a lava field.",
+   "sv": "Islands största internationella flygplats ligger cirka 5 mil från Reykjavik, på ett lavafält."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_arn",
+  "set": "airport",
+  "name": {
+   "en": "Stockholm Arlanda Airport",
+   "sv": "Stockholm-Arlanda flygplats"
+  },
+  "country": "SE",
+  "city": {
+   "en": "Stockholm",
+   "sv": "Stockholm"
+  },
+  "code": "ARN",
+  "fame": 1,
+  "fact": {
+   "en": "Arlanda is Sweden's biggest airport, about 40 km north of Stockholm. The Arlanda Express train gets you to the city in 20 minutes.",
+   "sv": "Arlanda är Sveriges största flygplats, cirka 4 mil norr om Stockholm. Med Arlanda Express tar man sig till stan på 20 minuter."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_bma",
+  "set": "airport",
+  "name": {
+   "en": "Stockholm Bromma Airport",
+   "sv": "Stockholm-Bromma flygplats"
+  },
+  "country": "SE",
+  "city": {
+   "en": "Stockholm",
+   "sv": "Stockholm"
+  },
+  "code": "BMA",
+  "year": 1936,
+  "fame": 2,
+  "fact": {
+   "en": "Bromma opened in 1936 and was one of the first airports in Europe with paved runways.",
+   "sv": "Bromma öppnade 1936 och var en av de första flygplatserna i Europa med asfalterade banor."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_got",
+  "set": "airport",
+  "name": {
+   "en": "Göteborg Landvetter Airport",
+   "sv": "Göteborg-Landvetter flygplats"
+  },
+  "country": "SE",
+  "city": {
+   "en": "Gothenburg",
+   "sv": "Göteborg"
+  },
+  "code": "GOT",
+  "year": 1977,
+  "fame": 2,
+  "fact": {
+   "en": "Landvetter replaced the old Torslanda airport and is Sweden's second-biggest airport.",
+   "sv": "Landvetter ersatte den gamla flygplatsen Torslanda och är Sveriges näst största flygplats."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_mmx",
+  "set": "airport",
+  "name": {
+   "en": "Malmö Airport",
+   "sv": "Malmö flygplats"
+  },
+  "country": "SE",
+  "city": {
+   "en": "Malmö",
+   "sv": "Malmö"
+  },
+  "code": "MMX",
+  "year": 1972,
+  "fame": 2,
+  "fact": {
+   "en": "It is often called Sturup, after the area where it lies, east of Malmö.",
+   "sv": "Den kallas ofta Sturup, efter trakten där den ligger öster om Malmö."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_krn",
+  "set": "airport",
+  "name": {
+   "en": "Kiruna Airport",
+   "sv": "Kiruna flygplats"
+  },
+  "country": "SE",
+  "city": {
+   "en": "Kiruna",
+   "sv": "Kiruna"
+  },
+  "code": "KRN",
+  "fame": 3,
+  "fact": {
+   "en": "It is Sweden's northernmost airport, close to the Icehotel in Jukkasjärvi.",
+   "sv": "Det är Sveriges nordligaste flygplats, nära Icehotel i Jukkasjärvi."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_rix",
+  "set": "airport",
+  "name": {
+   "en": "Riga International Airport",
+   "sv": "Rigas internationella flygplats"
+  },
+  "country": "LV",
+  "city": {
+   "en": "Riga",
+   "sv": "Riga"
+  },
+  "code": "RIX",
+  "fame": 3,
+  "fact": {
+   "en": "It is the biggest airport in the Baltic countries and home of airBaltic.",
+   "sv": "Det är Baltikums största flygplats och hemmabas för airBaltic."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_tll",
+  "set": "airport",
+  "name": {
+   "en": "Tallinn Airport",
+   "sv": "Tallinns flygplats"
+  },
+  "country": "EE",
+  "city": {
+   "en": "Tallinn",
+   "sv": "Tallinn"
+  },
+  "code": "TLL",
+  "fame": 3,
+  "fact": {
+   "en": "It is named after Lennart Meri, Estonia's first president after independence was restored.",
+   "sv": "Den är uppkallad efter Lennart Meri, Estlands förste president efter självständigheten."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_goh",
+  "set": "airport",
+  "name": {
+   "en": "Nuuk Airport",
+   "sv": "Nuuks flygplats"
+  },
+  "country": "GL",
+  "city": {
+   "en": "Nuuk",
+   "sv": "Nuuk"
+  },
+  "code": "GOH",
+  "fame": 3,
+  "fact": {
+   "en": "Greenland has almost no roads between towns, so planes and boats are the main way to travel.",
+   "sv": "Grönland har nästan inga vägar mellan städerna, så flyg och båt är de vanligaste sätten att resa."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_lyr",
+  "set": "airport",
+  "name": {
+   "en": "Svalbard Airport",
+   "sv": "Svalbards flygplats"
+  },
+  "country": "NO",
+  "city": {
+   "en": "Longyearbyen",
+   "sv": "Longyearbyen"
+  },
+  "code": "LYR",
+  "fame": 3,
+  "fact": {
+   "en": "It is the northernmost airport in the world with regular scheduled flights.",
+   "sv": "Det är världens nordligaste flygplats med reguljära flyg."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_syd",
+  "set": "airport",
+  "name": {
+   "en": "Sydney Airport",
+   "sv": "Sydneys flygplats"
+  },
+  "country": "AU",
+  "city": {
+   "en": "Sydney",
+   "sv": "Sydney"
+  },
+  "code": "SYD",
+  "year": 1920,
+  "fame": 1,
+  "fact": {
+   "en": "Opened in 1920, it is one of the oldest airports in the world that is still in use.",
+   "sv": "Den öppnade 1920 och är en av världens äldsta flygplatser som fortfarande används."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_mel",
+  "set": "airport",
+  "name": {
+   "en": "Melbourne Airport",
+   "sv": "Melbournes flygplats"
+  },
+  "country": "AU",
+  "city": {
+   "en": "Melbourne",
+   "sv": "Melbourne"
+  },
+  "code": "MEL",
+  "fame": 2,
+  "fact": {
+   "en": "It is often called Tullamarine, after the suburb where it lies.",
+   "sv": "Den kallas ofta Tullamarine, efter förorten där den ligger."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_akl",
+  "set": "airport",
+  "name": {
+   "en": "Auckland Airport",
+   "sv": "Aucklands flygplats"
+  },
+  "country": "NZ",
+  "city": {
+   "en": "Auckland",
+   "sv": "Auckland"
+  },
+  "code": "AKL",
+  "fame": 2,
+  "fact": {
+   "en": "It is New Zealand's biggest airport, even though Auckland is not the capital.",
+   "sv": "Det är Nya Zeelands största flygplats, trots att Auckland inte är huvudstad."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_jnb",
+  "set": "airport",
+  "name": {
+   "en": "O. R. Tambo International Airport",
+   "sv": "O. R. Tambos internationella flygplats"
+  },
+  "country": "ZA",
+  "city": {
+   "en": "Johannesburg",
+   "sv": "Johannesburg"
+  },
+  "code": "JNB",
+  "fame": 2,
+  "fact": {
+   "en": "It is one of the busiest airports in Africa and lies about 1,700 metres above sea level.",
+   "sv": "Det är en av Afrikas mest trafikerade flygplatser och ligger cirka 1 700 meter över havet."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_cpt",
+  "set": "airport",
+  "name": {
+   "en": "Cape Town International Airport",
+   "sv": "Kapstadens internationella flygplats"
+  },
+  "country": "ZA",
+  "city": {
+   "en": "Cape Town",
+   "sv": "Kapstaden"
+  },
+  "code": "CPT",
+  "fame": 2,
+  "fact": {
+   "en": "From the plane you can often see the flat-topped Table Mountain.",
+   "sv": "Från planet kan man ofta se det platta Taffelberget."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_cai",
+  "set": "airport",
+  "name": {
+   "en": "Cairo International Airport",
+   "sv": "Kairos internationella flygplats"
+  },
+  "country": "EG",
+  "city": {
+   "en": "Cairo",
+   "sv": "Kairo"
+  },
+  "code": "CAI",
+  "fame": 2,
+  "fact": {
+   "en": "Many visitors land here on their way to the pyramids of Giza.",
+   "sv": "Många besökare landar här på väg till pyramiderna i Giza."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_add",
+  "set": "airport",
+  "name": {
+   "en": "Addis Ababa Bole International Airport",
+   "sv": "Addis Abebas internationella flygplats Bole"
+  },
+  "country": "ET",
+  "city": {
+   "en": "Addis Ababa",
+   "sv": "Addis Abeba"
+  },
+  "code": "ADD",
+  "fame": 3,
+  "fact": {
+   "en": "It lies about 2,300 metres above sea level and is the hub of Ethiopian Airlines.",
+   "sv": "Den ligger cirka 2 300 meter över havet och är Ethiopian Airlines nav."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_nbo",
+  "set": "airport",
+  "name": {
+   "en": "Jomo Kenyatta International Airport",
+   "sv": "Jomo Kenyattas internationella flygplats"
+  },
+  "country": "KE",
+  "city": {
+   "en": "Nairobi",
+   "sv": "Nairobi"
+  },
+  "code": "NBO",
+  "fame": 3,
+  "fact": {
+   "en": "Nairobi National Park, with lions and giraffes, lies right next to the airport.",
+   "sv": "Nairobis nationalpark, med lejon och giraffer, ligger alldeles intill flygplatsen."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_los",
+  "set": "airport",
+  "name": {
+   "en": "Murtala Muhammed International Airport",
+   "sv": "Murtala Muhammeds internationella flygplats"
+  },
+  "country": "NG",
+  "city": {
+   "en": "Lagos",
+   "sv": "Lagos"
+  },
+  "code": "LOS",
+  "fame": 3,
+  "fact": {
+   "en": "It serves Lagos, one of the biggest cities in Africa.",
+   "sv": "Den betjänar Lagos, en av Afrikas största städer."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_cmn",
+  "set": "airport",
+  "name": {
+   "en": "Mohammed V International Airport",
+   "sv": "Mohammed V:s internationella flygplats"
+  },
+  "country": "MA",
+  "city": {
+   "en": "Casablanca",
+   "sv": "Casablanca"
+  },
+  "code": "CMN",
+  "fame": 3,
+  "fact": {
+   "en": "It is Morocco's busiest airport and the home base of Royal Air Maroc.",
+   "sv": "Det är Marockos mest trafikerade flygplats och hemmabas för Royal Air Maroc."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_gru",
+  "set": "airport",
+  "name": {
+   "en": "São Paulo/Guarulhos International Airport",
+   "sv": "São Paulo-Guarulhos internationella flygplats"
+  },
+  "country": "BR",
+  "city": {
+   "en": "São Paulo",
+   "sv": "São Paulo"
+  },
+  "code": "GRU",
+  "fame": 2,
+  "fact": {
+   "en": "It is the busiest airport in South America.",
+   "sv": "Det är Sydamerikas mest trafikerade flygplats."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_gig",
+  "set": "airport",
+  "name": {
+   "en": "Rio de Janeiro/Galeão International Airport",
+   "sv": "Rio de Janeiro-Galeão internationella flygplats"
+  },
+  "country": "BR",
+  "city": {
+   "en": "Rio de Janeiro",
+   "sv": "Rio de Janeiro"
+  },
+  "code": "GIG",
+  "fame": 3,
+  "fact": {
+   "en": "It is also named after the composer Antônio Carlos Jobim, who wrote 'The Girl from Ipanema'.",
+   "sv": "Den är också uppkallad efter kompositören Antônio Carlos Jobim, som skrev 'The Girl from Ipanema'."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_eze",
+  "set": "airport",
+  "name": {
+   "en": "Ministro Pistarini International Airport",
+   "sv": "Ministro Pistarinis internationella flygplats"
+  },
+  "country": "AR",
+  "city": {
+   "en": "Buenos Aires",
+   "sv": "Buenos Aires"
+  },
+  "code": "EZE",
+  "fame": 3,
+  "fact": {
+   "en": "Most people call it Ezeiza, after the town where it lies.",
+   "sv": "De flesta kallar den Ezeiza, efter orten där den ligger."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_scl",
+  "set": "airport",
+  "name": {
+   "en": "Arturo Merino Benítez International Airport",
+   "sv": "Arturo Merino Benítez internationella flygplats"
+  },
+  "country": "CL",
+  "city": {
+   "en": "Santiago",
+   "sv": "Santiago de Chile"
+  },
+  "code": "SCL",
+  "fame": 3,
+  "fact": {
+   "en": "On a clear day you can see the snowy Andes mountains from the runway.",
+   "sv": "En klar dag ser man de snöklädda Anderna från landningsbanan."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_bog",
+  "set": "airport",
+  "name": {
+   "en": "El Dorado International Airport",
+   "sv": "El Dorados internationella flygplats"
+  },
+  "country": "CO",
+  "city": {
+   "en": "Bogotá",
+   "sv": "Bogotá"
+  },
+  "code": "BOG",
+  "fame": 3,
+  "fact": {
+   "en": "It lies 2,550 metres above sea level and is named after the legend of a city of gold.",
+   "sv": "Den ligger 2 550 meter över havet och är uppkallad efter legenden om en stad av guld."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_lpb",
+  "set": "airport",
+  "name": {
+   "en": "El Alto International Airport",
+   "sv": "El Altos internationella flygplats"
+  },
+  "country": "BO",
+  "city": {
+   "en": "La Paz",
+   "sv": "La Paz"
+  },
+  "code": "LPB",
+  "fame": 3,
+  "fact": {
+   "en": "At about 4,060 metres, it is one of the highest international airports in the world.",
+   "sv": "På cirka 4 060 meters höjd är den en av världens högst belägna internationella flygplatser."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_lim",
+  "set": "airport",
+  "name": {
+   "en": "Jorge Chávez International Airport",
+   "sv": "Jorge Chávez internationella flygplats"
+  },
+  "country": "PE",
+  "city": {
+   "en": "Lima",
+   "sv": "Lima"
+  },
+  "code": "LIM",
+  "fame": 3,
+  "fact": {
+   "en": "Many visitors to Machu Picchu land here first.",
+   "sv": "Många som ska besöka Machu Picchu landar här först."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_mex",
+  "set": "airport",
+  "name": {
+   "en": "Mexico City International Airport",
+   "sv": "Mexico Citys internationella flygplats"
+  },
+  "country": "MX",
+  "city": {
+   "en": "Mexico City",
+   "sv": "Mexico City"
+  },
+  "code": "MEX",
+  "fame": 2,
+  "fact": {
+   "en": "It is named after Benito Juárez, a famous Mexican president.",
+   "sv": "Den är uppkallad efter Benito Juárez, en berömd mexikansk president."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_cun",
+  "set": "airport",
+  "name": {
+   "en": "Cancún International Airport",
+   "sv": "Cancúns internationella flygplats"
+  },
+  "country": "MX",
+  "city": {
+   "en": "Cancún",
+   "sv": "Cancún"
+  },
+  "code": "CUN",
+  "fame": 3,
+  "fact": {
+   "en": "It brings millions of tourists to the Caribbean beaches and Maya ruins of Mexico.",
+   "sv": "Den tar emot miljontals turister till Mexikos karibiska stränder och mayaruiner."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_yyz",
+  "set": "airport",
+  "name": {
+   "en": "Toronto Pearson International Airport",
+   "sv": "Toronto-Pearsons internationella flygplats"
+  },
+  "country": "CA",
+  "city": {
+   "en": "Toronto",
+   "sv": "Toronto"
+  },
+  "code": "YYZ",
+  "fame": 2,
+  "fact": {
+   "en": "Almost all big Canadian airport codes start with Y. The rock band Rush wrote a song called 'YYZ'.",
+   "sv": "Nästan alla stora kanadensiska flygplatskoder börjar på Y. Rockbandet Rush skrev en låt som heter 'YYZ'."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_yvr",
+  "set": "airport",
+  "name": {
+   "en": "Vancouver International Airport",
+   "sv": "Vancouvers internationella flygplats"
+  },
+  "country": "CA",
+  "city": {
+   "en": "Vancouver",
+   "sv": "Vancouver"
+  },
+  "code": "YVR",
+  "fame": 3,
+  "fact": {
+   "en": "The terminal is decorated with large First Nations wood carvings and totem poles.",
+   "sv": "Terminalen är dekorerad med stora träsniderier och totempålar av ursprungsfolk."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_sfo",
+  "set": "airport",
+  "name": {
+   "en": "San Francisco International Airport",
+   "sv": "San Franciscos internationella flygplats"
+  },
+  "country": "US",
+  "city": {
+   "en": "San Francisco",
+   "sv": "San Francisco"
+  },
+  "code": "SFO",
+  "fame": 2,
+  "fact": {
+   "en": "It has an aviation museum inside the terminal.",
+   "sv": "Den har ett flygmuseum inne i terminalen."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_mco",
+  "set": "airport",
+  "name": {
+   "en": "Orlando International Airport",
+   "sv": "Orlandos internationella flygplats"
+  },
+  "country": "US",
+  "city": {
+   "en": "Orlando",
+   "sv": "Orlando"
+  },
+  "code": "MCO",
+  "fame": 3,
+  "fact": {
+   "en": "The code MCO comes from McCoy Air Force Base, which used to be here.",
+   "sv": "Koden MCO kommer från McCoy Air Force Base, en flygbas som tidigare låg här."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_las",
+  "set": "airport",
+  "name": {
+   "en": "Harry Reid International Airport",
+   "sv": "Harry Reids internationella flygplats"
+  },
+  "country": "US",
+  "city": {
+   "en": "Las Vegas",
+   "sv": "Las Vegas"
+  },
+  "code": "LAS",
+  "fame": 3,
+  "fact": {
+   "en": "It has slot machines inside the terminals.",
+   "sv": "Det finns spelautomater inne i terminalerna."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_dfw",
+  "set": "airport",
+  "name": {
+   "en": "Dallas Fort Worth International Airport",
+   "sv": "Dallas/Fort Worths internationella flygplats"
+  },
+  "country": "US",
+  "city": {
+   "en": "Dallas",
+   "sv": "Dallas"
+  },
+  "code": "DFW",
+  "year": 1974,
+  "fame": 3,
+  "fact": {
+   "en": "The airport covers an area larger than the island of Manhattan.",
+   "sv": "Flygplatsen täcker en yta som är större än ön Manhattan."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_den",
+  "set": "airport",
+  "name": {
+   "en": "Denver International Airport",
+   "sv": "Denvers internationella flygplats"
+  },
+  "country": "US",
+  "city": {
+   "en": "Denver",
+   "sv": "Denver"
+  },
+  "code": "DEN",
+  "year": 1995,
+  "fame": 3,
+  "fact": {
+   "en": "Its white tent roof is shaped like the snowy peaks of the Rocky Mountains.",
+   "sv": "Dess vita tälttak är format som Klippiga bergens snöklädda toppar."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_hnl",
+  "set": "airport",
+  "name": {
+   "en": "Daniel K. Inouye International Airport",
+   "sv": "Daniel K. Inouyes internationella flygplats"
+  },
+  "country": "US",
+  "city": {
+   "en": "Honolulu",
+   "sv": "Honolulu"
+  },
+  "code": "HNL",
+  "fame": 3,
+  "fact": {
+   "en": "It is the main gateway to Hawaii, in the middle of the Pacific Ocean.",
+   "sv": "Det är den viktigaste porten till Hawaii, mitt i Stilla havet."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_doh",
+  "set": "airport",
+  "name": {
+   "en": "Hamad International Airport",
+   "sv": "Hamads internationella flygplats"
+  },
+  "country": "QA",
+  "city": {
+   "en": "Doha",
+   "sv": "Doha"
+  },
+  "code": "DOH",
+  "year": 2014,
+  "fame": 2,
+  "fact": {
+   "en": "It has a giant yellow teddy-bear sculpture, about 7 metres tall, under a lamp.",
+   "sv": "Där finns en jättelik gul nallebjörnsskulptur, cirka 7 meter hög, under en lampa."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_auh",
+  "set": "airport",
+  "name": {
+   "en": "Zayed International Airport",
+   "sv": "Zayeds internationella flygplats"
+  },
+  "country": "AE",
+  "city": {
+   "en": "Abu Dhabi",
+   "sv": "Abu Dhabi"
+  },
+  "code": "AUH",
+  "fame": 3,
+  "fact": {
+   "en": "It is the home of Etihad Airways and was renamed after Sheikh Zayed, the founder of the UAE.",
+   "sv": "Det är Etihad Airways hemmabas och den döptes om efter schejk Zayed, Förenade Arabemiratens grundare."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_ktm",
+  "set": "airport",
+  "name": {
+   "en": "Tribhuvan International Airport",
+   "sv": "Tribhuvans internationella flygplats"
+  },
+  "country": "NP",
+  "city": {
+   "en": "Kathmandu",
+   "sv": "Katmandu"
+  },
+  "code": "KTM",
+  "fame": 3,
+  "fact": {
+   "en": "It is Nepal's only big international airport, the gateway for Mount Everest climbers.",
+   "sv": "Det är Nepals enda stora internationella flygplats och porten för dem som ska bestiga Mount Everest."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_lua",
+  "set": "airport",
+  "name": {
+   "en": "Tenzing-Hillary Airport",
+   "sv": "Tenzing-Hillary flygplats"
+  },
+  "country": "NP",
+  "city": {
+   "en": "Lukla",
+   "sv": "Lukla"
+  },
+  "code": "LUA",
+  "fame": 3,
+  "fact": {
+   "en": "Its short, sloping runway on a mountainside is only about 500 metres long. It is named after the first Everest climbers.",
+   "sv": "Den korta, sluttande banan på en bergssluttning är bara cirka 500 meter. Den är uppkallad efter de första Everestbestigarna."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_sxm",
+  "set": "airport",
+  "name": {
+   "en": "Princess Juliana International Airport",
+   "sv": "Prinsessan Julianas internationella flygplats"
+  },
+  "country": "SX",
+  "city": {
+   "en": "Philipsburg",
+   "sv": "Philipsburg"
+  },
+  "code": "SXM",
+  "fame": 2,
+  "fact": {
+   "en": "Planes land so low over Maho Beach that tourists on the sand can almost touch them.",
+   "sv": "Planen landar så lågt över Maho Beach att turisterna på sanden nästan kan nudda dem."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_brr",
+  "set": "airport",
+  "name": {
+   "en": "Barra Airport",
+   "sv": "Barras flygplats"
+  },
+  "country": "GB",
+  "city": {
+   "en": "Barra",
+   "sv": "Barra"
+  },
+  "code": "BRR",
+  "fame": 3,
+  "fact": {
+   "en": "On this Scottish island, planes land on a sandy beach, and the timetable depends on the tide.",
+   "sv": "På denna skotska ö landar planen på en sandstrand, och tidtabellen beror på tidvattnet."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_kix",
+  "set": "airport",
+  "name": {
+   "en": "Kansai International Airport",
+   "sv": "Kansais internationella flygplats"
+  },
+  "country": "JP",
+  "city": {
+   "en": "Osaka",
+   "sv": "Osaka"
+  },
+  "code": "KIX",
+  "year": 1994,
+  "fame": 2,
+  "fact": {
+   "en": "It was built on an artificial island in Osaka Bay, which is slowly sinking.",
+   "sv": "Den byggdes på en konstgjord ö i Osakabukten, som långsamt sjunker."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_kul",
+  "set": "airport",
+  "name": {
+   "en": "Kuala Lumpur International Airport",
+   "sv": "Kuala Lumpurs internationella flygplats"
+  },
+  "country": "MY",
+  "city": {
+   "en": "Kuala Lumpur",
+   "sv": "Kuala Lumpur"
+  },
+  "code": "KUL",
+  "fame": 2,
+  "fact": {
+   "en": "There is a small piece of rainforest growing inside one of its terminals.",
+   "sv": "Inne i en av terminalerna växer en liten bit regnskog."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_dps",
+  "set": "airport",
+  "name": {
+   "en": "Ngurah Rai International Airport",
+   "sv": "Ngurah Rais internationella flygplats"
+  },
+  "country": "ID",
+  "city": {
+   "en": "Denpasar",
+   "sv": "Denpasar"
+  },
+  "code": "DPS",
+  "fame": 2,
+  "fact": {
+   "en": "It is Bali's airport, and its runway sticks out into the sea.",
+   "sv": "Det är Balis flygplats, och landningsbanan sticker ut i havet."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_ath",
+  "set": "airport",
+  "name": {
+   "en": "Athens International Airport",
+   "sv": "Atens internationella flygplats"
+  },
+  "country": "GR",
+  "city": {
+   "en": "Athens",
+   "sv": "Aten"
+  },
+  "code": "ATH",
+  "year": 2001,
+  "fame": 2,
+  "fact": {
+   "en": "It opened in 2001, three years before Athens hosted the Olympic Games.",
+   "sv": "Den öppnade 2001, tre år innan Aten var värd för olympiska spelen."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_lis",
+  "set": "airport",
+  "name": {
+   "en": "Lisbon Airport",
+   "sv": "Lissabons flygplats"
+  },
+  "country": "PT",
+  "city": {
+   "en": "Lisbon",
+   "sv": "Lissabon"
+  },
+  "code": "LIS",
+  "fame": 2,
+  "fact": {
+   "en": "It lies so close to the city that planes fly low over Lisbon's streets.",
+   "sv": "Den ligger så nära staden att planen flyger lågt över Lissabons gator."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_dub",
+  "set": "airport",
+  "name": {
+   "en": "Dublin Airport",
+   "sv": "Dublins flygplats"
+  },
+  "country": "IE",
+  "city": {
+   "en": "Dublin",
+   "sv": "Dublin"
+  },
+  "code": "DUB",
+  "fame": 2,
+  "fact": {
+   "en": "It is the home base of both Aer Lingus and Ryanair.",
+   "sv": "Den är hemmabas för både Aer Lingus och Ryanair."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_prg",
+  "set": "airport",
+  "name": {
+   "en": "Václav Havel Airport Prague",
+   "sv": "Prags flygplats Václav Havel"
+  },
+  "country": "CZ",
+  "city": {
+   "en": "Prague",
+   "sv": "Prag"
+  },
+  "code": "PRG",
+  "fame": 2,
+  "fact": {
+   "en": "It is named after Václav Havel, a playwright who became president.",
+   "sv": "Den är uppkallad efter Václav Havel, en dramatiker som blev president."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_bud",
+  "set": "airport",
+  "name": {
+   "en": "Budapest Ferenc Liszt International Airport",
+   "sv": "Budapests internationella flygplats Ferenc Liszt"
+  },
+  "country": "HU",
+  "city": {
+   "en": "Budapest",
+   "sv": "Budapest"
+  },
+  "code": "BUD",
+  "fame": 3,
+  "fact": {
+   "en": "It is named after the famous Hungarian composer and pianist Franz Liszt.",
+   "sv": "Den är uppkallad efter den berömde ungerske tonsättaren och pianisten Franz Liszt."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airport_svo",
+  "set": "airport",
+  "name": {
+   "en": "Sheremetyevo International Airport",
+   "sv": "Sjeremetjevos internationella flygplats"
+  },
+  "country": "RU",
+  "city": {
+   "en": "Moscow",
+   "sv": "Moskva"
+  },
+  "code": "SVO",
+  "fame": 3,
+  "fact": {
+   "en": "It is Russia's busiest airport and the hub of Aeroflot.",
+   "sv": "Det är Rysslands mest trafikerade flygplats och Aeroflots nav."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_klm",
+  "set": "airline",
+  "name": {
+   "en": "KLM",
+   "sv": "KLM"
+  },
+  "country": "NL",
+  "city": {
+   "en": "Amsterdam",
+   "sv": "Amsterdam"
+  },
+  "year": 1919,
+  "fame": 1,
+  "fact": {
+   "en": "Founded in 1919, KLM is the oldest airline in the world still flying under its original name.",
+   "sv": "KLM grundades 1919 och är världens äldsta flygbolag som fortfarande flyger under sitt ursprungliga namn."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_sas",
+  "set": "airline",
+  "name": {
+   "en": "SAS",
+   "sv": "SAS"
+  },
+  "country": "SE",
+  "year": 1946,
+  "fame": 1,
+  "fact": {
+   "en": "Scandinavian Airlines is shared by Denmark, Norway and Sweden. Its planes are named after Vikings.",
+   "sv": "SAS (Scandinavian Airlines) delas av Danmark, Norge och Sverige. Planen är uppkallade efter vikingar."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_lufthansa",
+  "set": "airline",
+  "name": {
+   "en": "Lufthansa",
+   "sv": "Lufthansa"
+  },
+  "country": "DE",
+  "city": {
+   "en": "Frankfurt",
+   "sv": "Frankfurt am Main"
+  },
+  "fame": 1,
+  "fact": {
+   "en": "Its logo is a flying crane bird. 'Luft' means air in German.",
+   "sv": "Logotypen är en flygande trana. 'Luft' betyder luft på tyska."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_britishairways",
+  "set": "airline",
+  "name": {
+   "en": "British Airways",
+   "sv": "British Airways"
+  },
+  "country": "GB",
+  "city": {
+   "en": "London",
+   "sv": "London"
+  },
+  "year": 1974,
+  "fame": 1,
+  "fact": {
+   "en": "British Airways once flew the supersonic Concorde, which crossed the Atlantic in about 3.5 hours.",
+   "sv": "British Airways flög en gång överljudsplanet Concorde, som korsade Atlanten på cirka 3,5 timmar."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_airfrance",
+  "set": "airline",
+  "name": {
+   "en": "Air France",
+   "sv": "Air France"
+  },
+  "country": "FR",
+  "city": {
+   "en": "Paris",
+   "sv": "Paris"
+  },
+  "year": 1933,
+  "fame": 1,
+  "fact": {
+   "en": "Air France's logo includes a winged seahorse, used since the airline started in 1933.",
+   "sv": "Air France har en bevingad sjöhäst i sin symbol, använd sedan bolaget startade 1933."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_iberia",
+  "set": "airline",
+  "name": {
+   "en": "Iberia",
+   "sv": "Iberia"
+  },
+  "country": "ES",
+  "city": {
+   "en": "Madrid",
+   "sv": "Madrid"
+  },
+  "year": 1927,
+  "fame": 2,
+  "fact": {
+   "en": "It is named after the Iberian Peninsula, where Spain and Portugal lie.",
+   "sv": "Det är uppkallat efter Iberiska halvön, där Spanien och Portugal ligger."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_itaairways",
+  "set": "airline",
+  "name": {
+   "en": "ITA Airways",
+   "sv": "ITA Airways"
+  },
+  "country": "IT",
+  "city": {
+   "en": "Rome",
+   "sv": "Rom"
+  },
+  "year": 2020,
+  "fame": 3,
+  "fact": {
+   "en": "It replaced Alitalia as Italy's national airline.",
+   "sv": "Det ersatte Alitalia som Italiens nationella flygbolag."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_swiss",
+  "set": "airline",
+  "name": {
+   "en": "Swiss International Air Lines",
+   "sv": "Swiss International Air Lines"
+  },
+  "country": "CH",
+  "city": {
+   "en": "Zurich",
+   "sv": "Zürich"
+  },
+  "year": 2002,
+  "fame": 2,
+  "fact": {
+   "en": "Its planes have the Swiss flag on the tail, and it hands out Swiss chocolate on board.",
+   "sv": "Planen har den schweiziska flaggan på stjärtfenan, och ombord delas schweizisk choklad ut."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_austrian",
+  "set": "airline",
+  "name": {
+   "en": "Austrian Airlines",
+   "sv": "Austrian Airlines"
+  },
+  "country": "AT",
+  "city": {
+   "en": "Vienna",
+   "sv": "Wien"
+  },
+  "year": 1957,
+  "fame": 3,
+  "fact": {
+   "en": "Its crew wear bright red uniforms, even red shoes and stockings.",
+   "sv": "Besättningen bär klarröda uniformer, med röda skor och strumpor."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_finnair",
+  "set": "airline",
+  "name": {
+   "en": "Finnair",
+   "sv": "Finnair"
+  },
+  "country": "FI",
+  "city": {
+   "en": "Helsinki",
+   "sv": "Helsingfors"
+  },
+  "year": 1923,
+  "fame": 1,
+  "fact": {
+   "en": "Founded in 1923, it is one of the oldest airlines in the world still flying.",
+   "sv": "Finnair grundades 1923 och är ett av världens äldsta flygbolag som fortfarande flyger."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_icelandair",
+  "set": "airline",
+  "name": {
+   "en": "Icelandair",
+   "sv": "Icelandair"
+  },
+  "country": "IS",
+  "city": {
+   "en": "Reykjavík",
+   "sv": "Reykjavik"
+  },
+  "year": 1937,
+  "fame": 2,
+  "fact": {
+   "en": "Some of its planes are painted with the colours of the northern lights.",
+   "sv": "Några av planen är målade i norrskenets färger."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_norwegian",
+  "set": "airline",
+  "name": {
+   "en": "Norwegian",
+   "sv": "Norwegian"
+  },
+  "country": "NO",
+  "city": {
+   "en": "Oslo",
+   "sv": "Oslo"
+  },
+  "year": 1993,
+  "fame": 1,
+  "fact": {
+   "en": "The tails of its planes show famous people, such as Greta Garbo, Roald Amundsen and H. C. Andersen.",
+   "sv": "Stjärtfenorna pryds av kända personer, som Greta Garbo, Roald Amundsen och H. C. Andersen."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_wideroe",
+  "set": "airline",
+  "name": {
+   "en": "Widerøe",
+   "sv": "Widerøe"
+  },
+  "country": "NO",
+  "city": {
+   "en": "Bodø",
+   "sv": "Bodø"
+  },
+  "year": 1934,
+  "fame": 3,
+  "fact": {
+   "en": "It flies small planes to many tiny airports along Norway's long coast.",
+   "sv": "Bolaget flyger små plan till många små flygplatser längs Norges långa kust."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_airgreenland",
+  "set": "airline",
+  "name": {
+   "en": "Air Greenland",
+   "sv": "Air Greenland"
+  },
+  "country": "GL",
+  "city": {
+   "en": "Nuuk",
+   "sv": "Nuuk"
+  },
+  "year": 1960,
+  "fame": 3,
+  "fact": {
+   "en": "Its planes and helicopters are bright red, easy to see against snow and ice.",
+   "sv": "Planen och helikoptrarna är klarröda, lätta att se mot snö och is."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_airbaltic",
+  "set": "airline",
+  "name": {
+   "en": "airBaltic",
+   "sv": "airBaltic"
+  },
+  "country": "LV",
+  "city": {
+   "en": "Riga",
+   "sv": "Riga"
+  },
+  "year": 1995,
+  "fame": 3,
+  "fact": {
+   "en": "It is Latvia's national airline and flies from Riga to many cities in the Nordic countries.",
+   "sv": "Det är Lettlands nationella flygbolag och flyger från Riga till många städer i Norden."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_lot",
+  "set": "airline",
+  "name": {
+   "en": "LOT Polish Airlines",
+   "sv": "LOT Polish Airlines"
+  },
+  "country": "PL",
+  "city": {
+   "en": "Warsaw",
+   "sv": "Warszawa"
+  },
+  "year": 1929,
+  "fame": 2,
+  "fact": {
+   "en": "'Lot' means 'flight' in Polish.",
+   "sv": "'Lot' betyder 'flygning' på polska."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_aerlingus",
+  "set": "airline",
+  "name": {
+   "en": "Aer Lingus",
+   "sv": "Aer Lingus"
+  },
+  "country": "IE",
+  "city": {
+   "en": "Dublin",
+   "sv": "Dublin"
+  },
+  "year": 1936,
+  "fame": 2,
+  "fact": {
+   "en": "Its logo is a green shamrock, a symbol of Ireland.",
+   "sv": "Logotypen är en grön treklöver, en symbol för Irland."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_tap",
+  "set": "airline",
+  "name": {
+   "en": "TAP Air Portugal",
+   "sv": "TAP Air Portugal"
+  },
+  "country": "PT",
+  "city": {
+   "en": "Lisbon",
+   "sv": "Lissabon"
+  },
+  "year": 1945,
+  "fame": 2,
+  "fact": {
+   "en": "It flies to many cities in Brazil, where Portuguese is also spoken.",
+   "sv": "Bolaget flyger till många städer i Brasilien, där man också talar portugisiska."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_aeroflot",
+  "set": "airline",
+  "name": {
+   "en": "Aeroflot",
+   "sv": "Aeroflot"
+  },
+  "country": "RU",
+  "city": {
+   "en": "Moscow",
+   "sv": "Moskva"
+  },
+  "year": 1923,
+  "fame": 2,
+  "fact": {
+   "en": "Founded in 1923, it is one of the oldest airlines in the world.",
+   "sv": "Aeroflot grundades 1923 och är ett av världens äldsta flygbolag."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_turkish",
+  "set": "airline",
+  "name": {
+   "en": "Turkish Airlines",
+   "sv": "Turkish Airlines"
+  },
+  "country": "TR",
+  "city": {
+   "en": "Istanbul",
+   "sv": "Istanbul"
+  },
+  "year": 1933,
+  "fame": 1,
+  "fact": {
+   "en": "It flies to more countries than any other airline in the world.",
+   "sv": "Bolaget flyger till fler länder än något annat flygbolag i världen."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_emirates",
+  "set": "airline",
+  "name": {
+   "en": "Emirates",
+   "sv": "Emirates"
+  },
+  "country": "AE",
+  "city": {
+   "en": "Dubai",
+   "sv": "Dubai"
+  },
+  "year": 1985,
+  "fame": 1,
+  "fact": {
+   "en": "It has the world's largest fleet of Airbus A380s, the biggest passenger plane ever built.",
+   "sv": "Bolaget har världens största flotta av Airbus A380, det största passagerarplan som någonsin byggts."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_qatarairways",
+  "set": "airline",
+  "name": {
+   "en": "Qatar Airways",
+   "sv": "Qatar Airways"
+  },
+  "country": "QA",
+  "city": {
+   "en": "Doha",
+   "sv": "Doha"
+  },
+  "year": 1993,
+  "fame": 2,
+  "fact": {
+   "en": "Its planes have an oryx, the national animal of Qatar, painted on the tail.",
+   "sv": "Planen har en oryx, Qatars nationaldjur, målad på stjärtfenan."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_etihad",
+  "set": "airline",
+  "name": {
+   "en": "Etihad Airways",
+   "sv": "Etihad Airways"
+  },
+  "country": "AE",
+  "city": {
+   "en": "Abu Dhabi",
+   "sv": "Abu Dhabi"
+  },
+  "year": 2003,
+  "fame": 2,
+  "fact": {
+   "en": "'Etihad' means 'union' in Arabic.",
+   "sv": "'Etihad' betyder 'union' på arabiska."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_ethiopian",
+  "set": "airline",
+  "name": {
+   "en": "Ethiopian Airlines",
+   "sv": "Ethiopian Airlines"
+  },
+  "country": "ET",
+  "city": {
+   "en": "Addis Ababa",
+   "sv": "Addis Abeba"
+  },
+  "year": 1945,
+  "fame": 2,
+  "fact": {
+   "en": "It is the biggest airline in Africa.",
+   "sv": "Det är Afrikas största flygbolag."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_kenyaairways",
+  "set": "airline",
+  "name": {
+   "en": "Kenya Airways",
+   "sv": "Kenya Airways"
+  },
+  "country": "KE",
+  "city": {
+   "en": "Nairobi",
+   "sv": "Nairobi"
+  },
+  "year": 1977,
+  "fame": 3,
+  "fact": {
+   "en": "Its slogan is 'The Pride of Africa'.",
+   "sv": "Bolagets slogan är 'The Pride of Africa' – Afrikas stolthet."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_egyptair",
+  "set": "airline",
+  "name": {
+   "en": "EgyptAir",
+   "sv": "EgyptAir"
+  },
+  "country": "EG",
+  "city": {
+   "en": "Cairo",
+   "sv": "Kairo"
+  },
+  "year": 1932,
+  "fame": 2,
+  "fact": {
+   "en": "Its logo shows Horus, the falcon-headed god of ancient Egypt.",
+   "sv": "Logotypen visar Horus, det forntida Egyptens gud med falkhuvud."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_saa",
+  "set": "airline",
+  "name": {
+   "en": "South African Airways",
+   "sv": "South African Airways"
+  },
+  "country": "ZA",
+  "city": {
+   "en": "Johannesburg",
+   "sv": "Johannesburg"
+  },
+  "year": 1934,
+  "fame": 2,
+  "fact": {
+   "en": "Its planes carry the colourful South African flag on the tail.",
+   "sv": "Planen har Sydafrikas färgglada flagga på stjärtfenan."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_royalairmaroc",
+  "set": "airline",
+  "name": {
+   "en": "Royal Air Maroc",
+   "sv": "Royal Air Maroc"
+  },
+  "country": "MA",
+  "city": {
+   "en": "Casablanca",
+   "sv": "Casablanca"
+  },
+  "year": 1957,
+  "fame": 3,
+  "fact": {
+   "en": "Its logo is a shooting star in red and green, the colours of Morocco.",
+   "sv": "Logotypen är ett stjärnfall i rött och grönt, Marockos färger."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_airindia",
+  "set": "airline",
+  "name": {
+   "en": "Air India",
+   "sv": "Air India"
+  },
+  "country": "IN",
+  "city": {
+   "en": "New Delhi",
+   "sv": "New Delhi"
+  },
+  "year": 1932,
+  "fame": 2,
+  "fact": {
+   "en": "Its mascot is the Maharajah, a cheerful man with a big moustache.",
+   "sv": "Bolagets maskot är Maharajan, en glad man med stor mustasch."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_singaporeairlines",
+  "set": "airline",
+  "name": {
+   "en": "Singapore Airlines",
+   "sv": "Singapore Airlines"
+  },
+  "country": "SG",
+  "city": {
+   "en": "Singapore",
+   "sv": "Singapore"
+  },
+  "fame": 1,
+  "fact": {
+   "en": "Its flight attendants wear the famous 'sarong kebaya' uniform.",
+   "sv": "Flygvärdinnorna bär den berömda uniformen 'sarong kebaya'."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_cathay",
+  "set": "airline",
+  "name": {
+   "en": "Cathay Pacific",
+   "sv": "Cathay Pacific"
+  },
+  "country": "HK",
+  "city": {
+   "en": "Hong Kong",
+   "sv": "Hongkong"
+  },
+  "year": 1946,
+  "fame": 2,
+  "fact": {
+   "en": "'Cathay' is an old name for China.",
+   "sv": "'Cathay' är ett gammalt namn på Kina."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_jal",
+  "set": "airline",
+  "name": {
+   "en": "Japan Airlines",
+   "sv": "Japan Airlines"
+  },
+  "country": "JP",
+  "city": {
+   "en": "Tokyo",
+   "sv": "Tokyo"
+  },
+  "year": 1951,
+  "fame": 1,
+  "fact": {
+   "en": "Its logo is a red crane, a symbol of long life in Japan.",
+   "sv": "Logotypen är en röd trana, en symbol för långt liv i Japan."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_ana",
+  "set": "airline",
+  "name": {
+   "en": "All Nippon Airways",
+   "sv": "All Nippon Airways"
+  },
+  "country": "JP",
+  "city": {
+   "en": "Tokyo",
+   "sv": "Tokyo"
+  },
+  "year": 1952,
+  "fame": 2,
+  "fact": {
+   "en": "ANA has flown planes painted as Pokémon characters, such as Pikachu.",
+   "sv": "ANA har flugit plan målade som Pokémonfigurer, till exempel Pikachu."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_koreanair",
+  "set": "airline",
+  "name": {
+   "en": "Korean Air",
+   "sv": "Korean Air"
+  },
+  "country": "KR",
+  "city": {
+   "en": "Seoul",
+   "sv": "Seoul"
+  },
+  "year": 1969,
+  "fame": 2,
+  "fact": {
+   "en": "Its light-blue planes have the red and blue taegeuk symbol from the Korean flag.",
+   "sv": "De ljusblå planen har den röda och blå taegeuk-symbolen från Sydkoreas flagga."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_airchina",
+  "set": "airline",
+  "name": {
+   "en": "Air China",
+   "sv": "Air China"
+  },
+  "country": "CN",
+  "city": {
+   "en": "Beijing",
+   "sv": "Peking"
+  },
+  "year": 1988,
+  "fame": 2,
+  "fact": {
+   "en": "Its logo is a red phoenix, which also forms the letters 'VIP'.",
+   "sv": "Logotypen är en röd fenix, som också bildar bokstäverna 'VIP'."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_thai",
+  "set": "airline",
+  "name": {
+   "en": "Thai Airways",
+   "sv": "Thai Airways"
+  },
+  "country": "TH",
+  "city": {
+   "en": "Bangkok",
+   "sv": "Bangkok"
+  },
+  "year": 1960,
+  "fame": 2,
+  "fact": {
+   "en": "Its purple, pink and gold colours are inspired by Thai orchids and temples.",
+   "sv": "Bolagets lila, rosa och guldiga färger är inspirerade av thailändska orkidéer och tempel."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_garuda",
+  "set": "airline",
+  "name": {
+   "en": "Garuda Indonesia",
+   "sv": "Garuda Indonesia"
+  },
+  "country": "ID",
+  "city": {
+   "en": "Jakarta",
+   "sv": "Jakarta"
+  },
+  "year": 1949,
+  "fame": 3,
+  "fact": {
+   "en": "It is named after Garuda, a giant mythical bird.",
+   "sv": "Bolaget är uppkallat efter Garuda, en jättelik mytisk fågel."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_philippineairlines",
+  "set": "airline",
+  "name": {
+   "en": "Philippine Airlines",
+   "sv": "Philippine Airlines"
+  },
+  "country": "PH",
+  "city": {
+   "en": "Manila",
+   "sv": "Manila"
+  },
+  "year": 1941,
+  "fame": 3,
+  "fact": {
+   "en": "Founded in 1941, it is the oldest airline in Asia still flying under its original name.",
+   "sv": "Bolaget grundades 1941 och är Asiens äldsta flygbolag som fortfarande flyger under sitt ursprungliga namn."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_malaysiaairlines",
+  "set": "airline",
+  "name": {
+   "en": "Malaysia Airlines",
+   "sv": "Malaysia Airlines"
+  },
+  "country": "MY",
+  "city": {
+   "en": "Kuala Lumpur",
+   "sv": "Kuala Lumpur"
+  },
+  "fame": 3,
+  "fact": {
+   "en": "Its logo is a red and blue 'wau', a traditional Malaysian kite.",
+   "sv": "Logotypen är en röd och blå 'wau', en traditionell malaysisk drake."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_vietnamairlines",
+  "set": "airline",
+  "name": {
+   "en": "Vietnam Airlines",
+   "sv": "Vietnam Airlines"
+  },
+  "country": "VN",
+  "city": {
+   "en": "Hanoi",
+   "sv": "Hanoi"
+  },
+  "fame": 3,
+  "fact": {
+   "en": "Its logo is a golden lotus flower, Vietnam's national flower.",
+   "sv": "Logotypen är en gyllene lotusblomma, Vietnams nationalblomma."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_qantas",
+  "set": "airline",
+  "name": {
+   "en": "Qantas",
+   "sv": "Qantas"
+  },
+  "country": "AU",
+  "city": {
+   "en": "Sydney",
+   "sv": "Sydney"
+  },
+  "year": 1920,
+  "fame": 1,
+  "fact": {
+   "en": "The name stands for Queensland and Northern Territory Aerial Services. Its logo is a kangaroo.",
+   "sv": "Namnet står för Queensland and Northern Territory Aerial Services. Logotypen är en känguru."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_airnewzealand",
+  "set": "airline",
+  "name": {
+   "en": "Air New Zealand",
+   "sv": "Air New Zealand"
+  },
+  "country": "NZ",
+  "city": {
+   "en": "Auckland",
+   "sv": "Auckland"
+  },
+  "year": 1940,
+  "fame": 2,
+  "fact": {
+   "en": "Its logo is a koru, a Māori spiral shaped like an unfolding fern leaf.",
+   "sv": "Logotypen är en koru, en maorisk spiral formad som ett ormbunksblad som vecklas ut."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_fijiairways",
+  "set": "airline",
+  "name": {
+   "en": "Fiji Airways",
+   "sv": "Fiji Airways"
+  },
+  "country": "FJ",
+  "city": {
+   "en": "Nadi",
+   "sv": "Nadi"
+  },
+  "fame": 3,
+  "fact": {
+   "en": "Its planes are decorated with patterns from Fijian 'masi' bark cloth.",
+   "sv": "Planen är dekorerade med mönster från fijianskt barktyg, 'masi'."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_aircanada",
+  "set": "airline",
+  "name": {
+   "en": "Air Canada",
+   "sv": "Air Canada"
+  },
+  "country": "CA",
+  "city": {
+   "en": "Toronto",
+   "sv": "Toronto"
+  },
+  "year": 1937,
+  "fame": 2,
+  "fact": {
+   "en": "Its logo is a red maple leaf, like the one on the Canadian flag.",
+   "sv": "Logotypen är ett rött lönnlöv, som på Kanadas flagga."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_delta",
+  "set": "airline",
+  "name": {
+   "en": "Delta Air Lines",
+   "sv": "Delta Air Lines"
+  },
+  "country": "US",
+  "city": {
+   "en": "Atlanta",
+   "sv": "Atlanta"
+  },
+  "fame": 2,
+  "fact": {
+   "en": "Delta began as a company spraying crops from planes to kill insects.",
+   "sv": "Delta började som ett företag som besprutade åkrar från flygplan för att döda insekter."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_american",
+  "set": "airline",
+  "name": {
+   "en": "American Airlines",
+   "sv": "American Airlines"
+  },
+  "country": "US",
+  "city": {
+   "en": "Dallas",
+   "sv": "Dallas"
+  },
+  "fame": 2,
+  "fact": {
+   "en": "It is one of the biggest airlines in the world, measured by number of planes.",
+   "sv": "Det är ett av världens största flygbolag räknat i antal flygplan."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_southwest",
+  "set": "airline",
+  "name": {
+   "en": "Southwest Airlines",
+   "sv": "Southwest Airlines"
+  },
+  "country": "US",
+  "city": {
+   "en": "Dallas",
+   "sv": "Dallas"
+  },
+  "year": 1967,
+  "fame": 3,
+  "fact": {
+   "en": "It flies only one type of plane, the Boeing 737, which keeps things simple.",
+   "sv": "Bolaget flyger bara en flygplanstyp, Boeing 737, vilket gör allt enklare."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_latam",
+  "set": "airline",
+  "name": {
+   "en": "LATAM Airlines",
+   "sv": "LATAM Airlines"
+  },
+  "country": "CL",
+  "city": {
+   "en": "Santiago",
+   "sv": "Santiago de Chile"
+  },
+  "year": 2012,
+  "fame": 2,
+  "fact": {
+   "en": "It was formed when LAN from Chile and TAM from Brazil joined together.",
+   "sv": "Bolaget bildades när chilenska LAN och brasilianska TAM gick samman."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_avianca",
+  "set": "airline",
+  "name": {
+   "en": "Avianca",
+   "sv": "Avianca"
+  },
+  "country": "CO",
+  "city": {
+   "en": "Bogotá",
+   "sv": "Bogotá"
+  },
+  "year": 1919,
+  "fame": 2,
+  "fact": {
+   "en": "Founded in 1919, it is one of the oldest airlines in the world, just a few months younger than KLM.",
+   "sv": "Avianca grundades 1919 och är ett av världens äldsta flygbolag, bara några månader yngre än KLM."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_aeromexico",
+  "set": "airline",
+  "name": {
+   "en": "Aeroméxico",
+   "sv": "Aeroméxico"
+  },
+  "country": "MX",
+  "city": {
+   "en": "Mexico City",
+   "sv": "Mexico City"
+  },
+  "fame": 3,
+  "fact": {
+   "en": "Its logo is the head of an Aztec eagle warrior.",
+   "sv": "Logotypen är huvudet på en aztekisk örnkrigare."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_copa",
+  "set": "airline",
+  "name": {
+   "en": "Copa Airlines",
+   "sv": "Copa Airlines"
+  },
+  "country": "PA",
+  "city": {
+   "en": "Panama City",
+   "sv": "Panama City"
+  },
+  "year": 1947,
+  "fame": 3,
+  "fact": {
+   "en": "From its hub in Panama it connects North and South America.",
+   "sv": "Från sitt nav i Panama binder bolaget ihop Nord- och Sydamerika."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_aerolineasargentinas",
+  "set": "airline",
+  "name": {
+   "en": "Aerolíneas Argentinas",
+   "sv": "Aerolíneas Argentinas"
+  },
+  "country": "AR",
+  "city": {
+   "en": "Buenos Aires",
+   "sv": "Buenos Aires"
+  },
+  "year": 1950,
+  "fame": 3,
+  "fact": {
+   "en": "It flies all the way south to Ushuaia, one of the southernmost cities in the world.",
+   "sv": "Bolaget flyger ända ner till Ushuaia, en av världens sydligaste städer."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_ryanair",
+  "set": "airline",
+  "name": {
+   "en": "Ryanair",
+   "sv": "Ryanair"
+  },
+  "country": "IE",
+  "city": {
+   "en": "Dublin",
+   "sv": "Dublin"
+  },
+  "year": 1984,
+  "fame": 1,
+  "fact": {
+   "en": "It is Europe's biggest airline by number of passengers, known for cheap tickets.",
+   "sv": "Det är Europas största flygbolag räknat i passagerare, känt för billiga biljetter."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_easyjet",
+  "set": "airline",
+  "name": {
+   "en": "easyJet",
+   "sv": "easyJet"
+  },
+  "country": "GB",
+  "city": {
+   "en": "London",
+   "sv": "London"
+  },
+  "year": 1995,
+  "fame": 2,
+  "fact": {
+   "en": "Its planes are bright orange.",
+   "sv": "Planen är klarorange."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "airline_drukair",
+  "set": "airline",
+  "name": {
+   "en": "Druk Air",
+   "sv": "Druk Air"
+  },
+  "country": "BT",
+  "city": {
+   "en": "Paro",
+   "sv": "Paro"
+  },
+  "fame": 3,
+  "fact": {
+   "en": "'Druk' means 'thunder dragon', Bhutan's national symbol. Only a few pilots are allowed to land at mountainous Paro.",
+   "sv": "'Druk' betyder 'åskdrake', Bhutans nationalsymbol. Bara ett fåtal piloter får landa på bergiga Paro."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_volvo",
+  "set": "carbrand",
+  "name": {
+   "en": "Volvo",
+   "sv": "Volvo"
+  },
+  "country": "SE",
+  "city": {
+   "en": "Gothenburg",
+   "sv": "Göteborg"
+  },
+  "year": 1927,
+  "fame": 1,
+  "fact": {
+   "en": "'Volvo' is Latin for 'I roll'. Volvo invented the modern three-point seat belt.",
+   "sv": "'Volvo' är latin för 'jag rullar'. Volvo uppfann det moderna trepunktsbältet."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_saab",
+  "set": "carbrand",
+  "name": {
+   "en": "Saab",
+   "sv": "Saab"
+  },
+  "country": "SE",
+  "city": {
+   "en": "Trollhättan",
+   "sv": "Trollhättan"
+  },
+  "fame": 1,
+  "fact": {
+   "en": "Saab started out building aeroplanes, and its first cars looked a bit like aircraft wings.",
+   "sv": "Saab började med att bygga flygplan, och de första bilarna såg lite ut som flygplansvingar."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_scania",
+  "set": "carbrand",
+  "name": {
+   "en": "Scania",
+   "sv": "Scania"
+  },
+  "country": "SE",
+  "city": {
+   "en": "Södertälje",
+   "sv": "Södertälje"
+  },
+  "fame": 2,
+  "fact": {
+   "en": "Scania builds trucks and buses. Its logo shows a griffin, from the coat of arms of Skåne.",
+   "sv": "Scania bygger lastbilar och bussar. Logotypen visar en grip, från Skånes vapen."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_koenigsegg",
+  "set": "carbrand",
+  "name": {
+   "en": "Koenigsegg",
+   "sv": "Koenigsegg"
+  },
+  "country": "SE",
+  "city": {
+   "en": "Ängelholm",
+   "sv": "Ängelholm"
+  },
+  "year": 1994,
+  "fame": 2,
+  "fact": {
+   "en": "Koenigsegg builds super-fast hypercars in an old fighter-jet hangar in Skåne.",
+   "sv": "Koenigsegg bygger supersnabba hyperbilar i en gammal hangar för stridsflygplan i Skåne."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_polestar",
+  "set": "carbrand",
+  "name": {
+   "en": "Polestar",
+   "sv": "Polestar"
+  },
+  "country": "SE",
+  "city": {
+   "en": "Gothenburg",
+   "sv": "Göteborg"
+  },
+  "fame": 3,
+  "fact": {
+   "en": "Polestar makes electric cars. The name means the North Star.",
+   "sv": "Polestar tillverkar elbilar. Namnet betyder Polstjärnan."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_volkswagen",
+  "set": "carbrand",
+  "name": {
+   "en": "Volkswagen",
+   "sv": "Volkswagen"
+  },
+  "country": "DE",
+  "city": {
+   "en": "Wolfsburg",
+   "sv": "Wolfsburg"
+  },
+  "year": 1937,
+  "fame": 1,
+  "fact": {
+   "en": "Volkswagen means 'people's car'. Its Beetle is one of the best-selling cars ever.",
+   "sv": "Volkswagen betyder 'folkets bil'. Folkvagnen 'Bubblan' är en av de mest sålda bilarna någonsin."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_bmw",
+  "set": "carbrand",
+  "name": {
+   "en": "BMW",
+   "sv": "BMW"
+  },
+  "country": "DE",
+  "city": {
+   "en": "Munich",
+   "sv": "München"
+  },
+  "year": 1916,
+  "fame": 1,
+  "fact": {
+   "en": "BMW stands for Bayerische Motoren Werke and it began by making aircraft engines.",
+   "sv": "BMW står för Bayerische Motoren Werke, och företaget började med flygmotorer."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_mercedesbenz",
+  "set": "carbrand",
+  "name": {
+   "en": "Mercedes-Benz",
+   "sv": "Mercedes-Benz"
+  },
+  "country": "DE",
+  "city": {
+   "en": "Stuttgart",
+   "sv": "Stuttgart"
+  },
+  "year": 1926,
+  "fame": 1,
+  "fact": {
+   "en": "Karl Benz built one of the first real cars in 1886. Mercedes was the name of a girl, a customer's daughter.",
+   "sv": "Karl Benz byggde en av de första riktiga bilarna 1886. Mercedes var namnet på en flicka, en kunds dotter."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_porsche",
+  "set": "carbrand",
+  "name": {
+   "en": "Porsche",
+   "sv": "Porsche"
+  },
+  "country": "DE",
+  "city": {
+   "en": "Stuttgart",
+   "sv": "Stuttgart"
+  },
+  "year": 1931,
+  "fame": 1,
+  "fact": {
+   "en": "The Porsche logo has a prancing horse from the coat of arms of Stuttgart.",
+   "sv": "Porsches logotyp har en stegrande häst från Stuttgarts vapen."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_audi",
+  "set": "carbrand",
+  "name": {
+   "en": "Audi",
+   "sv": "Audi"
+  },
+  "country": "DE",
+  "city": {
+   "en": "Ingolstadt",
+   "sv": "Ingolstadt"
+  },
+  "year": 1909,
+  "fame": 1,
+  "fact": {
+   "en": "Audi's four rings stand for four car companies that joined together.",
+   "sv": "Audis fyra ringar står för fyra bilföretag som gick samman."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_opel",
+  "set": "carbrand",
+  "name": {
+   "en": "Opel",
+   "sv": "Opel"
+  },
+  "country": "DE",
+  "city": {
+   "en": "Rüsselsheim",
+   "sv": "Rüsselsheim"
+  },
+  "year": 1862,
+  "fame": 2,
+  "fact": {
+   "en": "Opel began by making sewing machines and bicycles before it built cars.",
+   "sv": "Opel började med symaskiner och cyklar innan företaget byggde bilar."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_trabant",
+  "set": "carbrand",
+  "name": {
+   "en": "Trabant",
+   "sv": "Trabant"
+  },
+  "country": "DE",
+  "city": {
+   "en": "Zwickau",
+   "sv": "Zwickau"
+  },
+  "year": 1957,
+  "fame": 3,
+  "fact": {
+   "en": "This little East German car had a body made of a plastic mixed with cotton waste.",
+   "sv": "Den lilla östtyska bilen hade en kaross av plast blandad med bomullsrester."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_ferrari",
+  "set": "carbrand",
+  "name": {
+   "en": "Ferrari",
+   "sv": "Ferrari"
+  },
+  "country": "IT",
+  "city": {
+   "en": "Maranello",
+   "sv": "Maranello"
+  },
+  "fame": 1,
+  "fact": {
+   "en": "Ferrari's logo is a black prancing horse on a yellow background, the colour of Modena.",
+   "sv": "Ferraris logotyp är en svart stegrande häst på gul botten, Modenas färg."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_lamborghini",
+  "set": "carbrand",
+  "name": {
+   "en": "Lamborghini",
+   "sv": "Lamborghini"
+  },
+  "country": "IT",
+  "city": {
+   "en": "Sant'Agata Bolognese",
+   "sv": "Sant'Agata Bolognese"
+  },
+  "year": 1963,
+  "fame": 1,
+  "fact": {
+   "en": "Ferruccio Lamborghini made tractors before he started building sports cars. Its logo is a bull.",
+   "sv": "Ferruccio Lamborghini tillverkade traktorer innan han började bygga sportbilar. Logotypen är en tjur."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_fiat",
+  "set": "carbrand",
+  "name": {
+   "en": "Fiat",
+   "sv": "Fiat"
+  },
+  "country": "IT",
+  "city": {
+   "en": "Turin",
+   "sv": "Turin"
+  },
+  "year": 1899,
+  "fame": 1,
+  "fact": {
+   "en": "Fiat stands for Fabbrica Italiana Automobili Torino, the Italian car factory of Turin.",
+   "sv": "Fiat står för Fabbrica Italiana Automobili Torino, Italiens bilfabrik i Turin."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_alfaromeo",
+  "set": "carbrand",
+  "name": {
+   "en": "Alfa Romeo",
+   "sv": "Alfa Romeo"
+  },
+  "country": "IT",
+  "city": {
+   "en": "Milan",
+   "sv": "Milano"
+  },
+  "year": 1910,
+  "fame": 2,
+  "fact": {
+   "en": "Its badge shows a red cross and a snake eating a person, both symbols of Milan.",
+   "sv": "Emblemet visar ett rött kors och en orm som slukar en människa, båda symboler för Milano."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_maserati",
+  "set": "carbrand",
+  "name": {
+   "en": "Maserati",
+   "sv": "Maserati"
+  },
+  "country": "IT",
+  "city": {
+   "en": "Modena",
+   "sv": "Modena"
+  },
+  "year": 1914,
+  "fame": 2,
+  "fact": {
+   "en": "Maserati's trident logo comes from the Fountain of Neptune in Bologna.",
+   "sv": "Maseratis treudd kommer från Neptunusfontänen i Bologna."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_vespa",
+  "set": "carbrand",
+  "name": {
+   "en": "Vespa",
+   "sv": "Vespa"
+  },
+  "country": "IT",
+  "city": {
+   "en": "Pontedera",
+   "sv": "Pontedera"
+  },
+  "year": 1946,
+  "fame": 2,
+  "fact": {
+   "en": "Vespa means 'wasp' in Italian, because of the buzzing sound and the scooter's shape.",
+   "sv": "Vespa betyder 'geting' på italienska, på grund av det surrande ljudet och skoterns form."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_ducati",
+  "set": "carbrand",
+  "name": {
+   "en": "Ducati",
+   "sv": "Ducati"
+  },
+  "country": "IT",
+  "city": {
+   "en": "Bologna",
+   "sv": "Bologna"
+  },
+  "year": 1926,
+  "fame": 2,
+  "fact": {
+   "en": "Ducati started out making radio parts before it built racing motorcycles.",
+   "sv": "Ducati började med radiodelar innan företaget byggde racingmotorcyklar."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_iveco",
+  "set": "carbrand",
+  "name": {
+   "en": "Iveco",
+   "sv": "Iveco"
+  },
+  "country": "IT",
+  "city": {
+   "en": "Turin",
+   "sv": "Turin"
+  },
+  "year": 1975,
+  "fame": 3,
+  "fact": {
+   "en": "Iveco builds trucks, buses and military vehicles.",
+   "sv": "Iveco bygger lastbilar, bussar och militärfordon."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_renault",
+  "set": "carbrand",
+  "name": {
+   "en": "Renault",
+   "sv": "Renault"
+  },
+  "country": "FR",
+  "city": {
+   "en": "Boulogne-Billancourt",
+   "sv": "Boulogne-Billancourt"
+  },
+  "year": 1899,
+  "fame": 1,
+  "fact": {
+   "en": "Renault was founded by three brothers. Its diamond-shaped logo is called 'le losange'.",
+   "sv": "Renault grundades av tre bröder. Den diamantformade logotypen kallas 'le losange'."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_peugeot",
+  "set": "carbrand",
+  "name": {
+   "en": "Peugeot",
+   "sv": "Peugeot"
+  },
+  "country": "FR",
+  "year": 1810,
+  "fame": 1,
+  "fact": {
+   "en": "Peugeot is one of the oldest car brands. The family firm made pepper mills before cars, and still does.",
+   "sv": "Peugeot är ett av de äldsta bilmärkena. Familjeföretaget gjorde pepparkvarnar före bilarna, och gör det fortfarande."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_citroen",
+  "set": "carbrand",
+  "name": {
+   "en": "Citroën",
+   "sv": "Citroën"
+  },
+  "country": "FR",
+  "city": {
+   "en": "Paris",
+   "sv": "Paris"
+  },
+  "year": 1919,
+  "fame": 2,
+  "fact": {
+   "en": "Citroën's double-chevron logo comes from gear wheels with V-shaped teeth.",
+   "sv": "Citroëns logotyp med dubbla vinklar kommer från kugghjul med V-formade kuggar."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_bugatti",
+  "set": "carbrand",
+  "name": {
+   "en": "Bugatti",
+   "sv": "Bugatti"
+  },
+  "country": "FR",
+  "city": {
+   "en": "Molsheim",
+   "sv": "Molsheim"
+  },
+  "year": 1909,
+  "fame": 2,
+  "fact": {
+   "en": "It was founded in France by an Italian, Ettore Bugatti. Its cars can go over 400 km/h.",
+   "sv": "Märket grundades i Frankrike av italienaren Ettore Bugatti. Bilarna kan köra över 400 km/h."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_rollsroyce",
+  "set": "carbrand",
+  "name": {
+   "en": "Rolls-Royce",
+   "sv": "Rolls-Royce"
+  },
+  "country": "GB",
+  "year": 1906,
+  "fame": 1,
+  "fact": {
+   "en": "Every Rolls-Royce has a small silver statue called the Spirit of Ecstasy on its bonnet.",
+   "sv": "Varje Rolls-Royce har en liten silverstaty, Spirit of Ecstasy, på motorhuven."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_astonmartin",
+  "set": "carbrand",
+  "name": {
+   "en": "Aston Martin",
+   "sv": "Aston Martin"
+  },
+  "country": "GB",
+  "city": {
+   "en": "Gaydon",
+   "sv": "Gaydon"
+  },
+  "year": 1913,
+  "fame": 2,
+  "fact": {
+   "en": "James Bond has driven Aston Martins in many films.",
+   "sv": "James Bond har kört Aston Martin i många filmer."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_jaguar",
+  "set": "carbrand",
+  "name": {
+   "en": "Jaguar",
+   "sv": "Jaguar"
+  },
+  "country": "GB",
+  "city": {
+   "en": "Coventry",
+   "sv": "Coventry"
+  },
+  "year": 1922,
+  "fame": 2,
+  "fact": {
+   "en": "Jaguar began as the Swallow Sidecar Company, making motorcycle sidecars.",
+   "sv": "Jaguar började som Swallow Sidecar Company, som gjorde sidvagnar till motorcyklar."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_landrover",
+  "set": "carbrand",
+  "name": {
+   "en": "Land Rover",
+   "sv": "Land Rover"
+  },
+  "country": "GB",
+  "city": {
+   "en": "Solihull",
+   "sv": "Solihull"
+  },
+  "year": 1948,
+  "fame": 2,
+  "fact": {
+   "en": "The first Land Rover was sketched in the sand on a beach in Wales.",
+   "sv": "Den första Land Rovern ritades i sanden på en strand i Wales."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_mini",
+  "set": "carbrand",
+  "name": {
+   "en": "Mini",
+   "sv": "Mini"
+  },
+  "country": "GB",
+  "city": {
+   "en": "Oxford",
+   "sv": "Oxford"
+  },
+  "year": 1959,
+  "fame": 1,
+  "fact": {
+   "en": "The Mini is only about 3 metres long, yet fits four people thanks to its sideways engine.",
+   "sv": "Minin är bara cirka 3 meter lång men rymmer fyra personer tack vare den tvärställda motorn."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_bentley",
+  "set": "carbrand",
+  "name": {
+   "en": "Bentley",
+   "sv": "Bentley"
+  },
+  "country": "GB",
+  "city": {
+   "en": "Crewe",
+   "sv": "Crewe"
+  },
+  "year": 1919,
+  "fame": 2,
+  "fact": {
+   "en": "Bentley's logo is a winged letter B.",
+   "sv": "Bentleys logotyp är ett B med vingar."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_mclaren",
+  "set": "carbrand",
+  "name": {
+   "en": "McLaren",
+   "sv": "McLaren"
+  },
+  "country": "GB",
+  "city": {
+   "en": "Woking",
+   "sv": "Woking"
+  },
+  "fame": 2,
+  "fact": {
+   "en": "McLaren was founded by Bruce McLaren, a racing driver from New Zealand.",
+   "sv": "McLaren grundades av Bruce McLaren, en racerförare från Nya Zeeland."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_skoda",
+  "set": "carbrand",
+  "name": {
+   "en": "Škoda",
+   "sv": "Škoda"
+  },
+  "country": "CZ",
+  "city": {
+   "en": "Mladá Boleslav",
+   "sv": "Mladá Boleslav"
+  },
+  "year": 1895,
+  "fame": 2,
+  "fact": {
+   "en": "Škoda started out as Laurin & Klement, a bicycle maker.",
+   "sv": "Škoda började som Laurin & Klement, en cykeltillverkare."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_tatra",
+  "set": "carbrand",
+  "name": {
+   "en": "Tatra",
+   "sv": "Tatra"
+  },
+  "country": "CZ",
+  "city": {
+   "en": "Kopřivnice",
+   "sv": "Kopřivnice"
+  },
+  "year": 1850,
+  "fame": 3,
+  "fact": {
+   "en": "Tatra is one of the oldest vehicle makers in the world. It began by building horse carriages.",
+   "sv": "Tatra är en av världens äldsta fordonstillverkare. Företaget började med hästvagnar."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_dacia",
+  "set": "carbrand",
+  "name": {
+   "en": "Dacia",
+   "sv": "Dacia"
+  },
+  "country": "RO",
+  "city": {
+   "en": "Mioveni",
+   "sv": "Mioveni"
+  },
+  "year": 1966,
+  "fame": 2,
+  "fact": {
+   "en": "It is named after Dacia, the ancient name of the land that is now Romania.",
+   "sv": "Märket är uppkallat efter Dakien, det antika namnet på landet som idag är Rumänien."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_lada",
+  "set": "carbrand",
+  "name": {
+   "en": "Lada",
+   "sv": "Lada"
+  },
+  "country": "RU",
+  "city": {
+   "en": "Tolyatti",
+   "sv": "Toljatti"
+  },
+  "year": 1966,
+  "fame": 2,
+  "fact": {
+   "en": "Lada cars are made in Tolyatti, a city named after the Italian politician Palmiro Togliatti.",
+   "sv": "Lada tillverkas i Toljatti, en stad uppkallad efter den italienske politikern Palmiro Togliatti."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_seat",
+  "set": "carbrand",
+  "name": {
+   "en": "SEAT",
+   "sv": "SEAT"
+  },
+  "country": "ES",
+  "city": {
+   "en": "Martorell",
+   "sv": "Martorell"
+  },
+  "year": 1950,
+  "fame": 2,
+  "fact": {
+   "en": "Many SEAT models are named after Spanish places, such as Ibiza, León and Toledo.",
+   "sv": "Många SEAT-modeller är uppkallade efter spanska platser, som Ibiza, León och Toledo."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_toyota",
+  "set": "carbrand",
+  "name": {
+   "en": "Toyota",
+   "sv": "Toyota"
+  },
+  "country": "JP",
+  "city": {
+   "en": "Toyota City",
+   "sv": "Toyota"
+  },
+  "year": 1937,
+  "fame": 1,
+  "fact": {
+   "en": "Toyota grew out of a company making weaving looms. The city where it is based is now called Toyota too.",
+   "sv": "Toyota växte fram ur ett företag som gjorde vävstolar. Staden där det ligger heter nu också Toyota."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_honda",
+  "set": "carbrand",
+  "name": {
+   "en": "Honda",
+   "sv": "Honda"
+  },
+  "country": "JP",
+  "city": {
+   "en": "Tokyo",
+   "sv": "Tokyo"
+  },
+  "year": 1948,
+  "fame": 1,
+  "fact": {
+   "en": "Honda is the world's biggest maker of motorcycles and has also built a walking robot, ASIMO.",
+   "sv": "Honda är världens största tillverkare av motorcyklar och har även byggt en gående robot, ASIMO."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_nissan",
+  "set": "carbrand",
+  "name": {
+   "en": "Nissan",
+   "sv": "Nissan"
+  },
+  "country": "JP",
+  "city": {
+   "en": "Yokohama",
+   "sv": "Yokohama"
+  },
+  "year": 1933,
+  "fame": 1,
+  "fact": {
+   "en": "The Nissan Leaf was one of the first mass-produced electric cars.",
+   "sv": "Nissan Leaf var en av de första massproducerade elbilarna."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_mazda",
+  "set": "carbrand",
+  "name": {
+   "en": "Mazda",
+   "sv": "Mazda"
+  },
+  "country": "JP",
+  "city": {
+   "en": "Hiroshima",
+   "sv": "Hiroshima"
+  },
+  "year": 1920,
+  "fame": 2,
+  "fact": {
+   "en": "The name comes from Ahura Mazda, an ancient god of wisdom, and from the founder Matsuda.",
+   "sv": "Namnet kommer från Ahura Mazda, en forntida vishetsgud, och från grundaren Matsuda."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_subaru",
+  "set": "carbrand",
+  "name": {
+   "en": "Subaru",
+   "sv": "Subaru"
+  },
+  "country": "JP",
+  "city": {
+   "en": "Tokyo",
+   "sv": "Tokyo"
+  },
+  "fame": 2,
+  "fact": {
+   "en": "Subaru is the Japanese name for the Pleiades star cluster, which is shown on its logo.",
+   "sv": "Subaru är det japanska namnet på stjärnhopen Plejaderna, som syns i logotypen."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_suzuki",
+  "set": "carbrand",
+  "name": {
+   "en": "Suzuki",
+   "sv": "Suzuki"
+  },
+  "country": "JP",
+  "city": {
+   "en": "Hamamatsu",
+   "sv": "Hamamatsu"
+  },
+  "year": 1909,
+  "fame": 2,
+  "fact": {
+   "en": "Like Toyota, Suzuki started out making weaving looms.",
+   "sv": "Precis som Toyota började Suzuki med att tillverka vävstolar."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_mitsubishi",
+  "set": "carbrand",
+  "name": {
+   "en": "Mitsubishi Motors",
+   "sv": "Mitsubishi Motors"
+  },
+  "country": "JP",
+  "city": {
+   "en": "Tokyo",
+   "sv": "Tokyo"
+  },
+  "year": 1970,
+  "fame": 2,
+  "fact": {
+   "en": "Mitsubishi means 'three diamonds', which is what its logo shows.",
+   "sv": "Mitsubishi betyder 'tre diamanter', vilket är vad logotypen visar."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_yamaha",
+  "set": "carbrand",
+  "name": {
+   "en": "Yamaha",
+   "sv": "Yamaha"
+  },
+  "country": "JP",
+  "city": {
+   "en": "Iwata",
+   "sv": "Iwata"
+  },
+  "year": 1955,
+  "fame": 2,
+  "fact": {
+   "en": "Yamaha makes both motorcycles and musical instruments. Its logo shows three tuning forks.",
+   "sv": "Yamaha gör både motorcyklar och musikinstrument. Logotypen visar tre stämgafflar."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_hyundai",
+  "set": "carbrand",
+  "name": {
+   "en": "Hyundai",
+   "sv": "Hyundai"
+  },
+  "country": "KR",
+  "city": {
+   "en": "Seoul",
+   "sv": "Seoul"
+  },
+  "year": 1967,
+  "fame": 1,
+  "fact": {
+   "en": "Hyundai means 'modern' in Korean.",
+   "sv": "Hyundai betyder 'modern' på koreanska."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_kia",
+  "set": "carbrand",
+  "name": {
+   "en": "Kia",
+   "sv": "Kia"
+  },
+  "country": "KR",
+  "city": {
+   "en": "Seoul",
+   "sv": "Seoul"
+  },
+  "year": 1944,
+  "fame": 2,
+  "fact": {
+   "en": "Kia began by making bicycle parts.",
+   "sv": "Kia började med att tillverka cykeldelar."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_tata",
+  "set": "carbrand",
+  "name": {
+   "en": "Tata Motors",
+   "sv": "Tata Motors"
+  },
+  "country": "IN",
+  "city": {
+   "en": "Mumbai",
+   "sv": "Mumbai"
+  },
+  "year": 1945,
+  "fame": 2,
+  "fact": {
+   "en": "Tata made the Nano, one of the cheapest cars ever sold. It also owns Jaguar and Land Rover.",
+   "sv": "Tata gjorde Nano, en av de billigaste bilar som sålts. Företaget äger också Jaguar och Land Rover."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_mahindra",
+  "set": "carbrand",
+  "name": {
+   "en": "Mahindra",
+   "sv": "Mahindra"
+  },
+  "country": "IN",
+  "city": {
+   "en": "Mumbai",
+   "sv": "Mumbai"
+  },
+  "year": 1945,
+  "fame": 3,
+  "fact": {
+   "en": "Mahindra is one of the biggest tractor makers in the world.",
+   "sv": "Mahindra är en av världens största traktortillverkare."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_bajaj",
+  "set": "carbrand",
+  "name": {
+   "en": "Bajaj Auto",
+   "sv": "Bajaj Auto"
+  },
+  "country": "IN",
+  "city": {
+   "en": "Pune",
+   "sv": "Pune"
+  },
+  "year": 1945,
+  "fame": 3,
+  "fact": {
+   "en": "Bajaj builds millions of motorcycles and three-wheeled auto rickshaws.",
+   "sv": "Bajaj bygger miljontals motorcyklar och trehjuliga autorickshaws."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_byd",
+  "set": "carbrand",
+  "name": {
+   "en": "BYD",
+   "sv": "BYD"
+  },
+  "country": "CN",
+  "city": {
+   "en": "Shenzhen",
+   "sv": "Shenzhen"
+  },
+  "year": 1995,
+  "fame": 2,
+  "fact": {
+   "en": "BYD began by making batteries for mobile phones and is now one of the biggest electric car makers.",
+   "sv": "BYD började med batterier till mobiltelefoner och är nu en av de största elbilstillverkarna."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_geely",
+  "set": "carbrand",
+  "name": {
+   "en": "Geely",
+   "sv": "Geely"
+  },
+  "country": "CN",
+  "city": {
+   "en": "Hangzhou",
+   "sv": "Hangzhou"
+  },
+  "year": 1986,
+  "fame": 2,
+  "fact": {
+   "en": "This Chinese company owns Volvo Cars.",
+   "sv": "Detta kinesiska företag äger Volvo Cars."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_proton",
+  "set": "carbrand",
+  "name": {
+   "en": "Proton",
+   "sv": "Proton"
+  },
+  "country": "MY",
+  "city": {
+   "en": "Shah Alam",
+   "sv": "Shah Alam"
+  },
+  "year": 1983,
+  "fame": 3,
+  "fact": {
+   "en": "Proton made Malaysia's first national car, the Proton Saga.",
+   "sv": "Proton gjorde Malaysias första nationella bil, Proton Saga."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_vinfast",
+  "set": "carbrand",
+  "name": {
+   "en": "VinFast",
+   "sv": "VinFast"
+  },
+  "country": "VN",
+  "city": {
+   "en": "Haiphong",
+   "sv": "Haiphong"
+  },
+  "year": 2017,
+  "fame": 3,
+  "fact": {
+   "en": "VinFast is Vietnam's first big car maker and builds electric cars.",
+   "sv": "VinFast är Vietnams första stora biltillverkare och bygger elbilar."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_togg",
+  "set": "carbrand",
+  "name": {
+   "en": "Togg",
+   "sv": "Togg"
+  },
+  "country": "TR",
+  "year": 2018,
+  "fame": 3,
+  "fact": {
+   "en": "Togg makes Turkey's first national electric car.",
+   "sv": "Togg tillverkar Turkiets första nationella elbil."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_holden",
+  "set": "carbrand",
+  "name": {
+   "en": "Holden",
+   "sv": "Holden"
+  },
+  "country": "AU",
+  "city": {
+   "en": "Melbourne",
+   "sv": "Melbourne"
+  },
+  "year": 1856,
+  "fame": 3,
+  "fact": {
+   "en": "Holden began in 1856 as a saddle maker in Adelaide. The brand was retired in 2021.",
+   "sv": "Holden började 1856 som sadelmakare i Adelaide. Märket lades ner 2021."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_ford",
+  "set": "carbrand",
+  "name": {
+   "en": "Ford",
+   "sv": "Ford"
+  },
+  "country": "US",
+  "city": {
+   "en": "Dearborn",
+   "sv": "Dearborn"
+  },
+  "year": 1903,
+  "fame": 1,
+  "fact": {
+   "en": "Henry Ford's moving assembly line made the Model T cheap enough for ordinary families.",
+   "sv": "Henry Fords löpande band gjorde Model T så billig att vanliga familjer kunde köpa den."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_chevrolet",
+  "set": "carbrand",
+  "name": {
+   "en": "Chevrolet",
+   "sv": "Chevrolet"
+  },
+  "country": "US",
+  "city": {
+   "en": "Detroit",
+   "sv": "Detroit"
+  },
+  "year": 1911,
+  "fame": 1,
+  "fact": {
+   "en": "It is named after Louis Chevrolet, a Swiss-born racing driver.",
+   "sv": "Märket är uppkallat efter Louis Chevrolet, en schweiziskfödd racerförare."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_cadillac",
+  "set": "carbrand",
+  "name": {
+   "en": "Cadillac",
+   "sv": "Cadillac"
+  },
+  "country": "US",
+  "city": {
+   "en": "Detroit",
+   "sv": "Detroit"
+  },
+  "year": 1902,
+  "fame": 2,
+  "fact": {
+   "en": "It is named after Antoine de la Mothe Cadillac, the Frenchman who founded Detroit.",
+   "sv": "Märket är uppkallat efter Antoine de la Mothe Cadillac, fransmannen som grundade Detroit."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_tesla",
+  "set": "carbrand",
+  "name": {
+   "en": "Tesla",
+   "sv": "Tesla"
+  },
+  "country": "US",
+  "city": {
+   "en": "Austin",
+   "sv": "Austin"
+  },
+  "year": 2003,
+  "fame": 1,
+  "fact": {
+   "en": "It is named after Nikola Tesla, an inventor who worked with electricity.",
+   "sv": "Företaget är uppkallat efter Nikola Tesla, en uppfinnare som arbetade med elektricitet."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_jeep",
+  "set": "carbrand",
+  "name": {
+   "en": "Jeep",
+   "sv": "Jeep"
+  },
+  "country": "US",
+  "city": {
+   "en": "Toledo",
+   "sv": "Toledo"
+  },
+  "year": 1941,
+  "fame": 2,
+  "fact": {
+   "en": "The first Jeeps were built for the US Army during the Second World War.",
+   "sv": "De första jeeparna byggdes åt den amerikanska armén under andra världskriget."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_harleydavidson",
+  "set": "carbrand",
+  "name": {
+   "en": "Harley-Davidson",
+   "sv": "Harley-Davidson"
+  },
+  "country": "US",
+  "city": {
+   "en": "Milwaukee",
+   "sv": "Milwaukee"
+  },
+  "year": 1903,
+  "fame": 1,
+  "fact": {
+   "en": "It was started in a small wooden shed by William Harley and the Davidson brothers.",
+   "sv": "Företaget startades i ett litet träskjul av William Harley och bröderna Davidson."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_rimac",
+  "set": "carbrand",
+  "name": {
+   "en": "Rimac",
+   "sv": "Rimac"
+  },
+  "country": "HR",
+  "city": {
+   "en": "Sveti Nedelja",
+   "sv": "Sveti Nedelja"
+  },
+  "year": 2009,
+  "fame": 3,
+  "fact": {
+   "en": "This Croatian company builds some of the fastest electric hypercars in the world.",
+   "sv": "Det kroatiska företaget bygger några av världens snabbaste elektriska hyperbilar."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_daf",
+  "set": "carbrand",
+  "name": {
+   "en": "DAF",
+   "sv": "DAF"
+  },
+  "country": "NL",
+  "city": {
+   "en": "Eindhoven",
+   "sv": "Eindhoven"
+  },
+  "year": 1928,
+  "fame": 3,
+  "fact": {
+   "en": "DAF builds trucks and once made small cars with a special automatic gearbox using rubber belts.",
+   "sv": "DAF bygger lastbilar och gjorde en gång små bilar med en speciell automatlåda med gummiremmar."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "carbrand_valmet",
+  "set": "carbrand",
+  "name": {
+   "en": "Valmet Automotive",
+   "sv": "Valmet Automotive"
+  },
+  "country": "FI",
+  "city": {
+   "en": "Uusikaupunki",
+   "sv": "Nystad"
+  },
+  "fame": 3,
+  "fact": {
+   "en": "This Finnish factory builds cars for other brands, such as Mercedes-Benz and Porsche.",
+   "sv": "Denna finska fabrik bygger bilar åt andra märken, till exempel Mercedes-Benz och Porsche."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_london",
+  "set": "metro",
+  "name": {
+   "en": "London Underground",
+   "sv": "Londons tunnelbana"
+  },
+  "country": "GB",
+  "city": {
+   "en": "London",
+   "sv": "London"
+  },
+  "year": 1863,
+  "value": 272,
+  "fame": 1,
+  "fact": {
+   "en": "Opened in 1863, it is the oldest underground railway in the world. Londoners call it 'the Tube'.",
+   "sv": "Den öppnade 1863 och är världens äldsta tunnelbana. Londonborna kallar den 'the Tube'."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_chicago",
+  "set": "metro",
+  "name": {
+   "en": "Chicago 'L'",
+   "sv": "Chicagos 'L'"
+  },
+  "country": "US",
+  "city": {
+   "en": "Chicago",
+   "sv": "Chicago"
+  },
+  "year": 1892,
+  "fame": 3,
+  "fact": {
+   "en": "The 'L' is short for 'elevated': most of its trains run on tracks high above the streets.",
+   "sv": "'L' är kort för 'elevated' (upphöjd): de flesta tågen går på spår högt ovanför gatorna."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_budapest",
+  "set": "metro",
+  "name": {
+   "en": "Budapest Metro",
+   "sv": "Budapests tunnelbana"
+  },
+  "country": "HU",
+  "city": {
+   "en": "Budapest",
+   "sv": "Budapest"
+  },
+  "year": 1896,
+  "fame": 2,
+  "fact": {
+   "en": "Its Line 1, opened in 1896, is the oldest underground line on the European mainland.",
+   "sv": "Linje 1 öppnade 1896 och är den äldsta tunnelbanelinjen på det europeiska fastlandet."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_glasgow",
+  "set": "metro",
+  "name": {
+   "en": "Glasgow Subway",
+   "sv": "Glasgows tunnelbana"
+  },
+  "country": "GB",
+  "city": {
+   "en": "Glasgow",
+   "sv": "Glasgow"
+  },
+  "year": 1896,
+  "value": 15,
+  "fame": 3,
+  "fact": {
+   "en": "It is a single circle with 15 stations. Because of its orange trains, locals call it the 'Clockwork Orange'.",
+   "sv": "Den är en enda ring med 15 stationer. På grund av de orange tågen kallas den 'Clockwork Orange'."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_boston",
+  "set": "metro",
+  "name": {
+   "en": "Boston subway",
+   "sv": "Bostons tunnelbana"
+  },
+  "country": "US",
+  "city": {
+   "en": "Boston",
+   "sv": "Boston"
+  },
+  "year": 1897,
+  "fame": 3,
+  "fact": {
+   "en": "Its Tremont Street tunnel from 1897 is the oldest subway tunnel in the United States.",
+   "sv": "Tunneln under Tremont Street från 1897 är den äldsta tunnelbanetunneln i USA."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_paris",
+  "set": "metro",
+  "name": {
+   "en": "Paris Métro",
+   "sv": "Paris tunnelbana"
+  },
+  "country": "FR",
+  "city": {
+   "en": "Paris",
+   "sv": "Paris"
+  },
+  "year": 1900,
+  "fame": 1,
+  "fact": {
+   "en": "Many of its entrances have green Art Nouveau gates designed by Hector Guimard.",
+   "sv": "Många av uppgångarna har gröna jugendportar ritade av Hector Guimard."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_berlin",
+  "set": "metro",
+  "name": {
+   "en": "Berlin U-Bahn",
+   "sv": "Berlins tunnelbana"
+  },
+  "country": "DE",
+  "city": {
+   "en": "Berlin",
+   "sv": "Berlin"
+  },
+  "year": 1902,
+  "fame": 2,
+  "fact": {
+   "en": "Its trains are bright yellow. 'U-Bahn' is short for 'Untergrundbahn', underground railway.",
+   "sv": "Tågen är klargula. 'U-Bahn' är kort för 'Untergrundbahn', underjordisk järnväg."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_newyork",
+  "set": "metro",
+  "name": {
+   "en": "New York City Subway",
+   "sv": "New Yorks tunnelbana"
+  },
+  "country": "US",
+  "city": {
+   "en": "New York",
+   "sv": "New York"
+  },
+  "year": 1904,
+  "value": 472,
+  "fame": 1,
+  "fact": {
+   "en": "It has 472 stations, more than any other metro in the world, and runs 24 hours a day.",
+   "sv": "Den har 472 stationer, fler än någon annan tunnelbana i världen, och går dygnet runt."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_hamburg",
+  "set": "metro",
+  "name": {
+   "en": "Hamburg U-Bahn",
+   "sv": "Hamburgs tunnelbana"
+  },
+  "country": "DE",
+  "city": {
+   "en": "Hamburg",
+   "sv": "Hamburg"
+  },
+  "year": 1912,
+  "fame": 2,
+  "fact": {
+   "en": "Parts of it run on bridges and viaducts past the canals of the harbour city.",
+   "sv": "Delar av den går på broar och viadukter förbi hamnstadens kanaler."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_buenosaires",
+  "set": "metro",
+  "name": {
+   "en": "Buenos Aires Underground",
+   "sv": "Buenos Aires tunnelbana"
+  },
+  "country": "AR",
+  "city": {
+   "en": "Buenos Aires",
+   "sv": "Buenos Aires"
+  },
+  "year": 1913,
+  "fame": 3,
+  "fact": {
+   "en": "Opened in 1913, it was the first underground railway in Latin America and the Southern Hemisphere.",
+   "sv": "Den öppnade 1913 och var den första tunnelbanan i Latinamerika och på södra halvklotet."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_madrid",
+  "set": "metro",
+  "name": {
+   "en": "Madrid Metro",
+   "sv": "Madrids tunnelbana"
+  },
+  "country": "ES",
+  "city": {
+   "en": "Madrid",
+   "sv": "Madrid"
+  },
+  "year": 1919,
+  "fame": 2,
+  "fact": {
+   "en": "It is one of the longest metro networks in Europe.",
+   "sv": "Det är ett av Europas längsta tunnelbanenät."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_barcelona",
+  "set": "metro",
+  "name": {
+   "en": "Barcelona Metro",
+   "sv": "Barcelonas tunnelbana"
+  },
+  "country": "ES",
+  "city": {
+   "en": "Barcelona",
+   "sv": "Barcelona"
+  },
+  "year": 1924,
+  "fame": 2,
+  "fact": {
+   "en": "Its newest lines run without drivers.",
+   "sv": "De nyaste linjerna går helt utan förare."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_tokyo",
+  "set": "metro",
+  "name": {
+   "en": "Tokyo subway",
+   "sv": "Tokyos tunnelbana"
+  },
+  "country": "JP",
+  "city": {
+   "en": "Tokyo",
+   "sv": "Tokyo"
+  },
+  "year": 1927,
+  "fame": 1,
+  "fact": {
+   "en": "Opened in 1927, it was the first subway in Asia. At rush hour, staff sometimes help push people into full trains.",
+   "sv": "Den öppnade 1927 och var Asiens första tunnelbana. I rusningstid hjälper personal ibland till att trycka in folk i fulla tåg."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_moscow",
+  "set": "metro",
+  "name": {
+   "en": "Moscow Metro",
+   "sv": "Moskvas tunnelbana"
+  },
+  "country": "RU",
+  "city": {
+   "en": "Moscow",
+   "sv": "Moskva"
+  },
+  "year": 1935,
+  "fame": 1,
+  "fact": {
+   "en": "Many stations look like palaces, with chandeliers, marble and mosaics.",
+   "sv": "Många stationer ser ut som palats, med kristallkronor, marmor och mosaiker."
+  },
+  "wiki": "Moscow Metro",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "metro_stockholm",
+  "set": "metro",
+  "name": {
+   "en": "Stockholm metro",
+   "sv": "Stockholms tunnelbana"
+  },
+  "country": "SE",
+  "city": {
+   "en": "Stockholm",
+   "sv": "Stockholm"
+  },
+  "year": 1950,
+  "value": 100,
+  "fame": 1,
+  "fact": {
+   "en": "It has 100 stations and is called the world's longest art gallery, as most stations are decorated by artists.",
+   "sv": "Den har 100 stationer och kallas världens längsta konstgalleri, eftersom de flesta stationer är utsmyckade av konstnärer."
+  },
+  "wiki": "Stockholm metro",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "metro_toronto",
+  "set": "metro",
+  "name": {
+   "en": "Toronto subway",
+   "sv": "Torontos tunnelbana"
+  },
+  "country": "CA",
+  "city": {
+   "en": "Toronto",
+   "sv": "Toronto"
+  },
+  "year": 1954,
+  "fame": 2,
+  "fact": {
+   "en": "Opened in 1954, it was Canada's first subway.",
+   "sv": "Den öppnade 1954 och var Kanadas första tunnelbana."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_rome",
+  "set": "metro",
+  "name": {
+   "en": "Rome Metro",
+   "sv": "Roms tunnelbana"
+  },
+  "country": "IT",
+  "city": {
+   "en": "Rome",
+   "sv": "Rom"
+  },
+  "year": 1955,
+  "fame": 2,
+  "fact": {
+   "en": "It is hard to dig in Rome: builders keep finding ancient Roman ruins in the way.",
+   "sv": "Det är svårt att gräva i Rom: byggarna hittar hela tiden antika romerska ruiner i vägen."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_stpetersburg",
+  "set": "metro",
+  "name": {
+   "en": "Saint Petersburg Metro",
+   "sv": "Sankt Petersburgs tunnelbana"
+  },
+  "country": "RU",
+  "city": {
+   "en": "Saint Petersburg",
+   "sv": "Sankt Petersburg"
+  },
+  "year": 1955,
+  "fame": 3,
+  "fact": {
+   "en": "It is one of the deepest metros in the world, because the city is built on soft, wet ground.",
+   "sv": "Den är en av världens djupaste tunnelbanor, eftersom staden är byggd på mjuk och blöt mark."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_lisbon",
+  "set": "metro",
+  "name": {
+   "en": "Lisbon Metro",
+   "sv": "Lissabons tunnelbana"
+  },
+  "country": "PT",
+  "city": {
+   "en": "Lisbon",
+   "sv": "Lissabon"
+  },
+  "year": 1959,
+  "fame": 2,
+  "fact": {
+   "en": "Many of its stations are decorated with colourful Portuguese tiles called azulejos.",
+   "sv": "Många av stationerna är dekorerade med färgglada portugisiska kakelplattor, azulejos."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_kyiv",
+  "set": "metro",
+  "name": {
+   "en": "Kyiv Metro",
+   "sv": "Kievs tunnelbana"
+  },
+  "country": "UA",
+  "city": {
+   "en": "Kyiv",
+   "sv": "Kiev"
+  },
+  "year": 1960,
+  "fame": 3,
+  "fact": {
+   "en": "Its Arsenalna station lies about 105 metres underground, one of the deepest stations in the world.",
+   "sv": "Stationen Arsenalna ligger cirka 105 meter under marken, en av världens djupaste stationer."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_milan",
+  "set": "metro",
+  "name": {
+   "en": "Milan Metro",
+   "sv": "Milanos tunnelbana"
+  },
+  "country": "IT",
+  "city": {
+   "en": "Milan",
+   "sv": "Milano"
+  },
+  "year": 1964,
+  "fame": 2,
+  "fact": {
+   "en": "Its lines are known by colours: red, green, yellow, lilac and blue.",
+   "sv": "Linjerna kallas efter färger: röd, grön, gul, lila och blå."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_oslo",
+  "set": "metro",
+  "name": {
+   "en": "Oslo Metro",
+   "sv": "Oslos tunnelbana"
+  },
+  "country": "NO",
+  "city": {
+   "en": "Oslo",
+   "sv": "Oslo"
+  },
+  "year": 1966,
+  "fame": 1,
+  "fact": {
+   "en": "Norwegians call it the T-bane. One line climbs up to Holmenkollen, the famous ski-jump hill.",
+   "sv": "Norrmännen kallar den T-bane. En linje klättrar upp till Holmenkollen och den berömda hoppbacken."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_montreal",
+  "set": "metro",
+  "name": {
+   "en": "Montreal Metro",
+   "sv": "Montréals tunnelbana"
+  },
+  "country": "CA",
+  "city": {
+   "en": "Montreal",
+   "sv": "Montréal"
+  },
+  "year": 1966,
+  "fame": 3,
+  "fact": {
+   "en": "Its trains run on rubber tyres, which makes them quieter and better at climbing hills.",
+   "sv": "Tågen går på gummihjul, vilket gör dem tystare och bättre på att klättra i backar."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_tbilisi",
+  "set": "metro",
+  "name": {
+   "en": "Tbilisi Metro",
+   "sv": "Tbilisis tunnelbana"
+  },
+  "country": "GE",
+  "city": {
+   "en": "Tbilisi",
+   "sv": "Tbilisi"
+  },
+  "year": 1966,
+  "fame": 3,
+  "fact": {
+   "en": "Opened in 1966, it was the fourth metro in the Soviet Union, after Moscow, Leningrad and Kyiv.",
+   "sv": "Den öppnade 1966 och var Sovjetunionens fjärde tunnelbana, efter Moskva, Leningrad och Kiev."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_baku",
+  "set": "metro",
+  "name": {
+   "en": "Baku Metro",
+   "sv": "Bakus tunnelbana"
+  },
+  "country": "AZ",
+  "city": {
+   "en": "Baku",
+   "sv": "Baku"
+  },
+  "year": 1967,
+  "fame": 3,
+  "fact": {
+   "en": "It is the only metro in Azerbaijan, a country on the Caspian Sea.",
+   "sv": "Det är den enda tunnelbanan i Azerbajdzjan, ett land vid Kaspiska havet."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_rotterdam",
+  "set": "metro",
+  "name": {
+   "en": "Rotterdam Metro",
+   "sv": "Rotterdams tunnelbana"
+  },
+  "country": "NL",
+  "city": {
+   "en": "Rotterdam",
+   "sv": "Rotterdam"
+  },
+  "year": 1968,
+  "fame": 3,
+  "fact": {
+   "en": "Opened in 1968, it was the first metro in the Netherlands.",
+   "sv": "Den öppnade 1968 och var Nederländernas första tunnelbana."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_mexicocity",
+  "set": "metro",
+  "name": {
+   "en": "Mexico City Metro",
+   "sv": "Mexico Citys tunnelbana"
+  },
+  "country": "MX",
+  "city": {
+   "en": "Mexico City",
+   "sv": "Mexico City"
+  },
+  "year": 1969,
+  "fame": 2,
+  "fact": {
+   "en": "Every station has its own little picture symbol, first made so that people who could not read could find their way.",
+   "sv": "Varje station har en egen liten bildsymbol, gjord för att även de som inte kunde läsa skulle hitta rätt."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_beijing",
+  "set": "metro",
+  "name": {
+   "en": "Beijing Subway",
+   "sv": "Pekings tunnelbana"
+  },
+  "country": "CN",
+  "city": {
+   "en": "Beijing",
+   "sv": "Peking"
+  },
+  "year": 1969,
+  "fame": 2,
+  "fact": {
+   "en": "It is one of the busiest metros in the world, with around 10 million rides on a busy day.",
+   "sv": "Den är en av världens mest trafikerade tunnelbanor, med runt 10 miljoner resor en hektisk dag."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_munich",
+  "set": "metro",
+  "name": {
+   "en": "Munich U-Bahn",
+   "sv": "Münchens tunnelbana"
+  },
+  "country": "DE",
+  "city": {
+   "en": "Munich",
+   "sv": "München"
+  },
+  "year": 1971,
+  "fame": 2,
+  "fact": {
+   "en": "It opened in 1971, just in time for the 1972 Olympic Games in Munich.",
+   "sv": "Den öppnade 1971, lagom till olympiska spelen i München 1972."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_pyongyang",
+  "set": "metro",
+  "name": {
+   "en": "Pyongyang Metro",
+   "sv": "Pyongyangs tunnelbana"
+  },
+  "country": "KP",
+  "city": {
+   "en": "Pyongyang",
+   "sv": "Pyongyang"
+  },
+  "year": 1973,
+  "fame": 3,
+  "fact": {
+   "en": "It is one of the deepest metros in the world, around 100 metres down.",
+   "sv": "Den är en av världens djupaste tunnelbanor, cirka 100 meter ner."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_prague",
+  "set": "metro",
+  "name": {
+   "en": "Prague Metro",
+   "sv": "Prags tunnelbana"
+  },
+  "country": "CZ",
+  "city": {
+   "en": "Prague",
+   "sv": "Prag"
+  },
+  "year": 1974,
+  "fame": 2,
+  "fact": {
+   "en": "Many stations have walls covered with shiny, bumpy metal or glass panels.",
+   "sv": "Många stationer har väggar klädda med blanka, bubbliga plattor av metall eller glas."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_saopaulo",
+  "set": "metro",
+  "name": {
+   "en": "São Paulo Metro",
+   "sv": "São Paulos tunnelbana"
+  },
+  "country": "BR",
+  "city": {
+   "en": "São Paulo",
+   "sv": "São Paulo"
+  },
+  "year": 1974,
+  "fame": 3,
+  "fact": {
+   "en": "It is the biggest metro in Brazil and one of the most crowded in the world.",
+   "sv": "Det är Brasiliens största tunnelbana och en av de mest fullsatta i världen."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_seoul",
+  "set": "metro",
+  "name": {
+   "en": "Seoul Subway",
+   "sv": "Seouls tunnelbana"
+  },
+  "country": "KR",
+  "city": {
+   "en": "Seoul",
+   "sv": "Seoul"
+  },
+  "year": 1974,
+  "fame": 2,
+  "fact": {
+   "en": "It is one of the biggest metro networks in the world, with lines numbered from 1 to 9 and many more.",
+   "sv": "Det är ett av världens största tunnelbanenät, med linjer numrerade från 1 till 9 och många fler."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_santiago",
+  "set": "metro",
+  "name": {
+   "en": "Santiago Metro",
+   "sv": "Santiagos tunnelbana"
+  },
+  "country": "CL",
+  "city": {
+   "en": "Santiago",
+   "sv": "Santiago de Chile"
+  },
+  "year": 1975,
+  "fame": 3,
+  "fact": {
+   "en": "Some of its trains run on rubber tyres, like those in Paris and Montreal.",
+   "sv": "En del av tågen går på gummihjul, precis som i Paris och Montréal."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_amsterdam",
+  "set": "metro",
+  "name": {
+   "en": "Amsterdam Metro",
+   "sv": "Amsterdams tunnelbana"
+  },
+  "country": "NL",
+  "city": {
+   "en": "Amsterdam",
+   "sv": "Amsterdam"
+  },
+  "year": 1977,
+  "fame": 2,
+  "fact": {
+   "en": "Its North–South line runs under the city's old canals, which made it very hard to build.",
+   "sv": "Nord–sydlinjen går under stadens gamla kanaler, vilket gjorde den mycket svår att bygga."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_tashkent",
+  "set": "metro",
+  "name": {
+   "en": "Tashkent Metro",
+   "sv": "Tasjkents tunnelbana"
+  },
+  "country": "UZ",
+  "city": {
+   "en": "Tashkent",
+   "sv": "Tasjkent"
+  },
+  "year": 1977,
+  "fame": 3,
+  "fact": {
+   "en": "Its stations are decorated like palaces, with marble, chandeliers and Uzbek patterns.",
+   "sv": "Stationerna är dekorerade som palats, med marmor, kristallkronor och uzbekiska mönster."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_hongkong",
+  "set": "metro",
+  "name": {
+   "en": "MTR",
+   "sv": "MTR"
+  },
+  "country": "HK",
+  "city": {
+   "en": "Hong Kong",
+   "sv": "Hongkong"
+  },
+  "year": 1979,
+  "fame": 2,
+  "fact": {
+   "en": "Hong Kong's MTR is known for being very punctual: almost every train runs on time.",
+   "sv": "Hongkongs MTR är känd för att vara mycket punktlig: nästan alla tåg går i tid."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_bucharest",
+  "set": "metro",
+  "name": {
+   "en": "Bucharest Metro",
+   "sv": "Bukarests tunnelbana"
+  },
+  "country": "RO",
+  "city": {
+   "en": "Bucharest",
+   "sv": "Bukarest"
+  },
+  "year": 1979,
+  "fame": 3,
+  "fact": {
+   "en": "It is the only metro in Romania.",
+   "sv": "Det är den enda tunnelbanan i Rumänien."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_helsinki",
+  "set": "metro",
+  "name": {
+   "en": "Helsinki Metro",
+   "sv": "Helsingfors tunnelbana"
+  },
+  "country": "FI",
+  "city": {
+   "en": "Helsinki",
+   "sv": "Helsingfors"
+  },
+  "year": 1982,
+  "value": 30,
+  "fame": 1,
+  "fact": {
+   "en": "It is the northernmost metro in the world, and its trains are bright orange.",
+   "sv": "Det är världens nordligaste tunnelbana, och tågen är klarorange."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_cairo",
+  "set": "metro",
+  "name": {
+   "en": "Cairo Metro",
+   "sv": "Kairos tunnelbana"
+  },
+  "country": "EG",
+  "city": {
+   "en": "Cairo",
+   "sv": "Kairo"
+  },
+  "year": 1987,
+  "fame": 3,
+  "fact": {
+   "en": "Opened in 1987, it was the first full metro in Africa. Some carriages are reserved for women.",
+   "sv": "Den öppnade 1987 och var Afrikas första riktiga tunnelbana. Vissa vagnar är reserverade för kvinnor."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_singapore",
+  "set": "metro",
+  "name": {
+   "en": "Singapore MRT",
+   "sv": "Singapores tunnelbana"
+  },
+  "country": "SG",
+  "city": {
+   "en": "Singapore",
+   "sv": "Singapore"
+  },
+  "year": 1987,
+  "fame": 1,
+  "fact": {
+   "en": "Eating and drinking on the trains is forbidden and can cost a big fine.",
+   "sv": "Att äta och dricka på tågen är förbjudet och kan ge höga böter."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_shanghai",
+  "set": "metro",
+  "name": {
+   "en": "Shanghai Metro",
+   "sv": "Shanghais tunnelbana"
+  },
+  "country": "CN",
+  "city": {
+   "en": "Shanghai",
+   "sv": "Shanghai"
+  },
+  "year": 1993,
+  "fame": 2,
+  "fact": {
+   "en": "Although it only opened in 1993, it is now the longest metro network in the world.",
+   "sv": "Fast den öppnade först 1993 är den nu världens längsta tunnelbanenät."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_medellin",
+  "set": "metro",
+  "name": {
+   "en": "Medellín Metro",
+   "sv": "Medellíns tunnelbana"
+  },
+  "country": "CO",
+  "city": {
+   "en": "Medellín",
+   "sv": "Medellín"
+  },
+  "year": 1995,
+  "fame": 3,
+  "fact": {
+   "en": "It is Colombia's only metro, and cable cars carry passengers up the steep hillsides.",
+   "sv": "Det är Colombias enda tunnelbana, och linbanor tar passagerarna upp för de branta sluttningarna."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_warsaw",
+  "set": "metro",
+  "name": {
+   "en": "Warsaw Metro",
+   "sv": "Warszawas tunnelbana"
+  },
+  "country": "PL",
+  "city": {
+   "en": "Warsaw",
+   "sv": "Warszawa"
+  },
+  "year": 1995,
+  "fame": 3,
+  "fact": {
+   "en": "It is the only metro in Poland.",
+   "sv": "Det är den enda tunnelbanan i Polen."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_taipei",
+  "set": "metro",
+  "name": {
+   "en": "Taipei Metro",
+   "sv": "Taipeis tunnelbana"
+  },
+  "country": "TW",
+  "city": {
+   "en": "Taipei",
+   "sv": "Taipei"
+  },
+  "year": 1996,
+  "fame": 3,
+  "fact": {
+   "en": "Passengers may not eat, drink or even chew gum on the trains.",
+   "sv": "Passagerarna får inte äta, dricka eller ens tugga tuggummi på tågen."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_copenhagen",
+  "set": "metro",
+  "name": {
+   "en": "Copenhagen Metro",
+   "sv": "Köpenhamns metro"
+  },
+  "country": "DK",
+  "city": {
+   "en": "Copenhagen",
+   "sv": "Köpenhamn"
+  },
+  "year": 2002,
+  "fame": 1,
+  "fact": {
+   "en": "Its trains have no drivers and run around the clock, so you can sit right at the front window.",
+   "sv": "Tågen saknar förare och går dygnet runt, så man kan sitta längst fram vid fönstret."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_delhi",
+  "set": "metro",
+  "name": {
+   "en": "Delhi Metro",
+   "sv": "Delhis tunnelbana"
+  },
+  "country": "IN",
+  "city": {
+   "en": "Delhi",
+   "sv": "Delhi"
+  },
+  "year": 2002,
+  "fame": 2,
+  "fact": {
+   "en": "Every train has a carriage reserved for women.",
+   "sv": "Varje tåg har en vagn som är reserverad för kvinnor."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_bangkok",
+  "set": "metro",
+  "name": {
+   "en": "Bangkok MRT",
+   "sv": "Bangkoks tunnelbana"
+  },
+  "country": "TH",
+  "city": {
+   "en": "Bangkok",
+   "sv": "Bangkok"
+  },
+  "year": 2004,
+  "fame": 3,
+  "fact": {
+   "en": "It runs underground beneath the busy city, while the BTS Skytrain runs above the streets.",
+   "sv": "Den går under jord i den livliga staden, medan BTS Skytrain går ovanför gatorna."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_dubai",
+  "set": "metro",
+  "name": {
+   "en": "Dubai Metro",
+   "sv": "Dubais tunnelbana"
+  },
+  "country": "AE",
+  "city": {
+   "en": "Dubai",
+   "sv": "Dubai"
+  },
+  "year": 2009,
+  "fame": 2,
+  "fact": {
+   "en": "It opened at 9 minutes and 9 seconds past 9 pm on 9 September 2009. The trains have no drivers.",
+   "sv": "Den öppnade klockan 21.09.09 den 9 september 2009. Tågen saknar förare."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_algiers",
+  "set": "metro",
+  "name": {
+   "en": "Algiers Metro",
+   "sv": "Algers tunnelbana"
+  },
+  "country": "DZ",
+  "city": {
+   "en": "Algiers",
+   "sv": "Alger"
+  },
+  "year": 2011,
+  "fame": 3,
+  "fact": {
+   "en": "It took about 30 years to build before it opened in 2011.",
+   "sv": "Det tog cirka 30 år att bygga den innan den öppnade 2011."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_panama",
+  "set": "metro",
+  "name": {
+   "en": "Panama Metro",
+   "sv": "Panamas tunnelbana"
+  },
+  "country": "PA",
+  "city": {
+   "en": "Panama City",
+   "sv": "Panama City"
+  },
+  "year": 2014,
+  "fame": 3,
+  "fact": {
+   "en": "Opened in 2014, it was the first metro in Central America.",
+   "sv": "Den öppnade 2014 och var Centralamerikas första tunnelbana."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "metro_sydney",
+  "set": "metro",
+  "name": {
+   "en": "Sydney Metro",
+   "sv": "Sydneys metro"
+  },
+  "country": "AU",
+  "city": {
+   "en": "Sydney",
+   "sv": "Sydney"
+  },
+  "year": 2019,
+  "fame": 3,
+  "fact": {
+   "en": "It is Australia's first fully driverless metro.",
+   "sv": "Den är Australiens första helt förarlösa tunnelbana."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "train_shinkansen",
+  "set": "train",
+  "name": {
+   "en": "Shinkansen",
+   "sv": "Shinkansen"
+  },
+  "country": "JP",
+  "year": 1964,
+  "fame": 1,
+  "fact": {
+   "en": "Japan's 'bullet trains' started running in 1964, the year of the Tokyo Olympics. Their average delay is under a minute.",
+   "sv": "Japans 'kulttåg' började gå 1964, samma år som OS i Tokyo. Den genomsnittliga förseningen är under en minut."
+  },
+  "wiki": "Shinkansen",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "train_tgv",
+  "set": "train",
+  "name": {
+   "en": "TGV",
+   "sv": "TGV"
+  },
+  "country": "FR",
+  "year": 1981,
+  "fame": 1,
+  "fact": {
+   "en": "TGV means 'train à grande vitesse', high-speed train. A TGV set the world rail speed record of 574.8 km/h in 2007.",
+   "sv": "TGV betyder 'train à grande vitesse', höghastighetståg. Ett TGV satte världsrekord för tåg, 574,8 km/h, år 2007."
+  },
+  "wiki": "TGV",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "train_ave",
+  "set": "train",
+  "name": {
+   "en": "AVE",
+   "sv": "AVE"
+  },
+  "country": "ES",
+  "year": 1992,
+  "fame": 2,
+  "fact": {
+   "en": "Spain's first AVE line, Madrid–Seville, opened in 1992 for the World Expo in Seville. 'Ave' also means 'bird' in Spanish.",
+   "sv": "Spaniens första AVE-linje, Madrid–Sevilla, öppnade 1992 till världsutställningen i Sevilla. 'Ave' betyder också 'fågel' på spanska."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "train_ice",
+  "set": "train",
+  "name": {
+   "en": "ICE",
+   "sv": "ICE"
+  },
+  "country": "DE",
+  "year": 1991,
+  "fame": 2,
+  "fact": {
+   "en": "ICE stands for InterCityExpress, Germany's white high-speed trains with a red stripe.",
+   "sv": "ICE står för InterCityExpress, Tysklands vita höghastighetståg med röd rand."
+  },
+  "wiki": "Intercity Express",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "train_x2000",
+  "set": "train",
+  "name": {
+   "en": "X 2000",
+   "sv": "X 2000"
+  },
+  "country": "SE",
+  "year": 1990,
+  "fame": 1,
+  "fact": {
+   "en": "The Swedish X 2000 tilts in the curves so it can go faster on old, winding tracks.",
+   "sv": "Svenska X 2000 lutar sig i kurvorna så att det kan köra fortare på gamla, kurviga spår."
+  },
+  "wiki": "X 2000",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "train_frecciarossa",
+  "set": "train",
+  "name": {
+   "en": "Frecciarossa",
+   "sv": "Frecciarossa"
+  },
+  "country": "IT",
+  "year": 2008,
+  "fame": 2,
+  "fact": {
+   "en": "Frecciarossa means 'red arrow' in Italian. It links Milan, Bologna, Florence, Rome and Naples at up to 300 km/h.",
+   "sv": "Frecciarossa betyder 'röd pil' på italienska. Tåget binder ihop Milano, Bologna, Florens, Rom och Neapel i upp till 300 km/h."
+  },
+  "wiki": "Frecciarossa",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "train_eurostar",
+  "set": "train",
+  "name": {
+   "en": "Eurostar",
+   "sv": "Eurostar"
+  },
+  "country": "GB",
+  "city": {
+   "en": "London",
+   "sv": "London"
+  },
+  "year": 1994,
+  "fame": 1,
+  "fact": {
+   "en": "Eurostar runs from London to Paris and Brussels through the Channel Tunnel under the sea.",
+   "sv": "Eurostar går från London till Paris och Bryssel genom Kanaltunneln under havet."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "train_orientexpress",
+  "set": "train",
+  "name": {
+   "en": "Orient Express",
+   "sv": "Orientexpressen"
+  },
+  "country": "FR",
+  "city": {
+   "en": "Paris",
+   "sv": "Paris"
+  },
+  "year": 1883,
+  "fame": 2,
+  "fact": {
+   "en": "This luxury train ran from Paris to Constantinople (Istanbul). Agatha Christie wrote a famous murder mystery set on it.",
+   "sv": "Lyxtåget gick från Paris till Konstantinopel (Istanbul). Agatha Christie skrev en berömd deckare som utspelar sig ombord."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "train_transsiberian",
+  "set": "train",
+  "name": {
+   "en": "Trans-Siberian Railway",
+   "sv": "Transsibiriska järnvägen"
+  },
+  "country": "RU",
+  "city": {
+   "en": "Moscow",
+   "sv": "Moskva"
+  },
+  "fame": 1,
+  "fact": {
+   "en": "At about 9,300 km from Moscow to Vladivostok, it is the longest railway line in the world. The trip takes about a week.",
+   "sv": "Med cirka 9 300 km från Moskva till Vladivostok är den världens längsta järnvägslinje. Resan tar ungefär en vecka."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "train_glacierexpress",
+  "set": "train",
+  "name": {
+   "en": "Glacier Express",
+   "sv": "Glacier Express"
+  },
+  "country": "CH",
+  "year": 1930,
+  "fame": 2,
+  "fact": {
+   "en": "It is called the slowest express train in the world: it takes about 8 hours from Zermatt to St. Moritz, crossing 291 bridges.",
+   "sv": "Det kallas världens långsammaste expresståg: det tar cirka 8 timmar från Zermatt till S:t Moritz över 291 broar."
+  },
+  "wiki": "Glacier Express",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "train_flam",
+  "set": "train",
+  "name": {
+   "en": "Flåm Railway",
+   "sv": "Flåmsbana"
+  },
+  "country": "NO",
+  "city": {
+   "en": "Flåm",
+   "sv": "Flåm"
+  },
+  "year": 1940,
+  "fame": 2,
+  "fact": {
+   "en": "It is one of the steepest ordinary railways in the world, climbing 863 metres in just 20 km past waterfalls.",
+   "sv": "Den är en av världens brantaste vanliga järnvägar och klättrar 863 meter på bara 2 mil, förbi vattenfall."
+  },
+  "wiki": "Flåm Line",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "train_bergen",
+  "set": "train",
+  "name": {
+   "en": "Bergen Line",
+   "sv": "Bergensbanan"
+  },
+  "country": "NO",
+  "city": {
+   "en": "Bergen",
+   "sv": "Bergen"
+  },
+  "year": 1909,
+  "fame": 3,
+  "fact": {
+   "en": "It links Oslo and Bergen and climbs to 1,237 metres near Finse, the highest point on any main line in Northern Europe.",
+   "sv": "Den förbinder Oslo och Bergen och klättrar till 1 237 meter nära Finse, den högsta punkten på någon stambana i Nordeuropa."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "train_inlandsbanan",
+  "set": "train",
+  "name": {
+   "en": "Inlandsbanan",
+   "sv": "Inlandsbanan"
+  },
+  "country": "SE",
+  "fame": 2,
+  "fact": {
+   "en": "This railway runs about 1,300 km through the forests of inland Sweden, and the train stops if reindeer are on the track.",
+   "sv": "Järnvägen går cirka 130 mil genom inlandets skogar, och tåget stannar om det står renar på spåret."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "train_malmbanan",
+  "set": "train",
+  "name": {
+   "en": "Iron Ore Line",
+   "sv": "Malmbanan"
+  },
+  "country": "SE",
+  "city": {
+   "en": "Kiruna",
+   "sv": "Kiruna"
+  },
+  "year": 1902,
+  "fame": 3,
+  "fact": {
+   "en": "Very heavy trains carry iron ore from Kiruna to the ports of Luleå in Sweden and Narvik in Norway.",
+   "sv": "Mycket tunga tåg fraktar järnmalm från Kiruna till hamnarna i Luleå och i Narvik i Norge."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "train_arlandaexpress",
+  "set": "train",
+  "name": {
+   "en": "Arlanda Express",
+   "sv": "Arlanda Express"
+  },
+  "country": "SE",
+  "city": {
+   "en": "Stockholm",
+   "sv": "Stockholm"
+  },
+  "year": 1999,
+  "fame": 2,
+  "fact": {
+   "en": "This yellow airport train takes 20 minutes from Stockholm Central to Arlanda, at up to 200 km/h.",
+   "sv": "Det gula flygtåget tar 20 minuter från Stockholm C till Arlanda, i upp till 200 km/h."
+  },
+  "wiki": "Arlanda Express",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "train_darjeeling",
+  "set": "train",
+  "name": {
+   "en": "Darjeeling Himalayan Railway",
+   "sv": "Darjeeling Himalayan Railway"
+  },
+  "country": "IN",
+  "city": {
+   "en": "Darjeeling",
+   "sv": "Darjeeling"
+  },
+  "year": 1881,
+  "fame": 3,
+  "fact": {
+   "en": "Nicknamed the 'Toy Train', its little steam engines climb into the Himalayas on tracks only 61 cm apart.",
+   "sv": "Den kallas 'leksakståget', och de små ånglokens spår är bara 61 cm breda när de klättrar upp i Himalaya."
+  },
+  "wiki": "Darjeeling Himalayan Railway",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "train_ghan",
+  "set": "train",
+  "name": {
+   "en": "The Ghan",
+   "sv": "The Ghan"
+  },
+  "country": "AU",
+  "city": {
+   "en": "Adelaide",
+   "sv": "Adelaide"
+  },
+  "year": 1929,
+  "fame": 3,
+  "fact": {
+   "en": "It crosses the Australian desert from Adelaide to Darwin. It is named after Afghan camel drivers who once explored the outback.",
+   "sv": "Tåget korsar den australiska öknen från Adelaide till Darwin. Det är uppkallat efter afghanska kamelförare som en gång utforskade inlandet."
+  },
+  "wiki": "The Ghan",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "train_rockymountaineer",
+  "set": "train",
+  "name": {
+   "en": "Rocky Mountaineer",
+   "sv": "Rocky Mountaineer"
+  },
+  "country": "CA",
+  "city": {
+   "en": "Vancouver",
+   "sv": "Vancouver"
+  },
+  "year": 1990,
+  "fame": 3,
+  "fact": {
+   "en": "This tourist train has glass-domed carriages for watching the Rocky Mountains. It only runs in daylight.",
+   "sv": "Turisttåget har vagnar med glastak för att se Klippiga bergen. Det kör bara i dagsljus."
+  },
+  "wiki": "Rocky Mountaineer",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "train_fuxing",
+  "set": "train",
+  "name": {
+   "en": "Fuxing",
+   "sv": "Fuxing"
+  },
+  "country": "CN",
+  "year": 2017,
+  "fame": 3,
+  "fact": {
+   "en": "China's Fuxing trains run between Beijing and Shanghai at up to 350 km/h, among the fastest regular trains in the world.",
+   "sv": "Kinas Fuxing-tåg går mellan Peking och Shanghai i upp till 350 km/h, bland de snabbaste reguljära tågen i världen."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "train_shanghaimaglev",
+  "set": "train",
+  "name": {
+   "en": "Shanghai Maglev",
+   "sv": "Shanghais magnettåg"
+  },
+  "country": "CN",
+  "city": {
+   "en": "Shanghai",
+   "sv": "Shanghai"
+  },
+  "fame": 2,
+  "fact": {
+   "en": "This train floats on magnets instead of wheels and reaches about 300 km/h on its way to the airport.",
+   "sv": "Tåget svävar på magneter i stället för hjul och når cirka 300 km/h på väg till flygplatsen."
+  },
+  "wiki": "Shanghai maglev train",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "train_ktx",
+  "set": "train",
+  "name": {
+   "en": "KTX",
+   "sv": "KTX"
+  },
+  "country": "KR",
+  "year": 2004,
+  "fame": 3,
+  "fact": {
+   "en": "KTX stands for Korea Train Express and links Seoul with Busan in under three hours.",
+   "sv": "KTX står för Korea Train Express och förbinder Seoul med Busan på under tre timmar."
+  },
+  "wiki": "Korea Train Express",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "train_acela",
+  "set": "train",
+  "name": {
+   "en": "Acela",
+   "sv": "Acela"
+  },
+  "country": "US",
+  "year": 2000,
+  "fame": 3,
+  "fact": {
+   "en": "Acela is the fastest train in the United States, running between Boston, New York and Washington.",
+   "sv": "Acela är USA:s snabbaste tåg och går mellan Boston, New York och Washington."
+  },
+  "wiki": "Acela",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "train_jacobite",
+  "set": "train",
+  "name": {
+   "en": "The Jacobite",
+   "sv": "The Jacobite"
+  },
+  "country": "GB",
+  "city": {
+   "en": "Fort William",
+   "sv": "Fort William"
+  },
+  "fame": 2,
+  "fact": {
+   "en": "This Scottish steam train crosses the curved Glenfinnan Viaduct, famous as the Hogwarts Express in the Harry Potter films.",
+   "sv": "Detta skotska ångtåg korsar den böjda Glenfinnan-viadukten, känd som Hogwartsexpressen i Harry Potter-filmerna."
+  },
+  "category": "transport"
+ },
+ {
+  "id": "train_bluetrain",
+  "set": "train",
+  "name": {
+   "en": "Blue Train",
+   "sv": "Blue Train"
+  },
+  "country": "ZA",
+  "city": {
+   "en": "Pretoria",
+   "sv": "Pretoria"
+  },
+  "fame": 3,
+  "fact": {
+   "en": "This luxury train runs about 1,600 km between Pretoria and Cape Town, and is painted royal blue.",
+   "sv": "Lyxtåget går cirka 160 mil mellan Pretoria och Kapstaden och är målat i kungsblått."
+  },
+  "wiki": "Blue Train (South Africa)",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "train_trenalasnubes",
+  "set": "train",
+  "name": {
+   "en": "Train to the Clouds",
+   "sv": "Tåget till molnen"
+  },
+  "country": "AR",
+  "city": {
+   "en": "Salta",
+   "sv": "Salta"
+  },
+  "fame": 3,
+  "fact": {
+   "en": "'Tren a las Nubes' climbs to over 4,200 metres in the Andes, crossing a viaduct high above a desert valley.",
+   "sv": "'Tren a las Nubes' klättrar till över 4 200 meter i Anderna och korsar en viadukt högt över en ökendal."
+  },
+  "wiki": "Tren a las Nubes",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "boat_gondola",
+  "set": "boat",
+  "name": {
+   "en": "Gondola",
+   "sv": "Gondol"
+  },
+  "country": "IT",
+  "city": {
+   "en": "Venice",
+   "sv": "Venedig"
+  },
+  "fame": 1,
+  "fact": {
+   "en": "Venetian gondolas are about 11 metres long, painted black, and are slightly lopsided so one oarsman can steer them.",
+   "sv": "Venetianska gondoler är cirka 11 meter långa, svartmålade och lite sneda så att en ensam roddare kan styra dem."
+  },
+  "wiki": "Gondola",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "boat_vaporetto",
+  "set": "boat",
+  "name": {
+   "en": "Vaporetto",
+   "sv": "Vaporetto"
+  },
+  "country": "IT",
+  "city": {
+   "en": "Venice",
+   "sv": "Venedig"
+  },
+  "fame": 3,
+  "fact": {
+   "en": "In Venice, the waterbus is the city bus: the Grand Canal is its main street.",
+   "sv": "I Venedig är vattenbussen stadens buss: Canal Grande är dess huvudgata."
+  },
+  "wiki": "Vaporetto",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "boat_dhow",
+  "set": "boat",
+  "name": {
+   "en": "Dhow",
+   "sv": "Dau"
+  },
+  "country": "OM",
+  "city": {
+   "en": "Sur",
+   "sv": "Sur"
+  },
+  "fame": 2,
+  "fact": {
+   "en": "Dhows have triangular sails and have sailed the Indian Ocean for centuries. The town of Sur in Oman is famous for building them.",
+   "sv": "Dauer har triangulära segel och har seglat på Indiska oceanen i århundraden. Staden Sur i Oman är känd för att bygga dem."
+  },
+  "wiki": "Dhow",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "boat_junk",
+  "set": "boat",
+  "name": {
+   "en": "Junk",
+   "sv": "Djonk"
+  },
+  "country": "CN",
+  "fame": 2,
+  "fact": {
+   "en": "Chinese junks have stiff sails with bamboo ribs that look like folding fans.",
+   "sv": "Kinesiska djonker har styva segel med spröt av bambu som ser ut som solfjädrar."
+  },
+  "wiki": "Junk (ship)",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "boat_felucca",
+  "set": "boat",
+  "name": {
+   "en": "Felucca",
+   "sv": "Felucka"
+  },
+  "country": "EG",
+  "city": {
+   "en": "Aswan",
+   "sv": "Assuan"
+  },
+  "fame": 2,
+  "fact": {
+   "en": "These wooden sailboats have glided along the Nile in Egypt since ancient times.",
+   "sv": "Dessa träsegelbåtar har glidit fram på Nilen i Egypten sedan urminnes tider."
+  },
+  "wiki": "Felucca",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "boat_sampan",
+  "set": "boat",
+  "name": {
+   "en": "Sampan",
+   "sv": "Sampan"
+  },
+  "country": "CN",
+  "fame": 3,
+  "fact": {
+   "en": "The word sampan comes from Chinese and means 'three planks'.",
+   "sv": "Ordet sampan kommer från kinesiskan och betyder 'tre plankor'."
+  },
+  "wiki": "Sampan",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "boat_longtail",
+  "set": "boat",
+  "name": {
+   "en": "Longtail boat",
+   "sv": "Longtailbåt"
+  },
+  "country": "TH",
+  "fame": 1,
+  "fact": {
+   "en": "Its engine sits on a long pole at the back, so the propeller can be lifted out of shallow water.",
+   "sv": "Motorn sitter på en lång stång bak, så att propellern kan lyftas upp ur grunt vatten."
+  },
+  "wiki": "Long-tail boat",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "boat_caballito",
+  "set": "boat",
+  "name": {
+   "en": "Caballito de totora",
+   "sv": "Caballito de totora"
+  },
+  "country": "PE",
+  "city": {
+   "en": "Huanchaco",
+   "sv": "Huanchaco"
+  },
+  "fame": 3,
+  "fact": {
+   "en": "Fishermen in Peru have ridden these reed boats like 'little horses' for about 3,000 years.",
+   "sv": "Fiskare i Peru har ridit på dessa vassbåtar som 'små hästar' i ungefär 3 000 år."
+  },
+  "wiki": "Caballito de totora",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "boat_dragonboat",
+  "set": "boat",
+  "name": {
+   "en": "Dragon boat",
+   "sv": "Drakbåt"
+  },
+  "country": "CN",
+  "fame": 1,
+  "fact": {
+   "en": "Dragon boats have a dragon's head and tail, and a drummer keeps the rowers in time during races.",
+   "sv": "Drakbåtar har drakhuvud och drakstjärt, och en trummis håller takten åt paddlarna under tävlingar."
+  },
+  "wiki": "Dragon boat",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "boat_kayak",
+  "set": "boat",
+  "name": {
+   "en": "Kayak",
+   "sv": "Kajak"
+  },
+  "country": "GL",
+  "fame": 1,
+  "fact": {
+   "en": "The kayak was invented by Inuit and other Arctic peoples for hunting seals. The word comes from 'qajaq'.",
+   "sv": "Kajaken uppfanns av inuiter och andra arktiska folk för säljakt. Ordet kommer från 'qajaq'."
+  },
+  "wiki": "Kayak",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "boat_umiak",
+  "set": "boat",
+  "name": {
+   "en": "Umiak",
+   "sv": "Umiak"
+  },
+  "country": "GL",
+  "fame": 3,
+  "fact": {
+   "en": "An umiak is a large open Inuit boat made of skins stretched over a frame, used to carry whole families.",
+   "sv": "En umiak är en stor öppen inuitbåt av skinn spänt över en ram, som användes för att frakta hela familjer."
+  },
+  "wiki": "Umiak",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "boat_oseberg",
+  "set": "boat",
+  "name": {
+   "en": "Oseberg ship",
+   "sv": "Osebergsskeppet"
+  },
+  "country": "NO",
+  "city": {
+   "en": "Oslo",
+   "sv": "Oslo"
+  },
+  "fame": 2,
+  "fact": {
+   "en": "This Viking ship was found in a burial mound in Norway. It was built around the year 820.",
+   "sv": "Detta vikingaskepp hittades i en gravhög i Norge. Det byggdes omkring år 820."
+  },
+  "wiki": "Oseberg ship",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "boat_vasa",
+  "set": "boat",
+  "name": {
+   "en": "Vasa",
+   "sv": "Regalskeppet Vasa"
+  },
+  "country": "SE",
+  "city": {
+   "en": "Stockholm",
+   "sv": "Stockholm"
+  },
+  "fame": 1,
+  "fact": {
+   "en": "The warship Vasa sank on its first voyage in 1628 and was raised 333 years later. It is now a museum.",
+   "sv": "Regalskeppet Vasa sjönk på sin första resa 1628 och bärgades 333 år senare. Nu är det museum."
+  },
+  "wiki": "Vasa (ship)",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "boat_hokulea",
+  "set": "boat",
+  "name": {
+   "en": "Hōkūleʻa",
+   "sv": "Hōkūleʻa"
+  },
+  "country": "US",
+  "city": {
+   "en": "Honolulu",
+   "sv": "Honolulu"
+  },
+  "fame": 3,
+  "fact": {
+   "en": "This Hawaiian double-hulled canoe has sailed around the world using only stars, waves and birds to navigate.",
+   "sv": "Denna hawaiianska dubbelkanot har seglat jorden runt och navigerat bara med stjärnor, vågor och fåglar."
+  },
+  "wiki": "Hōkūleʻa",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "boat_waka",
+  "set": "boat",
+  "name": {
+   "en": "Waka",
+   "sv": "Waka"
+  },
+  "country": "NZ",
+  "fame": 3,
+  "fact": {
+   "en": "Māori legends tell that the first people came to New Zealand in great waka canoes across the Pacific.",
+   "sv": "Enligt maoriska legender kom de första människorna till Nya Zeeland i stora waka-kanoter över Stilla havet."
+  },
+  "wiki": "Waka (canoe)",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "boat_bangka",
+  "set": "boat",
+  "name": {
+   "en": "Bangka",
+   "sv": "Bangka"
+  },
+  "country": "PH",
+  "fame": 3,
+  "fact": {
+   "en": "This Philippine boat has bamboo outriggers on both sides that keep it from tipping over.",
+   "sv": "Denna filippinska båt har utriggare av bambu på båda sidor som hindrar den från att välta."
+  },
+  "wiki": "Bangka (boat)",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "boat_shikara",
+  "set": "boat",
+  "name": {
+   "en": "Shikara",
+   "sv": "Shikara"
+  },
+  "country": "IN",
+  "city": {
+   "en": "Srinagar",
+   "sv": "Srinagar"
+  },
+  "fame": 3,
+  "fact": {
+   "en": "Colourful shikaras with canopies carry people and flowers across Dal Lake in Srinagar.",
+   "sv": "Färgglada shikaror med tak fraktar människor och blommor över Dalsjön i Srinagar."
+  },
+  "wiki": "Shikara",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "boat_kettuvallam",
+  "set": "boat",
+  "name": {
+   "en": "Kettuvallam",
+   "sv": "Kettuvallam"
+  },
+  "country": "IN",
+  "fame": 3,
+  "fact": {
+   "en": "These houseboats float on the backwaters of Kerala. Their planks were traditionally tied together with coconut rope, not nails.",
+   "sv": "Dessa husbåtar flyter på Keralas vattenvägar. Plankorna knöts traditionellt ihop med kokosrep i stället för spik."
+  },
+  "wiki": "Kettuvallam",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "boat_coracle",
+  "set": "boat",
+  "name": {
+   "en": "Coracle",
+   "sv": "Coracle"
+  },
+  "country": "GB",
+  "fame": 3,
+  "fact": {
+   "en": "This small round boat from Wales is so light that it can be carried on one person's back.",
+   "sv": "Den lilla runda båten från Wales är så lätt att en person kan bära den på ryggen."
+  },
+  "wiki": "Coracle",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "boat_punt",
+  "set": "boat",
+  "name": {
+   "en": "Punt",
+   "sv": "Punt"
+  },
+  "country": "GB",
+  "city": {
+   "en": "Cambridge",
+   "sv": "Cambridge"
+  },
+  "fame": 2,
+  "fact": {
+   "en": "A punt is pushed along with a long pole, a popular pastime on the rivers of Cambridge and Oxford.",
+   "sv": "En punt stakas fram med en lång stång, ett populärt nöje på floderna i Cambridge och Oxford."
+  },
+  "wiki": "Punt (boat)",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "boat_narrowboat",
+  "set": "boat",
+  "name": {
+   "en": "Narrowboat",
+   "sv": "Kanalbåt"
+  },
+  "country": "GB",
+  "fame": 2,
+  "fact": {
+   "en": "These long, slim boats are only about 2 metres wide to fit through England's narrow canal locks.",
+   "sv": "Dessa långa, smala båtar är bara cirka 2 meter breda för att passa i Englands smala kanalslussar."
+  },
+  "wiki": "Narrowboat",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "boat_trajinera",
+  "set": "boat",
+  "name": {
+   "en": "Trajinera",
+   "sv": "Trajinera"
+  },
+  "country": "MX",
+  "city": {
+   "en": "Mexico City",
+   "sv": "Mexico City"
+  },
+  "fame": 2,
+  "fact": {
+   "en": "Brightly painted trajineras float along the canals of Xochimilco in Mexico City, often with mariachi bands on board.",
+   "sv": "Färgglada trajineras flyter längs kanalerna i Xochimilco i Mexico City, ofta med mariachiband ombord."
+  },
+  "wiki": "Trajinera",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "boat_gulet",
+  "set": "boat",
+  "name": {
+   "en": "Gulet",
+   "sv": "Gulet"
+  },
+  "country": "TR",
+  "city": {
+   "en": "Bodrum",
+   "sv": "Bodrum"
+  },
+  "fame": 2,
+  "fact": {
+   "en": "These wooden sailing boats are built in Bodrum and Marmaris on the Turkish coast.",
+   "sv": "Dessa träsegelbåtar byggs i Bodrum och Marmaris på den turkiska kusten."
+  },
+  "wiki": "Gulet",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "boat_basketboat",
+  "set": "boat",
+  "name": {
+   "en": "Basket boat",
+   "sv": "Korgbåt"
+  },
+  "country": "VN",
+  "fame": 3,
+  "fact": {
+   "en": "Vietnamese fishermen paddle round boats woven from bamboo, like floating baskets.",
+   "sv": "Vietnamesiska fiskare paddlar runda båtar flätade av bambu, som flytande korgar."
+  },
+  "wiki": "Basket boat",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "boat_mokoro",
+  "set": "boat",
+  "name": {
+   "en": "Mokoro",
+   "sv": "Mokoro"
+  },
+  "country": "BW",
+  "fame": 3,
+  "fact": {
+   "en": "In Botswana's Okavango Delta, a guide stands and pushes this dugout canoe with a pole past hippos and elephants.",
+   "sv": "I Okavangodeltat i Botswana står en guide och stakar den urholkade kanoten förbi flodhästar och elefanter."
+  },
+  "wiki": "Mokoro",
+  "photo": true,
+  "category": "transport"
+ },
+ {
+  "id": "boat_jangada",
+  "set": "boat",
+  "name": {
+   "en": "Jangada",
+   "sv": "Jangada"
+  },
+  "country": "BR",
+  "fame": 3,
+  "fact": {
+   "en": "Fishermen in north-east Brazil sail far out to sea on these simple wooden rafts with a triangular sail.",
+   "sv": "Fiskare i nordöstra Brasilien seglar långt ut till havs på dessa enkla träflottar med triangulärt segel."
+  },
+  "wiki": "Jangada",
+  "photo": true,
+  "category": "transport"
+ }
+]

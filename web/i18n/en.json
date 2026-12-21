@@ -223,7 +223,7 @@
  "cat.cities": "Cities",
  "cat.landmarks": "Landmarks",
  "cat.records": "Records",
- "cat.infrastructure": "Infrastructure",
+ "cat.infrastructure": "Transport",
  "cat.history": "History",
  "cat.culture": "Culture",
  "cat.language": "Languages",
@@ -235,6 +235,8 @@
  "cat.flags": "Flags",
  "cat.maps": "Maps",
  "cat.oddities": "Oddities",
+ "cat.national": "National facts",
+ "cat.tourism": "Tourism",
  "credit.photo": "Photo",
  "credit.map": "Map data",
  "common.back": "Back"

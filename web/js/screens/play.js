@@ -10,7 +10,7 @@ import { keyName } from './setup.js';
 
 const CAT_ICONS = { capitals: '🏛️', borders: '🧱', physical: '⛰️', climate: '🌦️', population: '👥', cities: '🏙️', landmarks: '🗽', records: '🏆',
   infrastructure: '🚄', history: '📜', culture: '🎭', language: '🗣️', currency: '💰', food: '🍲', animals: '🦒', sport: '⚽', science: '🔬',
-  flags: '🚩', maps: '🗺️', oddities: '🤪' };
+  flags: '🚩', maps: '🗺️', oddities: '🤪', national: '🏳️', tourism: '🧳' };
 
 let credits = null;
 async function loadCredits() {
@@ -341,7 +341,7 @@ export function playScreen(app, params) {
   }
 
   function niceRound(v, unit) {
-    if (unit === 'year') return Math.round(v);
+    if (unit === 'year' || unit === 'c') return Math.round(v);
     const mag = 10 ** Math.max(0, Math.floor(Math.log10(Math.abs(v) || 1)) - 1);
     return Math.round(v / mag) * mag;
   }

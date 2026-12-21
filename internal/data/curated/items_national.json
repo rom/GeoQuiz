@@ -1,0 +1,3921 @@
+[
+ {
+  "id": "nationalflower_twinflower",
+  "set": "nationalflower",
+  "name": {
+   "en": "Twinflower",
+   "sv": "Linnea"
+  },
+  "country": "SE",
+  "fame": 2,
+  "fact": {
+   "en": "The tiny twinflower was Carl Linnaeus' favourite plant and is named after him. It is often called Sweden's national flower.",
+   "sv": "Den lilla linnean var Carl von Linnés favoritväxt och är uppkallad efter honom. Den brukar kallas Sveriges nationalblomma."
+  },
+  "wiki": "Linnaea borealis",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_heather",
+  "set": "nationalflower",
+  "name": {
+   "en": "Heather",
+   "sv": "Ljung"
+  },
+  "country": "NO",
+  "fame": 2,
+  "fact": {
+   "en": "Heather was chosen as Norway's national flower in a public vote in 1976. It colours whole hillsides purple in late summer.",
+   "sv": "Ljungen valdes till Norges nationalblomma i en omröstning 1976. På sensommaren färgar den hela sluttningar lila."
+  },
+  "wiki": "Calluna",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_lilyofthevalley",
+  "set": "nationalflower",
+  "name": {
+   "en": "Lily of the valley",
+   "sv": "Liljekonvalj"
+  },
+  "country": "FI",
+  "fame": 2,
+  "fact": {
+   "en": "Lily of the valley became Finland's national flower in 1967. It smells lovely, but every part of the plant is poisonous.",
+   "sv": "Liljekonvaljen blev Finlands nationalblomma 1967. Den doftar ljuvligt, men hela växten är giftig."
+  },
+  "wiki": "Convallaria majalis",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_mountainavens",
+  "set": "nationalflower",
+  "name": {
+   "en": "Mountain avens",
+   "sv": "Fjällsippa"
+  },
+  "country": "IS",
+  "fame": 3,
+  "fact": {
+   "en": "Iceland chose the mountain avens as its national flower in 2004. Its flowers turn to follow the sun.",
+   "sv": "Island valde fjällsippan till nationalblomma 2004. Blommorna vrider sig efter solen."
+  },
+  "wiki": "Dryas octopetala",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_cornflower",
+  "set": "nationalflower",
+  "name": {
+   "en": "Cornflower",
+   "sv": "Blåklint"
+  },
+  "country": "EE",
+  "fame": 2,
+  "fact": {
+   "en": "The blue cornflower is Estonia's national flower. Blue is also the first colour of the Estonian flag.",
+   "sv": "Blåklinten är Estlands nationalblomma. Blått är också den första färgen i Estlands flagga."
+  },
+  "wiki": "Centaurea cyanus",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_oxeyedaisy",
+  "set": "nationalflower",
+  "name": {
+   "en": "Ox-eye daisy",
+   "sv": "Prästkrage"
+  },
+  "country": "LV",
+  "fame": 3,
+  "fact": {
+   "en": "The ox-eye daisy is Latvia's national flower. Latvians wear flower wreaths at the midsummer festival Jāņi.",
+   "sv": "Prästkragen är Lettlands nationalblomma. Letter bär blomkransar på midsommarfesten Jāņi."
+  },
+  "wiki": "Leucanthemum vulgare",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_rue",
+  "set": "nationalflower",
+  "name": {
+   "en": "Rue",
+   "sv": "Vinruta"
+  },
+  "country": "LT",
+  "fame": 3,
+  "fact": {
+   "en": "Rue is Lithuania's national flower. In old Lithuanian tradition brides wore a wreath of rue at their wedding.",
+   "sv": "Vinrutan är Litauens nationalblomma. Enligt gammal litauisk tradition bar bruden en krans av vinruta."
+  },
+  "wiki": "Ruta graveolens",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_tulip",
+  "set": "nationalflower",
+  "name": {
+   "en": "Tulip",
+   "sv": "Tulpan"
+  },
+  "country": "NL",
+  "fame": 1,
+  "fact": {
+   "en": "Tulips came to the Netherlands from the Ottoman Empire. In the 1630s a single bulb could cost as much as a house!",
+   "sv": "Tulpaner kom till Nederländerna från Osmanska riket. På 1630-talet kunde en enda lök kosta lika mycket som ett hus!"
+  },
+  "wiki": "Tulip",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_rose",
+  "set": "nationalflower",
+  "name": {
+   "en": "Rose",
+   "sv": "Ros"
+  },
+  "country": "GB",
+  "fame": 1,
+  "fact": {
+   "en": "The red-and-white Tudor rose is the flower of England. The rose is also the official national flower of the United States.",
+   "sv": "Den rödvita Tudorrosen är Englands blomma. Rosen är också USA:s officiella nationalblomma."
+  },
+  "wiki": "Rose",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_edelweiss",
+  "set": "nationalflower",
+  "name": {
+   "en": "Edelweiss",
+   "sv": "Edelweiss"
+  },
+  "country": "AT",
+  "fame": 2,
+  "fact": {
+   "en": "Edelweiss grows high in the Alps and is shown on Austria's 2-cent euro coin. It is a much-loved symbol in Switzerland too.",
+   "sv": "Edelweiss växer högt uppe i Alperna och finns på Österrikes 2-centsmynt. Den är en älskad symbol i Schweiz också."
+  },
+  "wiki": "Leontopodium nivale",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_shamrock",
+  "set": "nationalflower",
+  "name": {
+   "en": "Shamrock",
+   "sv": "Shamrock"
+  },
+  "country": "IE",
+  "fame": 1,
+  "fact": {
+   "en": "The three-leaved shamrock is Ireland's unofficial national symbol. Legend says Saint Patrick used it to teach about the Holy Trinity.",
+   "sv": "Den treflikiga shamrocken är Irlands inofficiella nationalsymbol. Enligt legenden använde Sankt Patrick den för att förklara treenigheten."
+  },
+  "wiki": "Shamrock",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_sunflower",
+  "set": "nationalflower",
+  "name": {
+   "en": "Sunflower",
+   "sv": "Solros"
+  },
+  "country": "UA",
+  "fame": 2,
+  "fact": {
+   "en": "The sunflower is Ukraine's unofficial national flower. Ukraine is one of the world's biggest producers of sunflower oil.",
+   "sv": "Solrosen är Ukrainas inofficiella nationalblomma. Ukraina är en av världens största producenter av solrosolja."
+  },
+  "wiki": "Common sunflower",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_damaskrose",
+  "set": "nationalflower",
+  "name": {
+   "en": "Damask rose",
+   "sv": "Damascenerros"
+  },
+  "country": "BG",
+  "fame": 3,
+  "fact": {
+   "en": "Bulgaria's Rose Valley is one of the world's biggest sources of rose oil for perfume. It takes thousands of petals to make one gram.",
+   "sv": "Bulgariens Rosendal är en av världens största källor till rosenolja för parfym. Det krävs tusentals kronblad för ett enda gram."
+  },
+  "wiki": "Rosa × damascena",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_carnation",
+  "set": "nationalflower",
+  "name": {
+   "en": "Carnation",
+   "sv": "Nejlika"
+  },
+  "country": "ES",
+  "fame": 2,
+  "fact": {
+   "en": "The red carnation is Spain's unofficial national flower. Flamenco dancers sometimes wear one in their hair.",
+   "sv": "Den röda nejlikan är Spaniens inofficiella nationalblomma. Flamencodansare bär ibland en i håret."
+  },
+  "wiki": "Dianthus caryophyllus",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_maltesecentaury",
+  "set": "nationalflower",
+  "name": {
+   "en": "Maltese centaury",
+   "sv": "Maltesisk klint"
+  },
+  "country": "MT",
+  "fame": 3,
+  "fact": {
+   "en": "The Maltese centaury is Malta's national plant. It grows wild nowhere else in the world.",
+   "sv": "Maltesisk klint är Maltas nationalväxt. Den växer vilt ingen annanstans i världen."
+  },
+  "wiki": "Cheirolophus crassifolius",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_lotus",
+  "set": "nationalflower",
+  "name": {
+   "en": "Lotus",
+   "sv": "Lotus"
+  },
+  "country": "IN",
+  "fame": 1,
+  "fact": {
+   "en": "The lotus is India's national flower. It grows in muddy water but its leaves stay clean, because water and dirt roll right off them.",
+   "sv": "Lotusen är Indiens nationalblomma. Den växer i lerigt vatten men bladen håller sig rena, eftersom vatten och smuts rullar av."
+  },
+  "wiki": "Nelumbo nucifera",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_cherryblossom",
+  "set": "nationalflower",
+  "name": {
+   "en": "Cherry blossom",
+   "sv": "Körsbärsblomma"
+  },
+  "country": "JP",
+  "fame": 1,
+  "fact": {
+   "en": "Japan has no official national flower, but the cherry blossom (sakura) is its best-loved symbol. People hold picnics under the trees, called hanami.",
+   "sv": "Japan har ingen officiell nationalblomma, men körsbärsblomman (sakura) är landets mest älskade symbol. Man har picknick under träden, hanami."
+  },
+  "wiki": "Cherry blossom",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_treepeony",
+  "set": "nationalflower",
+  "name": {
+   "en": "Tree peony",
+   "sv": "Trädpion"
+  },
+  "country": "CN",
+  "fame": 2,
+  "fact": {
+   "en": "The peony is often called China's unofficial national flower and the 'king of flowers'. It has been grown there for over 1,000 years.",
+   "sv": "Pionen kallas ofta Kinas inofficiella nationalblomma och 'blommornas kung'. Den har odlats där i över 1 000 år."
+  },
+  "wiki": "Paeonia suffruticosa",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_plumblossom",
+  "set": "nationalflower",
+  "name": {
+   "en": "Plum blossom",
+   "sv": "Plommonblomma"
+  },
+  "country": "TW",
+  "fame": 3,
+  "fact": {
+   "en": "The plum blossom is Taiwan's national flower. It blooms in the middle of winter and stands for courage in hard times.",
+   "sv": "Plommonblomman är Taiwans nationalblomma. Den blommar mitt i vintern och står för mod i svåra tider."
+  },
+  "wiki": "Prunus mume",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_roseofsharon",
+  "set": "nationalflower",
+  "name": {
+   "en": "Rose of Sharon",
+   "sv": "Syrisk hibiskus"
+  },
+  "country": "KR",
+  "fame": 2,
+  "fact": {
+   "en": "South Korea's national flower is called mugunghwa, 'the flower that never fades'. One bush keeps blooming for about 100 days.",
+   "sv": "Sydkoreas nationalblomma kallas mugunghwa, 'blomman som aldrig vissnar'. En enda buske kan blomma i ungefär 100 dagar."
+  },
+  "wiki": "Hibiscus syriacus",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_hibiscus",
+  "set": "nationalflower",
+  "name": {
+   "en": "Chinese hibiscus",
+   "sv": "Kinesisk hibiskus"
+  },
+  "country": "MY",
+  "fame": 2,
+  "fact": {
+   "en": "The red hibiscus, bunga raya, is Malaysia's national flower. Its five petals stand for the five principles of the nation.",
+   "sv": "Den röda hibiskusen, bunga raya, är Malaysias nationalblomma. Dess fem kronblad står för landets fem grundprinciper."
+  },
+  "wiki": "Hibiscus rosa-sinensis",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_rafflesia",
+  "set": "nationalflower",
+  "name": {
+   "en": "Rafflesia",
+   "sv": "Rafflesia"
+  },
+  "country": "ID",
+  "fame": 2,
+  "fact": {
+   "en": "Rafflesia arnoldii, one of Indonesia's national flowers, is the world's largest single flower, up to 1 metre wide. It smells like rotting meat!",
+   "sv": "Rafflesia arnoldii, en av Indonesiens nationalblommor, är världens största enskilda blomma, upp till 1 meter bred. Den luktar ruttet kött!"
+  },
+  "wiki": "Rafflesia arnoldii",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_sampaguita",
+  "set": "nationalflower",
+  "name": {
+   "en": "Sampaguita",
+   "sv": "Sampaguita"
+  },
+  "country": "PH",
+  "fame": 3,
+  "fact": {
+   "en": "The sweet-smelling sampaguita jasmine is the Philippines' national flower. It is threaded into garlands to welcome guests.",
+   "sv": "Den väldoftande sampaguitajasminen är Filippinernas nationalblomma. Den träs till kransar för att välkomna gäster."
+  },
+  "wiki": "Jasminum sambac",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_vandamissjoaquim",
+  "set": "nationalflower",
+  "name": {
+   "en": "Vanda Miss Joaquim",
+   "sv": "Vanda Miss Joaquim"
+  },
+  "country": "SG",
+  "fame": 3,
+  "fact": {
+   "en": "Singapore's national flower is an orchid bred in a garden there around 1893. It was named after Agnes Joaquim.",
+   "sv": "Singapores nationalblomma är en orkidé som korsades fram i en trädgård där runt 1893. Den fick namn efter Agnes Joaquim."
+  },
+  "wiki": "Papilionanthe Miss Joaquim",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_jasmine",
+  "set": "nationalflower",
+  "name": {
+   "en": "Jasmine",
+   "sv": "Jasmin"
+  },
+  "country": "PK",
+  "fame": 2,
+  "fact": {
+   "en": "White jasmine is Pakistan's national flower. Syria's capital Damascus is also nicknamed 'the City of Jasmine'.",
+   "sv": "Vit jasmin är Pakistans nationalblomma. Syriens huvudstad Damaskus kallas också 'Jasminstaden'."
+  },
+  "wiki": "Jasminum officinale",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_waterlily",
+  "set": "nationalflower",
+  "name": {
+   "en": "Water lily",
+   "sv": "Näckros"
+  },
+  "country": "BD",
+  "fame": 2,
+  "fact": {
+   "en": "The white water lily, shapla, is Bangladesh's national flower and appears on its national emblem. Sri Lanka also has a water lily as its national flower.",
+   "sv": "Den vita näckrosen, shapla, är Bangladeshs nationalblomma och finns i landets statsvapen. Även Sri Lanka har en näckros som nationalblomma."
+  },
+  "wiki": "Nymphaea nouchali",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_rhododendron",
+  "set": "nationalflower",
+  "name": {
+   "en": "Red rhododendron",
+   "sv": "Röd rododendron"
+  },
+  "country": "NP",
+  "fame": 3,
+  "fact": {
+   "en": "In spring, Nepal's mountain forests glow red with rhododendron, the national flower. Some of the trees are over 20 metres tall.",
+   "sv": "På våren lyser Nepals bergsskogar röda av rododendron, landets nationalblomma. Vissa av träden är över 20 meter höga."
+  },
+  "wiki": "Rhododendron arboreum",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_bluepoppy",
+  "set": "nationalflower",
+  "name": {
+   "en": "Blue poppy",
+   "sv": "Blåvallmo"
+  },
+  "country": "BT",
+  "fame": 3,
+  "fact": {
+   "en": "Bhutan's national flower is a rare blue poppy that grows high in the Himalayas, above 3,500 metres.",
+   "sv": "Bhutans nationalblomma är en sällsynt blåvallmo som växer högt uppe i Himalaya, över 3 500 meter."
+  },
+  "photo": true
+ },
+ {
+  "id": "nationalflower_frangipani",
+  "set": "nationalflower",
+  "name": {
+   "en": "Frangipani",
+   "sv": "Frangipani"
+  },
+  "country": "LA",
+  "fame": 3,
+  "fact": {
+   "en": "The frangipani, dok champa, is Laos' national flower and is used in welcome garlands. Nicaragua has a frangipani as its national flower too.",
+   "sv": "Frangipanin, dok champa, är Laos nationalblomma och används i välkomstkransar. Även Nicaragua har frangipani som nationalblomma."
+  },
+  "wiki": "Plumeria",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_bauhinia",
+  "set": "nationalflower",
+  "name": {
+   "en": "Bauhinia",
+   "sv": "Bauhinia"
+  },
+  "country": "HK",
+  "fame": 3,
+  "fact": {
+   "en": "The bauhinia flower is on Hong Kong's flag. All the trees are clones, grown from cuttings, because the plant makes no seeds.",
+   "sv": "Bauhiniablomman finns på Hongkongs flagga. Alla träd är kloner, odlade från sticklingar, eftersom växten inte bildar frön."
+  },
+  "photo": true
+ },
+ {
+  "id": "nationalflower_cyclamen",
+  "set": "nationalflower",
+  "name": {
+   "en": "Cyclamen",
+   "sv": "Cyklamen"
+  },
+  "country": "IL",
+  "fame": 3,
+  "fact": {
+   "en": "The cyclamen won a public vote for Israel's national flower in 2013. It grows wild among rocks in winter.",
+   "sv": "Cyklamen vann en omröstning om Israels nationalblomma 2013. Den växer vilt bland stenar på vintern."
+  },
+  "wiki": "Cyclamen persicum",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_blackiris",
+  "set": "nationalflower",
+  "name": {
+   "en": "Black iris",
+   "sv": "Svart iris"
+  },
+  "country": "JO",
+  "fame": 3,
+  "fact": {
+   "en": "The black iris is Jordan's national flower. Its dark purple petals look almost black.",
+   "sv": "Svart iris är Jordaniens nationalblomma. Dess mörklila kronblad ser nästan svarta ut."
+  },
+  "wiki": "Iris nigricans",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_bluelotus",
+  "set": "nationalflower",
+  "name": {
+   "en": "Blue lotus",
+   "sv": "Blå lotus"
+  },
+  "country": "EG",
+  "fame": 2,
+  "fact": {
+   "en": "The blue lotus was sacred in ancient Egypt. It opens in the morning and closes at night, like the sun rising and setting.",
+   "sv": "Den blå lotusen var helig i det gamla Egypten. Den öppnar sig på morgonen och sluter sig på kvällen, som solens gång."
+  },
+  "wiki": "Nymphaea caerulea",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_kingprotea",
+  "set": "nationalflower",
+  "name": {
+   "en": "King protea",
+   "sv": "Kungsprotea"
+  },
+  "country": "ZA",
+  "fame": 2,
+  "fact": {
+   "en": "The king protea has a flower head as big as a dinner plate. South Africa's cricket team is even called the Proteas.",
+   "sv": "Kungsprotean har ett blomhuvud stort som en tallrik. Sydafrikas cricketlandslag kallas till och med Proteas."
+  },
+  "wiki": "Protea cynaroides",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_flamelily",
+  "set": "nationalflower",
+  "name": {
+   "en": "Flame lily",
+   "sv": "Gloriosa"
+  },
+  "country": "ZW",
+  "fame": 3,
+  "fact": {
+   "en": "The flame lily is Zimbabwe's national flower. Its petals look like flickering flames, but the plant is very poisonous.",
+   "sv": "Gloriosan är Zimbabwes nationalblomma. Kronbladen ser ut som fladdrande lågor, men växten är mycket giftig."
+  },
+  "wiki": "Gloriosa superba",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_trochetia",
+  "set": "nationalflower",
+  "name": {
+   "en": "Trochetia",
+   "sv": "Trochetia"
+  },
+  "country": "MU",
+  "fame": 3,
+  "fact": {
+   "en": "Mauritius' national flower, Trochetia boutoniana, grows wild only on that island. Locals call it 'boucle d'oreille' (earring).",
+   "sv": "Mauritius nationalblomma, Trochetia boutoniana, växer vilt bara på ön. Lokalt kallas den 'boucle d'oreille' (örhänge)."
+  },
+  "wiki": "Trochetia boutoniana",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_dahlia",
+  "set": "nationalflower",
+  "name": {
+   "en": "Dahlia",
+   "sv": "Dahlia"
+  },
+  "country": "MX",
+  "fame": 2,
+  "fact": {
+   "en": "The dahlia comes from Mexico and became its national flower in 1963. The Aztecs grew dahlias long before they reached Europe.",
+   "sv": "Dahlian kommer från Mexiko och blev landets nationalblomma 1963. Aztekerna odlade dahlior långt innan de kom till Europa."
+  },
+  "wiki": "Dahlia",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_guariamorada",
+  "set": "nationalflower",
+  "name": {
+   "en": "Guaria morada",
+   "sv": "Guaria morada"
+  },
+  "country": "CR",
+  "fame": 3,
+  "fact": {
+   "en": "The purple guaria morada orchid is Costa Rica's national flower. Costa Rica has over 1,000 kinds of wild orchids.",
+   "sv": "Den lila orkidén guaria morada är Costa Ricas nationalblomma. Costa Rica har över 1 000 sorters vilda orkidéer."
+  },
+  "wiki": "Guarianthe skinneri",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_monjablanca",
+  "set": "nationalflower",
+  "name": {
+   "en": "White nun orchid",
+   "sv": "Monja blanca"
+  },
+  "country": "GT",
+  "fame": 3,
+  "fact": {
+   "en": "Guatemala's national flower is a rare white orchid called monja blanca, 'white nun'. It is protected by law.",
+   "sv": "Guatemalas nationalblomma är en sällsynt vit orkidé som kallas monja blanca, 'vita nunnan'. Den är fridlyst."
+  },
+  "photo": true
+ },
+ {
+  "id": "nationalflower_mariposa",
+  "set": "nationalflower",
+  "name": {
+   "en": "Mariposa",
+   "sv": "Mariposa"
+  },
+  "country": "CU",
+  "fame": 3,
+  "fact": {
+   "en": "Cuba's national flower, the white mariposa ('butterfly'), was worn by women in the independence wars, who hid secret messages in it.",
+   "sv": "Kubas nationalblomma, den vita mariposan ('fjäril'), bars av kvinnor i frihetskrigen, som gömde hemliga meddelanden i den."
+  },
+  "wiki": "Hedychium coronarium",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_doveorchid",
+  "set": "nationalflower",
+  "name": {
+   "en": "Dove orchid",
+   "sv": "Duvorkidé"
+  },
+  "country": "PA",
+  "fame": 3,
+  "fact": {
+   "en": "Panama's national flower is called the Holy Ghost orchid, because its centre looks like a little white dove.",
+   "sv": "Panamas nationalblomma kallas den helige andes orkidé, eftersom mitten ser ut som en liten vit duva."
+  },
+  "wiki": "Peristeria elata",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_izote",
+  "set": "nationalflower",
+  "name": {
+   "en": "Izote",
+   "sv": "Izote"
+  },
+  "country": "SV",
+  "fame": 3,
+  "fact": {
+   "en": "The izote is El Salvador's national flower. Its white flowers are also eaten, often cooked with eggs.",
+   "sv": "Izote är El Salvadors nationalblomma. De vita blommorna äts också, ofta tillagade med ägg."
+  },
+  "wiki": "Yucca gigantea",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_prideofbarbados",
+  "set": "nationalflower",
+  "name": {
+   "en": "Pride of Barbados",
+   "sv": "Påfågelsblomma"
+  },
+  "country": "BB",
+  "fame": 3,
+  "fact": {
+   "en": "The bright red and yellow Pride of Barbados is the island's national flower and appears on its coat of arms.",
+   "sv": "Den röd- och gulblommande påfågelsblomman är Barbados nationalblomma och finns i landets statsvapen."
+  },
+  "wiki": "Caesalpinia pulcherrima",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_chaconia",
+  "set": "nationalflower",
+  "name": {
+   "en": "Chaconia",
+   "sv": "Chaconia"
+  },
+  "country": "TT",
+  "fame": 3,
+  "fact": {
+   "en": "The red chaconia is Trinidad and Tobago's national flower. It is named after the last Spanish governor of Trinidad.",
+   "sv": "Den röda chaconian är Trinidad och Tobagos nationalblomma. Den är uppkallad efter Trinidads siste spanske guvernör."
+  },
+  "wiki": "Warszewiczia coccinea",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_cattleya",
+  "set": "nationalflower",
+  "name": {
+   "en": "Cattleya orchid",
+   "sv": "Cattleya"
+  },
+  "country": "CO",
+  "fame": 3,
+  "fact": {
+   "en": "The orchid Cattleya trianae is Colombia's national flower. Colombia is home to more kinds of orchids than almost any other country.",
+   "sv": "Orkidén Cattleya trianae är Colombias nationalblomma. Colombia har fler sorters orkidéer än nästan något annat land."
+  },
+  "wiki": "Cattleya trianae",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_cantuta",
+  "set": "nationalflower",
+  "name": {
+   "en": "Cantuta",
+   "sv": "Cantuta"
+  },
+  "country": "PE",
+  "fame": 3,
+  "fact": {
+   "en": "The red cantuta was the sacred flower of the Incas and is Peru's national flower. It is a national flower in Bolivia too.",
+   "sv": "Den röda cantutan var inkafolkets heliga blomma och är Perus nationalblomma. Den är nationalblomma i Bolivia också."
+  },
+  "wiki": "Cantua buxifolia",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_patuju",
+  "set": "nationalflower",
+  "name": {
+   "en": "Patujú",
+   "sv": "Patujú"
+  },
+  "country": "BO",
+  "fame": 3,
+  "fact": {
+   "en": "The patujú, with red, yellow and green colours like Bolivia's flag, has been a national flower of Bolivia since 1990.",
+   "sv": "Patujún, i rött, gult och grönt som Bolivias flagga, har varit en av Bolivias nationalblommor sedan 1990."
+  },
+  "wiki": "Heliconia rostrata",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_ceibo",
+  "set": "nationalflower",
+  "name": {
+   "en": "Ceibo",
+   "sv": "Ceibo"
+  },
+  "country": "AR",
+  "fame": 3,
+  "fact": {
+   "en": "The red ceibo flower is the national flower of Argentina, and of Uruguay too. The tree often grows along rivers.",
+   "sv": "Den röda ceibon är Argentinas nationalblomma, och även Uruguays. Trädet växer ofta längs floder."
+  },
+  "wiki": "Erythrina crista-galli",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_copihue",
+  "set": "nationalflower",
+  "name": {
+   "en": "Copihue",
+   "sv": "Copihue"
+  },
+  "country": "CL",
+  "fame": 3,
+  "fact": {
+   "en": "The copihue is Chile's national flower. It is a climbing plant with red bell-shaped flowers that grows in southern forests.",
+   "sv": "Copihuen är Chiles nationalblomma. Det är en klätterväxt med röda klocklika blommor som växer i södra skogar."
+  },
+  "wiki": "Lapageria",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_giantwaterlily",
+  "set": "nationalflower",
+  "name": {
+   "en": "Giant water lily",
+   "sv": "Jättenäckros"
+  },
+  "country": "GY",
+  "fame": 2,
+  "fact": {
+   "en": "Guyana's national flower has leaves up to 3 metres wide, strong enough to hold a small child.",
+   "sv": "Guyanas nationalblomma har blad som är upp till 3 meter breda och kan bära ett litet barn."
+  },
+  "wiki": "Victoria amazonica",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_goldenwattle",
+  "set": "nationalflower",
+  "name": {
+   "en": "Golden wattle",
+   "sv": "Guldakacia"
+  },
+  "country": "AU",
+  "fame": 2,
+  "fact": {
+   "en": "The golden wattle is Australia's national flower. Its green and gold colours are worn by Australian sports teams.",
+   "sv": "Guldakacian är Australiens nationalblomma. Dess gröna och gula färger bärs av australiska idrottslag."
+  },
+  "wiki": "Acacia pycnantha",
+  "photo": true
+ },
+ {
+  "id": "nationalflower_kowhai",
+  "set": "nationalflower",
+  "name": {
+   "en": "Kōwhai",
+   "sv": "Kowhai"
+  },
+  "country": "NZ",
+  "fame": 3,
+  "fact": {
+   "en": "The yellow kōwhai is often called New Zealand's unofficial national flower. Kōwhai means 'yellow' in the Māori language.",
+   "sv": "Den gula kowhain kallas ofta Nya Zeelands inofficiella nationalblomma. Kōwhai betyder 'gul' på maori."
+  },
+  "wiki": "Sophora microphylla",
+  "photo": true
+ },
+ {
+  "id": "nationalsport_sumo",
+  "set": "nationalsport",
+  "name": {
+   "en": "Sumo",
+   "sv": "Sumo"
+  },
+  "country": "JP",
+  "fame": 1,
+  "fact": {
+   "en": "Sumo is Japan's national sport. You lose if you step out of the ring or touch the ground with anything but the soles of your feet.",
+   "sv": "Sumo är Japans nationalsport. Man förlorar om man kliver ut ur ringen eller rör marken med något annat än fotsulorna."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_buzkashi",
+  "set": "nationalsport",
+  "name": {
+   "en": "Buzkashi",
+   "sv": "Buzkashi"
+  },
+  "country": "AF",
+  "fame": 2,
+  "fact": {
+   "en": "In buzkashi, riders on horseback fight to grab a goat carcass and carry it to the goal. The name means 'goat grabbing'.",
+   "sv": "I buzkashi slåss ryttare om att greppa en getkropp och föra den till målet. Namnet betyder 'getgripande'."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_kabaddi",
+  "set": "nationalsport",
+  "name": {
+   "en": "Kabaddi",
+   "sv": "Kabaddi"
+  },
+  "country": "BD",
+  "fame": 2,
+  "fact": {
+   "en": "Kabaddi is Bangladesh's national sport. The raider must keep chanting 'kabaddi' on one breath while trying to tag opponents. It is huge in India too.",
+   "sv": "Kabaddi är Bangladeshs nationalsport. Anfallaren måste ropa 'kabaddi' på ett andetag medan hen försöker nudda motståndarna. Sporten är stor i Indien också."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_gaelicfootball",
+  "set": "nationalsport",
+  "name": {
+   "en": "Gaelic football",
+   "sv": "Gaelisk fotboll"
+  },
+  "country": "IE",
+  "fame": 2,
+  "fact": {
+   "en": "In Gaelic football, Ireland's most popular sport, you can carry the ball but must bounce it or kick it to yourself every four steps.",
+   "sv": "I gaelisk fotboll, Irlands populäraste sport, får man bära bollen men måste studsa den eller sparka upp den till sig själv var fjärde steg."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_hurling",
+  "set": "nationalsport",
+  "name": {
+   "en": "Hurling",
+   "sv": "Hurling"
+  },
+  "country": "IE",
+  "fame": 3,
+  "fact": {
+   "en": "Hurling is an ancient Irish sport played with a wooden stick called a hurley. It is one of the fastest field sports in the world.",
+   "sv": "Hurling är en uråldrig irländsk sport som spelas med en träklubba som kallas hurley. Det är en av världens snabbaste bollsporter."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_pesapallo",
+  "set": "nationalsport",
+  "name": {
+   "en": "Pesäpallo",
+   "sv": "Boboll"
+  },
+  "country": "FI",
+  "fame": 2,
+  "fact": {
+   "en": "Pesäpallo, Finnish baseball, was invented in the 1920s. The pitcher throws the ball straight up in the air next to the batter.",
+   "sv": "Pesäpallo, finsk boboll, uppfanns på 1920-talet. Kastaren kastar bollen rakt upp i luften bredvid slagmannen."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_archery",
+  "set": "nationalsport",
+  "name": {
+   "en": "Archery",
+   "sv": "Bågskytte"
+  },
+  "country": "BT",
+  "fame": 2,
+  "fact": {
+   "en": "Archery is Bhutan's national sport. Traditional targets stand about 145 metres away, and teams sing and dance to tease their rivals.",
+   "sv": "Bågskytte är Bhutans nationalsport. Traditionella mål står ungefär 145 meter bort, och lagen sjunger och dansar för att reta motståndarna."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_volleyball",
+  "set": "nationalsport",
+  "name": {
+   "en": "Volleyball",
+   "sv": "Volleyboll"
+  },
+  "country": "LK",
+  "fame": 3,
+  "fact": {
+   "en": "Volleyball has been Sri Lanka's official national sport since 1991. Nepal also made volleyball its national sport in 2017.",
+   "sv": "Volleyboll har varit Sri Lankas officiella nationalsport sedan 1991. Nepal gjorde också volleyboll till nationalsport 2017."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_icehockey",
+  "set": "nationalsport",
+  "name": {
+   "en": "Ice hockey",
+   "sv": "Ishockey"
+  },
+  "country": "CA",
+  "fame": 1,
+  "fact": {
+   "en": "By law, ice hockey is Canada's national winter sport and lacrosse its national summer sport. Modern indoor hockey began in Montreal in 1875.",
+   "sv": "Enligt lag är ishockey Kanadas nationella vintersport och lacrosse dess sommarsport. Modern inomhushockey började i Montréal 1875."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_lacrosse",
+  "set": "nationalsport",
+  "name": {
+   "en": "Lacrosse",
+   "sv": "Lacrosse"
+  },
+  "country": "CA",
+  "fame": 2,
+  "fact": {
+   "en": "Lacrosse is Canada's national summer sport. It was first played by Indigenous peoples of North America hundreds of years ago.",
+   "sv": "Lacrosse är Kanadas nationella sommarsport. Den spelades först av Nordamerikas ursprungsfolk för hundratals år sedan."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_baseball",
+  "set": "nationalsport",
+  "name": {
+   "en": "Baseball",
+   "sv": "Baseboll"
+  },
+  "country": "US",
+  "fame": 1,
+  "fact": {
+   "en": "Baseball is called 'America's national pastime'. A game has nine innings, and there is no clock.",
+   "sv": "Baseboll kallas 'Amerikas nationella tidsfördriv'. En match har nio omgångar och ingen klocka."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_rugbyunion",
+  "set": "nationalsport",
+  "name": {
+   "en": "Rugby union",
+   "sv": "Rugby union"
+  },
+  "country": "NZ",
+  "fame": 1,
+  "fact": {
+   "en": "Rugby union is New Zealand's national sport. Its team, the All Blacks, performs a Māori war dance, the haka, before matches.",
+   "sv": "Rugby union är Nya Zeelands nationalsport. Landslaget All Blacks dansar en maorisk krigsdans, haka, före matcherna."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_fieldhockey",
+  "set": "nationalsport",
+  "name": {
+   "en": "Field hockey",
+   "sv": "Landhockey"
+  },
+  "country": "PK",
+  "fame": 2,
+  "fact": {
+   "en": "Field hockey is Pakistan's national sport, and Pakistan has won three Olympic golds in it. India's team has won eight.",
+   "sv": "Landhockey är Pakistans nationalsport, och Pakistan har vunnit tre OS-guld i sporten. Indiens lag har vunnit åtta."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_cricket",
+  "set": "nationalsport",
+  "name": {
+   "en": "Cricket",
+   "sv": "Cricket"
+  },
+  "country": "GB",
+  "fame": 1,
+  "fact": {
+   "en": "Cricket was invented in England and is often seen as its unofficial national summer sport. A Test match can last for five days!",
+   "sv": "Cricket uppfanns i England och ses ofta som landets inofficiella nationalsport på sommaren. En testmatch kan pågå i fem dagar!"
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_pato",
+  "set": "nationalsport",
+  "name": {
+   "en": "Pato",
+   "sv": "Pato"
+  },
+  "country": "AR",
+  "fame": 3,
+  "fact": {
+   "en": "Pato, Argentina's official national sport, is a kind of basketball on horseback. It was first played with a live duck ('pato') in a basket.",
+   "sv": "Pato, Argentinas officiella nationalsport, är ett slags basket till häst. Först spelade man med en levande anka ('pato') i en korg."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_football",
+  "set": "nationalsport",
+  "name": {
+   "en": "Football",
+   "sv": "Fotboll"
+  },
+  "country": "BR",
+  "fame": 1,
+  "fact": {
+   "en": "Football is Brazil's great passion. Brazil has won the World Cup five times, more than any other country.",
+   "sv": "Fotboll är Brasiliens stora passion. Brasilien har vunnit VM fem gånger, fler än något annat land."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_charreria",
+  "set": "nationalsport",
+  "name": {
+   "en": "Charrería",
+   "sv": "Charrería"
+  },
+  "country": "MX",
+  "fame": 3,
+  "fact": {
+   "en": "Charrería, Mexico's national sport, is a colourful rodeo where riders called charros show off their skills with horses and lassos.",
+   "sv": "Charrería, Mexikos nationalsport, är en färgstark rodeo där ryttare kallade charros visar upp sin skicklighet med hästar och lasso."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_chileanrodeo",
+  "set": "nationalsport",
+  "name": {
+   "en": "Chilean rodeo",
+   "sv": "Chilensk rodeo"
+  },
+  "country": "CL",
+  "fame": 3,
+  "fact": {
+   "en": "Chilean rodeo has been the country's official national sport since 1962. Two riders work together to stop a calf against a padded wall.",
+   "sv": "Chilensk rodeo har varit landets officiella nationalsport sedan 1962. Två ryttare samarbetar för att stoppa en kalv mot en stoppad vägg."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_tejo",
+  "set": "nationalsport",
+  "name": {
+   "en": "Tejo",
+   "sv": "Tejo"
+  },
+  "country": "CO",
+  "fame": 3,
+  "fact": {
+   "en": "In tejo, Colombia's national sport, players throw a heavy metal disc at a clay target with small packets of gunpowder that go bang!",
+   "sv": "I tejo, Colombias nationalsport, kastar man en tung metallpuck mot en lermåltavla med små krutpaket som smäller!"
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_crosscountryskiing",
+  "set": "nationalsport",
+  "name": {
+   "en": "Cross-country skiing",
+   "sv": "Längdskidåkning"
+  },
+  "country": "NO",
+  "fame": 1,
+  "fact": {
+   "en": "Cross-country skiing is often called Norway's national sport. Norway has won more Winter Olympic medals than any other country.",
+   "sv": "Längdskidåkning kallas ofta Norges nationalsport. Norge har tagit fler medaljer i vinter-OS än något annat land."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_basketball",
+  "set": "nationalsport",
+  "name": {
+   "en": "Basketball",
+   "sv": "Basket"
+  },
+  "country": "LT",
+  "fame": 2,
+  "fact": {
+   "en": "Basketball is so loved in Lithuania that it is called the 'second religion'. Lithuania won Olympic bronze three times in a row from 1992.",
+   "sv": "Basket är så älskat i Litauen att det kallas 'den andra religionen'. Litauen tog OS-brons tre gånger i rad från 1992."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_glima",
+  "set": "nationalsport",
+  "name": {
+   "en": "Glíma",
+   "sv": "Glíma"
+  },
+  "country": "IS",
+  "fame": 3,
+  "fact": {
+   "en": "Glíma is Iceland's national sport, a wrestling style from the Viking Age. Wrestlers grip each other's leather belts and stand upright.",
+   "sv": "Glíma är Islands nationalsport, en brottningsstil från vikingatiden. Brottarna greppar varandras läderbälten och står upprätt."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_schwingen",
+  "set": "nationalsport",
+  "name": {
+   "en": "Schwingen",
+   "sv": "Schwingen"
+  },
+  "country": "CH",
+  "fame": 3,
+  "fact": {
+   "en": "Schwingen is Swiss wrestling in a ring of sawdust. The national champion wins a live bull as a prize!",
+   "sv": "Schwingen är schweizisk brottning i en ring av sågspån. Mästaren vinner en levande tjur som pris!"
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_oilwrestling",
+  "set": "nationalsport",
+  "name": {
+   "en": "Oil wrestling",
+   "sv": "Oljebrottning"
+  },
+  "country": "TR",
+  "fame": 3,
+  "fact": {
+   "en": "In Turkish oil wrestling, wrestlers cover themselves in olive oil. The Kırkpınar tournament has been held since the 1300s.",
+   "sv": "I turkisk oljebrottning smörjer brottarna in sig med olivolja. Kırkpınar-turneringen har hållits sedan 1300-talet."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_taekwondo",
+  "set": "nationalsport",
+  "name": {
+   "en": "Taekwondo",
+   "sv": "Taekwondo"
+  },
+  "country": "KR",
+  "fame": 2,
+  "fact": {
+   "en": "Taekwondo, a Korean martial art famous for high kicks, is South Korea's national sport. It became an Olympic sport in 2000.",
+   "sv": "Taekwondo, en koreansk kampsport känd för höga sparkar, är Sydkoreas nationalsport. Den blev OS-gren år 2000."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_tabletennis",
+  "set": "nationalsport",
+  "name": {
+   "en": "Table tennis",
+   "sv": "Bordtennis"
+  },
+  "country": "CN",
+  "fame": 1,
+  "fact": {
+   "en": "Table tennis is called China's 'national ball game'. China has won far more Olympic golds in it than any other country.",
+   "sv": "Bordtennis kallas Kinas 'nationalboll'. Kina har tagit långt fler OS-guld i sporten än något annat land."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_muaythai",
+  "set": "nationalsport",
+  "name": {
+   "en": "Muay Thai",
+   "sv": "Thaiboxning"
+  },
+  "country": "TH",
+  "fame": 1,
+  "fact": {
+   "en": "Muay Thai, Thailand's national sport, is called 'the art of eight limbs' because fighters use fists, elbows, knees and shins.",
+   "sv": "Thaiboxning, Thailands nationalsport, kallas 'de åtta lemmarnas konst' eftersom man slåss med nävar, armbågar, knän och smalben."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_arnis",
+  "set": "nationalsport",
+  "name": {
+   "en": "Arnis",
+   "sv": "Arnis"
+  },
+  "country": "PH",
+  "fame": 3,
+  "fact": {
+   "en": "Arnis, a martial art fought with rattan sticks, became the Philippines' national sport in 2009.",
+   "sv": "Arnis, en kampsport med rottingpinnar, blev Filippinernas nationalsport 2009."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_bokh",
+  "set": "nationalsport",
+  "name": {
+   "en": "Mongolian wrestling",
+   "sv": "Mongolisk brottning"
+  },
+  "country": "MN",
+  "fame": 3,
+  "fact": {
+   "en": "Mongolian wrestling is one of the 'three manly games' of the Naadam festival, with archery and horse racing. There are no weight classes.",
+   "sv": "Mongolisk brottning är en av Naadamfestens 'tre manliga lekar', tillsammans med bågskytte och hästkapplöpning. Det finns inga viktklasser."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_australianrules",
+  "set": "nationalsport",
+  "name": {
+   "en": "Australian rules football",
+   "sv": "Australisk fotboll"
+  },
+  "country": "AU",
+  "fame": 2,
+  "fact": {
+   "en": "Australian rules football was invented in Melbourne in the 1850s. It is played on huge oval cricket grounds with 18 players per team.",
+   "sv": "Australisk fotboll uppfanns i Melbourne på 1850-talet. Den spelas på stora ovala cricketplaner med 18 spelare per lag."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_rugbysevens",
+  "set": "nationalsport",
+  "name": {
+   "en": "Rugby sevens",
+   "sv": "Sjumannarugby"
+  },
+  "country": "FJ",
+  "fame": 3,
+  "fact": {
+   "en": "Rugby is Fiji's national sport. Fiji won the first Olympic gold in rugby sevens in 2016 – the country's first Olympic medal ever.",
+   "sv": "Rugby är Fijis nationalsport. Fiji vann det första OS-guldet i sjumannarugby 2016 – landets första OS-medalj någonsin."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_laamb",
+  "set": "nationalsport",
+  "name": {
+   "en": "Senegalese wrestling",
+   "sv": "Senegalesisk brottning"
+  },
+  "country": "SN",
+  "fame": 3,
+  "fact": {
+   "en": "Senegalese wrestling, laamb, is the country's national sport. Big fights fill whole stadiums, and wrestlers are allowed to punch.",
+   "sv": "Senegalesisk brottning, laamb, är landets nationalsport. Stora matcher fyller hela arenor, och brottarna får slå med händerna."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_alpineskiing",
+  "set": "nationalsport",
+  "name": {
+   "en": "Alpine skiing",
+   "sv": "Alpin skidåkning"
+  },
+  "country": "AT",
+  "fame": 2,
+  "fact": {
+   "en": "Alpine skiing is Austria's national sport in all but name. Austria has won more Olympic medals in it than any other country.",
+   "sv": "Alpin skidåkning är Österrikes nationalsport i praktiken. Österrike har tagit fler OS-medaljer i grenen än något annat land."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_speedskating",
+  "set": "nationalsport",
+  "name": {
+   "en": "Speed skating",
+   "sv": "Skridskolöpning"
+  },
+  "country": "NL",
+  "fame": 2,
+  "fact": {
+   "en": "The Dutch love speed skating. When the canals freeze, the 200-km Elfstedentocht race goes through eleven Frisian towns.",
+   "sv": "Holländarna älskar skridskolöpning. När kanalerna fryser går det 200 km långa loppet Elfstedentocht genom elva frisiska städer."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_chess",
+  "set": "nationalsport",
+  "name": {
+   "en": "Chess",
+   "sv": "Schack"
+  },
+  "country": "AM",
+  "fame": 2,
+  "fact": {
+   "en": "Chess is often called Armenia's national sport. Since 2011 it has been a school subject there for young children.",
+   "sv": "Schack kallas ofta Armeniens nationalsport. Sedan 2011 är det ett skolämne där för små barn."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_badminton",
+  "set": "nationalsport",
+  "name": {
+   "en": "Badminton",
+   "sv": "Badminton"
+  },
+  "country": "ID",
+  "fame": 2,
+  "fact": {
+   "en": "Badminton is Indonesia's favourite sport. The country's first Olympic gold came in badminton in 1992.",
+   "sv": "Badminton är Indonesiens favoritsport. Landets första OS-guld kom i badminton 1992."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_chinlone",
+  "set": "nationalsport",
+  "name": {
+   "en": "Chinlone",
+   "sv": "Chinlone"
+  },
+  "country": "MM",
+  "fame": 3,
+  "fact": {
+   "en": "In chinlone, Myanmar's traditional sport, a team keeps a rattan ball in the air with feet and knees. There is no opponent – it is about beauty.",
+   "sv": "I chinlone, Myanmars traditionella sport, håller ett lag en rottingboll i luften med fötter och knän. Det finns ingen motståndare – det handlar om skönhet."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_waterpolo",
+  "set": "nationalsport",
+  "name": {
+   "en": "Water polo",
+   "sv": "Vattenpolo"
+  },
+  "country": "HU",
+  "fame": 3,
+  "fact": {
+   "en": "Water polo is a national passion in Hungary. Hungary has won more Olympic golds in water polo than any other country.",
+   "sv": "Vattenpolo är en nationell passion i Ungern. Ungern har tagit fler OS-guld i vattenpolo än något annat land."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_oina",
+  "set": "nationalsport",
+  "name": {
+   "en": "Oină",
+   "sv": "Oină"
+  },
+  "country": "RO",
+  "fame": 3,
+  "fact": {
+   "en": "Oină is Romania's national sport, a bat-and-ball game a bit like baseball. It has been played by Romanian villagers for centuries.",
+   "sv": "Oină är Rumäniens nationalsport, ett slagbollsspel som liknar baseboll. Det har spelats i rumänska byar i århundraden."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_cycling",
+  "set": "nationalsport",
+  "name": {
+   "en": "Cycling",
+   "sv": "Cykling"
+  },
+  "country": "BE",
+  "fame": 2,
+  "fact": {
+   "en": "Cycling is a national passion in Belgium. Belgian Eddy Merckx won the Tour de France five times.",
+   "sv": "Cykling är en nationell passion i Belgien. Belgaren Eddy Merckx vann Tour de France fem gånger."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_kurash",
+  "set": "nationalsport",
+  "name": {
+   "en": "Kurash",
+   "sv": "Kurash"
+  },
+  "country": "UZ",
+  "fame": 3,
+  "fact": {
+   "en": "Kurash is an ancient Uzbek form of wrestling. All fighting is done standing up – there is no wrestling on the ground.",
+   "sv": "Kurash är en uråldrig uzbekisk brottningsform. Allt sker stående – man brottas aldrig på marken."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalsport_rugbyleague",
+  "set": "nationalsport",
+  "name": {
+   "en": "Rugby league",
+   "sv": "Rugby league"
+  },
+  "country": "PG",
+  "fame": 3,
+  "fact": {
+   "en": "Rugby league is Papua New Guinea's national sport. The national team is called the Kumuls, which means 'birds of paradise'.",
+   "sv": "Rugby league är Papua Nya Guineas nationalsport. Landslaget kallas Kumuls, som betyder 'paradisfåglar'."
+  },
+  "photo": false
+ },
+ {
+  "id": "nationalinstrument_nyckelharpa",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Nyckelharpa",
+   "sv": "Nyckelharpa"
+  },
+  "country": "SE",
+  "fame": 2,
+  "fact": {
+   "en": "The nyckelharpa is a Swedish keyed fiddle played with a bow. It has been played in Uppland for over 600 years.",
+   "sv": "Nyckelharpan är en svensk stråkharpa med tangenter. Den har spelats i Uppland i över 600 år."
+  },
+  "wiki": "Nyckelharpa",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_kantele",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Kantele",
+   "sv": "Kantele"
+  },
+  "country": "FI",
+  "fame": 2,
+  "fact": {
+   "en": "The kantele is Finland's national instrument. In the epic Kalevala, the hero Väinämöinen made the first one from the jawbone of a giant pike.",
+   "sv": "Kantele är Finlands nationalinstrument. I Kalevala gjorde hjälten Väinämöinen den första av käken från en jättegädda."
+  },
+  "wiki": "Kantele",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_hardangerfiddle",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Hardanger fiddle",
+   "sv": "Hardingfela"
+  },
+  "country": "NO",
+  "fame": 2,
+  "fact": {
+   "en": "The Hardanger fiddle has extra strings under the normal ones that ring along, giving a shimmering sound. It is often beautifully decorated.",
+   "sv": "Hardingfelan har extra strängar under de vanliga som klingar med och ger en skimrande ton. Den är ofta vackert dekorerad."
+  },
+  "wiki": "Hardanger fiddle",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_harp",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Harp",
+   "sv": "Harpa"
+  },
+  "country": "IE",
+  "fame": 1,
+  "fact": {
+   "en": "Ireland is the only country with a musical instrument, the harp, as its national emblem. It appears on Irish euro coins.",
+   "sv": "Irland är det enda land som har ett musikinstrument, harpan, som nationalsymbol. Den finns på irländska euromynt."
+  },
+  "wiki": "Celtic harp",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_didgeridoo",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Didgeridoo",
+   "sv": "Didgeridoo"
+  },
+  "country": "AU",
+  "fame": 1,
+  "fact": {
+   "en": "The didgeridoo comes from Aboriginal Australians. It is made from a eucalyptus branch hollowed out by termites.",
+   "sv": "Didgeridoon kommer från Australiens aboriginer. Den görs av en eukalyptusgren som termiter har ätit ihålig."
+  },
+  "wiki": "Didgeridoo",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_koto",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Koto",
+   "sv": "Koto"
+  },
+  "country": "JP",
+  "fame": 2,
+  "fact": {
+   "en": "The koto is Japan's national instrument, a long zither with 13 strings that is played lying on the floor.",
+   "sv": "Koto är Japans nationalinstrument, en lång cittra med 13 strängar som spelas liggande på golvet."
+  },
+  "wiki": "Koto (instrument)",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_bandoneon",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Bandoneon",
+   "sv": "Bandoneon"
+  },
+  "country": "AR",
+  "fame": 2,
+  "fact": {
+   "en": "The bandoneon was invented in Germany but became the heart of Argentine tango music in Buenos Aires.",
+   "sv": "Bandoneonen uppfanns i Tyskland men blev hjärtat i den argentinska tangomusiken i Buenos Aires."
+  },
+  "wiki": "Bandoneon",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_charango",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Charango",
+   "sv": "Charango"
+  },
+  "country": "BO",
+  "fame": 3,
+  "fact": {
+   "en": "The small charango was traditionally made from an armadillo shell. Both Bolivia and Peru see it as their own.",
+   "sv": "Den lilla charangon gjordes traditionellt av ett bältdjursskal. Både Bolivia och Peru ser den som sin egen."
+  },
+  "wiki": "Charango",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_cajon",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Cajón",
+   "sv": "Cajón"
+  },
+  "country": "PE",
+  "fame": 2,
+  "fact": {
+   "en": "The cajón is a wooden box drum you sit on while playing. It comes from Afro-Peruvian music and is part of Peru's national heritage.",
+   "sv": "Cajón är en trälåda som man sitter på och trummar på. Den kommer från afroperuansk musik och är en del av Perus nationella kulturarv."
+  },
+  "wiki": "Cajón",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_steelpan",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Steelpan",
+   "sv": "Steelpan"
+  },
+  "country": "TT",
+  "fame": 2,
+  "fact": {
+   "en": "The steelpan was invented in Trinidad in the 1930s and 40s, made from old oil drums. It is the national instrument of Trinidad and Tobago.",
+   "sv": "Steelpan uppfanns på Trinidad på 1930- och 40-talet, gjord av gamla oljefat. Den är Trinidad och Tobagos nationalinstrument."
+  },
+  "wiki": "Steelpan",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_bandura",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Bandura",
+   "sv": "Bandura"
+  },
+  "country": "UA",
+  "fame": 3,
+  "fact": {
+   "en": "The bandura is Ukraine's national instrument, a lute-harp that can have over 60 strings.",
+   "sv": "Banduran är Ukrainas nationalinstrument, en lutharpa som kan ha över 60 strängar."
+  },
+  "wiki": "Bandura",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_bouzouki",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Bouzouki",
+   "sv": "Bouzouki"
+  },
+  "country": "GR",
+  "fame": 2,
+  "fact": {
+   "en": "The bouzouki, with its long neck and bright sound, is the classic instrument of Greek music, heard in the film Zorba the Greek.",
+   "sv": "Bouzoukin, med lång hals och klar ton, är den grekiska musikens klassiska instrument, som hörs i filmen Zorba."
+  },
+  "wiki": "Bouzouki",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_angklung",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Angklung",
+   "sv": "Angklung"
+  },
+  "country": "ID",
+  "fame": 3,
+  "fact": {
+   "en": "The angklung from Indonesia is made of bamboo tubes that you shake. Each one plays a single note, so a group plays tunes together.",
+   "sv": "Angklung från Indonesien består av bamburör som man skakar. Varje angklung ger en enda ton, så en grupp spelar melodier tillsammans."
+  },
+  "wiki": "Angklung",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_spanishguitar",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Spanish guitar",
+   "sv": "Spansk gitarr"
+  },
+  "country": "ES",
+  "fame": 1,
+  "fact": {
+   "en": "The modern classical guitar was shaped in Spain in the 1800s. It is the heart of flamenco music.",
+   "sv": "Den moderna klassiska gitarren fick sin form i Spanien på 1800-talet. Den är hjärtat i flamencomusiken."
+  },
+  "wiki": "Classical guitar",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_portugueseguitar",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Portuguese guitar",
+   "sv": "Portugisisk gitarr"
+  },
+  "country": "PT",
+  "fame": 3,
+  "fact": {
+   "en": "The pear-shaped Portuguese guitar has 12 strings and accompanies fado, Portugal's sad and beautiful song style.",
+   "sv": "Den päronformade portugisiska gitarren har 12 strängar och ackompanjerar fado, Portugals sorgsna och vackra sångstil."
+  },
+  "wiki": "Portuguese guitar",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_mandolin",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Mandolin",
+   "sv": "Mandolin"
+  },
+  "country": "IT",
+  "fame": 2,
+  "fact": {
+   "en": "The mandolin developed in Italy and is closely linked to the songs of Naples. Its strings come in pairs.",
+   "sv": "Mandolinen utvecklades i Italien och förknippas starkt med Neapels sånger. Strängarna sitter i par."
+  },
+  "wiki": "Mandolin",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_banjo",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Banjo",
+   "sv": "Banjo"
+  },
+  "country": "US",
+  "fame": 2,
+  "fact": {
+   "en": "The banjo grew from instruments brought by enslaved Africans and became a symbol of American folk and bluegrass music.",
+   "sv": "Banjon växte fram ur instrument som förslavade afrikaner hade med sig och blev en symbol för amerikansk folkmusik och bluegrass."
+  },
+  "wiki": "Banjo",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_cimbalom",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Cimbalom",
+   "sv": "Cimbalom"
+  },
+  "country": "HU",
+  "fame": 3,
+  "fact": {
+   "en": "The cimbalom, a big hammered dulcimer, is Hungary's national instrument. The player hits the strings with small sticks.",
+   "sv": "Cimbalom, en stor hammarcittra, är Ungerns nationalinstrument. Musikern slår på strängarna med små klubbor."
+  },
+  "wiki": "Cimbalom",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_balalaika",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Balalaika",
+   "sv": "Balalajka"
+  },
+  "country": "RU",
+  "fame": 1,
+  "fact": {
+   "en": "The Russian balalaika has a triangular body and usually just three strings.",
+   "sv": "Den ryska balalajkan har en trekantig kropp och oftast bara tre strängar."
+  },
+  "wiki": "Balalaika",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_erhu",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Erhu",
+   "sv": "Erhu"
+  },
+  "country": "CN",
+  "fame": 2,
+  "fact": {
+   "en": "The Chinese erhu is a two-stringed fiddle. The bow is threaded between the two strings.",
+   "sv": "Den kinesiska erhun är en fiol med två strängar. Stråken sitter fast mellan strängarna."
+  },
+  "wiki": "Erhu",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_danbau",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Đàn bầu",
+   "sv": "Đàn bầu"
+  },
+  "country": "VN",
+  "fame": 3,
+  "fact": {
+   "en": "The Vietnamese đàn bầu has just one string. The player bends the notes with a flexible rod, making a singing, wobbly sound.",
+   "sv": "Vietnamesiska đàn bầu har bara en sträng. Musikern böjer tonerna med en böjlig stav, så att det låter sjungande och vibrerande."
+  },
+  "wiki": "Đàn bầu",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_dombra",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Dombra",
+   "sv": "Dombra"
+  },
+  "country": "KZ",
+  "fame": 3,
+  "fact": {
+   "en": "The two-stringed dombra is Kazakhstan's national instrument. The country even celebrates a National Dombra Day every summer.",
+   "sv": "Den tvåsträngade dombran är Kazakstans nationalinstrument. Landet firar till och med en nationell dombradag varje sommar."
+  },
+  "wiki": "Dombra",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_morinkhuur",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Morin khuur",
+   "sv": "Hästhuvudfiol"
+  },
+  "country": "MN",
+  "fame": 3,
+  "fact": {
+   "en": "The Mongolian morin khuur is called the horsehead fiddle because the top of its neck is carved like a horse's head.",
+   "sv": "Den mongoliska morin khuur kallas hästhuvudfiol eftersom halsen slutar i ett snidat hästhuvud."
+  },
+  "wiki": "Morin khuur",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_baglama",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Bağlama",
+   "sv": "Saz"
+  },
+  "country": "TR",
+  "fame": 3,
+  "fact": {
+   "en": "The bağlama, or saz, is the most important instrument in Turkish folk music. It has a long neck and a pear-shaped body.",
+   "sv": "Bağlaman, eller sazen, är det viktigaste instrumentet i turkisk folkmusik. Den har lång hals och päronformad kropp."
+  },
+  "wiki": "Bağlama",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_duduk",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Duduk",
+   "sv": "Duduk"
+  },
+  "country": "AM",
+  "fame": 3,
+  "fact": {
+   "en": "The Armenian duduk is a woodwind instrument made from apricot wood. Its soft, sad sound is heard in many film soundtracks.",
+   "sv": "Den armeniska duduken är ett träblåsinstrument av aprikosträ. Dess mjuka, vemodiga ton hörs i många filmer."
+  },
+  "wiki": "Duduk",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_berimbau",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Berimbau",
+   "sv": "Berimbau"
+  },
+  "country": "BR",
+  "fame": 3,
+  "fact": {
+   "en": "The berimbau is a musical bow with a gourd. In Brazil its rhythm leads the game of capoeira.",
+   "sv": "Berimbau är en musikbåge med en kalebass. I Brasilien leder dess rytm capoeiran."
+  },
+  "wiki": "Berimbau",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_cuatro",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Cuatro",
+   "sv": "Cuatro"
+  },
+  "country": "VE",
+  "fame": 3,
+  "fact": {
+   "en": "The cuatro is a small four-stringed guitar and Venezuela's national instrument. 'Cuatro' means 'four' in Spanish.",
+   "sv": "Cuatro är en liten fyrsträngad gitarr och Venezuelas nationalinstrument. 'Cuatro' betyder 'fyra' på spanska."
+  },
+  "wiki": "Cuatro (instrument)",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_paraguayanharp",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Paraguayan harp",
+   "sv": "Paraguayansk harpa"
+  },
+  "country": "PY",
+  "fame": 3,
+  "fact": {
+   "en": "The light Paraguayan harp is Paraguay's national instrument. It developed from harps brought by Spanish missionaries.",
+   "sv": "Den lätta paraguayanska harpan är Paraguays nationalinstrument. Den utvecklades ur harpor som spanska missionärer tog med sig."
+  },
+  "wiki": "Paraguayan harp",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_bongo",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Bongo drums",
+   "sv": "Bongotrummor"
+  },
+  "country": "CU",
+  "fame": 2,
+  "fact": {
+   "en": "Bongo drums come from Cuba. They are a pair of small drums, one bigger than the other, held between the knees.",
+   "sv": "Bongotrummor kommer från Kuba. De är ett par små trummor, en större än den andra, som hålls mellan knäna."
+  },
+  "wiki": "Bongo drum",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_mbira",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Mbira",
+   "sv": "Mbira"
+  },
+  "country": "ZW",
+  "fame": 3,
+  "fact": {
+   "en": "The mbira, a 'thumb piano' with metal keys, is central to the music of the Shona people of Zimbabwe.",
+   "sv": "Mbira, ett 'tumpiano' med metalltungor, är centralt i shonafolkets musik i Zimbabwe."
+  },
+  "wiki": "Mbira",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_kora",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Kora",
+   "sv": "Kora"
+  },
+  "country": "ML",
+  "fame": 3,
+  "fact": {
+   "en": "The kora is a West African harp with 21 strings and a body made from a large gourd. It is iconic in Mali, Senegal and Gambia.",
+   "sv": "Koran är en västafrikansk harpa med 21 strängar och en kropp av en stor kalebass. Den är ikonisk i Mali, Senegal och Gambia."
+  },
+  "wiki": "Kora (instrument)",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_alphorn",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Alphorn",
+   "sv": "Alphorn"
+  },
+  "country": "CH",
+  "fame": 2,
+  "fact": {
+   "en": "The Swiss alphorn is a wooden horn about 3.5 metres long. It was once used by herders to call across mountain valleys.",
+   "sv": "Det schweiziska alphornet är ett trähorn som är ungefär 3,5 meter långt. Herdar använde det förr för att ropa över dalarna."
+  },
+  "wiki": "Alphorn",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_kankles",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Kanklės",
+   "sv": "Kanklės"
+  },
+  "country": "LT",
+  "fame": 3,
+  "fact": {
+   "en": "The kanklės is Lithuania's traditional plucked zither, a cousin of the Finnish kantele and Latvian kokle.",
+   "sv": "Kanklės är Litauens traditionella knäppcittra, en släkting till finska kantele och lettiska kokle."
+  },
+  "wiki": "Kanklės",
+  "photo": true
+ },
+ {
+  "id": "nationalinstrument_gayageum",
+  "set": "nationalinstrument",
+  "name": {
+   "en": "Gayageum",
+   "sv": "Gayageum"
+  },
+  "country": "KR",
+  "fame": 3,
+  "fact": {
+   "en": "The gayageum is a Korean zither with 12 silk strings, played sitting on the floor. It is about 1,500 years old.",
+   "sv": "Gayageum är en koreansk cittra med 12 silkessträngar som spelas sittande på golvet. Den är omkring 1 500 år gammal."
+  },
+  "wiki": "Gayageum",
+  "photo": true
+ },
+ {
+  "id": "nationaltree_cedaroflebanon",
+  "set": "nationaltree",
+  "name": {
+   "en": "Cedar of Lebanon",
+   "sv": "Libanonceder"
+  },
+  "country": "LB",
+  "fame": 1,
+  "fact": {
+   "en": "The cedar is on Lebanon's flag. Ancient Phoenicians and Egyptians used its strong, fragrant wood for ships and temples.",
+   "sv": "Cedern finns på Libanons flagga. Forntidens fenicier och egyptier använde dess starka, doftande trä till skepp och tempel."
+  },
+  "wiki": "Cedrus libani",
+  "photo": true
+ },
+ {
+  "id": "nationaltree_maple",
+  "set": "nationaltree",
+  "name": {
+   "en": "Maple",
+   "sv": "Lönn"
+  },
+  "country": "CA",
+  "fame": 1,
+  "fact": {
+   "en": "The maple became Canada's official national tree in 1996, and a maple leaf is on its flag. Sap from sugar maples becomes maple syrup.",
+   "sv": "Lönnen blev Kanadas officiella nationalträd 1996, och ett lönnlöv finns på flaggan. Sav från sockerlönn blir lönnsirap."
+  },
+  "wiki": "Acer saccharum",
+  "photo": true
+ },
+ {
+  "id": "nationaltree_oak",
+  "set": "nationaltree",
+  "name": {
+   "en": "Oak",
+   "sv": "Ek"
+  },
+  "country": "DE",
+  "fame": 2,
+  "fact": {
+   "en": "The oak is Germany's unofficial national tree, shown on German euro cent coins. The oak is also the official national tree of the USA.",
+   "sv": "Eken är Tysklands inofficiella nationalträd och finns på tyska eurocentmynt. Eken är också USA:s officiella nationalträd."
+  },
+  "wiki": "Quercus robur",
+  "photo": true
+ },
+ {
+  "id": "nationaltree_banyan",
+  "set": "nationaltree",
+  "name": {
+   "en": "Banyan",
+   "sv": "Banyanträd"
+  },
+  "country": "IN",
+  "fame": 2,
+  "fact": {
+   "en": "India's national tree, the banyan, grows roots down from its branches. One banyan in Kolkata looks like a whole forest.",
+   "sv": "Indiens nationalträd, banyanträdet, skjuter ner rötter från grenarna. Ett enda banyanträd i Kolkata ser ut som en hel skog."
+  },
+  "wiki": "Ficus benghalensis",
+  "photo": true
+ },
+ {
+  "id": "nationaltree_silverbirch",
+  "set": "nationaltree",
+  "name": {
+   "en": "Silver birch",
+   "sv": "Vårtbjörk"
+  },
+  "country": "FI",
+  "fame": 2,
+  "fact": {
+   "en": "The silver birch is Finland's national tree. Finns use leafy birch twigs, called vihta or vasta, to whisk themselves in the sauna.",
+   "sv": "Vårtbjörken är Finlands nationalträd. Finländare piskar sig med lövade björkkvistar, vihta eller vasta, i bastun."
+  },
+  "wiki": "Betula pendula",
+  "photo": true
+ },
+ {
+  "id": "nationaltree_linden",
+  "set": "nationaltree",
+  "name": {
+   "en": "Linden",
+   "sv": "Lind"
+  },
+  "country": "CZ",
+  "fame": 2,
+  "fact": {
+   "en": "The linden is the Czech Republic's national tree. Linden is also a national symbol in Slovakia and Slovenia.",
+   "sv": "Linden är Tjeckiens nationalträd. Linden är också en nationalsymbol i Slovakien och Slovenien."
+  },
+  "wiki": "Tilia cordata",
+  "photo": true
+ },
+ {
+  "id": "nationaltree_olive",
+  "set": "nationaltree",
+  "name": {
+   "en": "Olive tree",
+   "sv": "Olivträd"
+  },
+  "country": "GR",
+  "fame": 1,
+  "fact": {
+   "en": "The olive tree is Greece's unofficial national tree. In ancient Greece, Olympic winners were crowned with olive wreaths.",
+   "sv": "Olivträdet är Greklands inofficiella nationalträd. I antikens Grekland kröntes olympiska segrare med olivkransar."
+  },
+  "wiki": "Olive",
+  "photo": true
+ },
+ {
+  "id": "nationaltree_corkoak",
+  "set": "nationaltree",
+  "name": {
+   "en": "Cork oak",
+   "sv": "Korkek"
+  },
+  "country": "PT",
+  "fame": 2,
+  "fact": {
+   "en": "The cork oak became Portugal's national tree in 2011. About half of the world's cork, used in wine bottles, comes from Portugal.",
+   "sv": "Korkeken blev Portugals nationalträd 2011. Ungefär hälften av världens kork, som används i vinflaskor, kommer från Portugal."
+  },
+  "wiki": "Quercus suber",
+  "photo": true
+ },
+ {
+  "id": "nationaltree_montezumacypress",
+  "set": "nationaltree",
+  "name": {
+   "en": "Montezuma cypress",
+   "sv": "Mexikansk sumpcypress"
+  },
+  "country": "MX",
+  "fame": 3,
+  "fact": {
+   "en": "The Montezuma cypress is Mexico's national tree. The Tree of Tule in Oaxaca has one of the thickest trunks in the world.",
+   "sv": "Den mexikanska sumpcypressen är Mexikos nationalträd. Tuleträdet i Oaxaca har en av världens tjockaste stammar."
+  },
+  "wiki": "Taxodium mucronatum",
+  "photo": true
+ },
+ {
+  "id": "nationaltree_brazilwood",
+  "set": "nationaltree",
+  "name": {
+   "en": "Brazilwood",
+   "sv": "Brasilträ"
+  },
+  "country": "BR",
+  "fame": 2,
+  "fact": {
+   "en": "Brazil is named after the brazilwood tree, whose red wood was used to make dye. It is Brazil's national tree.",
+   "sv": "Brasilien har fått sitt namn efter brasilträet, vars röda ved användes till färg. Det är Brasiliens nationalträd."
+  },
+  "wiki": "Paubrasilia",
+  "photo": true
+ },
+ {
+  "id": "nationaltree_araguaney",
+  "set": "nationaltree",
+  "name": {
+   "en": "Araguaney",
+   "sv": "Araguaney"
+  },
+  "country": "VE",
+  "fame": 3,
+  "fact": {
+   "en": "Venezuela's national tree, the araguaney, loses its leaves and then covers itself in bright yellow flowers.",
+   "sv": "Venezuelas nationalträd, araguaney, fäller sina blad och täcks sedan av knallgula blommor."
+  },
+  "wiki": "Handroanthus chrysanthus",
+  "photo": true
+ },
+ {
+  "id": "nationaltree_bluemahoe",
+  "set": "nationaltree",
+  "name": {
+   "en": "Blue mahoe",
+   "sv": "Blå mahoe"
+  },
+  "country": "JM",
+  "fame": 3,
+  "fact": {
+   "en": "Jamaica's national tree, the blue mahoe, has wood with blue-green streaks, used to make furniture.",
+   "sv": "Jamaicas nationalträd, blå mahoe, har trä med blågröna ådror som används till möbler."
+  },
+  "wiki": "Talipariti elatum",
+  "photo": true
+ },
+ {
+  "id": "nationaltree_royalpalm",
+  "set": "nationaltree",
+  "name": {
+   "en": "Royal palm",
+   "sv": "Kungspalm"
+  },
+  "country": "CU",
+  "fame": 2,
+  "fact": {
+   "en": "The tall royal palm is Cuba's national tree and appears on its coat of arms. It can grow over 20 metres tall.",
+   "sv": "Den höga kungspalmen är Kubas nationalträd och finns i statsvapnet. Den kan bli över 20 meter hög."
+  },
+  "wiki": "Roystonea regia",
+  "photo": true
+ },
+ {
+  "id": "nationaltree_baobab",
+  "set": "nationaltree",
+  "name": {
+   "en": "Baobab",
+   "sv": "Baobab"
+  },
+  "country": "SN",
+  "fame": 2,
+  "fact": {
+   "en": "The baobab is on Senegal's coat of arms. Its thick trunk stores water, and some baobabs are over 1,000 years old.",
+   "sv": "Baobaben finns i Senegals statsvapen. Den tjocka stammen lagrar vatten, och vissa baobaber är över 1 000 år gamla."
+  },
+  "wiki": "Adansonia digitata",
+  "photo": true
+ },
+ {
+  "id": "nationaltree_deodar",
+  "set": "nationaltree",
+  "name": {
+   "en": "Deodar cedar",
+   "sv": "Himalayaceder"
+  },
+  "country": "PK",
+  "fame": 3,
+  "fact": {
+   "en": "The deodar cedar is Pakistan's national tree. Its name comes from Sanskrit and means 'wood of the gods'.",
+   "sv": "Himalayacedern är Pakistans nationalträd. Namnet deodar kommer från sanskrit och betyder 'gudarnas trä'."
+  },
+  "wiki": "Cedrus deodara",
+  "photo": true
+ },
+ {
+  "id": "nationaltree_mangotree",
+  "set": "nationaltree",
+  "name": {
+   "en": "Mango tree",
+   "sv": "Mangoträd"
+  },
+  "country": "BD",
+  "fame": 2,
+  "fact": {
+   "en": "The mango tree is Bangladesh's national tree. Mango trees can live for over 100 years and still give fruit.",
+   "sv": "Mangoträdet är Bangladeshs nationalträd. Mangoträd kan bli över 100 år gamla och ändå bära frukt."
+  },
+  "wiki": "Mangifera indica",
+  "photo": true
+ },
+ {
+  "id": "nationaltree_goldenoak",
+  "set": "nationaltree",
+  "name": {
+   "en": "Golden oak",
+   "sv": "Guldek"
+  },
+  "country": "CY",
+  "fame": 3,
+  "fact": {
+   "en": "The golden oak grows wild only on Cyprus and is its national tree. The undersides of its leaves are golden.",
+   "sv": "Guldeken växer vilt bara på Cypern och är landets nationalträd. Bladens undersidor är gyllene."
+  },
+  "wiki": "Quercus alnifolia",
+  "photo": true
+ },
+ {
+  "id": "nationaltree_datepalm",
+  "set": "nationaltree",
+  "name": {
+   "en": "Date palm",
+   "sv": "Dadelpalm"
+  },
+  "country": "SA",
+  "fame": 2,
+  "fact": {
+   "en": "A date palm is on Saudi Arabia's national emblem. Dates have been an important food in the Arabian desert for thousands of years.",
+   "sv": "En dadelpalm finns i Saudiarabiens statsvapen. Dadlar har varit viktig mat i den arabiska öknen i tusentals år."
+  },
+  "wiki": "Date palm",
+  "photo": true
+ },
+ {
+  "id": "nationaltree_narra",
+  "set": "nationaltree",
+  "name": {
+   "en": "Narra",
+   "sv": "Narra"
+  },
+  "country": "PH",
+  "fame": 3,
+  "fact": {
+   "en": "The narra is the Philippines' national tree. Its hard, reddish wood is prized for furniture.",
+   "sv": "Narra är Filippinernas nationalträd. Dess hårda, rödaktiga trä är eftertraktat till möbler."
+  },
+  "wiki": "Pterocarpus indicus",
+  "photo": true
+ },
+ {
+  "id": "nationaltree_ceylonironwood",
+  "set": "nationaltree",
+  "name": {
+   "en": "Ceylon ironwood",
+   "sv": "Ceylonjärnträd"
+  },
+  "country": "LK",
+  "fame": 3,
+  "fact": {
+   "en": "Sri Lanka's national tree, the ironwood, has very hard wood and red new leaves.",
+   "sv": "Sri Lankas nationalträd, järnträdet, har mycket hårt trä och röda nya blad."
+  },
+  "wiki": "Mesua ferrea",
+  "photo": true
+ },
+ {
+  "id": "nationaltree_himalayancypress",
+  "set": "nationaltree",
+  "name": {
+   "en": "Himalayan cypress",
+   "sv": "Himalayacypress"
+  },
+  "country": "BT",
+  "fame": 3,
+  "fact": {
+   "en": "The Himalayan cypress is Bhutan's national tree and is often planted near temples and monasteries.",
+   "sv": "Himalayacypressen är Bhutans nationalträd och planteras ofta nära tempel och kloster."
+  },
+  "wiki": "Cupressus torulosa",
+  "photo": true
+ },
+ {
+  "id": "nationaltree_sugarpalm",
+  "set": "nationaltree",
+  "name": {
+   "en": "Sugar palm",
+   "sv": "Palmyrapalm"
+  },
+  "country": "KH",
+  "fame": 3,
+  "fact": {
+   "en": "The sugar palm is Cambodia's national tree. Its sweet sap is boiled down into palm sugar.",
+   "sv": "Palmyrapalmen är Kambodjas nationalträd. Dess söta sav kokas ihop till palmsocker."
+  },
+  "wiki": "Borassus flabellifer",
+  "photo": true
+ },
+ {
+  "id": "nationaltree_cinchona",
+  "set": "nationaltree",
+  "name": {
+   "en": "Cinchona",
+   "sv": "Kinaträd"
+  },
+  "country": "PE",
+  "fame": 3,
+  "fact": {
+   "en": "The cinchona tree is on Peru's coat of arms. Its bark gives quinine, a medicine once used to fight malaria.",
+   "sv": "Kinaträdet finns i Perus statsvapen. Barken ger kinin, ett läkemedel som förr användes mot malaria."
+  },
+  "wiki": "Cinchona",
+  "photo": true
+ },
+ {
+  "id": "nationaltree_ceiba",
+  "set": "nationaltree",
+  "name": {
+   "en": "Ceiba",
+   "sv": "Kapokträd"
+  },
+  "country": "GT",
+  "fame": 2,
+  "fact": {
+   "en": "The ceiba is Guatemala's national tree. The Maya believed it connected the underworld, the earth and the sky.",
+   "sv": "Ceiban är Guatemalas nationalträd. Mayafolket trodde att den förband underjorden, jorden och himlen."
+  },
+  "wiki": "Ceiba pentandra",
+  "photo": true
+ },
+ {
+  "id": "nationaltree_guanacaste",
+  "set": "nationaltree",
+  "name": {
+   "en": "Guanacaste tree",
+   "sv": "Guanacasteträd"
+  },
+  "country": "CR",
+  "fame": 3,
+  "fact": {
+   "en": "Costa Rica's national tree, the guanacaste, has seed pods shaped like ears. A whole province is named after it.",
+   "sv": "Costa Ricas nationalträd, guanacasteträdet, har fröskidor formade som öron. En hel provins är uppkallad efter det."
+  },
+  "wiki": "Enterolobium cyclocarpum",
+  "photo": true
+ },
+ {
+  "id": "tourism_cappadociaballoons",
+  "set": "tourism",
+  "name": {
+   "en": "Hot-air balloons over Cappadocia",
+   "sv": "Luftballonger över Kappadokien"
+  },
+  "country": "TR",
+  "city": {
+   "en": "Göreme",
+   "sv": "Göreme"
+  },
+  "fame": 1,
+  "fact": {
+   "en": "At sunrise, over a hundred hot-air balloons float above Cappadocia's 'fairy chimneys', tall rock towers made by erosion.",
+   "sv": "Vid soluppgången svävar över hundra luftballonger över Kappadokiens 'älvskorstenar', höga klippformationer skapade av erosion."
+  },
+  "wiki": "Cappadocia",
+  "photo": true
+ },
+ {
+  "id": "tourism_geirangerfjord",
+  "set": "tourism",
+  "name": {
+   "en": "Geirangerfjord cruise",
+   "sv": "Båttur på Geirangerfjorden"
+  },
+  "country": "NO",
+  "city": {
+   "en": "Geiranger",
+   "sv": "Geiranger"
+  },
+  "fame": 2,
+  "fact": {
+   "en": "The Geirangerfjord is a UNESCO World Heritage Site. Boats pass waterfalls called the Seven Sisters and the Suitor.",
+   "sv": "Geirangerfjorden är ett världsarv. Båtarna passerar vattenfallen De sju systrarna och Friaren."
+  },
+  "wiki": "Geirangerfjord",
+  "photo": true
+ },
+ {
+  "id": "tourism_preikestolen",
+  "set": "tourism",
+  "name": {
+   "en": "Preikestolen hike",
+   "sv": "Vandring till Preikestolen"
+  },
+  "country": "NO",
+  "city": {
+   "en": "Stavanger",
+   "sv": "Stavanger"
+  },
+  "fame": 2,
+  "fact": {
+   "en": "Preikestolen, 'the Pulpit Rock', is a flat cliff top that hangs 604 metres above the Lysefjord.",
+   "sv": "Preikestolen är en platt klippa som hänger 604 meter över Lysefjorden."
+  },
+  "wiki": "Preikestolen",
+  "photo": true
+ },
+ {
+  "id": "tourism_serengetisafari",
+  "set": "tourism",
+  "name": {
+   "en": "Serengeti safari",
+   "sv": "Safari i Serengeti"
+  },
+  "country": "TZ",
+  "fame": 1,
+  "fact": {
+   "en": "Every year about 1.5 million wildebeest migrate through the Serengeti in a huge circle, followed by lions and hyenas.",
+   "sv": "Varje år vandrar omkring 1,5 miljoner gnuer genom Serengeti i en stor cirkel, följda av lejon och hyenor."
+  },
+  "wiki": "Serengeti National Park",
+  "photo": true
+ },
+ {
+  "id": "tourism_greatbarrierreef",
+  "set": "tourism",
+  "name": {
+   "en": "Diving on the Great Barrier Reef",
+   "sv": "Dykning vid Stora barriärrevet"
+  },
+  "country": "AU",
+  "city": {
+   "en": "Cairns",
+   "sv": "Cairns"
+  },
+  "fame": 1,
+  "fact": {
+   "en": "The Great Barrier Reef is the world's largest coral reef system, over 2,300 km long. It can even be seen from space.",
+   "sv": "Stora barriärrevet är världens största korallrevssystem, över 2 300 km långt. Det syns till och med från rymden."
+  },
+  "wiki": "Great Barrier Reef",
+  "photo": true
+ },
+ {
+  "id": "tourism_santaclausvillage",
+  "set": "tourism",
+  "name": {
+   "en": "Santa Claus Village",
+   "sv": "Tomtebyn"
+  },
+  "country": "FI",
+  "city": {
+   "en": "Rovaniemi",
+   "sv": "Rovaniemi"
+  },
+  "fame": 1,
+  "fact": {
+   "en": "In Santa Claus Village you can step across the Arctic Circle and send a postcard from Santa's own post office.",
+   "sv": "I tomtebyn kan man kliva över polcirkeln och skicka vykort från jultomtens eget postkontor."
+  },
+  "wiki": "Santa Claus Village",
+  "photo": true
+ },
+ {
+  "id": "tourism_huskysledding",
+  "set": "tourism",
+  "name": {
+   "en": "Husky sledding in Finnish Lapland",
+   "sv": "Hundspann i finska Lappland"
+  },
+  "country": "FI",
+  "city": {
+   "en": "Rovaniemi",
+   "sv": "Rovaniemi"
+  },
+  "fame": 2,
+  "fact": {
+   "en": "In Finnish Lapland you can drive your own team of huskies over the snow. The dogs love to run and can pull for hours.",
+   "sv": "I finska Lappland kan man köra sitt eget hundspann över snön. Hundarna älskar att springa och kan dra i timmar."
+  },
+  "photo": false
+ },
+ {
+  "id": "tourism_caminodesantiago",
+  "set": "tourism",
+  "name": {
+   "en": "Camino de Santiago",
+   "sv": "Pilgrimsleden till Santiago"
+  },
+  "country": "ES",
+  "city": {
+   "en": "Santiago de Compostela",
+   "sv": "Santiago de Compostela"
+  },
+  "fame": 2,
+  "fact": {
+   "en": "Hundreds of thousands of pilgrims walk the Camino every year. Walkers collect stamps in a 'pilgrim passport' along the way.",
+   "sv": "Hundratusentals pilgrimer vandrar Caminon varje år. Längs vägen samlar de stämplar i ett 'pilgrimspass'."
+  },
+  "photo": false
+ },
+ {
+  "id": "tourism_incatrail",
+  "set": "tourism",
+  "name": {
+   "en": "Inca Trail",
+   "sv": "Inkaleden"
+  },
+  "country": "PE",
+  "city": {
+   "en": "Cusco",
+   "sv": "Cusco"
+  },
+  "fame": 1,
+  "fact": {
+   "en": "The Inca Trail is a 4-day hike on old stone paths through the Andes, ending at the Sun Gate above Machu Picchu.",
+   "sv": "Inkaleden är en fyra dagar lång vandring på gamla stenstigar genom Anderna som slutar vid Solporten ovanför Machu Picchu."
+  },
+  "wiki": "Inca Trail to Machu Picchu",
+  "photo": true
+ },
+ {
+  "id": "tourism_halongbay",
+  "set": "tourism",
+  "name": {
+   "en": "Ha Long Bay cruise",
+   "sv": "Båttur i Ha Long-bukten"
+  },
+  "country": "VN",
+  "city": {
+   "en": "Ha Long",
+   "sv": "Ha Long"
+  },
+  "fame": 1,
+  "fact": {
+   "en": "Ha Long Bay has around 1,600 limestone islands. Its name means 'where the dragon descends'.",
+   "sv": "Ha Long-bukten har omkring 1 600 kalkstensöar. Namnet betyder 'där draken steg ner'."
+  },
+  "wiki": "Ha Long Bay",
+  "photo": true
+ },
+ {
+  "id": "tourism_cliffsofmoher",
+  "set": "tourism",
+  "name": {
+   "en": "Cliffs of Moher",
+   "sv": "Cliffs of Moher"
+  },
+  "country": "IE",
+  "fame": 2,
+  "fact": {
+   "en": "The Cliffs of Moher rise up to 214 metres straight out of the Atlantic. Thousands of puffins nest there in summer.",
+   "sv": "Cliffs of Moher reser sig upp till 214 meter rakt ur Atlanten. Tusentals lunnefåglar häckar där på sommaren."
+  },
+  "wiki": "Cliffs of Moher",
+  "photo": true
+ },
+ {
+  "id": "tourism_plitvice",
+  "set": "tourism",
+  "name": {
+   "en": "Plitvice Lakes",
+   "sv": "Plitvicesjöarna"
+  },
+  "country": "HR",
+  "fame": 2,
+  "fact": {
+   "en": "Plitvice has 16 turquoise lakes linked by waterfalls. Visitors walk on wooden boardwalks right over the water.",
+   "sv": "Plitvice har 16 turkosa sjöar förbundna med vattenfall. Besökarna går på träspångar precis över vattnet."
+  },
+  "wiki": "Plitvice Lakes National Park",
+  "photo": true
+ },
+ {
+  "id": "tourism_gotacanal",
+  "set": "tourism",
+  "name": {
+   "en": "Göta Canal boat trip",
+   "sv": "Båtresa på Göta kanal"
+  },
+  "country": "SE",
+  "fame": 2,
+  "fact": {
+   "en": "The Göta Canal has 58 locks. It took 58,000 soldiers over 20 years to dig it, and it opened in 1832.",
+   "sv": "Göta kanal har 58 slussar. Det tog 58 000 soldater över 20 år att gräva den, och den invigdes 1832."
+  },
+  "wiki": "Göta Canal",
+  "photo": true
+ },
+ {
+  "id": "tourism_route66",
+  "set": "tourism",
+  "name": {
+   "en": "Route 66 road trip",
+   "sv": "Bilresa längs Route 66"
+  },
+  "country": "US",
+  "city": {
+   "en": "Chicago",
+   "sv": "Chicago"
+  },
+  "fame": 1,
+  "fact": {
+   "en": "Route 66 ran almost 4,000 km from Chicago to Los Angeles. It is called 'the Mother Road' and is lined with old diners.",
+   "sv": "Route 66 gick nästan 4 000 km från Chicago till Los Angeles. Den kallas 'the Mother Road' och kantas av gamla vägkrogar."
+  },
+  "photo": false
+ },
+ {
+  "id": "tourism_yellowstone",
+  "set": "tourism",
+  "name": {
+   "en": "Yellowstone National Park",
+   "sv": "Yellowstone nationalpark"
+  },
+  "country": "US",
+  "fame": 1,
+  "fact": {
+   "en": "Yellowstone was the world's first national park, from 1872. Its geyser Old Faithful erupts about every 90 minutes.",
+   "sv": "Yellowstone blev världens första nationalpark 1872. Gejsern Old Faithful får utbrott ungefär var 90:e minut."
+  },
+  "wiki": "Yellowstone National Park",
+  "photo": true
+ },
+ {
+  "id": "tourism_gardenroute",
+  "set": "tourism",
+  "name": {
+   "en": "Garden Route",
+   "sv": "Garden Route"
+  },
+  "country": "ZA",
+  "fame": 3,
+  "fact": {
+   "en": "The Garden Route is a 300-km coastal drive in South Africa with forests, lagoons and whales offshore.",
+   "sv": "Garden Route är en 300 km lång kustväg i Sydafrika med skogar, laguner och valar utanför kusten."
+  },
+  "photo": false
+ },
+ {
+  "id": "tourism_milfordsound",
+  "set": "tourism",
+  "name": {
+   "en": "Milford Sound",
+   "sv": "Milford Sound"
+  },
+  "country": "NZ",
+  "fame": 2,
+  "fact": {
+   "en": "Milford Sound is actually a fjord carved by glaciers. It is one of the rainiest places in New Zealand, which makes hundreds of waterfalls.",
+   "sv": "Milford Sound är egentligen en fjord som glaciärer har format. Det är en av Nya Zeelands regnigaste platser, vilket ger hundratals vattenfall."
+  },
+  "wiki": "Milford Sound",
+  "photo": true
+ },
+ {
+  "id": "tourism_jemaaelfna",
+  "set": "tourism",
+  "name": {
+   "en": "Jemaa el-Fnaa square",
+   "sv": "Jemaa el-Fnaa-torget"
+  },
+  "country": "MA",
+  "city": {
+   "en": "Marrakesh",
+   "sv": "Marrakech"
+  },
+  "fame": 2,
+  "fact": {
+   "en": "Marrakesh's main square fills each evening with food stalls, storytellers, musicians and snake charmers.",
+   "sv": "Marrakechs stora torg fylls varje kväll av matstånd, sagoberättare, musiker och ormtjusare."
+  },
+  "wiki": "Jemaa el-Fnaa",
+  "photo": true
+ },
+ {
+  "id": "tourism_wadirum",
+  "set": "tourism",
+  "name": {
+   "en": "Wadi Rum desert",
+   "sv": "Wadi Rum-öknen"
+  },
+  "country": "JO",
+  "fame": 3,
+  "fact": {
+   "en": "Wadi Rum's red sand and rock mountains look so much like another planet that films set on Mars have been shot there.",
+   "sv": "Wadi Rums röda sand och klippberg ser så utomjordiska ut att filmer som utspelar sig på Mars har spelats in där."
+  },
+  "wiki": "Wadi Rum",
+  "photo": true
+ },
+ {
+  "id": "tourism_pamukkale",
+  "set": "tourism",
+  "name": {
+   "en": "Pamukkale terraces",
+   "sv": "Pamukkales terrasser"
+  },
+  "country": "TR",
+  "fame": 2,
+  "fact": {
+   "en": "Pamukkale means 'cotton castle'. Warm spring water has left white terraces of calcium, where visitors walk barefoot.",
+   "sv": "Pamukkale betyder 'bomullsslottet'. Varmt källvatten har lämnat vita kalkterrasser där besökare går barfota."
+  },
+  "wiki": "Pamukkale",
+  "photo": true
+ },
+ {
+  "id": "tourism_onsen",
+  "set": "tourism",
+  "name": {
+   "en": "Onsen hot springs",
+   "sv": "Onsen (varma källor)"
+  },
+  "country": "JP",
+  "fame": 2,
+  "fact": {
+   "en": "Japan has thousands of onsen, natural hot spring baths. In some places, wild snow monkeys bathe in them too.",
+   "sv": "Japan har tusentals onsen, naturliga varma källor. På vissa ställen badar vilda snöapor i dem också."
+  },
+  "wiki": "Onsen",
+  "photo": true
+ },
+ {
+  "id": "tourism_keukenhof",
+  "set": "tourism",
+  "name": {
+   "en": "Keukenhof tulip gardens",
+   "sv": "Keukenhofs tulpanträdgårdar"
+  },
+  "country": "NL",
+  "city": {
+   "en": "Lisse",
+   "sv": "Lisse"
+  },
+  "fame": 2,
+  "fact": {
+   "en": "Keukenhof plants about 7 million flower bulbs every year. The park is only open for about two months in spring.",
+   "sv": "I Keukenhof planteras omkring 7 miljoner blomlökar varje år. Parken är bara öppen i ungefär två månader på våren."
+  },
+  "wiki": "Keukenhof",
+  "photo": true
+ },
+ {
+  "id": "tourism_goldencircle",
+  "set": "tourism",
+  "name": {
+   "en": "Golden Circle",
+   "sv": "Gyllene cirkeln"
+  },
+  "country": "IS",
+  "fame": 2,
+  "fact": {
+   "en": "Iceland's Golden Circle route visits Þingvellir, the Geysir hot springs and the Gullfoss waterfall in one day.",
+   "sv": "Islands Gyllene cirkeln besöker Þingvellir, de varma källorna vid Geysir och vattenfallet Gullfoss på en dag."
+  },
+  "photo": false
+ },
+ {
+  "id": "tourism_maasaimara",
+  "set": "tourism",
+  "name": {
+   "en": "Maasai Mara safari",
+   "sv": "Safari i Maasai Mara"
+  },
+  "country": "KE",
+  "fame": 2,
+  "fact": {
+   "en": "In the Maasai Mara you can watch wildebeest cross the crocodile-filled Mara River during the great migration.",
+   "sv": "I Maasai Mara kan man se gnuer korsa den krokodilfyllda Marafloden under den stora vandringen."
+  },
+  "wiki": "Maasai Mara",
+  "photo": true
+ },
+ {
+  "id": "tourism_okavango",
+  "set": "tourism",
+  "name": {
+   "en": "Okavango Delta",
+   "sv": "Okavangodeltat"
+  },
+  "country": "BW",
+  "fame": 3,
+  "fact": {
+   "en": "The Okavango is a river that never reaches the sea; it spreads out into the Kalahari. Visitors explore it in dugout canoes.",
+   "sv": "Okavango är en flod som aldrig når havet, utan breder ut sig i Kalahari. Besökare paddlar runt i urholkade kanoter."
+  },
+  "wiki": "Okavango Delta",
+  "photo": true
+ },
+ {
+  "id": "tourism_nilecruise",
+  "set": "tourism",
+  "name": {
+   "en": "Nile cruise",
+   "sv": "Kryssning på Nilen"
+  },
+  "country": "EG",
+  "city": {
+   "en": "Luxor",
+   "sv": "Luxor"
+  },
+  "fame": 1,
+  "fact": {
+   "en": "Nile cruise boats sail between Luxor and Aswan, stopping at ancient temples along the world's longest river.",
+   "sv": "Nilkryssningar går mellan Luxor och Assuan och stannar vid forntida tempel längs världens längsta flod."
+  },
+  "photo": false
+ },
+ {
+  "id": "tourism_liriver",
+  "set": "tourism",
+  "name": {
+   "en": "Li River cruise",
+   "sv": "Båttur på Lifloden"
+  },
+  "country": "CN",
+  "city": {
+   "en": "Guilin",
+   "sv": "Guilin"
+  },
+  "fame": 2,
+  "fact": {
+   "en": "The karst hills along the Li River near Guilin are shown on the back of China's 20-yuan banknote.",
+   "sv": "Karstkullarna längs Lifloden nära Guilin finns på baksidan av Kinas 20-yuansedel."
+  },
+  "wiki": "Li River",
+  "photo": true
+ },
+ {
+  "id": "tourism_floatingmarket",
+  "set": "tourism",
+  "name": {
+   "en": "Damnoen Saduak floating market",
+   "sv": "Den flytande marknaden i Damnoen Saduak"
+  },
+  "country": "TH",
+  "fame": 2,
+  "fact": {
+   "en": "At Thailand's floating markets, sellers paddle small boats full of fruit, flowers and noodle soup along the canals.",
+   "sv": "På Thailands flytande marknader paddlar försäljare runt i små båtar fulla av frukt, blommor och nudelsoppa."
+  },
+  "wiki": "Damnoen Saduak Floating Market",
+  "photo": true
+ },
+ {
+  "id": "tourism_komodo",
+  "set": "tourism",
+  "name": {
+   "en": "Komodo National Park",
+   "sv": "Komodo nationalpark"
+  },
+  "country": "ID",
+  "fame": 2,
+  "fact": {
+   "en": "Komodo National Park is the home of the Komodo dragon, the world's largest lizard, up to 3 metres long.",
+   "sv": "Komodo nationalpark är hem för komodovaranen, världens största ödla, upp till 3 meter lång."
+  },
+  "wiki": "Komodo National Park",
+  "photo": true
+ },
+ {
+  "id": "tourism_everestbasecamp",
+  "set": "tourism",
+  "name": {
+   "en": "Everest Base Camp trek",
+   "sv": "Vandring till Everests baslägret"
+  },
+  "country": "NP",
+  "fame": 2,
+  "fact": {
+   "en": "The trek to Everest Base Camp takes about two weeks and reaches 5,364 metres above sea level.",
+   "sv": "Vandringen till Everests basläger tar ungefär två veckor och når 5 364 meter över havet."
+  },
+  "photo": false
+ },
+ {
+  "id": "tourism_keralabackwaters",
+  "set": "tourism",
+  "name": {
+   "en": "Kerala backwaters houseboat",
+   "sv": "Husbåt i Keralas backwaters"
+  },
+  "country": "IN",
+  "fame": 3,
+  "fact": {
+   "en": "In Kerala, tourists sleep on houseboats called kettuvallam, drifting along calm lagoons and canals lined with palm trees.",
+   "sv": "I Kerala sover turister på husbåtar som kallas kettuvallam och glider fram på lugna laguner och kanaler kantade av palmer."
+  },
+  "wiki": "Kerala backwaters",
+  "photo": true
+ },
+ {
+  "id": "tourism_galapagos",
+  "set": "tourism",
+  "name": {
+   "en": "Galápagos Islands",
+   "sv": "Galápagosöarna"
+  },
+  "country": "EC",
+  "fame": 1,
+  "fact": {
+   "en": "On the Galápagos, giant tortoises and sea lions are so unafraid that visitors must keep 2 metres away. Charles Darwin studied the animals here.",
+   "sv": "På Galápagos är jättesköldpaddor och sjölejon så orädda att besökare måste hålla 2 meters avstånd. Charles Darwin studerade djuren här."
+  },
+  "photo": false
+ },
+ {
+  "id": "tourism_salardeuyuni",
+  "set": "tourism",
+  "name": {
+   "en": "Salar de Uyuni",
+   "sv": "Salar de Uyuni"
+  },
+  "country": "BO",
+  "fame": 2,
+  "fact": {
+   "en": "Salar de Uyuni is the world's largest salt flat. After rain it becomes a giant mirror reflecting the sky.",
+   "sv": "Salar de Uyuni är världens största saltöken. Efter regn blir den en jättespegel som speglar himlen."
+  },
+  "wiki": "Salar de Uyuni",
+  "photo": true
+ },
+ {
+  "id": "tourism_peritomoreno",
+  "set": "tourism",
+  "name": {
+   "en": "Perito Moreno Glacier",
+   "sv": "Perito Morenoglaciären"
+  },
+  "country": "AR",
+  "city": {
+   "en": "El Calafate",
+   "sv": "El Calafate"
+  },
+  "fame": 2,
+  "fact": {
+   "en": "Visitors watch huge chunks of ice crash into the lake from the 70-metre-high front of the Perito Moreno Glacier.",
+   "sv": "Besökare ser jättelika isblock rasa ner i sjön från Perito Morenoglaciärens 70 meter höga front."
+  },
+  "wiki": "Perito Moreno Glacier",
+  "photo": true
+ },
+ {
+  "id": "tourism_torresdelpaine",
+  "set": "tourism",
+  "name": {
+   "en": "Torres del Paine",
+   "sv": "Torres del Paine"
+  },
+  "country": "CL",
+  "fame": 2,
+  "fact": {
+   "en": "Torres del Paine in Patagonia is famous for three granite towers. Hikers often see guanacos, wild relatives of llamas.",
+   "sv": "Torres del Paine i Patagonien är känt för tre granittorn. Vandrare ser ofta guanacos, vilda släktingar till lamor."
+  },
+  "wiki": "Torres del Paine National Park",
+  "photo": true
+ },
+ {
+  "id": "tourism_copacabana",
+  "set": "tourism",
+  "name": {
+   "en": "Copacabana Beach",
+   "sv": "Copacabanastranden"
+  },
+  "country": "BR",
+  "city": {
+   "en": "Rio de Janeiro",
+   "sv": "Rio de Janeiro"
+  },
+  "fame": 1,
+  "fact": {
+   "en": "Copacabana's 4-km beach promenade has a famous black-and-white wave pattern made of stones.",
+   "sv": "Copacabanas 4 km långa strandpromenad har ett känt svartvitt vågmönster av stenar."
+  },
+  "wiki": "Copacabana, Rio de Janeiro",
+  "photo": true
+ },
+ {
+  "id": "tourism_cenotes",
+  "set": "tourism",
+  "name": {
+   "en": "Swimming in Yucatán's cenotes",
+   "sv": "Bad i Yucatáns cenoter"
+  },
+  "country": "MX",
+  "fame": 2,
+  "fact": {
+   "en": "Cenotes are natural sinkholes filled with clear water. The Maya saw them as entrances to the underworld.",
+   "sv": "Cenoter är naturliga slukhål fyllda med klart vatten. Mayafolket såg dem som ingångar till underjorden."
+  },
+  "wiki": "Cenote",
+  "photo": true
+ },
+ {
+  "id": "tourism_monteverde",
+  "set": "tourism",
+  "name": {
+   "en": "Monteverde cloud forest",
+   "sv": "Molnskogen i Monteverde"
+  },
+  "country": "CR",
+  "fame": 3,
+  "fact": {
+   "en": "In Monteverde, visitors walk on hanging bridges through a cloud forest full of hummingbirds and orchids.",
+   "sv": "I Monteverde går besökare på hängbroar genom en molnskog full av kolibrier och orkidéer."
+  },
+  "wiki": "Monteverde Cloud Forest Reserve",
+  "photo": true
+ },
+ {
+  "id": "tourism_banff",
+  "set": "tourism",
+  "name": {
+   "en": "Banff National Park",
+   "sv": "Banff nationalpark"
+  },
+  "country": "CA",
+  "fame": 2,
+  "fact": {
+   "en": "Banff, from 1885, is Canada's oldest national park. Lake Louise gets its turquoise colour from fine glacier dust.",
+   "sv": "Banff, från 1885, är Kanadas äldsta nationalpark. Lake Louise får sin turkosa färg av fint glaciärslam."
+  },
+  "wiki": "Banff National Park",
+  "photo": true
+ },
+ {
+  "id": "tourism_lakedistrict",
+  "set": "tourism",
+  "name": {
+   "en": "Lake District",
+   "sv": "Lake District"
+  },
+  "country": "GB",
+  "fame": 2,
+  "fact": {
+   "en": "England's Lake District inspired the poet William Wordsworth and Beatrix Potter, who wrote about Peter Rabbit.",
+   "sv": "Englands Lake District inspirerade poeten William Wordsworth och Beatrix Potter, som skrev om Pelle Kanin."
+  },
+  "wiki": "Lake District",
+  "photo": true
+ },
+ {
+  "id": "tourism_cinqueterre",
+  "set": "tourism",
+  "name": {
+   "en": "Cinque Terre",
+   "sv": "Cinque Terre"
+  },
+  "country": "IT",
+  "fame": 2,
+  "fact": {
+   "en": "Cinque Terre means 'five lands': five colourful fishing villages clinging to cliffs, linked by a coastal footpath.",
+   "sv": "Cinque Terre betyder 'fem länder': fem färgglada fiskebyar på klipporna, förbundna av en kuststig."
+  },
+  "wiki": "Cinque Terre",
+  "photo": true
+ },
+ {
+  "id": "tourism_verdongorge",
+  "set": "tourism",
+  "name": {
+   "en": "Verdon Gorge",
+   "sv": "Verdonravinen"
+  },
+  "country": "FR",
+  "fame": 3,
+  "fact": {
+   "en": "The Verdon Gorge in Provence is up to 700 metres deep. Visitors paddle on its bright turquoise-green river.",
+   "sv": "Verdonravinen i Provence är upp till 700 meter djup. Besökare paddlar på dess turkosgröna flod."
+  },
+  "wiki": "Verdon Gorge",
+  "photo": true
+ },
+ {
+  "id": "tourism_grenen",
+  "set": "tourism",
+  "name": {
+   "en": "Grenen, where two seas meet",
+   "sv": "Grenen, där två hav möts"
+  },
+  "country": "DK",
+  "city": {
+   "en": "Skagen",
+   "sv": "Skagen"
+  },
+  "fame": 3,
+  "fact": {
+   "en": "At Grenen, Denmark's northern tip, you can stand with one foot in the Skagerrak and the other in the Kattegat.",
+   "sv": "På Grenen, Danmarks nordspets, kan man stå med en fot i Skagerrak och den andra i Kattegatt."
+  },
+  "wiki": "Grenen",
+  "photo": true
+ },
+ {
+  "id": "arrivals_fr",
+  "set": "arrivals",
+  "name": {
+   "en": "France",
+   "sv": "Frankrike"
+  },
+  "country": "FR",
+  "year": 2019,
+  "value": 90.9,
+  "fame": 1,
+  "fact": {
+   "en": "France is the world's most visited country. The Louvre in Paris is the most visited art museum on Earth.",
+   "sv": "Frankrike är världens mest besökta land. Louvren i Paris är jordens mest besökta konstmuseum."
+  }
+ },
+ {
+  "id": "arrivals_es",
+  "set": "arrivals",
+  "name": {
+   "en": "Spain",
+   "sv": "Spanien"
+  },
+  "country": "ES",
+  "year": 2019,
+  "value": 83.5,
+  "fame": 1,
+  "fact": {
+   "en": "Spain has more UNESCO World Heritage Sites than most countries, and its sunny coasts attract millions of Swedes.",
+   "sv": "Spanien har fler världsarv än de flesta länder, och dess soliga kuster lockar miljontals svenskar."
+  }
+ },
+ {
+  "id": "arrivals_us",
+  "set": "arrivals",
+  "name": {
+   "en": "United States",
+   "sv": "USA"
+  },
+  "country": "US",
+  "year": 2019,
+  "value": 79.3,
+  "fame": 1,
+  "fact": {
+   "en": "The USA has over 60 national parks. The most visited is the Great Smoky Mountains.",
+   "sv": "USA har över 60 nationalparker. Den mest besökta är Great Smoky Mountains."
+  }
+ },
+ {
+  "id": "arrivals_cn",
+  "set": "arrivals",
+  "name": {
+   "en": "China",
+   "sv": "Kina"
+  },
+  "country": "CN",
+  "year": 2019,
+  "value": 65.7,
+  "fame": 1,
+  "fact": {
+   "en": "Visitors can walk on parts of the Great Wall of China, which with all its branches is over 20,000 km long.",
+   "sv": "Besökare kan gå på delar av Kinesiska muren, som med alla sina grenar är över 20 000 km lång."
+  }
+ },
+ {
+  "id": "arrivals_it",
+  "set": "arrivals",
+  "name": {
+   "en": "Italy",
+   "sv": "Italien"
+  },
+  "country": "IT",
+  "year": 2019,
+  "value": 64.5,
+  "fame": 1,
+  "fact": {
+   "en": "Visitors throw about 1.5 million euros a year into Rome's Trevi Fountain. The money goes to charity.",
+   "sv": "Besökare kastar omkring 1,5 miljoner euro om året i Fontana di Trevi i Rom. Pengarna går till välgörenhet."
+  }
+ },
+ {
+  "id": "arrivals_tr",
+  "set": "arrivals",
+  "name": {
+   "en": "Turkey",
+   "sv": "Turkiet"
+  },
+  "country": "TR",
+  "year": 2019,
+  "value": 51.2,
+  "fame": 1,
+  "fact": {
+   "en": "Istanbul's Grand Bazaar is one of the world's oldest covered markets, with about 4,000 shops.",
+   "sv": "Stora basaren i Istanbul är en av världens äldsta täckta marknader, med omkring 4 000 butiker."
+  }
+ },
+ {
+  "id": "arrivals_mx",
+  "set": "arrivals",
+  "name": {
+   "en": "Mexico",
+   "sv": "Mexiko"
+  },
+  "country": "MX",
+  "year": 2019,
+  "value": 45.0,
+  "fame": 1,
+  "fact": {
+   "en": "Cancún, now one of Mexico's biggest tourist resorts, was a tiny fishing village until the 1970s.",
+   "sv": "Cancún, i dag en av Mexikos största turistorter, var en liten fiskeby fram till 1970-talet."
+  }
+ },
+ {
+  "id": "arrivals_th",
+  "set": "arrivals",
+  "name": {
+   "en": "Thailand",
+   "sv": "Thailand"
+  },
+  "country": "TH",
+  "year": 2019,
+  "value": 39.8,
+  "fame": 1,
+  "fact": {
+   "en": "Bangkok's full ceremonial name is one of the longest place names in the world.",
+   "sv": "Bangkoks fullständiga ceremoniella namn är ett av världens längsta ortnamn."
+  }
+ },
+ {
+  "id": "arrivals_de",
+  "set": "arrivals",
+  "name": {
+   "en": "Germany",
+   "sv": "Tyskland"
+  },
+  "country": "DE",
+  "year": 2019,
+  "value": 39.6,
+  "fame": 1,
+  "fact": {
+   "en": "Munich's Oktoberfest is the world's largest beer festival – and it starts in September!",
+   "sv": "Oktoberfesten i München är världens största ölfestival – och den börjar i september!"
+  }
+ },
+ {
+  "id": "arrivals_gb",
+  "set": "arrivals",
+  "name": {
+   "en": "United Kingdom",
+   "sv": "Storbritannien"
+  },
+  "country": "GB",
+  "year": 2019,
+  "value": 40.9,
+  "fame": 1,
+  "fact": {
+   "en": "London's British Museum and National Gallery are free to visit.",
+   "sv": "British Museum och National Gallery i London är gratis att besöka."
+  }
+ },
+ {
+  "id": "arrivals_at",
+  "set": "arrivals",
+  "name": {
+   "en": "Austria",
+   "sv": "Österrike"
+  },
+  "country": "AT",
+  "year": 2019,
+  "value": 31.9,
+  "fame": 2,
+  "fact": {
+   "en": "The tiny Austrian village of Hallstatt is so popular that a full-size copy of it was built in China.",
+   "sv": "Den lilla österrikiska byn Hallstatt är så populär att en kopia i full skala har byggts i Kina."
+  }
+ },
+ {
+  "id": "arrivals_jp",
+  "set": "arrivals",
+  "name": {
+   "en": "Japan",
+   "sv": "Japan"
+  },
+  "country": "JP",
+  "year": 2019,
+  "value": 31.9,
+  "fame": 1,
+  "fact": {
+   "en": "Japan's bullet trains, shinkansen, are famous for being on time – the average delay is under a minute.",
+   "sv": "Japans snabbtåg, shinkansen, är kända för att gå i tid – den genomsnittliga förseningen är under en minut."
+  }
+ },
+ {
+  "id": "arrivals_gr",
+  "set": "arrivals",
+  "name": {
+   "en": "Greece",
+   "sv": "Grekland"
+  },
+  "country": "GR",
+  "year": 2019,
+  "value": 31.3,
+  "fame": 1,
+  "fact": {
+   "en": "Greece has about 6,000 islands, but only around 200 of them have people living on them.",
+   "sv": "Grekland har omkring 6 000 öar, men bara runt 200 av dem är bebodda."
+  }
+ },
+ {
+  "id": "arrivals_my",
+  "set": "arrivals",
+  "name": {
+   "en": "Malaysia",
+   "sv": "Malaysia"
+  },
+  "country": "MY",
+  "year": 2019,
+  "value": 26.1,
+  "fame": 2,
+  "fact": {
+   "en": "The Petronas Towers in Kuala Lumpur were the world's tallest buildings from 1998 to 2004.",
+   "sv": "Petronas Towers i Kuala Lumpur var världens högsta byggnader 1998–2004."
+  }
+ },
+ {
+  "id": "arrivals_ru",
+  "set": "arrivals",
+  "name": {
+   "en": "Russia",
+   "sv": "Ryssland"
+  },
+  "country": "RU",
+  "year": 2019,
+  "value": 24.4,
+  "fame": 2,
+  "fact": {
+   "en": "The Hermitage in Saint Petersburg has about 3 million objects – and keeps cats to chase away mice.",
+   "sv": "Eremitaget i Sankt Petersburg har omkring 3 miljoner föremål – och har katter som jagar bort möss."
+  }
+ },
+ {
+  "id": "arrivals_ca",
+  "set": "arrivals",
+  "name": {
+   "en": "Canada",
+   "sv": "Kanada"
+  },
+  "country": "CA",
+  "year": 2019,
+  "value": 22.1,
+  "fame": 1,
+  "fact": {
+   "en": "Most visitors to Canada come from the USA, and many simply drive across the world's longest land border.",
+   "sv": "De flesta besökare i Kanada kommer från USA, och många kör helt enkelt över världens längsta landgräns."
+  }
+ },
+ {
+  "id": "arrivals_pl",
+  "set": "arrivals",
+  "name": {
+   "en": "Poland",
+   "sv": "Polen"
+  },
+  "country": "PL",
+  "year": 2019,
+  "value": 21.2,
+  "fame": 2,
+  "fact": {
+   "en": "Kraków's main square is one of the largest medieval town squares in Europe.",
+   "sv": "Stora torget i Kraków är ett av Europas största medeltida torg."
+  }
+ },
+ {
+  "id": "arrivals_nl",
+  "set": "arrivals",
+  "name": {
+   "en": "Netherlands",
+   "sv": "Nederländerna"
+  },
+  "country": "NL",
+  "year": 2019,
+  "value": 20.1,
+  "fame": 2,
+  "fact": {
+   "en": "The Netherlands has more bicycles than people, and tourists love to cycle along its canals.",
+   "sv": "Nederländerna har fler cyklar än invånare, och turister älskar att cykla längs kanalerna."
+  }
+ },
+ {
+  "id": "arrivals_sg",
+  "set": "arrivals",
+  "name": {
+   "en": "Singapore",
+   "sv": "Singapore"
+  },
+  "country": "SG",
+  "year": 2019,
+  "value": 19.1,
+  "fame": 2,
+  "fact": {
+   "en": "Singapore's Changi Airport has an indoor waterfall, the Rain Vortex, about 40 metres high.",
+   "sv": "Singapores Changi-flygplats har ett inomhusvattenfall, Rain Vortex, som är ungefär 40 meter högt."
+  }
+ },
+ {
+  "id": "arrivals_vn",
+  "set": "arrivals",
+  "name": {
+   "en": "Vietnam",
+   "sv": "Vietnam"
+  },
+  "country": "VN",
+  "year": 2019,
+  "value": 18.0,
+  "fame": 2,
+  "fact": {
+   "en": "Son Doong in Vietnam is the world's largest known cave, big enough to hold a jungle and its own clouds.",
+   "sv": "Son Doong i Vietnam är världens största kända grotta, så stor att den rymmer en djungel och egna moln."
+  }
+ },
+ {
+  "id": "arrivals_in",
+  "set": "arrivals",
+  "name": {
+   "en": "India",
+   "sv": "Indien"
+  },
+  "country": "IN",
+  "year": 2019,
+  "value": 17.9,
+  "fame": 1,
+  "fact": {
+   "en": "The Taj Mahal changes colour during the day: pinkish at dawn, white at noon and golden in the evening light.",
+   "sv": "Taj Mahal skiftar färg under dagen: rosa i gryningen, vitt mitt på dagen och gyllene i kvällsljuset."
+  }
+ },
+ {
+  "id": "arrivals_kr",
+  "set": "arrivals",
+  "name": {
+   "en": "South Korea",
+   "sv": "Sydkorea"
+  },
+  "country": "KR",
+  "year": 2019,
+  "value": 17.5,
+  "fame": 2,
+  "fact": {
+   "en": "Many visitors to South Korea come for K-pop and Korean TV dramas – and rent traditional hanbok clothes in Seoul.",
+   "sv": "Många besökare i Sydkorea kommer för K-pop och koreanska tv-serier – och hyr traditionella hanbok-kläder i Seoul."
+  }
+ },
+ {
+  "id": "arrivals_id",
+  "set": "arrivals",
+  "name": {
+   "en": "Indonesia",
+   "sv": "Indonesien"
+  },
+  "country": "ID",
+  "year": 2019,
+  "value": 16.1,
+  "fame": 2,
+  "fact": {
+   "en": "Bali is Indonesia's top tourist island. On the day of Nyepi, even the airport closes for a day of silence.",
+   "sv": "Bali är Indonesiens största turistö. Under Nyepi stänger till och med flygplatsen för en dag av tystnad."
+  }
+ },
+ {
+  "id": "arrivals_ua",
+  "set": "arrivals",
+  "name": {
+   "en": "Ukraine",
+   "sv": "Ukraina"
+  },
+  "country": "UA",
+  "year": 2019,
+  "value": 13.7,
+  "fame": 3,
+  "fact": {
+   "en": "The Tunnel of Love near Klevan in Ukraine is a railway line through a tunnel of green trees.",
+   "sv": "Kärlekstunneln nära Klevan i Ukraina är en järnväg genom en tunnel av gröna träd."
+  }
+ },
+ {
+  "id": "arrivals_eg",
+  "set": "arrivals",
+  "name": {
+   "en": "Egypt",
+   "sv": "Egypten"
+  },
+  "country": "EG",
+  "year": 2019,
+  "value": 13.0,
+  "fame": 1,
+  "fact": {
+   "en": "The Great Pyramid of Giza was the tallest human-made structure in the world for almost 4,000 years.",
+   "sv": "Cheopspyramiden i Giza var världens högsta byggnadsverk i nästan 4 000 år."
+  }
+ },
+ {
+  "id": "arrivals_ma",
+  "set": "arrivals",
+  "name": {
+   "en": "Morocco",
+   "sv": "Marocko"
+  },
+  "country": "MA",
+  "year": 2019,
+  "value": 12.9,
+  "fame": 2,
+  "fact": {
+   "en": "The blue-painted town of Chefchaouen is one of Morocco's most photographed places.",
+   "sv": "Den blåmålade staden Chefchaouen är en av Marockos mest fotograferade platser."
+  }
+ },
+ {
+  "id": "arrivals_ch",
+  "set": "arrivals",
+  "name": {
+   "en": "Switzerland",
+   "sv": "Schweiz"
+  },
+  "country": "CH",
+  "year": 2019,
+  "value": 11.8,
+  "fame": 2,
+  "fact": {
+   "en": "Swiss trains are so punctual that a few minutes' delay is big news. The Jungfraujoch station lies 3,454 metres up.",
+   "sv": "Schweiziska tåg är så punktliga att några minuters försening blir nyheter. Stationen Jungfraujoch ligger på 3 454 meters höjd."
+  }
+ },
+ {
+  "id": "arrivals_ie",
+  "set": "arrivals",
+  "name": {
+   "en": "Ireland",
+   "sv": "Irland"
+  },
+  "country": "IE",
+  "year": 2019,
+  "value": 10.9,
+  "fame": 2,
+  "fact": {
+   "en": "The Guinness Storehouse in Dublin is one of Ireland's most visited attractions.",
+   "sv": "Guinness Storehouse i Dublin är en av Irlands mest besökta attraktioner."
+  }
+ },
+ {
+  "id": "arrivals_za",
+  "set": "arrivals",
+  "name": {
+   "en": "South Africa",
+   "sv": "Sydafrika"
+  },
+  "country": "ZA",
+  "year": 2019,
+  "value": 10.2,
+  "fame": 2,
+  "fact": {
+   "en": "In Kruger National Park, visitors hope to spot the 'Big Five': lion, leopard, elephant, rhino and buffalo.",
+   "sv": "I Krugers nationalpark hoppas besökare få se 'de fem stora': lejon, leopard, elefant, noshörning och buffel."
+  }
+ },
+ {
+  "id": "arrivals_tn",
+  "set": "arrivals",
+  "name": {
+   "en": "Tunisia",
+   "sv": "Tunisien"
+  },
+  "country": "TN",
+  "year": 2019,
+  "value": 9.4,
+  "fame": 3,
+  "fact": {
+   "en": "Luke Skywalker's home in Star Wars was filmed in Tunisia, and the film sets still attract fans.",
+   "sv": "Luke Skywalkers hem i Star Wars filmades i Tunisien, och filmkulisserna lockar fortfarande fans."
+  }
+ },
+ {
+  "id": "arrivals_be",
+  "set": "arrivals",
+  "name": {
+   "en": "Belgium",
+   "sv": "Belgien"
+  },
+  "country": "BE",
+  "year": 2019,
+  "value": 9.3,
+  "fame": 2,
+  "fact": {
+   "en": "Brussels' tiny statue Manneken Pis has a wardrobe of over 1,000 costumes, and tourists come to see what he is wearing.",
+   "sv": "Bryssels lilla staty Manneken Pis har en garderob med över 1 000 dräkter, och turister kommer för att se vad han har på sig."
+  }
+ },
+ {
+  "id": "arrivals_au",
+  "set": "arrivals",
+  "name": {
+   "en": "Australia",
+   "sv": "Australien"
+  },
+  "country": "AU",
+  "year": 2019,
+  "value": 9.5,
+  "fame": 1,
+  "fact": {
+   "en": "Australia is so big and far away that the average visitor stays for weeks, not days.",
+   "sv": "Australien är så stort och avlägset att besökare i snitt stannar i veckor, inte dagar."
+  }
+ },
+ {
+  "id": "arrivals_se",
+  "set": "arrivals",
+  "name": {
+   "en": "Sweden",
+   "sv": "Sverige"
+  },
+  "country": "SE",
+  "year": 2019,
+  "value": 7.6,
+  "fame": 2,
+  "fact": {
+   "en": "Many tourists in Sweden visit the Vasa Museum, home to a warship that sank on its first voyage in 1628.",
+   "sv": "Många turister i Sverige besöker Vasamuseet, med ett krigsskepp som sjönk på sin första resa 1628."
+  }
+ },
+ {
+  "id": "arrivals_ar",
+  "set": "arrivals",
+  "name": {
+   "en": "Argentina",
+   "sv": "Argentina"
+  },
+  "country": "AR",
+  "year": 2019,
+  "value": 7.4,
+  "fame": 2,
+  "fact": {
+   "en": "Visitors to Buenos Aires can watch tango danced in the streets of the colourful La Boca district.",
+   "sv": "Besökare i Buenos Aires kan se tango dansas på gatorna i det färgglada kvarteret La Boca."
+  }
+ },
+ {
+  "id": "arrivals_kh",
+  "set": "arrivals",
+  "name": {
+   "en": "Cambodia",
+   "sv": "Kambodja"
+  },
+  "country": "KH",
+  "year": 2019,
+  "value": 6.6,
+  "fame": 2,
+  "fact": {
+   "en": "Angkor Wat, Cambodia's biggest attraction, is the largest religious monument in the world and is even on the flag.",
+   "sv": "Angkor Wat, Kambodjas största sevärdhet, är världens största religiösa monument och finns till och med på flaggan."
+  }
+ },
+ {
+  "id": "arrivals_br",
+  "set": "arrivals",
+  "name": {
+   "en": "Brazil",
+   "sv": "Brasilien"
+  },
+  "country": "BR",
+  "year": 2019,
+  "value": 6.4,
+  "fame": 1,
+  "fact": {
+   "en": "Rio de Janeiro's Carnival draws millions of people to the streets every year.",
+   "sv": "Karnevalen i Rio de Janeiro lockar miljontals människor ut på gatorna varje år."
+  }
+ },
+ {
+  "id": "arrivals_no",
+  "set": "arrivals",
+  "name": {
+   "en": "Norway",
+   "sv": "Norge"
+  },
+  "country": "NO",
+  "year": 2019,
+  "value": 5.9,
+  "fame": 2,
+  "fact": {
+   "en": "Many tourists visit Norway to see the midnight sun in summer or the northern lights in winter.",
+   "sv": "Många turister besöker Norge för att se midnattssolen på sommaren eller norrskenet på vintern."
+  }
+ },
+ {
+  "id": "arrivals_co",
+  "set": "arrivals",
+  "name": {
+   "en": "Colombia",
+   "sv": "Colombia"
+  },
+  "country": "CO",
+  "year": 2019,
+  "value": 4.5,
+  "fame": 3,
+  "fact": {
+   "en": "Caño Cristales in Colombia is called 'the river of five colours' because of plants that turn it red, yellow and green.",
+   "sv": "Caño Cristales i Colombia kallas 'floden med fem färger' på grund av växter som färgar den röd, gul och grön."
+  }
+ },
+ {
+  "id": "arrivals_cu",
+  "set": "arrivals",
+  "name": {
+   "en": "Cuba",
+   "sv": "Kuba"
+  },
+  "country": "CU",
+  "year": 2019,
+  "value": 4.3,
+  "fame": 2,
+  "fact": {
+   "en": "Havana's streets are famous for colourful American cars from the 1950s, many now used as taxis for tourists.",
+   "sv": "Havannas gator är kända för färgglada amerikanska bilar från 1950-talet, många används i dag som turisttaxi."
+  }
+ },
+ {
+  "id": "arrivals_nz",
+  "set": "arrivals",
+  "name": {
+   "en": "New Zealand",
+   "sv": "Nya Zeeland"
+  },
+  "country": "NZ",
+  "year": 2019,
+  "value": 3.9,
+  "fame": 2,
+  "fact": {
+   "en": "The Hobbiton film set from The Lord of the Rings is one of New Zealand's most popular attractions.",
+   "sv": "Filmkulissen Hobbiton från Sagan om ringen är en av Nya Zeelands populäraste sevärdheter."
+  }
+ },
+ {
+  "id": "arrivals_fi",
+  "set": "arrivals",
+  "name": {
+   "en": "Finland",
+   "sv": "Finland"
+  },
+  "country": "FI",
+  "year": 2019,
+  "value": 3.3,
+  "fame": 2,
+  "fact": {
+   "en": "Finland has about 3 million saunas for 5.5 million people – Helsinki even has had a sauna inside a Burger King.",
+   "sv": "Finland har omkring 3 miljoner bastur för 5,5 miljoner invånare – i Helsingfors har det till och med funnits en bastu i en Burger King."
+  }
+ },
+ {
+  "id": "arrivals_is",
+  "set": "arrivals",
+  "name": {
+   "en": "Iceland",
+   "sv": "Island"
+  },
+  "country": "IS",
+  "year": 2019,
+  "value": 2.0,
+  "fame": 2,
+  "fact": {
+   "en": "Iceland gets about five times more tourists in a year than it has inhabitants.",
+   "sv": "Island får ungefär fem gånger fler turister på ett år än landet har invånare."
+  }
+ },
+ {
+  "id": "arrivals_ke",
+  "set": "arrivals",
+  "name": {
+   "en": "Kenya",
+   "sv": "Kenya"
+  },
+  "country": "KE",
+  "year": 2019,
+  "value": 2.0,
+  "fame": 3,
+  "fact": {
+   "en": "In Nairobi you can visit a giraffe centre where you feed giraffes by hand – right next to the capital.",
+   "sv": "I Nairobi kan man besöka ett giraffcenter och mata giraffer ur handen – precis intill huvudstaden."
+  }
+ },
+ {
+  "id": "arrivals_lk",
+  "set": "arrivals",
+  "name": {
+   "en": "Sri Lanka",
+   "sv": "Sri Lanka"
+  },
+  "country": "LK",
+  "year": 2019,
+  "value": 1.9,
+  "fame": 3,
+  "fact": {
+   "en": "Sri Lanka's train ride from Kandy to Ella through tea plantations is called one of the world's most beautiful.",
+   "sv": "Tågresan från Kandy till Ella genom teplantagerna på Sri Lanka kallas en av världens vackraste."
+  }
+ },
+ {
+  "id": "arrivals_mv",
+  "set": "arrivals",
+  "name": {
+   "en": "Maldives",
+   "sv": "Maldiverna"
+  },
+  "country": "MV",
+  "year": 2019,
+  "value": 1.7,
+  "fame": 2,
+  "fact": {
+   "en": "The Maldives gets more tourists than it has inhabitants. Many stay in bungalows built on stilts over the sea.",
+   "sv": "Maldiverna får fler turister än landet har invånare. Många bor i bungalower på pålar ute i havet."
+  }
+ },
+ {
+  "id": "arrivals_tz",
+  "set": "arrivals",
+  "name": {
+   "en": "Tanzania",
+   "sv": "Tanzania"
+  },
+  "country": "TZ",
+  "year": 2019,
+  "value": 1.5,
+  "fame": 3,
+  "fact": {
+   "en": "Many visitors to Tanzania climb Kilimanjaro, Africa's highest mountain, at 5,895 metres.",
+   "sv": "Många besökare i Tanzania bestiger Kilimanjaro, Afrikas högsta berg, 5 895 meter."
+  }
+ },
+ {
+  "id": "arrivals_np",
+  "set": "arrivals",
+  "name": {
+   "en": "Nepal",
+   "sv": "Nepal"
+  },
+  "country": "NP",
+  "year": 2019,
+  "value": 1.2,
+  "fame": 3,
+  "fact": {
+   "en": "Nepal has eight of the world's ten highest mountains, and many visitors come to trek in the Himalayas.",
+   "sv": "Nepal har åtta av världens tio högsta berg, och många besökare kommer för att vandra i Himalaya."
+  }
+ },
+ {
+  "id": "arrivals_ph",
+  "set": "arrivals",
+  "name": {
+   "en": "Philippines",
+   "sv": "Filippinerna"
+  },
+  "country": "PH",
+  "year": 2019,
+  "value": 8.3,
+  "fame": 2,
+  "fact": {
+   "en": "The Philippines has over 7,600 islands. Visitors to Bohol can see the Chocolate Hills and tiny tarsier primates.",
+   "sv": "Filippinerna har över 7 600 öar. På Bohol kan besökare se Chokladkullarna och de små spökdjuren."
+  }
+ }
+]

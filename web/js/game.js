@@ -28,6 +28,10 @@ export function numberAccuracy(guess, value, unit) {
     if (diff <= 2) return 1;
     return Math.max(0, 1 - Math.log10(diff / 2) / 2);
   }
+  if (unit === 'c') { // temperatures: within 1.5 °C is spot on, 11.5 °C off scores nothing
+    const diff = Math.abs(guess - value);
+    return diff <= 1.5 ? 1 : Math.max(0, 1 - (diff - 1.5) / 10);
+  }
   if (value === 0) return Math.max(0, 1 - Math.abs(guess) / 10);
   if (guess <= 0 || value < 0) return Math.max(0, 1 - Math.abs(guess - value) / Math.abs(value * 2));
   const r = Math.abs(Math.log(guess / value));
@@ -105,7 +109,8 @@ export function cpuAnswer(cpu, q, diffMul, centres, neighbours) {
     case 'number': {
       const v = q.number.value;
       const spread = right ? 0.08 : 0.5 + Math.random() * 1.5 * (1.2 - cpu.skill);
-      if (q.number.unit === 'year') ans = { number: Math.round(v + (Math.random() * 2 - 1) * (right ? 2 : 30 + 200 * (1 - cpu.skill))) };
+      if (q.number.unit === 'c') ans = { number: Math.round(v + (Math.random() * 2 - 1) * (right ? 1 : 3 + 12 * (1 - cpu.skill))) };
+      else if (q.number.unit === 'year') ans = { number: Math.round(v + (Math.random() * 2 - 1) * (right ? 2 : 30 + 200 * (1 - cpu.skill))) };
       else ans = { number: Math.max(q.number.min, v * Math.exp((Math.random() * 2 - 1) * spread)) };
       break;
     }
