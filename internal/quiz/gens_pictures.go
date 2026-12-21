@@ -12,11 +12,13 @@ var pictureCats = map[string][]string{
 	"food":           {"food", "drinks", "baking"},
 	"animals":        {"animals", "pets"},
 	"infrastructure": {"vehicles"},
-	"culture":        {"houses", "artefacts"},
+	"culture":        {"houses", "artefacts", "instruments", "clothing"},
+	"physical":       {"plants"},
+	"sport":          {"sports"},
 }
 
 func init() {
-	for _, cat := range []string{"science", "food", "animals", "infrastructure", "culture"} {
+	for _, cat := range []string{"science", "food", "animals", "infrastructure", "culture", "physical", "sport"} {
 		sub := pictureCats[cat]
 		register(
 			Generator{Kind: "photo_name_" + cat, Cat: cat, Strict: false, Mode: ModeChoice, Weight: 1.2, Fn: func(g *gen) *Question { return genPictureName(g, sub) }},
