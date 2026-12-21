@@ -20,6 +20,12 @@ func testEngine(t *testing.T) *Engine {
 	for _, f := range db.Foods {
 		f.Image = "/img/food/" + f.ID + ".webp"
 	}
+	for _, l := range db.Landmarks {
+		l.Image = "/img/landmarks/" + l.ID + ".webp"
+	}
+	for _, an := range db.Animals {
+		an.Image = "/img/animals/" + an.ID + ".webp"
+	}
 	return New(db)
 }
 

@@ -12,10 +12,11 @@ Owlington and his tiny globe friend Globby.
   borders, landscapes, landmarks, population, records and more. Questions are
   generated from the data, so a game rarely repeats: 212 countries, about 2600
   cities, 387 physical features, 126 landmarks, 820 hand-written
-  bilingual trivia questions and 309 photo subjects.
+  bilingual trivia questions and 576 photo subjects.
 * **Photo questions** — "What is this?" and "Where does this come from?"
   with freely licensed Wikimedia Commons photos of minerals and metals,
-  drinks, baking, dishes, pets, animals, vehicles, houses and artefacts.
+  drinks, baking, dishes, pets, animals, plants, vehicles, houses,
+  artefacts, musical instruments, clothing and sports.
 * **Learn as you play** — every answer is shown on the map with a short,
   often silly, fact. The results screen lists what you learned, with a
   green tick for what you got right and a red cross for what you missed.

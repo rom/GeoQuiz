@@ -29,7 +29,7 @@ image files.
 | `internal/data/curated/landmarks.json` | 126 landmarks with city, country, coordinates, year, height and a fact |
 | `internal/data/curated/animals.json` | 69 animals with native countries and national-animal status |
 | `internal/data/curated/foods.json` | 76 national dishes |
-| `internal/data/curated/pictures.json` | 309 photo subjects in nine sets (minerals and metals, drinks, baking, food, pets, animals, vehicles, houses and buildings, artefacts) with English and Swedish names, a country where one fits, fame 1–5 and a fact; used by the "What is this?" and "Where does this come from?" photo questions |
+| `internal/data/curated/pictures.json` | 576 photo subjects in thirteen sets (minerals and metals, drinks, baking, food, pets, animals, plants, vehicles, houses and buildings, artefacts, musical instruments, clothing, sports) with English and Swedish names, a country where one fits, fame 1–5 and a fact; used by the "What is this?" and "Where does this come from?" photo questions. `ask` says which of the two an item may be used for (photos that show the name on a label are only asked "where from"); `image` names a Commons file when the article's lead image is not free or not a good picture of the subject |
 | `internal/data/curated/countryfacts.json` | currency, languages, driving side, calling code, TLD, time zones, national day, longest railway … for 172 countries |
 | `internal/data/curated/trivia_*.json` | 820 hand-written bilingual questions with four options, difficulty, category, scope tags and an explanatory fact |
 | `web/data/countries.geojson` | simplified outlines for the map layers and offline mode |
