@@ -169,12 +169,18 @@ def main():
             continue
         os.makedirs(os.path.join(WEB, "img", d), exist_ok=True)
         for x in json.load(open(path, encoding="utf-8")):
-            if x.get("wiki") and (ids is None or x["id"] in ids) and (a.force or not any(os.path.exists(os.path.join(WEB, "img", d, x["id"] + e)) for e in (".webp", ".jpg", ".png"))):
+            if not x.get("wiki") or (ids is not None and x["id"] not in ids):
+                continue
+            have = any(os.path.exists(os.path.join(WEB, "img", d, x["id"] + e)) for e in (".webp", ".jpg", ".png"))
+            # a photo is replaced when the item names a different Commons file than the one credited
+            page = urllib.parse.unquote((credits.get(f"{d}/{x['id']}") or {}).get("page", "")).replace(" ", "_")
+            changed = have and x.get("image") and not page.endswith("File:" + x["image"].replace(" ", "_"))
+            if a.force or not have or changed:
                 todo.append((d, x))
     if a.missing:
         for d, x in todo:
             print(f"{d}/{x['id']}\t{x['wiki']}")
-        print(f"{len(todo)} without a photo", file=sys.stderr)
+        print(f"{len(todo)} without a photo or with a new photo chosen", file=sys.stderr)
         return
     print(f"{len(todo)} to fetch", flush=True)
     if not todo:
