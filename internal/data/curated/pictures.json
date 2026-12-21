@@ -1834,7 +1834,6 @@
     "image": "Paczki.jpg",
     "country": "PL",
     "ask": [
-      "name",
       "country"
     ],
     "fame": 3,
