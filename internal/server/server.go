@@ -131,22 +131,22 @@ func (s *Server) health(w http.ResponseWriter, r *http.Request) {
 func (s *Server) clientConfig(w http.ResponseWriter, r *http.Request) {
 	writeJSON(w, http.StatusOK, map[string]any{
 		"version": s.version, "defaultLang": s.cfg.DefaultLang, "units": s.cfg.Units, "demo": s.cfg.Demo,
-		"map": map[string]string{"provider": s.cfg.MapProvider, "styleURL": s.cfg.MapStyleURL, "tileURL": s.cfg.TileURL, "protomapsKey": s.cfg.ProtomapsKey},
+		"map":    map[string]string{"provider": s.cfg.MapProvider, "styleURL": s.cfg.MapStyleURL, "tileURL": s.cfg.TileURL, "protomapsKey": s.cfg.ProtomapsKey},
 		"arcade": s.cfg.ArcadeLauncher, "online": s.cfg.MaxRooms > 0, "maxPlayers": s.cfg.MaxPlayersPerRoom,
 	})
 }
 
 type countryMeta struct {
-	Code      string   `json:"code"`
-	Name      quiz.T   `json:"name"`
-	Capital   quiz.T   `json:"capital,omitempty"`
-	Continent string   `json:"continent"`
-	Regions   []string `json:"regions"`
-	Fame      int      `json:"fame"`
-	Lat       float64  `json:"lat"`
-	Lon       float64  `json:"lon"`
+	Code      string    `json:"code"`
+	Name      quiz.T    `json:"name"`
+	Capital   quiz.T    `json:"capital,omitempty"`
+	Continent string    `json:"continent"`
+	Regions   []string  `json:"regions"`
+	Fame      int       `json:"fame"`
+	Lat       float64   `json:"lat"`
+	Lon       float64   `json:"lon"`
 	BBox      []float64 `json:"bbox"`
-	Pop       int64    `json:"pop"`
+	Pop       int64     `json:"pop"`
 }
 
 func (s *Server) buildMeta() []byte {

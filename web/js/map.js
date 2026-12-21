@@ -167,6 +167,7 @@ export class QuizMap {
 
   fit(bbox, opts = {}) {
     if (!bbox || bbox.length !== 4 || !this.map) return;
+    this.map.resize();
     let [w, s, e, n] = bbox;
     s = Math.max(s, -80); n = Math.min(n, 84);
     if (e - w > 300) { this.map.easeTo({ center: [15, 25], zoom: this.worldZoom(), duration: opts.duration ?? 900 }); return; }
@@ -256,7 +257,7 @@ export class QuizMap {
     if (correctCode) this.setFilter('gq-good', [correctCode]);
     if (wrongCode && wrongCode !== correctCode) this.setFilter('gq-bad', [wrongCode]);
     const feats = [];
-    for (const m of r.markers || []) this.marker(m.lat, m.lon, { label: m.label, kind: m.kind || 'answer', cls: 'reveal' });
+    for (const m of r.markers || []) this.marker(m.lat, m.lon, { label: m.label, kind: m.kind || 'answer', cls: 'answer' });
     if (q.target) {
       this.marker(q.target.lat, q.target.lon, { label: q.target.label, kind: 'answer', cls: 'target' });
       if (q.tolerance) feats.push(circle(q.target.lat, q.target.lon, q.tolerance));

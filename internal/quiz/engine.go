@@ -659,6 +659,19 @@ func unionBBox(cs []*data.Country) []float64 {
 		if len(c.BBox) != 4 {
 			continue
 		}
+		if c.BBox[2]-c.BBox[0] > 40 && len(cs) > 1 {
+			// huge or antimeridian-crossing countries (Russia, Fiji, Kiribati…)
+			// would stretch the view: use a box around the capital instead
+			lat, lon := c.Lat, c.Lon
+			if c.CapLat != nil && c.CapLon != nil {
+				lat, lon = *c.CapLat, *c.CapLon
+			}
+			b[0] = math.Min(b[0], lon-6)
+			b[1] = math.Min(b[1], lat-4)
+			b[2] = math.Max(b[2], lon+6)
+			b[3] = math.Max(b[3], lat+4)
+			continue
+		}
 		b[0] = math.Min(b[0], c.BBox[0])
 		b[1] = math.Min(b[1], c.BBox[1])
 		b[2] = math.Max(b[2], c.BBox[2])

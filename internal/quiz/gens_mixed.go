@@ -357,6 +357,10 @@ func genAnimalWhere(g *gen) *Question {
 		wrong = g.distractorCountries(right, 6, excl(an.Native...), func(x *data.Country) bool { return !slices.Contains(an.Continents, x.Continent) })
 	}
 	q := &Question{ID: "animal_where:" + an.ID, Prompt: tr("animal_where", nil), Media: &Media{Kind: "image", Src: an.Image, Credit: "animals/" + an.ID}}
+	if an.Image == "" {
+		q.Prompt = tr("animal_where_named", []any{an.Name})
+		q.Media = nil
+	}
 	q.Reveal = Reveal{Highlight: an.Native, BBox: right.BBox, Fact: concat(T{"en": an.Name["en"] + "!", "sv": an.Name.Get("sv") + "!"}, an.Fact)}
 	return g.choice(q, countryOpt(right), countryOpts(wrong))
 }

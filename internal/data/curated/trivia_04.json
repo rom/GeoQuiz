@@ -90,7 +90,7 @@
   "regions": [
    "Southeast Asia"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "Pho, a noodle soup, is the national dish of which country?",
    "sv": "Pho, en nudelsoppa, är nationalrätt i vilket land?"
@@ -127,7 +127,7 @@
   "regions": [
    "Southeast Asia"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "The Komodo dragon, the largest living lizard, lives in which country?",
    "sv": "Komodovaranen, världens största nu levande ödla, lever i vilket land?"
@@ -246,7 +246,7 @@
   "regions": [
    "Southeast Asia"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "Borobudur, the world's largest Buddhist temple, is on which island?",
    "sv": "Borobudur, världens största buddhistiska tempel, ligger på vilken ö?"
@@ -285,7 +285,7 @@
   "regions": [
    "Southeast Asia"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "The Petronas Twin Towers are in which city?",
    "sv": "Petronas Twin Towers ligger i vilken stad?"
@@ -366,7 +366,7 @@
   "regions": [
    "Southeast Asia"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "Wild orangutans live only on which two islands?",
    "sv": "Vilda orangutanger lever bara på vilka två öar?"
@@ -522,7 +522,7 @@
   "regions": [
    "Southeast Asia"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "Roughly how many islands make up the Philippines?",
    "sv": "Ungefär hur många öar består Filippinerna av?"
@@ -760,7 +760,7 @@
   "regions": [
    "Middle East"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "Which fragrant resin, a gift in the Christmas story, has been harvested in southern Oman for thousands of years?",
    "sv": "Vilket doftande harts, en gåva i julberättelsen, har skördats i södra Oman i tusentals år?"
@@ -905,7 +905,7 @@
   "continents": [
    "Asia"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "What does the name 'Himalaya' mean in Sanskrit?",
    "sv": "Vad betyder namnet 'Himalaya' på sanskrit?"
@@ -947,7 +947,7 @@
   "regions": [
    "Southeast Asia"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "The Mekong River flows through how many countries?",
    "sv": "Genom hur många länder rinner Mekongfloden?"
@@ -1096,7 +1096,7 @@
   "regions": [
    "Pacific"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "What is the capital of Papua New Guinea?",
    "sv": "Vilken är huvudstaden i Papua Nya Guinea?"
@@ -1135,7 +1135,7 @@
   "regions": [
    "Pacific"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "What is the capital of Fiji?",
    "sv": "Vilken är huvudstaden i Fiji?"
@@ -1502,7 +1502,7 @@
   "continents": [
    "Oceania"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "Which strange Australian mammal lays eggs and has a duck-like bill?",
    "sv": "Vilket märkligt australiskt däggdjur lägger ägg och har en näbb som en anka?"
@@ -1750,7 +1750,7 @@
   "continents": [
    "Oceania"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "The Indian Pacific train crosses Australia between Sydney and which city?",
    "sv": "Tåget Indian Pacific korsar Australien mellan Sydney och vilken stad?"
@@ -1858,7 +1858,7 @@
   "continents": [
    "Oceania"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "What is Australia's longest river?",
    "sv": "Vilken är Australiens längsta flod?"
@@ -2000,7 +2000,7 @@
   "continents": [
    "Oceania"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "Vegemite, a salty dark spread made from yeast extract, is iconic in which country?",
    "sv": "Vegemite, ett salt mörkt pålägg av jästextrakt, är ikoniskt i vilket land?"
@@ -2034,7 +2034,7 @@
   "continents": [
    "Oceania"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "Canberra was designed by which American architect couple after an international competition in 1912?",
    "sv": "Canberra ritades av vilket amerikanskt arkitektpar efter en internationell tävling 1912?"
@@ -2208,7 +2208,7 @@
   "continents": [
    "Oceania"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "New Zealand has about 5 million people. Roughly how many sheep?",
    "sv": "Nya Zeeland har cirka 5 miljoner invånare. Ungefär hur många får?"
@@ -2276,7 +2276,7 @@
   "continents": [
    "Oceania"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "The 'Lord of the Rings' films were shot mainly in which country?",
    "sv": "'Sagan om ringen'-filmerna spelades främst in i vilket land?"
@@ -2348,7 +2348,7 @@
    "Oceania",
    "Asia"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "The kiwifruit was made famous by New Zealand, but where does it originally come from?",
    "sv": "Kiwifrukten blev känd genom Nya Zeeland, men var kommer den ursprungligen ifrån?"
@@ -2617,7 +2617,7 @@
   "regions": [
    "Pacific"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "Roughly how many islands make up Fiji?",
    "sv": "Ungefär hur många öar består Fiji av?"
@@ -2661,7 +2661,7 @@
    "Pacific",
    "Southeast Asia"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "New Guinea, shared by Papua New Guinea and Indonesia, is the world's ... largest island?",
    "sv": "Nya Guinea, som delas av Papua Nya Guinea och Indonesien, är världens ... största ö?"
@@ -2697,7 +2697,7 @@
   "continents": [
    "Antarctica"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "Which is the largest desert in the world?",
    "sv": "Vilken är världens största öken?"
@@ -2951,7 +2951,7 @@
   "continents": [
    "Antarctica"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "Which is the largest ice shelf in Antarctica, about the size of France?",
    "sv": "Vilken är Antarktis största ishylla, ungefär lika stor som Frankrike?"
@@ -3023,7 +3023,7 @@
   "continents": [
    "Antarctica"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "The research station at the geographic South Pole is named after which two explorers?",
    "sv": "Forskningsstationen på den geografiska sydpolen är uppkallad efter vilka två upptäcktsresande?"
@@ -3058,7 +3058,7 @@
   "regions": [
    "Arctic"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "What is under your feet at the geographic North Pole?",
    "sv": "Vad har man under fötterna på den geografiska nordpolen?"
@@ -3467,7 +3467,7 @@
   "regions": [
    "Sahel"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "What is the capital of Senegal?",
    "sv": "Vilken är huvudstaden i Senegal?"
@@ -3575,7 +3575,7 @@
   "continents": [
    "Africa"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "What is the capital of Uganda?",
    "sv": "Vilken är huvudstaden i Uganda?"
@@ -3611,7 +3611,7 @@
   "continents": [
    "Africa"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "What is the capital of Zimbabwe?",
    "sv": "Vilken är huvudstaden i Zimbabwe?"
@@ -3683,7 +3683,7 @@
   "continents": [
    "Africa"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "What is the capital of Namibia?",
    "sv": "Vilken är huvudstaden i Namibia?"
@@ -3719,7 +3719,7 @@
   "continents": [
    "Africa"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "What is the capital of Rwanda?",
    "sv": "Vilken är huvudstaden i Rwanda?"
@@ -3758,7 +3758,7 @@
   "regions": [
    "Sahel"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "What is the capital of Burkina Faso?",
    "sv": "Vilken är huvudstaden i Burkina Faso?"
@@ -3905,7 +3905,7 @@
   "continents": [
    "Africa"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "What is the highest mountain in Africa?",
    "sv": "Vilket är Afrikas högsta berg?"
@@ -4097,7 +4097,7 @@
   "continents": [
    "Africa"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "What is the largest lake in Africa?",
    "sv": "Vilken är Afrikas största sjö?"
@@ -4136,7 +4136,7 @@
   "continents": [
    "Africa"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "Lake Tanganyika is the world's second deepest lake and also what?",
    "sv": "Tanganyikasjön är världens näst djupaste sjö och även vad?"
@@ -4288,7 +4288,7 @@
   "continents": [
    "Africa"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "Wild lemurs live only on which island?",
    "sv": "Vilda lemurer lever bara på vilken ö?"
@@ -4398,7 +4398,7 @@
   "continents": [
    "Africa"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "Which mountain range stretches across Morocco, Algeria and Tunisia?",
    "sv": "Vilken bergskedja sträcker sig genom Marocko, Algeriet och Tunisien?"
@@ -4582,7 +4582,7 @@
   "continents": [
    "Africa"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "How many sovereign countries are there in Africa (UN members)?",
    "sv": "Hur många självständiga länder finns det i Afrika (FN-medlemmar)?"
@@ -4765,7 +4765,7 @@
   "regions": [
    "Sahel"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "The Gambia, mainland Africa's smallest country, is shaped around what?",
    "sv": "Gambia, fastlandsafrikas minsta land, är format kring vad?"
@@ -5000,7 +5000,7 @@
    "Middle East",
    "Mediterranean"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "The Suez Canal connects the Mediterranean with which sea?",
    "sv": "Suezkanalen förbinder Medelhavet med vilket hav?"
@@ -5075,7 +5075,7 @@
   "regions": [
    "Sahel"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "The legendary desert city of Timbuktu, once a great centre of learning, is in which country?",
    "sv": "Den legendariska ökenstaden Timbuktu, en gång ett stort lärdomscentrum, ligger i vilket land?"
@@ -5153,7 +5153,7 @@
   "regions": [
    "Sahel"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "Mansa Musa, often called the richest person in history, ruled which empire?",
    "sv": "Mansa Musa, ofta kallad historiens rikaste person, styrde vilket rike?"
@@ -5189,7 +5189,7 @@
   "continents": [
    "Africa"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "On which island was Nelson Mandela imprisoned for 18 years?",
    "sv": "På vilken ö satt Nelson Mandela fängslad i 18 år?"

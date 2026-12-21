@@ -94,7 +94,7 @@
    "Nordic",
    "Arctic"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "What is the capital of Greenland?",
    "sv": "Vilken är Grönlands huvudstad?"
@@ -134,7 +134,7 @@
    "Nordic",
    "Arctic"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "About how many people live in Greenland?",
    "sv": "Ungefär hur många människor bor på Grönland?"
@@ -257,7 +257,7 @@
   "regions": [
    "Nordic"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "What is the capital of the Faroe Islands?",
    "sv": "Vilken är Färöarnas huvudstad?"
@@ -335,7 +335,7 @@
   "regions": [
    "Nordic"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "How many main islands make up the Faroe Islands?",
    "sv": "Hur många huvudöar består Färöarna av?"
@@ -617,7 +617,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "Before making phones, the Finnish company Nokia started in 1865 as what?",
    "sv": "Innan Nokia gjorde telefoner startade det finska företaget 1865 som vad?"
@@ -658,7 +658,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "Finland's highest point is on the slope of a fell whose summit is in Norway. What is it called?",
    "sv": "Finlands högsta punkt ligger på sluttningen av ett fjäll vars topp ligger i Norge. Vad heter det?"
@@ -934,7 +934,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "Which island sea fortress outside Helsinki is a UNESCO World Heritage Site?",
    "sv": "Vilken sjöfästning på öar utanför Helsingfors är världsarv?"
@@ -1088,7 +1088,7 @@
   "regions": [
    "Nordic"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "Iceland's parliament, the Althing, was founded in which year, making it one of the oldest in the world?",
    "sv": "Islands parlament, Alltinget, grundades vilket år och är därmed ett av världens äldsta?"
@@ -1131,7 +1131,7 @@
   "regions": [
    "Nordic"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "The English word 'geyser' comes from a hot spring in which country?",
    "sv": "Ordet 'gejser' kommer från en varm källa i vilket land?"
@@ -1170,7 +1170,7 @@
   "regions": [
    "Nordic"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "In 2010, the eruption of which Icelandic volcano grounded flights across Europe?",
    "sv": "Utbrottet i vilken isländsk vulkan stoppade flygtrafiken i Europa 2010?"
@@ -1324,7 +1324,7 @@
   "regions": [
    "Nordic"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "Most Icelanders don't have family surnames. What do their last names usually show instead?",
    "sv": "De flesta islänningar har inga släktnamn. Vad visar deras efternamn i stället?"
@@ -2026,7 +2026,7 @@
    "EU",
    "Balkans"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "What is the capital of Bulgaria?",
    "sv": "Vilken är huvudstaden i Bulgarien?"
@@ -2106,7 +2106,7 @@
    "EU",
    "Balkans"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "What is the capital of Slovenia?",
    "sv": "Vilken är huvudstaden i Slovenien?"
@@ -2145,7 +2145,7 @@
   "regions": [
    "EU"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "What is the capital of Slovakia?",
    "sv": "Vilken är huvudstaden i Slovakien?"
@@ -2184,7 +2184,7 @@
   "regions": [
    "Balkans"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "What is the capital of Serbia?",
    "sv": "Vilken är huvudstaden i Serbien?"
@@ -2223,7 +2223,7 @@
   "regions": [
    "Balkans"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "What is the capital of Bosnia and Herzegovina?",
    "sv": "Vilken är huvudstaden i Bosnien och Hercegovina?"
@@ -2262,7 +2262,7 @@
   "regions": [
    "Balkans"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "What is the capital of Montenegro?",
    "sv": "Vilken är huvudstaden i Montenegro?"
@@ -2301,7 +2301,7 @@
   "regions": [
    "Balkans"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "What is the capital of North Macedonia?",
    "sv": "Vilken är huvudstaden i Nordmakedonien?"
@@ -2340,7 +2340,7 @@
   "regions": [
    "Balkans"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "What is the capital of Albania?",
    "sv": "Vilken är huvudstaden i Albanien?"
@@ -2376,7 +2376,7 @@
   "continents": [
    "Europe"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "What is the capital of Moldova?",
    "sv": "Vilken är huvudstaden i Moldavien?"
@@ -2412,7 +2412,7 @@
   "continents": [
    "Europe"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "What is the capital of Belarus?",
    "sv": "Vilken är huvudstaden i Belarus?"
@@ -2488,7 +2488,7 @@
    "EU",
    "Baltics"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "What is the capital of Lithuania?",
    "sv": "Vilken är huvudstaden i Litauen?"
@@ -2528,7 +2528,7 @@
    "EU",
    "Baltics"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "What is the capital of Latvia?",
    "sv": "Vilken är huvudstaden i Lettland?"
@@ -2568,7 +2568,7 @@
    "EU",
    "Baltics"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "What is the capital of Estonia?",
    "sv": "Vilken är huvudstaden i Estland?"
@@ -2646,7 +2646,7 @@
   "regions": [
    "EU"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "What is the capital of Cyprus?",
    "sv": "Vilken är huvudstaden i Cypern?"
@@ -2685,7 +2685,7 @@
   "regions": [
    "Alps"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "What is the capital of Liechtenstein?",
    "sv": "Vilken är huvudstaden i Liechtenstein?"
@@ -2724,7 +2724,7 @@
   "regions": [
    "Iberia"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "What is the capital of Andorra?",
    "sv": "Vilken är huvudstaden i Andorra?"
@@ -2840,7 +2840,7 @@
    "EU",
    "Alps"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "What is the highest mountain in the Alps?",
    "sv": "Vilket är Alpernas högsta berg?"
@@ -3057,7 +3057,7 @@
    "Alps",
    "EU"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "The pyramid-shaped Matterhorn lies on the border between Switzerland and which country?",
    "sv": "Det pyramidformade Matterhorn ligger på gränsen mellan Schweiz och vilket land?"
@@ -3136,7 +3136,7 @@
   "regions": [
    "EU"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "Which Roman town was buried by Mount Vesuvius in AD 79?",
    "sv": "Vilken romersk stad begravdes av Vesuvius år 79 e.Kr.?"
@@ -3172,7 +3172,7 @@
   "continents": [
    "Europe"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "What is the largest lake entirely in Europe?",
    "sv": "Vilken är den största sjön helt i Europa?"
@@ -3295,7 +3295,7 @@
    "Iberia",
    "Mediterranean"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "The Strait of Gibraltar separates Europe from which continent?",
    "sv": "Gibraltar sund skiljer Europa från vilken kontinent?"
@@ -3534,7 +3534,7 @@
   "regions": [
    "British Isles"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "The Giant's Causeway, made of about 40,000 basalt columns, is in which part of the UK?",
    "sv": "Giant's Causeway, med cirka 40 000 basaltpelare, ligger i vilken del av Storbritannien?"
@@ -3885,7 +3885,7 @@
    "EU",
    "Benelux"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "Luxembourg is the world's only remaining what?",
    "sv": "Luxemburg är världens enda kvarvarande vad?"
@@ -3961,7 +3961,7 @@
   "continents": [
    "Europe"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "Which tiny country on the French Riviera is famous for its casino and a Formula 1 street race?",
    "sv": "Vilket litet land vid Franska rivieran är känt för sitt kasino och en Formel 1-gatutävling?"
@@ -3997,7 +3997,7 @@
   "continents": [
    "Europe"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "Which microstate surrounded by Italy claims to be the world's oldest republic, founded in 301?",
    "sv": "Vilken mikrostat omgiven av Italien hävdar att den är världens äldsta republik, grundad 301?"
@@ -4074,7 +4074,7 @@
   "regions": [
    "EU"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "The Maltese language is unique in the EU because it is what?",
    "sv": "Maltesiska är unikt inom EU eftersom det är vad?"
@@ -4276,7 +4276,7 @@
    "EU",
    "Balkans"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "The ancient Olympic Games were held at Olympia in which country?",
    "sv": "De antika olympiska spelen hölls i Olympia i vilket land?"
@@ -4315,7 +4315,7 @@
   "regions": [
    "EU"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "Which Italian city is built on more than 100 small islands in a lagoon, with canals instead of streets?",
    "sv": "Vilken italiensk stad är byggd på över 100 små öar i en lagun, med kanaler i stället för gator?"
@@ -4552,7 +4552,7 @@
    "EU",
    "Iberia"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "The Alhambra, a Moorish palace and fortress, is in which Spanish city?",
    "sv": "Alhambra, ett moriskt palats och fästning, ligger i vilken spansk stad?"
@@ -4995,7 +4995,7 @@
    "EU",
    "Iberia"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "Lisbon's Vasco da Gama Bridge, one of Europe's longest, crosses which river?",
    "sv": "Lissabons Vasco da Gama-bro, en av Europas längsta, korsar vilken flod?"
@@ -5233,7 +5233,7 @@
   "regions": [
    "EU"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "Napoleon Bonaparte was born on which island?",
    "sv": "På vilken ö föddes Napoleon Bonaparte?"
@@ -5309,7 +5309,7 @@
   "regions": [
    "EU"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "Camembert cheese originally comes from which French region?",
    "sv": "Camembert kommer ursprungligen från vilken fransk region?"

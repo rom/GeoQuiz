@@ -9,7 +9,7 @@
   "continents": [
    "Africa"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "How many official languages does South Africa have?",
    "sv": "Hur många officiella språk har Sydafrika?"
@@ -48,7 +48,7 @@
   "continents": [
    "Africa"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "Afrikaans, spoken in South Africa and Namibia, developed mainly from which European language?",
    "sv": "Afrikaans, som talas i Sydafrika och Namibia, utvecklades främst ur vilket europeiskt språk?"
@@ -324,7 +324,7 @@
   "continents": [
    "Africa"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "Which is the fastest land animal, found mainly in Africa?",
    "sv": "Vilket är det snabbaste landdjuret, som främst finns i Afrika?"
@@ -356,7 +356,7 @@
   "continents": [
    "Africa"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "Which is the largest bird in the world, native to Africa?",
    "sv": "Vilken är världens största fågel, hemmahörande i Afrika?"
@@ -390,7 +390,7 @@
   "continents": [
    "Africa"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "The dodo, a flightless bird that went extinct in the 1600s, lived only on which island?",
    "sv": "Dronten, en flygoförmögen fågel som dog ut på 1600-talet, levde bara på vilken ö?"
@@ -426,7 +426,7 @@
   "continents": [
    "Africa"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "Zanzibar, off Tanzania, is famous as the 'Spice Island', especially for which spice?",
    "sv": "Zanzibar utanför Tanzania är känt som 'kryddön', särskilt för vilken krydda?"
@@ -639,7 +639,7 @@
   "continents": [
    "Africa"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "'Nollywood' is the nickname for the film industry of which country?",
    "sv": "'Nollywood' är smeknamnet på filmindustrin i vilket land?"
@@ -1069,7 +1069,7 @@
   "continents": [
    "South America"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "What is the capital of Paraguay?",
    "sv": "Vilken är huvudstaden i Paraguay?"
@@ -1105,7 +1105,7 @@
   "continents": [
    "South America"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "What is the capital of Guyana?",
    "sv": "Vilken är huvudstaden i Guyana?"
@@ -1141,7 +1141,7 @@
   "continents": [
    "South America"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "What is the capital of Suriname?",
    "sv": "Vilken är huvudstaden i Surinam?"
@@ -1585,7 +1585,7 @@
   "continents": [
    "South America"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "Ecuador is named after what?",
    "sv": "Ecuador är uppkallat efter vad?"
@@ -1661,7 +1661,7 @@
   "regions": [
    "Pacific"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "The giant stone heads called moai are on Easter Island, which belongs to which country?",
    "sv": "De jättelika stenhuvudena moai finns på Påskön, som tillhör vilket land?"
@@ -1912,7 +1912,7 @@
   "continents": [
    "South America"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "The Río de la Plata between Argentina and Uruguay is considered the widest what in the world?",
    "sv": "Río de la Plata mellan Argentina och Uruguay anses vara världens bredaste vad?"
@@ -2020,7 +2020,7 @@
   "continents": [
    "South America"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "The Nazca Lines – giant drawings of animals in the desert – are best seen from where?",
    "sv": "Nazcalinjerna – jättelika djurfigurer i öknen – syns bäst varifrån?"
@@ -2198,7 +2198,7 @@
   "continents": [
    "South America"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "Which country produces the most coffee in the world?",
    "sv": "Vilket land producerar mest kaffe i världen?"
@@ -2269,7 +2269,7 @@
   "continents": [
    "South America"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "'Mate', a herbal drink sipped through a metal straw from a gourd, is especially popular in which countries?",
    "sv": "'Mate', en örtdryck som sugs genom ett metallsugrör ur en kalebass, är särskilt populär i vilka länder?"
@@ -2304,7 +2304,7 @@
   "continents": [
    "South America"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "The potato was first domesticated in which region?",
    "sv": "Var odlades potatisen först?"
@@ -2407,7 +2407,7 @@
   "continents": [
    "South America"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "Which woolly animals are used as pack animals in the Andes?",
    "sv": "Vilka ulliga djur används som packdjur i Anderna?"
@@ -2444,7 +2444,7 @@
   "continents": [
    "South America"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "Which South American animal is the largest rodent in the world?",
    "sv": "Vilket sydamerikanskt djur är världens största gnagare?"
@@ -2517,7 +2517,7 @@
   "continents": [
    "South America"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "In which South American region can you see wild Magellanic penguins?",
    "sv": "I vilken sydamerikansk region kan man se vilda magellanpingviner?"
@@ -2737,7 +2737,7 @@
   "continents": [
    "South America"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "Lionel Messi was born in which Argentine city?",
    "sv": "I vilken argentinsk stad föddes Lionel Messi?"
@@ -2773,7 +2773,7 @@
   "continents": [
    "South America"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "Bolivia is named after which independence hero?",
    "sv": "Bolivia är uppkallat efter vilken frihetshjälte?"
@@ -2986,7 +2986,7 @@
   "continents": [
    "South America"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "Which great river flows through Venezuela into the Atlantic?",
    "sv": "Vilken stor flod rinner genom Venezuela ut i Atlanten?"
@@ -3020,7 +3020,7 @@
   "continents": [
    "South America"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "Which of these animals does NOT live wild in South America?",
    "sv": "Vilket av dessa djur lever INTE vilt i Sydamerika?"
@@ -3282,7 +3282,7 @@
   "regions": [
    "Central America"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "What is the capital of Costa Rica?",
    "sv": "Vilken är huvudstaden i Costa Rica?"
@@ -3321,7 +3321,7 @@
   "regions": [
    "Central America"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "What is the capital of Guatemala?",
    "sv": "Vilken är huvudstaden i Guatemala?"
@@ -3360,7 +3360,7 @@
   "regions": [
    "Central America"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "What is the capital of Honduras?",
    "sv": "Vilken är huvudstaden i Honduras?"
@@ -3399,7 +3399,7 @@
   "regions": [
    "Central America"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "What is the capital of Nicaragua?",
    "sv": "Vilken är huvudstaden i Nicaragua?"
@@ -3477,7 +3477,7 @@
   "regions": [
    "Caribbean"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "What is the capital of Haiti?",
    "sv": "Vilken är huvudstaden i Haiti?"
@@ -3516,7 +3516,7 @@
   "regions": [
    "Caribbean"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "What is the capital of the Dominican Republic?",
    "sv": "Vilken är huvudstaden i Dominikanska republiken?"
@@ -3555,7 +3555,7 @@
   "regions": [
    "Caribbean"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "What is the capital of the Bahamas?",
    "sv": "Vilken är huvudstaden i Bahamas?"
@@ -3667,7 +3667,7 @@
   "continents": [
    "North America"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "Which river flows south through the USA to New Orleans and the Gulf of Mexico?",
    "sv": "Vilken flod rinner söderut genom USA till New Orleans och Mexikanska golfen?"
@@ -4223,7 +4223,7 @@
   "continents": [
    "North America"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "Historic Route 66 ran from Chicago to which Californian city area?",
    "sv": "Den historiska Route 66 gick från Chicago till vilket område i Kalifornien?"
@@ -4437,7 +4437,7 @@
   "continents": [
    "North America"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "Which country produces most of the world's maple syrup?",
    "sv": "Vilket land producerar det mesta av världens lönnsirap?"
@@ -4547,7 +4547,7 @@
   "continents": [
    "North America"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "Which animal is a national symbol of Canada and even appears on its 5-cent coin?",
    "sv": "Vilket djur är en nationalsymbol för Kanada och finns till och med på 5-centsmyntet?"
@@ -4617,7 +4617,7 @@
   "continents": [
    "North America"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "Which sport is Canada's official national winter sport?",
    "sv": "Vilken sport är Kanadas officiella nationella vintersport?"
@@ -4652,7 +4652,7 @@
   "continents": [
    "North America"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "Basketball was invented in 1891 by James Naismith. Which country was he from?",
    "sv": "Basket uppfanns 1891 av James Naismith. Vilket land kom han från?"
@@ -4864,7 +4864,7 @@
   "continents": [
    "North America"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "Chocolate was first enjoyed as a drink by which ancient peoples?",
    "sv": "Choklad dracks först av vilka forntida folk?"

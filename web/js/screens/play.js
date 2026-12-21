@@ -95,7 +95,7 @@ export function playScreen(app, params) {
     });
   }
 
-  const fmtMoney = (n) => `${new Intl.NumberFormat(getLang() === 'sv' ? 'sv-SE' : 'en-GB').format(n)} ¤`;
+  const fmtMoney = (n) => `${new Intl.NumberFormat(getLang() === 'sv' ? 'sv-SE' : 'en-GB').format(n)} 🪙`;
 
   function renderHud() {
     const n = game.count();
@@ -222,7 +222,7 @@ export function playScreen(app, params) {
     } else {
       showMedia('splash');
       clear(media);
-      media.append(h('div', { class: 'splash-char', html: characterSVG(Math.random() < 0.5 ? 'globby' : 'atlas', { mood: 'thinking' }) }));
+      media.append(h('div', { class: 'splash-char', html: characterSVG(hostChar === 'atlas' || Math.random() < 0.5 ? 'globby' : 'atlas', { mood: 'thinking' }) }));
     }
     if (q.mode === 'pin' || q.mode === 'country') {
       mapHint.textContent = t(q.mode === 'pin' ? 'play.placePin' : 'play.clickCountry');
@@ -360,7 +360,7 @@ export function playScreen(app, params) {
       mk('fifty', '½', () => removeWrong(2)),
       mk('audience', '👥', () => audience()),
       mk('phone', '📞', () => phone()),
-      p.ladder >= 0 ? h('button', { class: 'btn good', type: 'button', onclick: () => walkAway() }, '🏃 ', t('play.walkAway', { n: fmtMoney(LADDER[p.ladder]) })) : null);
+      p.ladder >= 0 ? h('button', { class: 'btn good', type: 'button', onclick: () => walkAway() }, '🏃 ', t('play.walkAway', { n: fmtMoney(LADDER[p.ladder]) })) : '');
     const lad = h('div', { class: 'ladder card' });
     for (let i = LADDER.length - 1; i >= 0; i--) {
       lad.append(h('div', { class: `${SAFE.includes(i) ? 'safe' : ''} ${i === p.ladder + 1 ? 'cur' : ''} ${i <= p.ladder ? 'done' : ''}` }, h('span', {}, i + 1), h('span', {}, fmtMoney(LADDER[i]))));
@@ -610,7 +610,7 @@ export function playScreen(app, params) {
       h('div', { class: 'tools' },
         h('button', { class: 'btn', type: 'button', id: 'nextbtn', onclick: () => afterReveal() }, t('play.next'), ' ➜'),
         hasMap && settings.labelsAfter === false ? h('button', { class: 'btn secondary', type: 'button', onclick: () => map.setLabels(!map.labels) }, t('play.mapLabels')) : null)));
-    if (!demo) later(() => revealBox.querySelector('#nextbtn')?.focus({ preventScroll: true }), 50);
+    later(() => { revealBox.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); if (!demo) revealBox.querySelector('#nextbtn')?.focus({ preventScroll: true }); }, 60);
 
     // sound, characters
     if (ok) {
@@ -761,7 +761,7 @@ export function playScreen(app, params) {
 
   const music = params.level ? (params.level.n === 100 ? 'kraken' : params.level.boss ? 'boss' : params.level.n) : (game.v.id === 'millionaire' ? 'boss' : 1 + Math.floor(Math.random() * 99));
   return {
-    el, params, music,
+    el, params, music, game,
     mounted() { startGame(); },
     onKey,
     cleanup() {

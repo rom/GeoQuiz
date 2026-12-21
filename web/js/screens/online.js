@@ -64,7 +64,7 @@ export function onlineScreen(app, params = {}) {
       try { connect(await api.joinRoom(c, { name: getName(), avatar })); } catch (e) { toast(e.message, 'bad'); app.sfx('wrong'); }
     };
     root.append(h('h2', { style: { fontSize: '2.2rem' } }, '🌐 ', t('online.title')),
-      err ? h('div', { class: 'card bad' }, err) : null,
+      err ? h('div', { class: 'card bad' }, err) : '',
       h('div', { class: 'card' }, h('label', {}, t('settings.name')), name, avs),
       h('div', { class: 'grid2' },
         h('div', { class: 'card' }, h('h3', {}, '✨ ', t('online.create')), h('button', { class: 'btn big', type: 'button', onclick: create }, t('online.create'))),
@@ -307,7 +307,8 @@ export function onlineScreen(app, params = {}) {
     shownIndex = state.index;
     playLayout();
     stopTimer();
-    const { answers, revealBox, map, hint } = ui;
+    const { answers, revealBox, map, hint, status } = ui;
+    clear(status);
     hint.classList.add('hidden');
     map.stopAsking();
     renderBoard();

@@ -53,7 +53,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "What is Sweden's largest lake?",
    "sv": "Vilken är Sveriges största sjö?"
@@ -133,7 +133,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "What is Sweden's largest island?",
    "sv": "Vilken är Sveriges största ö?"
@@ -173,7 +173,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "What is Sweden's second largest island?",
    "sv": "Vilken är Sveriges näst största ö?"
@@ -297,7 +297,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "What is the town of Kiruna famous for?",
    "sv": "Vad är Kiruna känt för?"
@@ -338,7 +338,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "The Swedish ore railway Malmbanan runs from Luleå to which Norwegian port?",
    "sv": "Malmbanan går från Luleå till vilken norsk hamnstad?"
@@ -620,7 +620,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "How long is the classic Vasaloppet ski race?",
    "sv": "Hur långt är det klassiska Vasaloppet?"
@@ -704,7 +704,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "How many counties (län) is Sweden divided into today?",
    "sv": "Hur många län är Sverige indelat i idag?"
@@ -786,7 +786,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "Which is Sweden's smallest province (landskap)?",
    "sv": "Vilket är Sveriges minsta landskap?"
@@ -986,7 +986,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "Treriksröset in the far north of Sweden marks the point where Sweden meets which two countries?",
    "sv": "Treriksröset längst upp i Sverige markerar var Sverige möter vilka två länder?"
@@ -1026,7 +1026,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "Which place is known as Sweden's southernmost point?",
    "sv": "Vilken plats är känd som Sveriges sydligaste udde?"
@@ -1183,7 +1183,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "Which is Sweden's deepest lake?",
    "sv": "Vilken är Sveriges djupaste sjö?"
@@ -1223,7 +1223,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "In which year did Sweden create its first national parks – the first in Europe?",
    "sv": "Vilket år inrättade Sverige sina första nationalparker – de första i Europa?"
@@ -1512,7 +1512,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "Which of these animals does NOT live wild in Sweden?",
    "sv": "Vilket av dessa djur lever INTE vilt i Sverige?"
@@ -1588,7 +1588,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "What is the coldest temperature ever recorded in Sweden?",
    "sv": "Vilken är den kallaste temperatur som någonsin uppmätts i Sverige?"
@@ -1632,7 +1632,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "What is Sweden's highest recorded temperature?",
    "sv": "Vilken är den högsta temperatur som uppmätts i Sverige?"
@@ -1677,7 +1677,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "The Swedish town of Haparanda is a twin town with which Finnish town across the border?",
    "sv": "Svenska Haparanda är tvillingstad med vilken finsk stad på andra sidan gränsen?"
@@ -1875,7 +1875,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "Sweden celebrates the cinnamon bun on its own day. Which date?",
    "sv": "Sverige firar kanelbullen på en egen dag. Vilket datum?"
@@ -2029,7 +2029,7 @@
    "Nordic",
    "British Isles"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "Sweden shares the record for most Eurovision wins with which country?",
    "sv": "Sverige delar rekordet i flest Eurovision-segrar med vilket land?"
@@ -2187,7 +2187,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "The famous red paint on Swedish cottages, 'Falu rödfärg', comes from which kind of mine in Falun?",
    "sv": "Falu rödfärg kommer ursprungligen från vilken sorts gruva i Falun?"
@@ -2227,7 +2227,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "Which is the oldest university in the Nordic countries, founded in 1477?",
    "sv": "Vilket är Nordens äldsta universitet, grundat 1477?"
@@ -2267,7 +2267,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "Anders Celsius from Uppsala created a temperature scale. What was odd about his original version?",
    "sv": "Anders Celsius från Uppsala skapade en temperaturskala. Vad var konstigt med hans ursprungliga version?"
@@ -2305,7 +2305,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "Which is the largest city in Norrland?",
    "sv": "Vilken är Norrlands största stad?"
@@ -2345,7 +2345,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "Roughly how much of Sweden's area does Norrland cover?",
    "sv": "Ungefär hur stor del av Sveriges yta utgör Norrland?"
@@ -2466,7 +2466,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "According to Statistics Sweden, roughly how many islands does Sweden have?",
    "sv": "Ungefär hur många öar har Sverige enligt SCB?"
@@ -2670,7 +2670,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "What is the capital of the Åland Islands?",
    "sv": "Vilken är Ålands huvudort?"
@@ -2872,7 +2872,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "Where is Sweden's lowest point, a few metres below sea level?",
    "sv": "Var ligger Sveriges lägsta punkt, några meter under havsytan?"
@@ -2912,7 +2912,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "Lake Siljan in Dalarna lies in a ring-shaped structure created by what?",
    "sv": "Siljan i Dalarna ligger i en ringformad struktur som skapades av vad?"
@@ -3032,7 +3032,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "Stockholm's metro is often called 'the world's longest...' what?",
    "sv": "Stockholms tunnelbana kallas ofta 'världens längsta...' vad?"
@@ -3238,7 +3238,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "In Selma Lagerlöf's famous book, Nils Holgersson travels across Sweden on the back of what?",
    "sv": "I Selma Lagerlöfs berömda bok reser Nils Holgersson över Sverige på ryggen av vad?"
@@ -3352,7 +3352,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "Which everyday tool is credited to Swedish inventor Johan Petter Johansson?",
    "sv": "Vilket vardagsverktyg tillskrivs den svenske uppfinnaren Johan Petter Johansson?"
@@ -3548,7 +3548,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "Kungsleden, 'the King's Trail', is a long hiking path in Lappland. Roughly how long is it?",
    "sv": "Kungsleden är en lång vandringsled i Lappland. Ungefär hur lång är den?"
@@ -3712,7 +3712,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "Which city lies on the northern shore of Lake Vänern, in Värmland?",
    "sv": "Vilken stad ligger vid Vänerns norra strand, i Värmland?"
@@ -3819,7 +3819,7 @@
   "lon": 20.22
  },
  {
-  "id": "se_luleå_datacenter",
+  "id": "se_lulea_datacenter",
   "cat": "infrastructure",
   "strict": true,
   "countries": [
@@ -3872,7 +3872,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "From which port south of Stockholm do most ferries to Visby depart?",
    "sv": "Från vilken hamn söder om Stockholm avgår de flesta färjor till Visby?"
@@ -3952,7 +3952,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "Who has been King of Sweden since 1973?",
    "sv": "Vem har varit Sveriges kung sedan 1973?"
@@ -4028,7 +4028,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "Sweden's longest river system flows through Lake Vänern and reaches the sea at Gothenburg. What is it called?",
    "sv": "Sveriges längsta vattendrag rinner genom Vänern och mynnar vid Göteborg. Vad heter det?"
@@ -4118,7 +4118,7 @@
    "Nordic",
    "Baltics"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "Why can freshwater fish like pike live in the Baltic Sea?",
    "sv": "Varför kan sötvattensfiskar som gädda leva i Östersjön?"
@@ -4158,7 +4158,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "Which small native horse breed has lived wild in the forests of Gotland since ancient times?",
    "sv": "Vilken liten inhemsk hästras har levt vilt i Gotlands skogar sedan urminnes tider?"
@@ -4313,7 +4313,7 @@
   "regions": [
    "Nordic"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "What was Oslo called until 1925?",
    "sv": "Vad hette Oslo fram till 1925?"
@@ -4748,7 +4748,7 @@
   "regions": [
    "Nordic"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "Which country has won the most medals in Winter Olympic history?",
    "sv": "Vilket land har vunnit flest medaljer i olympiska vinterspelens historia?"
@@ -4785,7 +4785,7 @@
   "regions": [
    "Nordic"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "Which Norwegian explorer led the first expedition to reach the South Pole, in 1911?",
    "sv": "Vilken norsk upptäcktsresande ledde den första expeditionen som nådde sydpolen, 1911?"
@@ -4863,7 +4863,7 @@
   "regions": [
    "Nordic"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "The Norwegian coastal ship route Hurtigruten classically runs between Bergen and which northern town?",
    "sv": "Den norska kustlinjen Hurtigruten går klassiskt mellan Bergen och vilken nordlig ort?"
@@ -4980,7 +4980,7 @@
   "regions": [
    "Nordic"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "Norwegian 'brunost' is a sweet, caramel-coloured what?",
    "sv": "Norsk 'brunost' är en söt, karamellfärgad vad?"
@@ -5017,7 +5017,7 @@
   "regions": [
    "Nordic"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "Norway is the world's largest producer of which farmed fish?",
    "sv": "Norge är världens största producent av vilken odlad fisk?"
@@ -5091,7 +5091,7 @@
   "regions": [
    "Nordic"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "In northern Norway in midsummer, what can you see at midnight?",
    "sv": "Vad kan man se vid midnatt i norra Norge vid midsommar?"
@@ -5211,7 +5211,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "LEGO was invented in which country?",
    "sv": "I vilket land uppfanns LEGO?"
@@ -5492,7 +5492,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "The world's oldest operating amusement park is in Denmark. What is it called?",
    "sv": "Världens äldsta fortfarande öppna nöjespark finns i Danmark. Vad heter den?"
@@ -5532,7 +5532,7 @@
    "EU",
    "Nordic"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "At Grenen near Skagen in Denmark, you can watch which two seas meet?",
    "sv": "Vid Grenen nära Skagen kan man se vilka två hav mötas?"

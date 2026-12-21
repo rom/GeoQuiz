@@ -193,6 +193,7 @@ func Load(args []string, stderr io.Writer) (Config, Action, error) {
 	fs.StringVar(&cfg.TLSCert, "tls-cert", cfg.TLSCert, "TLS certificate (PEM); enables HTTPS")
 	fs.StringVar(&cfg.TLSKey, "tls-key", cfg.TLSKey, "TLS private key (PEM)")
 	fs.BoolVar(&cfg.TrustProxy, "trust-proxy", cfg.TrustProxy, "trust X-Forwarded-For from the peer (behind a reverse proxy or the arcade launcher)")
+	fs.BoolVar(&cfg.TrustProxy, "trust-proxy-headers", cfg.TrustProxy, "alias of -trust-proxy")
 	fs.StringVar(&cfg.LogLevel, "log-level", cfg.LogLevel, "debug, info, warn or error")
 	fs.StringVar(&cfg.DefaultLang, "lang", cfg.DefaultLang, "default language: en or sv")
 	fs.StringVar(&cfg.Units, "units", cfg.Units, "default units: metric or imperial")

@@ -12,14 +12,14 @@ const SECTIONS = [
 <p><b>GeoQuiz</b> is a quiz about our wonderful, weird planet: capitals and flags, mountains and rivers, famous buildings, strange animals, record-breaking railways and far too many facts about cheese.</p>
 <p>Your host is <b>Professor Atlas Owlington</b>, a great-horned owl who has read every atlas twice, helped by <b>Globby</b>, a tiny globe with big opinions. After every question they show you the answer on the map and tell you something worth remembering — so every game teaches you a little more.</p>
 <h3>Getting started</h3>
-<ol><li>Press <b>Quick play</b> for a classic game, or <b>New game</b> to choose a variant, area, difficulty and players.</li>
+<ol><li>Press <b>Quick play</b> for a classic game, or <b>Party &amp; friends</b> to choose a variant, area, difficulty and players.</li>
 <li>Try the <b>World Tour</b>: 100 levels in 10 worlds, with a guardian boss at the end of each world.</li>
 <li>Pick your language with the flags at the top. Units (metric/imperial), themes, sound and keys are in <b>Settings</b>.</li></ol>`, `
 <p><b>GeoQuiz</b> är en frågesport om vår underbara, märkliga planet: huvudstäder och flaggor, berg och floder, kända byggnader, konstiga djur, rekordlånga järnvägar och alldeles för många fakta om ost.</p>
 <p>Din värd är <b>Professor Atlas Owlington</b>, en berguv som har läst varje atlas två gånger, med hjälp av <b>Globby</b>, en pytteliten jordglob med stora åsikter. Efter varje fråga visar de svaret på kartan och berättar något värt att minnas — så varje spel lär dig lite mer.</p>
 <h3>Kom igång</h3>
-<ol><li>Tryck <b>Snabbspel</b> för ett klassiskt spel, eller <b>Nytt spel</b> för att välja variant, område, svårighetsgrad och spelare.</li>
-<li>Prova <b>Jorden runt</b>: 100 nivåer i 10 världar, med en väktare som slutboss i varje värld.</li>
+<ol><li>Tryck <b>Snabbspel</b> för ett klassiskt spel, eller <b>Party och vänner</b> för att välja variant, område, svårighetsgrad och spelare.</li>
+<li>Prova <b>Världsturnén</b>: 100 nivåer i 10 världar, med en väktare som slutboss i varje värld.</li>
 <li>Välj språk med flaggorna högst upp. Enheter (metriska/brittiska), teman, ljud och tangenter finns under <b>Inställningar</b>.</li></ol>`) },
 
   { id: 'questions', title: S('Question types', 'Frågetyper'), body: S(`
@@ -84,7 +84,7 @@ const SECTIONS = [
 <li>Rätt flervalssvar ger <b>100 poäng + 50 per sekund kvar</b> (×2 på kart- och uppskattningsfrågor vid fullträff).</li>
 <li>Nål- och uppskattningssvar ger delpoäng: full pott inom toleransen, ner till noll vid tio gånger avståndet (eller en faktor tio för tal).</li>
 <li><b>Sviter</b>: tre i rad ger ×1,5, fem i rad dubblar poängen.</li>
-<li>Nivåerna i Jorden runt ger upp till <b>tre stjärnor</b>. Du behöver 60 % för att klara en nivå (70 % mot en väktare).</li>
+<li>Nivåerna i Världsturnén ger upp till <b>tre stjärnor</b>. Du behöver 60 % för att klara en nivå (70 % mot en väktare).</li>
 <li>De tio bästa resultaten för varje variant och svårighetsgrad sparas på <b>Topp 10</b>.</li>
 </ul>`) },
 

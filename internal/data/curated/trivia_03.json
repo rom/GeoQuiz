@@ -172,7 +172,7 @@
   "regions": [
    "EU"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "Johannes Gutenberg's printing press was developed in which German city?",
    "sv": "I vilken tysk stad utvecklades Johannes Gutenbergs tryckpress?"
@@ -523,7 +523,7 @@
    "British Isles",
    "EU"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "The Channel Tunnel links England with which country?",
    "sv": "Kanaltunneln förbinder England med vilket land?"
@@ -919,7 +919,7 @@
    "EU",
    "Alps"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "What is Austria's highest mountain?",
    "sv": "Vilket är Österrikes högsta berg?"
@@ -1194,7 +1194,7 @@
   "regions": [
    "EU"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "What is the longest river in Poland?",
    "sv": "Vilken är Polens längsta flod?"
@@ -1466,7 +1466,7 @@
    "EU",
    "Balkans"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "Slovenia has one of the world's shortest coastlines. Roughly how long is it?",
    "sv": "Slovenien har en av världens kortaste kuster. Ungefär hur lång är den?"
@@ -1708,7 +1708,7 @@
   "regions": [
    "Balkans"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "The famous Old Bridge (Stari Most), from which divers leap into the river, is in which city?",
    "sv": "Den berömda Gamla bron (Stari Most), där dykare hoppar ner i floden, ligger i vilken stad?"
@@ -1900,7 +1900,7 @@
    "EU",
    "Balkans"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "A bacterium used to make yogurt is named after which country?",
    "sv": "En bakterie som används för att göra yoghurt är uppkallad efter vilket land?"
@@ -1938,7 +1938,7 @@
    "EU",
    "Balkans"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "Bulgaria's 'Rose Valley' produces a large share of the world's oil from which flower?",
    "sv": "Bulgariens 'Rosendal' producerar en stor del av världens olja från vilken blomma?"
@@ -2160,7 +2160,7 @@
   "continents": [
    "Europe"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "The Chernobyl nuclear disaster of 1986 happened in which present-day country?",
    "sv": "Kärnkraftsolyckan i Tjernobyl 1986 inträffade i vilket nuvarande land?"
@@ -2196,7 +2196,7 @@
   "continents": [
    "Europe"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "Ukraine is one of the world's largest exporters of oil from which plant?",
    "sv": "Ukraina är en av världens största exportörer av olja från vilken växt?"
@@ -2234,7 +2234,7 @@
    "EU",
    "Baltics"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "The video-call software Skype was largely developed by engineers in which country?",
    "sv": "Videosamtalsprogrammet Skype utvecklades till stor del av ingenjörer i vilket land?"
@@ -2315,7 +2315,7 @@
    "EU",
    "Baltics"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "The Curonian Spit, a {km:98}-long sand dune peninsula, is shared by Lithuania and which country?",
    "sv": "Kuriska näset, en {km:98} lång halvö av sanddyner, delas av Litauen och vilket land?"
@@ -2508,7 +2508,7 @@
    "British Isles",
    "EU"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "Which country left the EU in 2020?",
    "sv": "Vilket land lämnade EU 2020?"
@@ -2653,7 +2653,7 @@
   "regions": [
    "EU"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "Which EU country does NOT use the euro?",
    "sv": "Vilket EU-land använder INTE euro?"
@@ -2804,7 +2804,7 @@
   "regions": [
    "EU"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "How many official languages does the European Union have?",
    "sv": "Hur många officiella språk har EU?"
@@ -2845,7 +2845,7 @@
   "regions": [
    "EU"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "Which is the largest city by population inside the EU?",
    "sv": "Vilken är den största staden till invånarantal inom EU?"
@@ -3417,7 +3417,7 @@
   "continents": [
    "Asia"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "What is the capital of Pakistan?",
    "sv": "Vilken är huvudstaden i Pakistan?"
@@ -3453,7 +3453,7 @@
   "continents": [
    "Asia"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "What is the capital of Bangladesh?",
    "sv": "Vilken är huvudstaden i Bangladesh?"
@@ -3795,7 +3795,7 @@
   "regions": [
    "Central Asia"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "What is the capital of Uzbekistan?",
    "sv": "Vilken är huvudstaden i Uzbekistan?"
@@ -3834,7 +3834,7 @@
   "regions": [
    "Southeast Asia"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "What is the capital of Laos?",
    "sv": "Vilken är huvudstaden i Laos?"
@@ -4093,7 +4093,7 @@
   "continents": [
    "Asia"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "Which of these was invented in ancient China?",
    "sv": "Vilket av dessa uppfanns i det forntida Kina?"
@@ -4161,7 +4161,7 @@
   "continents": [
    "Asia"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "Which high plateau, averaging over {m:4500}, is called 'the Roof of the World'?",
    "sv": "Vilken högplatå, i genomsnitt över {m:4500}, kallas 'världens tak'?"
@@ -4197,7 +4197,7 @@
   "continents": [
    "Asia"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "The Potala Palace, former home of the Dalai Lama, is in which city?",
    "sv": "Potalapalatset, Dalai Lamas tidigare hem, ligger i vilken stad?"
@@ -4233,7 +4233,7 @@
   "continents": [
    "Asia"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "Which city has the world's first commercial high-speed magnetic levitation (maglev) train line, opened in 2004?",
    "sv": "Vilken stad har världens första kommersiella höghastighetståg med magnetsvävning (maglev), öppnad 2004?"
@@ -4305,7 +4305,7 @@
   "continents": [
    "Asia"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "Roughly how many islands does Japan have, according to a 2023 recount?",
    "sv": "Ungefär hur många öar har Japan enligt en nyräkning 2023?"
@@ -4481,7 +4481,7 @@
   "continents": [
    "Asia"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "In Japan, which animals famously warm up in hot springs in winter?",
    "sv": "Vilka djur badar berömt i varma källor på vintern i Japan?"
@@ -4553,7 +4553,7 @@
   "continents": [
    "Asia"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "Kimchi, spicy fermented cabbage, is a staple of which country's cuisine?",
    "sv": "Kimchi, kryddig fermenterad kål, är basföda i vilket lands kök?"
@@ -4587,7 +4587,7 @@
   "continents": [
    "Asia"
   ],
-  "difficulty": 5,
+  "difficulty": 6,
   "q": {
    "en": "Which Korean king created the Hangul alphabet in the 1440s?",
    "sv": "Vilken koreansk kung skapade alfabetet hangul på 1440-talet?"
@@ -4621,7 +4621,7 @@
   "continents": [
    "Asia"
   ],
-  "difficulty": 3,
+  "difficulty": 2,
   "q": {
    "en": "The martial art taekwondo comes from which country?",
    "sv": "Kampsporten taekwondo kommer från vilket land?"
@@ -4691,7 +4691,7 @@
   "continents": [
    "Asia"
   ],
-  "difficulty": 2,
+  "difficulty": 1,
   "q": {
    "en": "Which river is sacred to Hindus in India?",
    "sv": "Vilken flod är helig för hinduer i Indien?"
@@ -5045,7 +5045,7 @@
   "continents": [
    "Asia"
   ],
-  "difficulty": 3,
+  "difficulty": 4,
   "q": {
    "en": "Genghis Khan founded the largest contiguous land empire in history. Where was he from?",
    "sv": "Djingis khan grundade historiens största sammanhängande landimperium. Varifrån kom han?"
@@ -5121,7 +5121,7 @@
   "regions": [
    "Central Asia"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "Samarkand, a great city on the ancient Silk Road, is in which country today?",
    "sv": "Samarkand, en stor stad längs den forna Sidenvägen, ligger i vilket land i dag?"
@@ -5160,7 +5160,7 @@
   "regions": [
    "Central Asia"
   ],
-  "difficulty": 4,
+  "difficulty": 5,
   "q": {
    "en": "The Baikonur Cosmodrome, from where Yuri Gagarin flew into space, is in which country?",
    "sv": "Kosmodromen Bajkonur, där Jurij Gagarin sköts upp i rymden, ligger i vilket land?"
