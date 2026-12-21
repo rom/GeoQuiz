@@ -425,6 +425,12 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Baklava(1).png"
  },
+ "food/belgian_waffle": {
+  "artist": "Ralph Daily",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Waffle_with_strawberries_and_confectioner%27s_sugar.jpg"
+ },
  "food/bibimbap": {
   "artist": "Sous Chef",
   "license": "CC BY 2.0",
@@ -749,6 +755,12 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Shoyu_Ramen%EF%BC%88Tokyo_Ramen%EF%BC%89_-_01.jpg"
  },
+ "food/rosti": {
+  "artist": "Benutzer:Mussklprozz",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Roesti.jpg"
+ },
  "food/sachertorte": {
   "artist": "David Monniaux",
   "license": "CC BY-SA 3.0",
@@ -772,6 +784,12 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Ida_Davidsen_udsnit_af_glasmontren.JPG"
+ },
+ "food/stroopwafel": {
+  "artist": "Takeaway",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Stroopwafels_01.jpg"
  },
  "food/surstromming": {
   "artist": "Lapplaender",
@@ -905,6 +923,12 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg"
  },
+ "landmarks/charles_bridge": {
+  "artist": "A.Savin",
+  "license": "FAL",
+  "licenseUrl": "http://artlibre.org/licence/lal/en",
+  "page": "https://commons.wikimedia.org/wiki/File:Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg"
+ },
  "landmarks/chateau_frontenac": {
   "artist": "Bernard Gagnon",
   "license": "CC BY-SA 4.0",
@@ -1007,6 +1031,12 @@
   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
   "page": "https://commons.wikimedia.org/wiki/File:St_Louis_night_expblend_cropped.jpg"
  },
+ "landmarks/gateway_of_india": {
+  "artist": "A.Savin",
+  "license": "FAL",
+  "licenseUrl": "http://artlibre.org/licence/lal/en",
+  "page": "https://commons.wikimedia.org/wiki/File:Mumbai_03-2016_30_Gateway_of_India.jpg"
+ },
  "landmarks/golden_gate_bridge": {
   "artist": "Frank Schulenburg",
   "license": "CC BY-SA 4.0",
@@ -1060,6 +1090,12 @@
   "license": "CC BY 2.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Museo_Guggenheim,_Bilbao_(31273245344).jpg"
+ },
+ "landmarks/gyeongbokgung": {
+  "artist": "서울관광 아카이브",
+  "license": "KOGL Type 1",
+  "licenseUrl": "http://www.kogl.or.kr/info/licenseType1.do",
+  "page": "https://commons.wikimedia.org/wiki/File:%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg"
  },
  "landmarks/hagia_sophia": {
   "artist": "Adli Wahid",
@@ -1516,5 +1552,1817 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:RUS-2016-Aerial-SPB-Winter_Palace_(crop).jpg"
+ },
+ "pictures/absinthe": {
+  "artist": "Eric Litton",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Absinthe-glass.jpg"
+ },
+ "pictures/afghan_hound": {
+  "artist": "Weaveravel",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Afghan_dog_-_cropped.jpg"
+ },
+ "pictures/ait_benhaddou": {
+  "artist": "Petar Milošević",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ksar_A%C3%AFt_Benhaddou,_Marocco_(%D8%A3%D9%8A%D8%AA_%D8%A8%D9%86_%D8%AD%D8%AF%D9%88%D8%8C_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8,_%E2%B4%B0%E2%B5%A2%E2%B5%9C_%E2%B5%83%E2%B4%B0%E2%B4%B7%E2%B4%B7%E2%B5%93).jpg"
+ },
+ "pictures/akita": {
+  "artist": "Peter Theakston; Keetanii; Melodorakitas; Sevenfatdogs",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Akita_Collage.png"
+ },
+ "pictures/amber": {
+  "artist": "Anders L. Damgaard - www.amber-inclusions.dk - Baltic-amber-beetle",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Amber2.jpg"
+ },
+ "pictures/amethyst": {
+  "artist": "Gonzalo Devia",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Amatista_Laye_2.jpg"
+ },
+ "pictures/anzac_biscuit": {
+  "artist": "me ( w:User:pfctdayelise )",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:ANZAC_biscuits_(14_April_2006).jpg"
+ },
+ "pictures/apfelstrudel": {
+  "artist": "che",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Strudel.jpg"
+ },
+ "pictures/aquavit": {
+  "artist": "Peng 18:58, 30 March 2008 (UTC)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Aquavit_Schweden.jpg"
+ },
+ "pictures/asiatic_cheetah": {
+  "artist": "Erfan Kouchari",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Delbar_(Iranian_Cheetah)_01_(cropped).jpg"
+ },
+ "pictures/asiatic_lion": {
+  "artist": "0720reemagupta",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lions.Gir5_(cropped).jpg"
+ },
+ "pictures/auto_rickshaw": {
+  "artist": "Biswarup Ganguly",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bajaj_RE_4S_CNG_-_Three-wheeler_-_New_Delhi_2014-05-06_0889_(cropped).JPG"
+ },
+ "pictures/aye_aye": {
+  "artist": "nomis-simon",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Wild_aye_aye.jpg"
+ },
+ "pictures/aztec_sun_stone": {
+  "artist": "El Comandante",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Monolito_de_la_Piedra_del_Sol.jpg"
+ },
+ "pictures/babirusa": {
+  "artist": "Masteraah at German Wikipedia",
+  "license": "CC BY-SA 2.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Hirscheber1a.jpg"
+ },
+ "pictures/bagel": {
+  "artist": "Shisma",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bagel_with_sesame_3.jpg"
+ },
+ "pictures/bagpipes": {
+  "artist": "Chris 73 at en.wikipedia",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:HighlandersPiperMajor.jpg"
+ },
+ "pictures/baguette": {
+  "artist": "Nick Thweatt",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Baguettes,_Paris,_France_-_panoramio.jpg"
+ },
+ "pictures/baijiu": {
+  "artist": "Badagnani",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jiugui.jpg"
+ },
+ "pictures/baikal_seal": {
+  "artist": "Sergey Gabdurakhmanov from Mountain View, USA",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nerpa_(Pusa_sibirica)_(3635255975).jpg"
+ },
+ "pictures/balalaika": {
+  "artist": "User:MaGz96",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:3_string_prim_balalaika.png"
+ },
+ "pictures/bandeja_paisa": {
+  "artist": "Wilfredo Rodríguez (Wilfredor)",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Bandeja_paisa,_plato_Colombiano.jpg"
+ },
+ "pictures/banh_mi": {
+  "artist": "nsaum75 ¡שיחת! ‎",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_m%C3%AC_th%E1%BB%8Bt_n%C6%B0%E1%BB%9Bng.png"
+ },
+ "pictures/basenji": {
+  "artist": "fugzu",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Basenji_Profile_(loosercrop).jpg"
+ },
+ "pictures/baumkuchen": {
+  "artist": "katorisi",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Baumkuchen,dresden,Deutschland.JPG"
+ },
+ "pictures/bayeux_tapestry": {
+  "artist": "Unknown",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Odo_bayeux_tapestry.png"
+ },
+ "pictures/bee_hummingbird": {
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bee_hummingbird_(Mellisuga_helenae)_adult_male_in_flight-cropped.jpg"
+ },
+ "pictures/bellini": {
+  "artist": "John Phelan",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bellini_Cipriani,_Macaroni_Grill,_Dunwoody_GA.jpg"
+ },
+ "pictures/benin_bronzes": {
+  "artist": "Unknown",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Benin_brass_plaque_03_(cropped).jpg"
+ },
+ "pictures/bernese": {
+  "artist": "FriendlyToaster",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:3-BerneseMountainDogInGrass.jpg"
+ },
+ "pictures/black_forest_cake": {
+  "artist": "Mikelo",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Black_Forest_gateau.jpg"
+ },
+ "pictures/black_swan": {
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Black_swan_(Cygnus_atratus)_Scottsdale.jpg"
+ },
+ "pictures/blini": {
+  "artist": "Maksim L.",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:50_%D0%B1%D0%BB%D1%96%D0%BD%D0%BA%D0%BE%D1%9E_%D0%BD%D0%B0_%D1%82%D0%B0%D0%BB%D0%B5%D1%80%D1%86%D1%8B_240_%D0%BC%D0%BC.jpg"
+ },
+ "pictures/bonobo": {
+  "artist": "natataek",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Apeldoorn_Apenheul_zoo_Bonobo.jpg"
+ },
+ "pictures/book_of_kells": {
+  "artist": "Unattributed",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:KellsFol032vChristEnthroned.jpg"
+ },
+ "pictures/boomerang": {
+  "artist": "Tilemahos Efthimiadis from Athens, Greece",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%22Egyptian_boomerang%22_(3210654118).jpg"
+ },
+ "pictures/bouillabaisse": {
+  "artist": "Slastic",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bullabessa.jpg"
+ },
+ "pictures/bratwurst": {
+  "artist": "Gerbis",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:German_Bratw%C3%BCrste.jpg"
+ },
+ "pictures/brigadeiro": {
+  "artist": "User Mayra (Maych) on Flickr",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Brigadeiro.jpg"
+ },
+ "pictures/brownie": {
+  "artist": "Ɱ",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chocolatebrownie.JPG"
+ },
+ "pictures/bubble_tea": {
+  "artist": "Howief",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bubble_Tea.png"
+ },
+ "pictures/bulgogi": {
+  "artist": "국립국어원",
+  "license": "CC BY-SA 2.0 kr",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Bulgogi_2.jpg"
+ },
+ "pictures/bunny_chow": {
+  "artist": "Luke Comins",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Quarter_Mutton_Bunny_Chow.jpg"
+ },
+ "pictures/caipirinha": {
+  "artist": "rawpixel.com",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Caipirinha_with_lime.jpg"
+ },
+ "pictures/canary": {
+  "artist": "NEWSchr",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:GelbA.JPG"
+ },
+ "pictures/cannoli": {
+  "artist": "Ensahequ",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cannoli_siciliani_al_Caff%C3%A8_Impero,_ad_Alcamo.jpg"
+ },
+ "pictures/cappadocia_cave_houses": {
+  "artist": "MusikAnimal",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:G%C3%B6reme_town_and_valley_2015.JPG"
+ },
+ "pictures/chalet": {
+  "artist": "Leemburg-CH",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ormont-Dessus,_Vers-L%27Eglise,_route_de_Brison_2.jpg"
+ },
+ "pictures/champagne": {
+  "artist": "bgvjpe",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Glass_of_champagne.jpg"
+ },
+ "pictures/chihuahua": {
+  "artist": "Bonnie van den Born, http://www.bonfoto.nl . The original uploader was Cwazi at Dutch Wikipedia .",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Chihuahua1_bvdb.jpg"
+ },
+ "pictures/chiles_en_nogada": {
+  "artist": "Germán María Abal Bazzano ( @ariutokintumi )",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chile_en_Nogada_en_plato_de_Talavera.jpg"
+ },
+ "pictures/chili_con_carne": {
+  "artist": "Carstor",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Bowl_of_chili.jpg"
+ },
+ "pictures/chinese_alligator": {
+  "artist": "Greg Hume",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ChineseAlligator15.JPG"
+ },
+ "pictures/chinese_giant_salamander": {
+  "artist": "Petr Hamerník",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Velemlok_%C4%8D%C3%ADnsk%C3%BD_zoo_praha_1.jpg"
+ },
+ "pictures/churros": {
+  "artist": "Joy",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chocolate_con_churros_(27343655726).jpg"
+ },
+ "pictures/ciabatta": {
+  "artist": "Vincent Talleu",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Ciabatta_cut.JPG"
+ },
+ "pictures/citroen_2cv": {
+  "artist": "Alexander Migl",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Citroen_2CV_1X7A7979.jpg"
+ },
+ "pictures/cliff_palace": {
+  "artist": "Tobi 87",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cliff_Palace-Colorado-Mesa_Verde_NP.jpg"
+ },
+ "pictures/clogs": {
+  "artist": "OXLAEY.com",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Klompen_(Dutch_Clogs),_Wooden_Shoes_Museum_in_Drenthe.jpg"
+ },
+ "pictures/cobalt": {
+  "artist": "Alchemist-hp ( talk ) ( www.pse-mendelejew.de )",
+  "license": "FAL",
+  "licenseUrl": "http://artlibre.org/licence/lal/en",
+  "page": "https://commons.wikimedia.org/wiki/File:Kobalt_electrolytic_and_1cm3_cube.jpg"
+ },
+ "pictures/concorde": {
+  "artist": "Eduard Marmet",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:British_Airways_Concorde_G-BOAC_03.jpg"
+ },
+ "pictures/copper": {
+  "artist": "Native_Copper_Macro_Digon3.jpg : “Jonathan Zander ( Digon3 )\" derivative work: Materialscientist ( talk )",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:NatCopper.jpg"
+ },
+ "pictures/corgi": {
+  "artist": "Dog breed facts",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Welsh_Pembroke_Corgi.jpg"
+ },
+ "pictures/crepe": {
+  "artist": "David Monniaux",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Crepes_dsc07085.jpg"
+ },
+ "pictures/cuban_crocodile": {
+  "artist": "Yelles",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Crocodylus_Rhombifer.JPG"
+ },
+ "pictures/cuckoo_clock": {
+  "artist": "Unknown",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Du200613.png"
+ },
+ "pictures/dacha": {
+  "artist": "Peretz Partensky from San Francisco, USA",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dacha_in_Resheti_(4116129180).jpg"
+ },
+ "pictures/dachshund": {
+  "artist": "Katemil94",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%EB%8B%A5%EC%8A%A4%ED%9B%88%ED%8A%B8(%EB%8B%A8%EB%AA%A8%EC%A2%85)_(Dachshund_(Short)).jpg"
+ },
+ "pictures/dalmatian": {
+  "artist": "Bradlien",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sun_Dog_Dalmatian.jpg"
+ },
+ "pictures/danish_pastry": {
+  "artist": "Peter Isotalo",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Glazed_apple_Danish.jpg"
+ },
+ "pictures/delftware": {
+  "artist": "Daderot",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Vase,_c._1680,_Delft,_Netherlands,_tin-glazed_earthenware_-_Art_Institute_of_Chicago_-_DSC09979.JPG"
+ },
+ "pictures/diamond": {
+  "artist": "Mario Sarto",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Brillanten.jpg"
+ },
+ "pictures/didgeridoo": {
+  "artist": "Hmarin",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Australiandidgeridoos.jpg"
+ },
+ "pictures/dosa": {
+  "artist": "Vee Satayamas from Bangkok, Thailand",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dosa_at_Sri_Ganesha_Restauran,_Bangkok_(44570742744).jpg"
+ },
+ "pictures/dragon_boat": {
+  "artist": "Deerpeter",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Drakenboot_Giethoorn.jpg"
+ },
+ "pictures/emerald": {
+  "artist": "Géry PARENT",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:B%C3%A9ryl_var._%C3%A9meraude_sur_gangue_(Muzo_Mine_Boyaca_-_Colombie)_2.jpg"
+ },
+ "pictures/ethiopian_wolf": {
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ethiopian_wolf_(Canis_simensis_citernii).jpg"
+ },
+ "pictures/faberge_egg": {
+  "artist": "Guy Fawkes",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fifteenth_Anniversary_(Faberg%C3%A9_egg).jpg"
+ },
+ "pictures/falafel": {
+  "artist": "Popo le Chien",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Falafels_2.jpg"
+ },
+ "pictures/farikal": {
+  "artist": "Jarvin",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:F%C3%A5r_i_k%C3%A5l.jpg"
+ },
+ "pictures/felucca": {
+  "artist": "Marc Ryckaert ( MJJR )",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Felucca_R02.jpg"
+ },
+ "pictures/ferrari_f40": {
+  "artist": "Will ainsworth",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:F40_Ferrari_20090509.jpg"
+ },
+ "pictures/fiat_500": {
+  "artist": "IFCAR",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1970_Fiat_500_L_--_2011_DC_1.jpg"
+ },
+ "pictures/finnish_sauna": {
+  "artist": "Uploaded by SM",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Smoke_sauna.JPG"
+ },
+ "pictures/fjord_horse": {
+  "artist": "Plasma at French Wikipedia",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Cheval_fjord_00003.jpg"
+ },
+ "pictures/fluorite": {
+  "artist": "CarlesMillan",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:3192M-fluorite1.jpg"
+ },
+ "pictures/flying_scotsman": {
+  "artist": "ARG_Flickr",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Shropshire_Scotsman.jpg"
+ },
+ "pictures/focaccia": {
+  "artist": "Fred Benenson",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Focaccia_with_Crumb.jpg"
+ },
+ "pictures/ford_model_t": {
+  "artist": "ModelTMitch",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1925_Ford_Model_T_touring.jpg"
+ },
+ "pictures/fujian_tulou": {
+  "artist": "Scott Edmunds",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Three_round,_one_oval,_one_square_(16831811084).jpg"
+ },
+ "pictures/full_english": {
+  "artist": "Joadl",
+  "license": "CC BY-SA 3.0 at",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Full_English_breakfast_(cropped).jpg"
+ },
+ "pictures/galapagos_penguin": {
+  "artist": "Ingvild Riska",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Spheniscus_mendiculus_450655596.jpg"
+ },
+ "pictures/gassho_zukuri": {
+  "artist": "Yosemite",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Shirakawago_Japanese_Old_Village_001.jpg"
+ },
+ "pictures/gelada": {
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gelada_(Theropithecus_gelada_gelada)_male_2.jpg"
+ },
+ "pictures/german_shepherd": {
+  "artist": "gomagoti",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:German_Shepherd_-_DSC_0346_(10096362833).jpg"
+ },
+ "pictures/glacier_express": {
+  "artist": "Daniel Schwen",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:CH_Landwasser_2.jpg"
+ },
+ "pictures/gold": {
+  "artist": "Alchemist-hp ( talk ) www.pse-mendelejew.de",
+  "license": "CC BY-SA 3.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Gold-crystals.jpg"
+ },
+ "pictures/golden_hamster": {
+  "artist": "Adamjennison111 at English Wikipedia",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Golden_hamster_front_1.jpg"
+ },
+ "pictures/golden_poison_frog": {
+  "artist": "Wilfried Berns",
+  "license": "CC BY-SA 2.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Schrecklicherpfeilgiftfrosch-01.jpg"
+ },
+ "pictures/goldfish": {
+  "artist": "לינה אבוגוש",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gold_fish1.jpg"
+ },
+ "pictures/gondola": {
+  "artist": "Njsmith3",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gondola_Ride.jpg"
+ },
+ "pictures/great_dane": {
+  "artist": "Lilly M",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Dog_niemiecki_%C5%BC%C3%B3%C5%82ty_LM980.jpg"
+ },
+ "pictures/guinea_pig": {
+  "artist": "Unknown",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:George_the_amazing_guinea_pig.jpg"
+ },
+ "pictures/hanok": {
+  "artist": "최광모",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:20151003%EC%B5%9C%EA%B4%91%EB%AA%A8RX10DSC03016.JPG"
+ },
+ "pictures/himalayan_salt": {
+  "artist": "Ivar Leidus",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Himalayan_salt_(coarse).jpg"
+ },
+ "pictures/horchata": {
+  "artist": "Photocapy",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Horchata_de_chufa_2.jpg"
+ },
+ "pictures/horreo": {
+  "artist": "Bjørn Christian Tørrissen",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Horreo-Gonzar-Galicia-2010.jpg"
+ },
+ "pictures/hummus": {
+  "artist": "Beyrouthhh at English Wikipedia",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lebanese_style_hummus.jpg"
+ },
+ "pictures/iberian_lynx": {
+  "artist": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lince_ib%C3%A9rico_(Lynx_pardinus),_Almuradiel,_Ciudad_Real,_Espa%C3%B1a,_2021-12-19,_DD_07.jpg"
+ },
+ "pictures/icelandic_horse": {
+  "artist": "Dagur Brynjólfsson",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:043_S%C3%A6var_fr%C3%A1_Stangarholti.jpg"
+ },
+ "pictures/igloo": {
+  "artist": "Drawn by unknown artist based on sketches by C.F. Hall and photographed from the book by User:Finetooth",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Igloos.jpg"
+ },
+ "pictures/inca_kola": {
+  "artist": "Markus Leupold-Löwenthal",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:IncaKolaBottleGlass.jpg"
+ },
+ "pictures/irish_coffee": {
+  "artist": "jules / stone soup",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Irish_coffee_glass.jpg"
+ },
+ "pictures/irish_wolfhound": {
+  "artist": "Dux",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:(2)_Irish_Wolfhound_4.jpg"
+ },
+ "pictures/irn_bru": {
+  "artist": "Ubcule",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Barr_IRN-BRU_Sugar_Free_(3_of_3).jpg"
+ },
+ "pictures/iron_ore": {
+  "artist": "Eurico Zimbres",
+  "license": "CC BY-SA 2.0 br",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/br/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:HematitaEZ.jpg"
+ },
+ "pictures/ishtar_gate": {
+  "artist": "LBM1948",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Berl%C3%ADn,_Museo_de_P%C3%A9rgamo_05.jpg"
+ },
+ "pictures/izba": {
+  "artist": "Alex Zelenko",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Russia-Suzdal-MWAPL-House_of_Poor_Peasant-1.jpg"
+ },
+ "pictures/jade": {
+  "artist": "Unknown",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Jadestein.jpg"
+ },
+ "pictures/jagermeister": {
+  "artist": "Ralf Roletschek",
+  "license": "CC BY-SA 3.0 at",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:17-03-16-J%C3%A4germeister-Miniaturen-RR7_8310.jpg"
+ },
+ "pictures/japanese_giant_salamander": {
+  "artist": "Salamandra2021",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Japanese_giant_salamander_in_Tottori_Prefecture,_Japan.jpg"
+ },
+ "pictures/javan_rhinoceros": {
+  "artist": "T.Dixon. The Zoological Society of London",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Rhinoceros_sondaicus_in_London_Zoo.jpg"
+ },
+ "pictures/jeepney": {
+  "artist": "Bahnfrend",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jeepney,_Magallanes_Drive,_Intramuros,_2018_(02).jpg"
+ },
+ "pictures/jerk_chicken": {
+  "artist": "OUTography.com from Gilbert, AZ, USA",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:BBQJerk_Chicken.jpg"
+ },
+ "pictures/julmust": {
+  "artist": "Tage Olsin",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Glass_of_Swedish_must.jpg"
+ },
+ "pictures/junk": {
+  "artist": "Lai Afong",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Guangzhou,_Chinese_Boats_by_Lai_Afong,_c%D0%B0_1880.jpg"
+ },
+ "pictures/kantele": {
+  "artist": "TheYellowFellow",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Five_string_kanteles.jpg"
+ },
+ "pictures/kimono": {
+  "artist": "Takaaki Kawai",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Two_young_maiko_in_Seirai-in_Temple_02.jpg"
+ },
+ "pictures/kladdkaka": {
+  "artist": "Andreas Ivarsson",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kladdkaka-med-vispgradde.jpg"
+ },
+ "pictures/koi": {
+  "artist": "Asturio Cantabrio",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ojiya_Nishikigoi_no_Sato_ac_(3).jpg"
+ },
+ "pictures/kookaburra": {
+  "artist": "Photo by: Paulweberphoto - paulweberphoto.com",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Laughing_Kookaburra_1.jpg"
+ },
+ "pictures/koshari": {
+  "artist": "Dina Said",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Egyptian_food_Koshary.jpg"
+ },
+ "pictures/kurtoskalacs": {
+  "artist": "Cyril5555",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:K%C3%BCrt%C5%91skal%C3%A1cs2011.jpg"
+ },
+ "pictures/kvass": {
+  "artist": "Mr.Icon ( Mricon )",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Mint_bread_kvas.jpg"
+ },
+ "pictures/lada_riva": {
+  "artist": "Charles01",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lada_2107_aka_Lada_Riva_October_1995_1452cc.jpg"
+ },
+ "pictures/lamborghini_countach": {
+  "artist": "Brian Snelson from Hockley, Essex, England",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lamborghini_Countach_-_Flickr_-_exfordy_(2)_(cropped-2).jpg"
+ },
+ "pictures/lamington": {
+  "artist": "Zeitgeistlondon",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mocha_Flake_amingtons.jpg"
+ },
+ "pictures/land_rover_defender": {
+  "artist": "OSX",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:2015_Land_Rover_Defender_(L316_MY15)_90_3-door_wagon_(2015-10-24)_01.jpg"
+ },
+ "pictures/lapis_lazuli": {
+  "artist": "Hannes Grobe",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Lapis-lazuli_hg.jpg"
+ },
+ "pictures/larimar": {
+  "artist": "No machine-readable author provided. Vassil assumed (based on copyright claims).",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Larimar.jpg"
+ },
+ "pictures/lasagne": {
+  "artist": "jules / stonesoup",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lasagne_-_stonesoup.jpg"
+ },
+ "pictures/lassi": {
+  "artist": "Raksanand",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Salt_lassi.jpg"
+ },
+ "pictures/leaf_tailed_gecko": {
+  "artist": "Julien Renoult",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Uroplatus_phantasticus_12893423.jpg"
+ },
+ "pictures/lefse": {
+  "artist": "Lance Fisher",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lefse_on_a_griddle.jpg"
+ },
+ "pictures/liberty_bell": {
+  "artist": "William Zhang",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Liberty_Bell_2017a.jpg"
+ },
+ "pictures/linzer_torte": {
+  "artist": "Leo Jindrak (Originally uploaded by: Uwe berger)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Foto.Linzertorte.JPG"
+ },
+ "pictures/lipizzaner": {
+  "artist": "AtjanHop",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Lipizzaner_Conversano_Traviata.jpg"
+ },
+ "pictures/lithium": {
+  "artist": "AdvancedTinkering",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Purified_lithium_in_an_ampoule_under_argon,_dark_background.png"
+ },
+ "pictures/lussekatt": {
+  "artist": "Jonas Bergsten",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Saffron_bun_20051213_001.jpg"
+ },
+ "pictures/macaron": {
+  "artist": "Michelle Naherny",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:VanillaMacaron.jpg"
+ },
+ "pictures/machiya": {
+  "artist": "Gryffindor",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%9D%BE%E5%AE%B6%E4%BD%8F%E5%AE%85_(2).jpg"
+ },
+ "pictures/maine_coon": {
+  "artist": "Unknown",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:M%C3%A2le_Black_Silver_Blotched_Tabby.jpeg"
+ },
+ "pictures/malachite": {
+  "artist": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Malachite,_Zaire.jpg"
+ },
+ "pictures/maneki_neko": {
+  "artist": "Unknown",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Manekineko1003.jpg"
+ },
+ "pictures/mansaf": {
+  "artist": "Jktab",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mansaf,_the_traditional_dish_of_Jordan.jpg"
+ },
+ "pictures/mapo_tofu": {
+  "artist": "ZhengZhou",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chen_Mapo_Tofu.jpg"
+ },
+ "pictures/marble": {
+  "artist": "Zyance",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Marmo_z17.JPG"
+ },
+ "pictures/marine_iguana": {
+  "artist": "RAF-YYC from Calgary, Canada",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Amblyrhynchus_cristatus_(3838137696).jpg"
+ },
+ "pictures/matatu": {
+  "artist": "Lebu Ayiga",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Blue_Hot_Wheels_themed_matatu_in_Nairobi.jpg"
+ },
+ "pictures/matcha": {
+  "artist": "Evanhoever",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Matcha_Scoop.jpg"
+ },
+ "pictures/matmata": {
+  "artist": "Damien slattery Photographed by Colin Kenworthy",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Matmata,_Tunisia.JPG"
+ },
+ "pictures/matryoshka": {
+  "artist": "No machine-readable author provided. Fanghong assumed (based on copyright claims).",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Russian-Matroshka.jpg"
+ },
+ "pictures/mercury": {
+  "artist": "Bionerd",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pouring_liquid_mercury_bionerd.jpg"
+ },
+ "pictures/mezcal": {
+  "artist": "ProtoplasmaKid",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mezcal_bottles_.jpg"
+ },
+ "pictures/mille_feuille": {
+  "artist": "Zantastik",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mille-feuille_fran%C3%A7ais_1.jpg"
+ },
+ "pictures/mini": {
+  "artist": "DeFacto",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Morris_Mini-Minor_1959_(621_AOK).jpg"
+ },
+ "pictures/mint_tea": {
+  "artist": "sky#walker",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tunisian_Tea_with_pine_nuts.jpg"
+ },
+ "pictures/mochi": {
+  "artist": "Kropsoq",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Mochi_002.jpg"
+ },
+ "pictures/mojito": {
+  "artist": "Ralf Roletschek",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:15-09-26-RalfR-WLC-0072.jpg"
+ },
+ "pictures/moldavite": {
+  "artist": "Onohej zlatove",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Moldavite_No.2.jpg"
+ },
+ "pictures/mole": {
+  "artist": "AlejandroLinaresGarcia",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ChickRedMole.JPG"
+ },
+ "pictures/mona_lisa": {
+  "artist": "Leonardo da Vinci",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg"
+ },
+ "pictures/mooncake": {
+  "artist": "Fanny Schertzer",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mooncake_3-4,_lotus_seed_paste.jpg"
+ },
+ "pictures/moules_frites": {
+  "artist": "Edward",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Moules-frites_at_Chez_Leon_in_Brussels.jpg"
+ },
+ "pictures/mulled_wine": {
+  "artist": "Basotxerri",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gl%C3%BChwein_Weinnachtsmarkt_OS.JPG"
+ },
+ "pictures/musgum_huts": {
+  "artist": "Unknown",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Maison_obus.jpg"
+ },
+ "pictures/naan": {
+  "artist": "snowpea&bokchoi",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Annapurna_Naan.jpg"
+ },
+ "pictures/nefertiti_bust": {
+  "artist": "Philip Pikart",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nofretete_Neues_Museum.jpg"
+ },
+ "pictures/nickel": {
+  "artist": "Alchemist-hp ( talk ) ( www.pse-mendelejew.de )",
+  "license": "FAL",
+  "licenseUrl": "http://artlibre.org/licence/lal/en",
+  "page": "https://commons.wikimedia.org/wiki/File:Nickel_electrolytic_and_1cm3_cube.jpg"
+ },
+ "pictures/niobium": {
+  "artist": "Alchemist-hp ( talk ) ( www.pse-mendelejew.de )",
+  "license": "FAL",
+  "licenseUrl": "http://artlibre.org/licence/lal/en",
+  "page": "https://commons.wikimedia.org/wiki/File:Niobium_crystals_and_1cm3_cube.jpg"
+ },
+ "pictures/norwegian_forest_cat": {
+  "artist": "Gangburgondes",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dalaja-Doll-norv%C3%A9gien-ambre-blotched-tabby_avec-blanc_2008_(cropped).jpg"
+ },
+ "pictures/numbat": {
+  "artist": "JJ Harrison",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Numbat,_Dryandra_Woodland,_Western_Australia.jpg"
+ },
+ "pictures/ny_yellow_cab": {
+  "artist": "Z22",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Taxicabs_of_New_York_City.jpg"
+ },
+ "pictures/nyckelharpa": {
+  "artist": "Karl Gruber",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nyckelharpa_0930_(cropped).jpg"
+ },
+ "pictures/obsidian": {
+  "artist": "Ji-Elle It feels nice and warm It feels like a love storm",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lipari-Obsidienne_(5).jpg"
+ },
+ "pictures/oliebollen": {
+  "artist": "Unknown",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Oliebollen.jpg"
+ },
+ "pictures/olmec_heads": {
+  "artist": "Marshall Astor (Life on the Edge)",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:San_Lorenzo_Monument_4_crop.jpg"
+ },
+ "pictures/opal": {
+  "artist": "Robert M. Lavinsky",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Opal-53714.jpg"
+ },
+ "pictures/oseberg_ship": {
+  "artist": "Petter Ulleland",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Osebergskipet_2016.jpg"
+ },
+ "pictures/pagoda": {
+  "artist": "663highland",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Horyu-ji09s3200.jpg"
+ },
+ "pictures/painted_ladies": {
+  "artist": "King of Hearts",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Painted_Ladies_San_Francisco_January_2013_panorama_2.jpg"
+ },
+ "pictures/palladium": {
+  "artist": "Hi-Res Images of Chemical Elements",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Palladium_(46_Pd).jpg"
+ },
+ "pictures/pan_de_muerto": {
+  "artist": "Norma Ps",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Norma_Pati%C3%B1o_S%C3%A1nchez_A01334948_9.jpg"
+ },
+ "pictures/panama_hat": {
+  "artist": "Hex",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Panama_hat.jpg"
+ },
+ "pictures/panettone": {
+  "artist": "N i c o l a from Fiumicino (Rome), Italy",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Panettone_-_Nicolettone_2017_-_IMG_7085_(31752542285).jpg"
+ },
+ "pictures/panther_chameleon": {
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Panther_chameleon_(Furcifer_pardalis)_male_Nosy_Be.jpg"
+ },
+ "pictures/pao_de_queijo": {
+  "artist": "Murilo manzini",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cheesebread.jpg"
+ },
+ "pictures/pavlova": {
+  "artist": "Hazel Fowler",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Pavlova_dessert.JPG"
+ },
+ "pictures/persian_carpet": {
+  "artist": "Jastrow",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Mantes_carpet_Louvre_OA6610_detail1.jpg"
+ },
+ "pictures/persian_cat": {
+  "artist": "The original uploader was Lajoma at Finnish Wikipedia .",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Persialainen.jpg"
+ },
+ "pictures/philippine_eagle": {
+  "artist": "Aimee Valencia",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pamarayeg_IIIx2_(cropped).jpg"
+ },
+ "pictures/pimms": {
+  "artist": "whitneyinchicago",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pimm%27s_Cup.jpg"
+ },
+ "pictures/pina_colada": {
+  "artist": "User Barmix on de.wikipedia",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Pi%C3%B1a_Colada.jpg"
+ },
+ "pictures/platinum": {
+  "artist": "Periodictableru",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Platinum_crystals.jpg"
+ },
+ "pictures/plov": {
+  "artist": "Jost Wagner",
+  "license": "CC BY-SA 1.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Afghan_Palo.jpg"
+ },
+ "pictures/port_wine": {
+  "artist": "Jon Sullivan",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Port_wine.jpg"
+ },
+ "pictures/przewalski_horse": {
+  "artist": "Claudia Feh",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Przewalskis_horse_02.jpg"
+ },
+ "pictures/pug": {
+  "artist": "Xidrep",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mops-duke-mopszucht-vom-maegdebrunnen.jpg"
+ },
+ "pictures/pupusa": {
+  "artist": "JMRAFFi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pupusas_El_Salvador_Centro_America.JPG"
+ },
+ "pictures/pyrite": {
+  "artist": "Ivar Leidus",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pyrite_-_Huanzala_mine,_Huallanca,_Bolognesi,_Ancash,_Peru.jpg"
+ },
+ "pictures/pyttipanna": {
+  "artist": "Skivsamlare",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pyttipanna.JPG"
+ },
+ "pictures/quartz": {
+  "artist": "Didier Descouens",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Quartz_Br%C3%A9sil.jpg"
+ },
+ "pictures/queenslander": {
+  "artist": "Chris Olszewski",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Queenslander_style_house_in_Sherwood,_Queensland,_2022,_03.jpg"
+ },
+ "pictures/quokka": {
+  "artist": "Christophe95",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Setonix_brachyurus_on_Rottnest_Island_1.jpg"
+ },
+ "pictures/raclette": {
+  "artist": "Ka23 13",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Raclette_20040817_140816.jpg"
+ },
+ "pictures/raki": {
+  "artist": "Garrett Ziegler",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rak%C4%B1.jpg"
+ },
+ "pictures/ratatouille": {
+  "artist": "Jack145945",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Ratatouille_home_cooked.jpg"
+ },
+ "pictures/rhodochrosite": {
+  "artist": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rhodochrosite_on_Matrix_-_Peru.jpg"
+ },
+ "pictures/risotto": {
+  "artist": "Luca Nebuloni from Milan, Italy",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Risotto_with_speck_and_goat_cheese_(6101067436).jpg"
+ },
+ "pictures/rok_runestone": {
+  "artist": "Arkland",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:R%C3%B6kstenen_%C3%96g_2020_4.jpg"
+ },
+ "pictures/rooibos": {
+  "artist": "soultea.de /André Helbig",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rooibos_geschnitten.jpg"
+ },
+ "pictures/rorbu": {
+  "artist": "Sveter (Please credit as \"Petr Šmerkl, Wikipedia\" in case you use this outside WMF projects.)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rorbu_Reine_2009.JPG"
+ },
+ "pictures/rosetta_stone": {
+  "artist": "Hans Hillewaert",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG"
+ },
+ "pictures/routemaster": {
+  "artist": "Murgatroyd49",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:RM8_AEC_Routemaster.jpg"
+ },
+ "pictures/rubiks_cube": {
+  "artist": "Mike Gonzalez ( TheCoffee )",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rubiks_cube_solved.jpg"
+ },
+ "pictures/ruby": {
+  "artist": "Robert M. Lavinsky",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Corundum-215330.jpg"
+ },
+ "pictures/rumah_gadang": {
+  "artist": "MichaelJLowe",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Rumah_Gadang.jpg"
+ },
+ "pictures/runeberg_torte": {
+  "artist": "Picture: Ville Koistinen Modified by -Majestic-",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Runebergintorttu.jpg"
+ },
+ "pictures/russian_blue": {
+  "artist": "Anna Utekhina http://kidsphoto.ru/",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Russian_blue_kitten_(cropped).jpg"
+ },
+ "pictures/saab_900": {
+  "artist": "Vauxford",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:1993_Saab_900_SE_Turbo_2.0_Front.jpg"
+ },
+ "pictures/saimaa_ringed_seal": {
+  "artist": "Linda Lötjönen",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pusa_hispida_saimensis_304551354.jpg"
+ },
+ "pictures/sake": {
+  "artist": "Intforce",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Overflowing_sake_glass_in_masu.jpg"
+ },
+ "pictures/samoyed": {
+  "artist": "No machine-readable author provided. Pleple2000 assumed (based on copyright claims).",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Samojed00.jpg"
+ },
+ "pictures/sangria": {
+  "artist": "Evan Swigart from Chicago, USA",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Red_Wine_Sangria_with_lemon,_lime,_apple,_and_orange_served_in_a_glass_-_Evan_Swigart.jpg"
+ },
+ "pictures/sapphire": {
+  "artist": "Chip Clark, Smithsonian staff",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Logan_Sapphire_10956420_cropped.png"
+ },
+ "pictures/sassi_di_matera": {
+  "artist": "Bönisch",
+  "license": "CC BY-SA 2.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Matera_boenisch_nov_2005.jpg"
+ },
+ "pictures/satay": {
+  "artist": "Gunawan Kartapranata",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sate_Udang.JPG"
+ },
+ "pictures/sauerkraut": {
+  "artist": "Annakareninerussie",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fourchette_avec_choucroute.jpg"
+ },
+ "pictures/scone": {
+  "artist": "User:Dave souza",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Scone_varieties.jpg"
+ },
+ "pictures/scotch_whisky": {
+  "artist": "Sansvase",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bowmore_whisky_12_years.JPG"
+ },
+ "pictures/sf_cable_car": {
+  "artist": "Pi.1415926535",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cable_car_19_on_Hyde_Street,_July_2023.JPG"
+ },
+ "pictures/shanghai_maglev": {
+  "artist": "User Alex Needham (own photography) on en.wikipedia",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:A_maglev_train_coming_out,_Pudong_International_Airport,_Shanghai.jpg"
+ },
+ "pictures/shetland_pony": {
+  "artist": "Own work",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:289-o-Galant-SWE-71-SH-03.jpg"
+ },
+ "pictures/shiba_inu": {
+  "artist": "Takashiba at English Wikipedia",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Taka_Shiba.jpg"
+ },
+ "pictures/shinkansen": {
+  "artist": "ナダテ at Japanese Wikipedia (Nadate)",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Shinkansen_Series0_R67_JNRcolor.jpg"
+ },
+ "pictures/shoebill": {
+  "artist": "Bob Owen",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_-Ueno_Zoo,_Tokyo,_Japan-8a.jpg"
+ },
+ "pictures/shopska_salad": {
+  "artist": "Popo le Chien",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Chopska.jpg"
+ },
+ "pictures/siamese_cat": {
+  "artist": "Meekahoo",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Siamese_cat_Vaillante.JPG"
+ },
+ "pictures/siberian_husky": {
+  "artist": "xJaM ( talk · contribs )",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Husky_L.jpg"
+ },
+ "pictures/siheyuan": {
+  "artist": "Pubuhan",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Siheyuan_model.jpg"
+ },
+ "pictures/silver": {
+  "artist": "Alchemist-hp ( talk ) ( www.pse-mendelejew.de )",
+  "license": "CC BY-SA 3.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Silver_crystal.jpg"
+ },
+ "pictures/sitar": {
+  "artist": "unknown, MET museum",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Sitar,_late_19th_Century.jpg"
+ },
+ "pictures/soju": {
+  "artist": "Graham Hills",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Soju.jpg"
+ },
+ "pictures/sombrero": {
+  "artist": "AlejandroLinaresGarcia",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:CharroHatsMAPDF.JPG"
+ },
+ "pictures/soyuz": {
+  "artist": "CactiStaccingCrane",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Soyuz_MS.jpg"
+ },
+ "pictures/space_shuttle": {
+  "artist": "NASA; edited by jjron (tilt corrected)",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:STS120LaunchHiRes-edit1.jpg"
+ },
+ "pictures/sphynx": {
+  "artist": "Dmitry Makeev",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sphynx_-_cat._img_031.jpg"
+ },
+ "pictures/spritz": {
+  "artist": "JIP",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aperol_Spritz_aboard_Viking_Mariella.jpg"
+ },
+ "pictures/sputnik": {
+  "artist": "Andrey Butko",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA_%D0%97%D0%B5%D0%BC%D0%BB%D0%B8.jpg"
+ },
+ "pictures/st_bernard": {
+  "artist": "Blanky",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hummel_Vedor_vd_Robandahoeve.jpg"
+ },
+ "pictures/stave_church": {
+  "artist": "Micha L. Rieser",
+  "license": "Attribution",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Stavechurch-heddal.jpg"
+ },
+ "pictures/steelpan": {
+  "artist": "Kip1234",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Steelpan_Instruments_at_Trinidad_and_Tobago_Carnival.jpg"
+ },
+ "pictures/stollen": {
+  "artist": "Gürgi",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Stollen-Dresdner_Christstollen.jpg"
+ },
+ "pictures/streaked_tenrec": {
+  "artist": "Frank Vassen",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lowland_Streaked_Tenrec,_Mantadia,_Madagascar.jpg"
+ },
+ "pictures/sulfur": {
+  "artist": "Ivar Leidus",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sulfur_-_El_Desierto_mine,_San_Pablo_de_Napa,_Daniel_Campos_Province,_Potos%C3%AD,_Bolivia.jpg"
+ },
+ "pictures/sutton_hoo_helmet": {
+  "artist": "user:Geni",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Sutton_Hoo_helmet_2016.png"
+ },
+ "pictures/swedish_vallhund": {
+  "artist": "TS Eriksson",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:V%C3%A4stg%C3%B6taspets_hane_5_%C3%A5r.jpg"
+ },
+ "pictures/swiss_army_knife": {
+  "artist": "Biso",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:My_swiss_army_knife.JPG"
+ },
+ "pictures/takahe": {
+  "artist": "Pseudopanax at English Wikipedia",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Male_takahe_walking_on_grass.jpg"
+ },
+ "pictures/takoyaki": {
+  "artist": "加茂川の民",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%A8%E3%83%9D%E3%83%B3%E9%85%A2%E3%81%AE%E3%81%9F%E3%81%93%E7%84%BC%E3%81%8D.jpg"
+ },
+ "pictures/tanzanite": {
+  "artist": "Didier Descouens",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Zo%C3%AFsite_(Tanzanite).jpg"
+ },
+ "pictures/taos_pueblo": {
+  "artist": "John Mackenzie Burke",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Taos_Pueblo_2017-05-05.jpg"
+ },
+ "pictures/tarte_tatin": {
+  "artist": "Djenghisz",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Franse_tarte_tatin.jpg"
+ },
+ "pictures/tata_nano": {
+  "artist": "Biswarup Ganguly",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tata_-_Nano_-_Kolkata_2011-09-15_5184.JPG"
+ },
+ "pictures/tempura": {
+  "artist": "Yaco*",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tempura_01.jpg"
+ },
+ "pictures/tgv": {
+  "artist": "joost j. bakker from ijmuiden, the netherlands",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:TGV_Train_%C3%A0_Grande_Vitesse.jpg"
+ },
+ "pictures/thieboudienne": {
+  "artist": "KVDP",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Thieboudienne.JPG"
+ },
+ "pictures/thorny_devil": {
+  "artist": "Bäras ( talk · contribs )",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Thornydevil.jpg"
+ },
+ "pictures/tiramisu": {
+  "artist": "Raffaele Diomede from Pordenone, ITALIA",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tiramisu_-_Raffaele_Diomede.jpg"
+ },
+ "pictures/tokaji": {
+  "artist": "SzentTamas86",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Szent_Tam%C3%A1s_Szamorodni_2013.jpg"
+ },
+ "pictures/tongkonan": {
+  "artist": "Chainwit.",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tongkonan_-_South_Sulawesi_Pavilion_TMII_(2025)_-_img_01.jpg"
+ },
+ "pictures/trabant": {
+  "artist": "Damian B Oh",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:1988_VEB_Sachenring_Trabant_P601S_Beige_(1_bearb_Sp)_(cropped).jpg"
+ },
+ "pictures/trullo": {
+  "artist": "Berthold Werner",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Alberobello_BW_2016-10-16_13-43-03.jpg"
+ },
+ "pictures/tungsten": {
+  "artist": "Alchemist-hp ( talk ) ( www.pse-mendelejew.de )",
+  "license": "FAL",
+  "licenseUrl": "http://artlibre.org/licence/lal/en",
+  "page": "https://commons.wikimedia.org/wiki/File:Wolfram_evaporated_crystals_and_1cm3_cube.jpg"
+ },
+ "pictures/turf_house": {
+  "artist": "Christian Wirth, Wirthi at German Wikipedia",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Iceland_Glaumbaer.jpg"
+ },
+ "pictures/turkish_coffee": {
+  "artist": "Eaeeae",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:T%C3%BCrk_Kahvesi_-_Bakir_Cezve.jpg"
+ },
+ "pictures/turkish_van": {
+  "artist": "Matsu1024",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Turkish_Van_cat_transparent_(cropped).png"
+ },
+ "pictures/turquoise": {
+  "artist": "Robert M. Lavinsky",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Turquoise-40031.jpg"
+ },
+ "pictures/tutankhamun_mask": {
+  "artist": "Roland Unger",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:CairoEgMuseumTaaMaskMostlyPhotographed.jpg"
+ },
+ "pictures/uranium": {
+  "artist": "Unspecified",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:HEUraniumC.jpg"
+ },
+ "pictures/venetian_mask": {
+  "artist": "Frank Kovalchek from Anchorage, Alaska, USA",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Venice_Carnival_-_Masked_Lovers_(2010).jpg"
+ },
+ "pictures/vespa": {
+  "artist": "No machine-readable author provided. Kylet assumed (based on copyright claims).",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:PerthVespa.jpg"
+ },
+ "pictures/vietnamese_coffee": {
+  "artist": "Mike Verdone",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Viet-coffee.jpg"
+ },
+ "pictures/volvo_amazon": {
+  "artist": "Mick from Northamptonshire, England",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Volvo_122_-_Flickr_-_mick_-_Lumix_(cropped).jpg"
+ },
+ "pictures/vw_beetle": {
+  "artist": "Vwexport1300",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:VW_K%C3%A4fer_Baujahr_1966.jpg"
+ },
+ "pictures/wharenui": {
+  "artist": "Unknown",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Tanenuiarangi.jpg"
+ },
+ "pictures/wright_flyer": {
+  "artist": "John T. Daniels",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg"
+ },
+ "pictures/xiaolongbao": {
+  "artist": "Peachyeung316",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:A_Xiaolongbao_from_The_Modern_Shanghai.jpg"
+ },
+ "pictures/xoloitzcuintle": {
+  "artist": "Svenska Mässan from Sweden",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:BIR_Grupp_5-_MEXIKANSK_NAKENHUND,_Lokal_Hero%E2%80%99s_King_Og_Hart%E2%80%99s_Istas_(23607403303).jpg"
+ },
+ "pictures/yellow_eyed_penguin": {
+  "artist": "Christian Mehlführer, User:Chmehl",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Yellow-eyed_Penguin_MC.jpg"
+ },
+ "pictures/yurt": {
+  "artist": "Myrzabek Ozubekov",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:SK_yurt_camp_(1_of_1)-8.jpg"
+ },
+ "pictures/zeppelin": {
+  "artist": "USN",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:ZR3_USS_Los_Angeles_an_Kriegsschiff.jpg"
  }
 }
