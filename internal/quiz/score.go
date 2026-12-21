@@ -86,6 +86,13 @@ func NumberAccuracy(guess, value float64, unit string) float64 {
 		}
 		return math.Max(0, 1-math.Log10(diff/2)/2)
 	}
+	if unit == "c" { // temperatures: within 1.5 °C is spot on, 11.5 °C off scores nothing
+		diff := math.Abs(guess - value)
+		if diff <= 1.5 {
+			return 1
+		}
+		return math.Max(0, 1-(diff-1.5)/10)
+	}
 	if value == 0 {
 		return math.Max(0, 1-math.Abs(guess)/10)
 	}

@@ -251,7 +251,7 @@ func Categories() []string {
 }
 
 var triviaCats = []string{"capitals", "borders", "physical", "climate", "population", "cities", "landmarks", "records",
-	"infrastructure", "history", "culture", "language", "currency", "food", "animals", "sport", "science", "flags", "maps", "oddities"}
+	"infrastructure", "history", "culture", "language", "currency", "food", "animals", "sport", "science", "flags", "maps", "oddities", "national", "tourism"}
 
 func clampD(d int) int {
 	if d < 1 {

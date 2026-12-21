@@ -1,0 +1,4522 @@
+[
+ {
+  "id": "composer_bach",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Johann Sebastian Bach",
+   "sv": "Johann Sebastian Bach"
+  },
+  "country": "DE",
+  "year": 1685,
+  "fame": 1,
+  "fact": {
+   "en": "Bach had 20 children, and several of them also became famous composers.",
+   "sv": "Bach fick 20 barn, och flera av dem blev också kända tonsättare."
+  },
+  "wiki": "Johann Sebastian Bach",
+  "photo": true
+ },
+ {
+  "id": "composer_beethoven",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Ludwig van Beethoven",
+   "sv": "Ludwig van Beethoven"
+  },
+  "country": "DE",
+  "year": 1770,
+  "fame": 1,
+  "fact": {
+   "en": "Born in Bonn, Beethoven kept composing masterpieces even after he had become almost completely deaf.",
+   "sv": "Beethoven föddes i Bonn och fortsatte skriva mästerverk även när han blivit nästan helt döv."
+  },
+  "wiki": "Ludwig van Beethoven",
+  "photo": true
+ },
+ {
+  "id": "composer_mozart",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Wolfgang Amadeus Mozart",
+   "sv": "Wolfgang Amadeus Mozart"
+  },
+  "country": "AT",
+  "year": 1756,
+  "fame": 1,
+  "fact": {
+   "en": "Mozart from Salzburg wrote his first pieces of music when he was only five years old.",
+   "sv": "Mozart från Salzburg skrev sina första musikstycken när han bara var fem år gammal."
+  },
+  "wiki": "Wolfgang Amadeus Mozart",
+  "photo": true
+ },
+ {
+  "id": "composer_chopin",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Frédéric Chopin",
+   "sv": "Frédéric Chopin"
+  },
+  "country": "PL",
+  "year": 1810,
+  "fame": 1,
+  "fact": {
+   "en": "Chopin was born near Warsaw and later lived in Paris. His heart was brought back to Warsaw after his death.",
+   "sv": "Chopin föddes nära Warszawa och bodde senare i Paris. Hans hjärta fördes hem till Warszawa efter hans död."
+  },
+  "wiki": "Frédéric Chopin",
+  "photo": true
+ },
+ {
+  "id": "composer_dvorak",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Antonín Dvořák",
+   "sv": "Antonín Dvořák"
+  },
+  "country": "CZ",
+  "year": 1841,
+  "fame": 2,
+  "fact": {
+   "en": "Dvořák wrote his famous 'New World Symphony' while living in the United States.",
+   "sv": "Dvořák skrev sin berömda symfoni 'Från nya världen' när han bodde i USA."
+  },
+  "wiki": "Antonín Dvořák",
+  "photo": true
+ },
+ {
+  "id": "composer_smetana",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Bedřich Smetana",
+   "sv": "Bedřich Smetana"
+  },
+  "country": "CZ",
+  "year": 1824,
+  "fame": 3,
+  "fact": {
+   "en": "Smetana's piece 'Vltava' describes the river that flows through Prague, from small springs to a mighty river.",
+   "sv": "Smetanas stycke 'Moldau' skildrar floden genom Prag, från små källor till en mäktig flod."
+  },
+  "wiki": "Bedřich Smetana",
+  "photo": true
+ },
+ {
+  "id": "composer_verdi",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Giuseppe Verdi",
+   "sv": "Giuseppe Verdi"
+  },
+  "country": "IT",
+  "year": 1813,
+  "fame": 2,
+  "fact": {
+   "en": "Verdi wrote the opera Aida, which premiered in Cairo in 1871.",
+   "sv": "Verdi skrev operan Aida, som hade urpremiär i Kairo 1871."
+  },
+  "wiki": "Giuseppe Verdi",
+  "photo": true
+ },
+ {
+  "id": "composer_puccini",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Giacomo Puccini",
+   "sv": "Giacomo Puccini"
+  },
+  "country": "IT",
+  "year": 1858,
+  "fame": 2,
+  "fact": {
+   "en": "Puccini wrote the operas La Bohème, Tosca and Madama Butterfly.",
+   "sv": "Puccini skrev operorna La Bohème, Tosca och Madama Butterfly."
+  },
+  "wiki": "Giacomo Puccini",
+  "photo": true
+ },
+ {
+  "id": "composer_vivaldi",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Antonio Vivaldi",
+   "sv": "Antonio Vivaldi"
+  },
+  "country": "IT",
+  "year": 1678,
+  "fame": 1,
+  "fact": {
+   "en": "Vivaldi from Venice wrote 'The Four Seasons'. He had red hair and was nicknamed 'the Red Priest'.",
+   "sv": "Vivaldi från Venedig skrev 'De fyra årstiderna'. Han hade rött hår och kallades 'den röde prästen'."
+  },
+  "wiki": "Antonio Vivaldi",
+  "photo": true
+ },
+ {
+  "id": "composer_tchaikovsky",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Pyotr Ilyich Tchaikovsky",
+   "sv": "Pjotr Tjajkovskij"
+  },
+  "country": "RU",
+  "year": 1840,
+  "fame": 1,
+  "fact": {
+   "en": "Tchaikovsky wrote the music for the ballets Swan Lake and The Nutcracker.",
+   "sv": "Tjajkovskij skrev musiken till baletterna Svansjön och Nötknäpparen."
+  },
+  "wiki": "Pyotr Ilyich Tchaikovsky",
+  "photo": true
+ },
+ {
+  "id": "composer_rachmaninoff",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Sergei Rachmaninoff",
+   "sv": "Sergej Rachmaninov"
+  },
+  "country": "RU",
+  "year": 1873,
+  "fame": 3,
+  "fact": {
+   "en": "Rachmaninoff had huge hands and could stretch over about 13 piano keys.",
+   "sv": "Rachmaninov hade enorma händer och kunde spänna över ungefär 13 pianotangenter."
+  },
+  "wiki": "Sergei Rachmaninoff",
+  "photo": true
+ },
+ {
+  "id": "composer_grieg",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Edvard Grieg",
+   "sv": "Edvard Grieg"
+  },
+  "country": "NO",
+  "year": 1843,
+  "fame": 1,
+  "fact": {
+   "en": "Grieg from Bergen wrote 'In the Hall of the Mountain King' for the play Peer Gynt.",
+   "sv": "Grieg från Bergen skrev 'I Bergakungens sal' till pjäsen Peer Gynt."
+  },
+  "wiki": "Edvard Grieg",
+  "photo": true
+ },
+ {
+  "id": "composer_sibelius",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Jean Sibelius",
+   "sv": "Jean Sibelius"
+  },
+  "country": "FI",
+  "year": 1865,
+  "fame": 1,
+  "fact": {
+   "en": "Sibelius wrote 'Finlandia', which became a symbol of Finland. His face was on the 100-mark banknote.",
+   "sv": "Sibelius skrev 'Finlandia', som blev en symbol för Finland. Han fanns på 100-markssedeln."
+  }
+ },
+ {
+  "id": "composer_nielsen",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Carl Nielsen",
+   "sv": "Carl Nielsen"
+  },
+  "country": "DK",
+  "year": 1865,
+  "fame": 2,
+  "fact": {
+   "en": "Carl Nielsen grew up poor on the island of Funen and became Denmark's most famous composer.",
+   "sv": "Carl Nielsen växte upp fattig på Fyn och blev Danmarks mest kända tonsättare."
+  },
+  "wiki": "Carl Nielsen",
+  "photo": true
+ },
+ {
+  "id": "composer_berwald",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Franz Berwald",
+   "sv": "Franz Berwald"
+  },
+  "country": "SE",
+  "year": 1796,
+  "fame": 3,
+  "fact": {
+   "en": "Berwald was a composer but earned his living running a glassworks and an orthopaedic clinic.",
+   "sv": "Berwald var tonsättare men försörjde sig bland annat på ett glasbruk och en ortopedisk klinik."
+  },
+  "wiki": "Franz Berwald",
+  "photo": true
+ },
+ {
+  "id": "composer_bellman",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Carl Michael Bellman",
+   "sv": "Carl Michael Bellman"
+  },
+  "country": "SE",
+  "year": 1740,
+  "fame": 2,
+  "fact": {
+   "en": "Bellman's songs about life in 1700s Stockholm are still sung at Swedish parties today.",
+   "sv": "Bellmans visor om livet i 1700-talets Stockholm sjungs fortfarande på svenska fester."
+  },
+  "wiki": "Carl Michael Bellman",
+  "photo": true
+ },
+ {
+  "id": "composer_alfven",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Hugo Alfvén",
+   "sv": "Hugo Alfvén"
+  },
+  "country": "SE",
+  "year": 1872,
+  "fame": 3,
+  "fact": {
+   "en": "Alfvén's 'Midsommarvaka' (Swedish Rhapsody No. 1) is one of the best-known pieces of Swedish classical music.",
+   "sv": "Alfvéns 'Midsommarvaka' är ett av den svenska konstmusikens mest kända verk."
+  }
+ },
+ {
+  "id": "composer_abba",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "ABBA",
+   "sv": "ABBA"
+  },
+  "country": "SE",
+  "year": 1972,
+  "fame": 1,
+  "fact": {
+   "en": "ABBA won the Eurovision Song Contest in 1974 with 'Waterloo'. The name is made of the members' first letters.",
+   "sv": "ABBA vann Eurovision 1974 med 'Waterloo'. Namnet består av medlemmarnas initialer."
+  },
+  "wiki": "ABBA",
+  "photo": true
+ },
+ {
+  "id": "composer_strauss",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Johann Strauss II",
+   "sv": "Johann Strauss d.y."
+  },
+  "country": "AT",
+  "year": 1825,
+  "fame": 2,
+  "fact": {
+   "en": "Known as 'the Waltz King', Strauss wrote 'The Blue Danube', played every New Year's Day in Vienna.",
+   "sv": "'Valskungen' Strauss skrev 'An der schönen blauen Donau', som spelas varje nyårsdag i Wien."
+  },
+  "wiki": "Johann Strauss II",
+  "photo": true
+ },
+ {
+  "id": "composer_liszt",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Franz Liszt",
+   "sv": "Franz Liszt"
+  },
+  "country": "HU",
+  "year": 1811,
+  "fame": 2,
+  "fact": {
+   "en": "Liszt was a Hungarian piano superstar, born in a village that is now in Austria. Fans fought over his gloves.",
+   "sv": "Liszt var en ungersk pianostjärna, född i en by som nu ligger i Österrike. Fansen slogs om hans handskar."
+  },
+  "wiki": "Franz Liszt",
+  "photo": true
+ },
+ {
+  "id": "composer_bartok",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Béla Bartók",
+   "sv": "Béla Bartók"
+  },
+  "country": "HU",
+  "year": 1881,
+  "fame": 3,
+  "fact": {
+   "en": "Bartók travelled around the countryside recording thousands of folk songs on wax cylinders.",
+   "sv": "Bartók reste runt på landsbygden och spelade in tusentals folkvisor på vaxrullar."
+  },
+  "wiki": "Béla Bartók",
+  "photo": true
+ },
+ {
+  "id": "composer_debussy",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Claude Debussy",
+   "sv": "Claude Debussy"
+  },
+  "country": "FR",
+  "year": 1862,
+  "fame": 2,
+  "fact": {
+   "en": "Debussy's piano piece 'Clair de lune' means 'moonlight' in French.",
+   "sv": "Debussys pianostycke 'Clair de lune' betyder 'månsken' på franska."
+  },
+  "wiki": "Claude Debussy",
+  "photo": true
+ },
+ {
+  "id": "composer_wagner",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Richard Wagner",
+   "sv": "Richard Wagner"
+  },
+  "country": "DE",
+  "year": 1813,
+  "fame": 2,
+  "fact": {
+   "en": "Wagner's opera cycle 'The Ring of the Nibelung' takes about 15 hours to perform.",
+   "sv": "Wagners operacykel 'Nibelungens ring' tar ungefär 15 timmar att framföra."
+  },
+  "wiki": "Richard Wagner",
+  "photo": true
+ },
+ {
+  "id": "composer_gershwin",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "George Gershwin",
+   "sv": "George Gershwin"
+  },
+  "country": "US",
+  "year": 1898,
+  "fame": 3,
+  "fact": {
+   "en": "Gershwin from New York mixed jazz and classical music in 'Rhapsody in Blue'.",
+   "sv": "Gershwin från New York blandade jazz och klassisk musik i 'Rhapsody in Blue'."
+  },
+  "wiki": "George Gershwin",
+  "photo": true
+ },
+ {
+  "id": "composer_joplin",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Scott Joplin",
+   "sv": "Scott Joplin"
+  },
+  "country": "US",
+  "fame": 3,
+  "fact": {
+   "en": "Scott Joplin was called 'the King of Ragtime'. His 'The Entertainer' became a hit again in the 1970s.",
+   "sv": "Scott Joplin kallades 'ragtimens kung'. Hans 'The Entertainer' blev en hit igen på 1970-talet."
+  },
+  "wiki": "Scott Joplin",
+  "photo": true
+ },
+ {
+  "id": "composer_beatles",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "The Beatles",
+   "sv": "The Beatles"
+  },
+  "country": "GB",
+  "year": 1960,
+  "fame": 1,
+  "fact": {
+   "en": "The Beatles came from Liverpool and are the best-selling band in history.",
+   "sv": "The Beatles kom från Liverpool och är det mest säljande bandet i historien."
+  },
+  "wiki": "The Beatles",
+  "photo": true
+ },
+ {
+  "id": "composer_elgar",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Edward Elgar",
+   "sv": "Edward Elgar"
+  },
+  "country": "GB",
+  "year": 1857,
+  "fame": 3,
+  "fact": {
+   "en": "Elgar's 'Pomp and Circumstance' march is played at countless graduations in Britain and the USA.",
+   "sv": "Elgars marsch 'Pomp and Circumstance' spelas vid otaliga examensceremonier i Storbritannien och USA."
+  },
+  "wiki": "Edward Elgar",
+  "photo": true
+ },
+ {
+  "id": "composer_falla",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Manuel de Falla",
+   "sv": "Manuel de Falla"
+  },
+  "country": "ES",
+  "year": 1876,
+  "fame": 3,
+  "fact": {
+   "en": "Manuel de Falla from Cádiz used flamenco and Andalusian folk music in his works.",
+   "sv": "Manuel de Falla från Cádiz använde flamenco och andalusisk folkmusik i sina verk."
+  },
+  "wiki": "Manuel de Falla",
+  "photo": true
+ },
+ {
+  "id": "composer_albeniz",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Isaac Albéniz",
+   "sv": "Isaac Albéniz"
+  },
+  "country": "ES",
+  "year": 1860,
+  "fame": 3,
+  "fact": {
+   "en": "Albéniz wrote piano music that guitarists love to play, such as 'Asturias'.",
+   "sv": "Albéniz skrev pianomusik som gitarrister älskar att spela, till exempel 'Asturias'."
+  },
+  "wiki": "Isaac Albéniz",
+  "photo": true
+ },
+ {
+  "id": "composer_villalobos",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Heitor Villa-Lobos",
+   "sv": "Heitor Villa-Lobos"
+  },
+  "country": "BR",
+  "year": 1887,
+  "fame": 3,
+  "fact": {
+   "en": "Villa-Lobos mixed Brazilian folk music with Bach in his 'Bachianas Brasileiras'.",
+   "sv": "Villa-Lobos blandade brasiliansk folkmusik med Bach i sina 'Bachianas Brasileiras'."
+  }
+ },
+ {
+  "id": "composer_piazzolla",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Astor Piazzolla",
+   "sv": "Astor Piazzolla"
+  },
+  "country": "AR",
+  "year": 1921,
+  "fame": 2,
+  "fact": {
+   "en": "Piazzolla played the bandoneon and created 'nuevo tango', a new style of Argentine tango.",
+   "sv": "Piazzolla spelade bandoneon och skapade 'nuevo tango', en ny sorts argentinsk tango."
+  }
+ },
+ {
+  "id": "composer_marley",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Bob Marley",
+   "sv": "Bob Marley"
+  },
+  "country": "JM",
+  "year": 1945,
+  "fame": 1,
+  "fact": {
+   "en": "Bob Marley made reggae music from Jamaica famous all over the world.",
+   "sv": "Bob Marley gjorde reggaemusiken från Jamaica känd över hela världen."
+  }
+ },
+ {
+  "id": "composer_fela",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Fela Kuti",
+   "sv": "Fela Kuti"
+  },
+  "country": "NG",
+  "year": 1938,
+  "fame": 3,
+  "fact": {
+   "en": "Fela Kuti from Nigeria created Afrobeat, mixing West African music with jazz and funk.",
+   "sv": "Fela Kuti från Nigeria skapade afrobeat, en blandning av västafrikansk musik, jazz och funk."
+  }
+ },
+ {
+  "id": "composer_shankar",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Ravi Shankar",
+   "sv": "Ravi Shankar"
+  },
+  "country": "IN",
+  "year": 1920,
+  "fame": 2,
+  "fact": {
+   "en": "Ravi Shankar played the sitar and taught George Harrison of The Beatles.",
+   "sv": "Ravi Shankar spelade sitar och lärde ut instrumentet till George Harrison i The Beatles."
+  }
+ },
+ {
+  "id": "composer_makeba",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Miriam Makeba",
+   "sv": "Miriam Makeba"
+  },
+  "country": "ZA",
+  "year": 1932,
+  "fame": 3,
+  "fact": {
+   "en": "Miriam Makeba was nicknamed 'Mama Africa'. Her song 'Pata Pata' became a worldwide hit.",
+   "sv": "Miriam Makeba kallades 'Mama Africa'. Hennes låt 'Pata Pata' blev en världshit."
+  }
+ },
+ {
+  "id": "composer_toure",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Ali Farka Touré",
+   "sv": "Ali Farka Touré"
+  },
+  "country": "ML",
+  "year": 1939,
+  "fame": 3,
+  "fact": {
+   "en": "Ali Farka Touré from Mali played a desert blues guitar style and won two Grammy Awards.",
+   "sv": "Ali Farka Touré från Mali spelade 'ökenblues' på gitarr och vann två Grammisar."
+  }
+ },
+ {
+  "id": "composer_sakamoto",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Ryuichi Sakamoto",
+   "sv": "Ryuichi Sakamoto"
+  },
+  "country": "JP",
+  "year": 1952,
+  "fame": 3,
+  "fact": {
+   "en": "Ryuichi Sakamoto from Tokyo was a pioneer of electronic pop and won an Oscar for film music.",
+   "sv": "Ryuichi Sakamoto från Tokyo var en pionjär inom elektronisk pop och vann en Oscar för filmmusik."
+  }
+ },
+ {
+  "id": "composer_jobim",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Antônio Carlos Jobim",
+   "sv": "Antônio Carlos Jobim"
+  },
+  "country": "BR",
+  "year": 1927,
+  "fame": 2,
+  "fact": {
+   "en": "Tom Jobim helped create bossa nova and wrote 'The Girl from Ipanema'. Rio's main airport is named after him.",
+   "sv": "Tom Jobim var med och skapade bossa nova och skrev 'The Girl from Ipanema'. Rios stora flygplats är uppkallad efter honom."
+  }
+ },
+ {
+  "id": "composer_celiacruz",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Celia Cruz",
+   "sv": "Celia Cruz"
+  },
+  "country": "CU",
+  "year": 1925,
+  "fame": 3,
+  "fact": {
+   "en": "Celia Cruz from Havana was called 'the Queen of Salsa'. Her famous shout was '¡Azúcar!' - 'Sugar!'.",
+   "sv": "Celia Cruz från Havanna kallades 'salsans drottning'. Hennes kända utrop var '¡Azúcar!' – 'Socker!'."
+  }
+ },
+ {
+  "id": "composer_bjork",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Björk",
+   "sv": "Björk"
+  },
+  "country": "IS",
+  "year": 1965,
+  "fame": 2,
+  "fact": {
+   "en": "Björk from Reykjavík released her first album at the age of 11.",
+   "sv": "Björk från Reykjavik gav ut sitt första album när hon var 11 år."
+  }
+ },
+ {
+  "id": "composer_part",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Arvo Pärt",
+   "sv": "Arvo Pärt"
+  },
+  "country": "EE",
+  "year": 1935,
+  "fame": 3,
+  "fact": {
+   "en": "Arvo Pärt from Estonia is often named the world's most performed living classical composer.",
+   "sv": "Estländaren Arvo Pärt brukar kallas världens mest spelade nu levande klassiska tonsättare."
+  }
+ },
+ {
+  "id": "composer_aha",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "a-ha",
+   "sv": "a-ha"
+  },
+  "country": "NO",
+  "year": 1982,
+  "fame": 2,
+  "fact": {
+   "en": "The Norwegian band a-ha had a worldwide hit in 1985 with 'Take On Me' and its pencil-sketch music video.",
+   "sv": "Norska a-ha fick en världshit 1985 med 'Take On Me' och dess blyertstecknade musikvideo."
+  }
+ },
+ {
+  "id": "composer_theodorakis",
+  "set": "composer",
+  "category": "culture",
+  "name": {
+   "en": "Mikis Theodorakis",
+   "sv": "Mikis Theodorakis"
+  },
+  "country": "GR",
+  "year": 1925,
+  "fame": 3,
+  "fact": {
+   "en": "Theodorakis wrote the music for the film 'Zorba the Greek', which made the sirtaki dance famous.",
+   "sv": "Theodorakis skrev musiken till filmen 'Zorba – grekisk bonde', som gjorde dansen sirtaki känd."
+  }
+ },
+ {
+  "id": "painter_larsson",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Carl Larsson",
+   "sv": "Carl Larsson"
+  },
+  "country": "SE",
+  "year": 1853,
+  "fame": 1,
+  "fact": {
+   "en": "Carl Larsson painted cosy scenes of family life in his home Lilla Hyttnäs in Sundborn, Dalarna.",
+   "sv": "Carl Larsson målade mysiga bilder av familjelivet i hemmet Lilla Hyttnäs i Sundborn i Dalarna."
+  },
+  "wiki": "Carl Larsson",
+  "photo": true
+ },
+ {
+  "id": "painter_zorn",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Anders Zorn",
+   "sv": "Anders Zorn"
+  },
+  "country": "SE",
+  "year": 1860,
+  "fame": 2,
+  "fact": {
+   "en": "Anders Zorn from Mora was a master at painting glittering water. His home in Mora is now a museum.",
+   "sv": "Anders Zorn från Mora var en mästare på att måla glittrande vatten. Hans hem i Mora är i dag museum."
+  },
+  "wiki": "Anders Zorn",
+  "photo": true
+ },
+ {
+  "id": "painter_liljefors",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Bruno Liljefors",
+   "sv": "Bruno Liljefors"
+  },
+  "country": "SE",
+  "year": 1860,
+  "fame": 3,
+  "fact": {
+   "en": "Bruno Liljefors is Sweden's most famous painter of wild animals, such as foxes, hares and birds.",
+   "sv": "Bruno Liljefors är Sveriges mest kända djurmålare, med rävar, harar och fåglar i naturen."
+  },
+  "wiki": "Bruno Liljefors",
+  "photo": true
+ },
+ {
+  "id": "painter_bauer",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "John Bauer",
+   "sv": "John Bauer"
+  },
+  "country": "SE",
+  "year": 1882,
+  "fame": 2,
+  "fact": {
+   "en": "John Bauer painted trolls and princesses for the fairy-tale books 'Bland tomtar och troll'.",
+   "sv": "John Bauer målade troll och prinsessor till sagoböckerna 'Bland tomtar och troll'."
+  }
+ },
+ {
+  "id": "painter_afklint",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Hilma af Klint",
+   "sv": "Hilma af Klint"
+  },
+  "country": "SE",
+  "year": 1862,
+  "fame": 2,
+  "fact": {
+   "en": "Hilma af Klint painted abstract art before most famous abstract painters, but wanted it kept secret for 20 years after her death.",
+   "sv": "Hilma af Klint målade abstrakt före de flesta kända abstrakta konstnärer, men ville att det hölls hemligt i 20 år efter hennes död."
+  },
+  "wiki": "Hilma af Klint",
+  "photo": true
+ },
+ {
+  "id": "painter_munch",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Edvard Munch",
+   "sv": "Edvard Munch"
+  },
+  "country": "NO",
+  "year": 1863,
+  "fame": 1,
+  "fact": {
+   "en": "Edvard Munch painted 'The Scream'. A whole museum in Oslo, MUNCH, is devoted to his art.",
+   "sv": "Edvard Munch målade 'Skriet'. Ett helt museum i Oslo, MUNCH, visar hans konst."
+  },
+  "wiki": "Edvard Munch",
+  "photo": true
+ },
+ {
+  "id": "painter_gallenkallela",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Akseli Gallen-Kallela",
+   "sv": "Akseli Gallen-Kallela"
+  },
+  "country": "FI",
+  "year": 1865,
+  "fame": 2,
+  "fact": {
+   "en": "Gallen-Kallela painted scenes from the Kalevala, Finland's national epic.",
+   "sv": "Gallen-Kallela målade scener ur Kalevala, Finlands nationalepos."
+  },
+  "wiki": "Akseli Gallen-Kallela",
+  "photo": true
+ },
+ {
+  "id": "painter_edelfelt",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Albert Edelfelt",
+   "sv": "Albert Edelfelt"
+  },
+  "country": "FI",
+  "year": 1854,
+  "fame": 3,
+  "fact": {
+   "en": "Albert Edelfelt from Porvoo was the first Finnish painter to become famous in Paris.",
+   "sv": "Albert Edelfelt från Borgå var den förste finländske konstnären som blev berömd i Paris."
+  },
+  "wiki": "Albert Edelfelt",
+  "photo": true
+ },
+ {
+  "id": "painter_kroyer",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Peder Severin Krøyer",
+   "sv": "P.S. Krøyer"
+  },
+  "country": "DK",
+  "year": 1851,
+  "fame": 3,
+  "fact": {
+   "en": "Krøyer was one of the Skagen Painters, famous for the blue evening light on the beach at Skagen.",
+   "sv": "Krøyer var en av Skagenmålarna, kända för det blå kvällsljuset på stranden i Skagen."
+  },
+  "wiki": "Peder Severin Krøyer",
+  "photo": true
+ },
+ {
+  "id": "painter_hokusai",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Hokusai",
+   "sv": "Hokusai"
+  },
+  "country": "JP",
+  "year": 1760,
+  "fame": 2,
+  "fact": {
+   "en": "Hokusai made 'The Great Wave off Kanagawa' and used more than 30 different names during his life.",
+   "sv": "Hokusai gjorde 'Den stora vågen vid Kanagawa' och använde över 30 olika namn under sitt liv."
+  },
+  "wiki": "Hokusai",
+  "photo": true
+ },
+ {
+  "id": "painter_hiroshige",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Utagawa Hiroshige",
+   "sv": "Utagawa Hiroshige"
+  },
+  "country": "JP",
+  "year": 1797,
+  "fame": 3,
+  "fact": {
+   "en": "Hiroshige made woodblock prints of the 53 stations along the Tōkaidō road between Edo and Kyoto.",
+   "sv": "Hiroshige gjorde träsnitt av de 53 stationerna längs Tōkaidō-vägen mellan Edo och Kyoto."
+  }
+ },
+ {
+  "id": "painter_kahlo",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Frida Kahlo",
+   "sv": "Frida Kahlo"
+  },
+  "country": "MX",
+  "year": 1907,
+  "fame": 1,
+  "fact": {
+   "en": "Frida Kahlo painted many self-portraits. Her blue house in Mexico City is now a museum.",
+   "sv": "Frida Kahlo målade många självporträtt. Hennes blå hus i Mexico City är i dag museum."
+  }
+ },
+ {
+  "id": "painter_rivera",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Diego Rivera",
+   "sv": "Diego Rivera"
+  },
+  "country": "MX",
+  "year": 1886,
+  "fame": 3,
+  "fact": {
+   "en": "Diego Rivera painted giant murals on walls of public buildings. He was married to Frida Kahlo.",
+   "sv": "Diego Rivera målade jättelika väggmålningar i offentliga byggnader. Han var gift med Frida Kahlo."
+  }
+ },
+ {
+  "id": "painter_vangogh",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Vincent van Gogh",
+   "sv": "Vincent van Gogh"
+  },
+  "country": "NL",
+  "year": 1853,
+  "fame": 1,
+  "fact": {
+   "en": "Van Gogh made about 900 paintings in roughly ten years, but sold very few while he was alive.",
+   "sv": "Van Gogh gjorde omkring 900 målningar på ungefär tio år, men sålde väldigt få medan han levde."
+  },
+  "wiki": "Vincent van Gogh",
+  "photo": true
+ },
+ {
+  "id": "painter_rembrandt",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Rembrandt",
+   "sv": "Rembrandt"
+  },
+  "country": "NL",
+  "year": 1606,
+  "fame": 1,
+  "fact": {
+   "en": "Rembrandt painted almost 100 self-portraits, showing himself from young to old.",
+   "sv": "Rembrandt gjorde nästan 100 självporträtt, från ung till gammal."
+  },
+  "wiki": "Rembrandt",
+  "photo": true
+ },
+ {
+  "id": "painter_vermeer",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Johannes Vermeer",
+   "sv": "Johannes Vermeer"
+  },
+  "country": "NL",
+  "year": 1632,
+  "fame": 2,
+  "fact": {
+   "en": "Vermeer from Delft painted 'Girl with a Pearl Earring'. Only about 35 of his paintings are known.",
+   "sv": "Vermeer från Delft målade 'Flicka med pärlörhänge'. Bara omkring 35 av hans målningar är kända."
+  }
+ },
+ {
+  "id": "painter_michelangelo",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Michelangelo",
+   "sv": "Michelangelo"
+  },
+  "country": "IT",
+  "year": 1475,
+  "fame": 1,
+  "fact": {
+   "en": "Michelangelo painted the ceiling of the Sistine Chapel standing on scaffolding, bending his head backwards for four years.",
+   "sv": "Michelangelo målade Sixtinska kapellets tak stående på en byggnadsställning, med huvudet bakåtböjt i fyra år."
+  },
+  "wiki": "Michelangelo",
+  "photo": true
+ },
+ {
+  "id": "painter_leonardo",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Leonardo da Vinci",
+   "sv": "Leonardo da Vinci"
+  },
+  "country": "IT",
+  "year": 1452,
+  "fame": 1,
+  "fact": {
+   "en": "Leonardo painted the Mona Lisa and also drew ideas for flying machines and helicopters.",
+   "sv": "Leonardo målade Mona Lisa och ritade även idéer till flygmaskiner och helikoptrar."
+  },
+  "wiki": "Leonardo da Vinci",
+  "photo": true
+ },
+ {
+  "id": "painter_raphael",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Raphael",
+   "sv": "Rafael"
+  },
+  "country": "IT",
+  "year": 1483,
+  "fame": 2,
+  "fact": {
+   "en": "Raphael painted 'The School of Athens' in the Vatican. He died on his 37th birthday.",
+   "sv": "Rafael målade 'Skolan i Aten' i Vatikanen. Han dog på sin 37-årsdag."
+  },
+  "wiki": "Raphael",
+  "photo": true
+ },
+ {
+  "id": "painter_goya",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Francisco Goya",
+   "sv": "Francisco Goya"
+  },
+  "country": "ES",
+  "year": 1746,
+  "fame": 2,
+  "fact": {
+   "en": "Goya was court painter to the Spanish kings. Many of his works hang in the Prado in Madrid.",
+   "sv": "Goya var hovmålare åt de spanska kungarna. Många av hans verk hänger på Prado i Madrid."
+  },
+  "wiki": "Francisco Goya",
+  "photo": true
+ },
+ {
+  "id": "painter_velazquez",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Diego Velázquez",
+   "sv": "Diego Velázquez"
+  },
+  "country": "ES",
+  "year": 1599,
+  "fame": 3,
+  "fact": {
+   "en": "Velázquez painted 'Las Meninas', where he even painted himself standing at his easel.",
+   "sv": "Velázquez målade 'Las Meninas', där han till och med målade sig själv vid staffliet."
+  },
+  "wiki": "Diego Velázquez",
+  "photo": true
+ },
+ {
+  "id": "painter_picasso",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Pablo Picasso",
+   "sv": "Pablo Picasso"
+  },
+  "country": "ES",
+  "year": 1881,
+  "fame": 1,
+  "fact": {
+   "en": "Picasso from Málaga helped invent cubism, where things are painted from several angles at once.",
+   "sv": "Picasso från Málaga var med och skapade kubismen, där saker målas från flera håll samtidigt."
+  }
+ },
+ {
+  "id": "painter_dali",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Salvador Dalí",
+   "sv": "Salvador Dalí"
+  },
+  "country": "ES",
+  "year": 1904,
+  "fame": 1,
+  "fact": {
+   "en": "Dalí painted melting clocks and had a famous upturned moustache.",
+   "sv": "Dalí målade smältande klockor och hade en berömd uppåtvriden mustasch."
+  }
+ },
+ {
+  "id": "painter_monet",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Claude Monet",
+   "sv": "Claude Monet"
+  },
+  "country": "FR",
+  "year": 1840,
+  "fame": 1,
+  "fact": {
+   "en": "Monet painted his water lily pond in Giverny around 250 times.",
+   "sv": "Monet målade sin näckrosdamm i Giverny omkring 250 gånger."
+  },
+  "wiki": "Claude Monet",
+  "photo": true
+ },
+ {
+  "id": "painter_renoir",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Pierre-Auguste Renoir",
+   "sv": "Pierre-Auguste Renoir"
+  },
+  "country": "FR",
+  "year": 1841,
+  "fame": 3,
+  "fact": {
+   "en": "Renoir started out painting flowers on porcelain plates before becoming a famous impressionist.",
+   "sv": "Renoir började med att måla blommor på porslin innan han blev en berömd impressionist."
+  },
+  "wiki": "Pierre-Auguste Renoir",
+  "photo": true
+ },
+ {
+  "id": "painter_klimt",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Gustav Klimt",
+   "sv": "Gustav Klimt"
+  },
+  "country": "AT",
+  "year": 1862,
+  "fame": 2,
+  "fact": {
+   "en": "Klimt from Vienna used real gold leaf in paintings such as 'The Kiss'.",
+   "sv": "Klimt från Wien använde äkta bladguld i målningar som 'Kyssen'."
+  },
+  "wiki": "Gustav Klimt",
+  "photo": true
+ },
+ {
+  "id": "painter_durer",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Albrecht Dürer",
+   "sv": "Albrecht Dürer"
+  },
+  "country": "DE",
+  "year": 1471,
+  "fame": 3,
+  "fact": {
+   "en": "Dürer from Nuremberg made a famous woodcut of a rhinoceros without ever seeing one.",
+   "sv": "Dürer från Nürnberg gjorde ett berömt träsnitt av en noshörning utan att någonsin ha sett en."
+  },
+  "wiki": "Albrecht Dürer",
+  "photo": true
+ },
+ {
+  "id": "painter_friedrich",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Caspar David Friedrich",
+   "sv": "Caspar David Friedrich"
+  },
+  "country": "DE",
+  "year": 1774,
+  "fame": 3,
+  "fact": {
+   "en": "Friedrich painted lonely figures in misty landscapes, like 'Wanderer above the Sea of Fog'.",
+   "sv": "Friedrich målade ensamma gestalter i dimmiga landskap, som 'Vandraren över dimhavet'."
+  },
+  "wiki": "Caspar David Friedrich",
+  "photo": true
+ },
+ {
+  "id": "painter_rubens",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Peter Paul Rubens",
+   "sv": "Peter Paul Rubens"
+  },
+  "country": "BE",
+  "year": 1577,
+  "fame": 3,
+  "fact": {
+   "en": "Rubens was born in Germany but worked in Antwerp. He was also a diplomat for kings.",
+   "sv": "Rubens föddes i Tyskland men verkade i Antwerpen. Han var också diplomat åt kungar."
+  },
+  "wiki": "Peter Paul Rubens",
+  "photo": true
+ },
+ {
+  "id": "painter_magritte",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "René Magritte",
+   "sv": "René Magritte"
+  },
+  "country": "BE",
+  "year": 1898,
+  "fame": 3,
+  "fact": {
+   "en": "Magritte painted a pipe with the words 'This is not a pipe' - because it is a picture of a pipe!",
+   "sv": "Magritte målade en pipa med texten 'Detta är inte en pipa' – det är ju en bild av en pipa!"
+  }
+ },
+ {
+  "id": "painter_turner",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "J. M. W. Turner",
+   "sv": "William Turner"
+  },
+  "country": "GB",
+  "year": 1775,
+  "fame": 3,
+  "fact": {
+   "en": "Turner painted storms and sunsets. He is on the British 20-pound banknote.",
+   "sv": "Turner målade stormar och solnedgångar. Han finns på den brittiska 20-pundssedeln."
+  },
+  "wiki": "J. M. W. Turner",
+  "photo": true
+ },
+ {
+  "id": "painter_okeeffe",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Georgia O'Keeffe",
+   "sv": "Georgia O'Keeffe"
+  },
+  "country": "US",
+  "year": 1887,
+  "fame": 3,
+  "fact": {
+   "en": "Georgia O'Keeffe painted giant close-ups of flowers and the deserts of New Mexico.",
+   "sv": "Georgia O'Keeffe målade jättelika närbilder av blommor och New Mexicos öknar."
+  }
+ },
+ {
+  "id": "painter_warhol",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Andy Warhol",
+   "sv": "Andy Warhol"
+  },
+  "country": "US",
+  "year": 1928,
+  "fame": 2,
+  "fact": {
+   "en": "Andy Warhol was a pop artist who painted soup cans and said everyone would be famous for 15 minutes.",
+   "sv": "Andy Warhol var popkonstnär som målade soppburkar och sa att alla skulle bli berömda i 15 minuter."
+  }
+ },
+ {
+  "id": "painter_tarsila",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Tarsila do Amaral",
+   "sv": "Tarsila do Amaral"
+  },
+  "country": "BR",
+  "year": 1886,
+  "fame": 3,
+  "fact": {
+   "en": "Tarsila do Amaral is one of Brazil's most important modern painters, known for colourful, dreamlike figures.",
+   "sv": "Tarsila do Amaral är en av Brasiliens viktigaste moderna konstnärer, känd för färgglada, drömska figurer."
+  }
+ },
+ {
+  "id": "painter_botero",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Fernando Botero",
+   "sv": "Fernando Botero"
+  },
+  "country": "CO",
+  "year": 1932,
+  "fame": 2,
+  "fact": {
+   "en": "Botero from Medellín painted and sculpted people and animals as round and plump.",
+   "sv": "Botero från Medellín målade och skulpterade människor och djur runda och knubbiga."
+  }
+ },
+ {
+  "id": "painter_namatjira",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Albert Namatjira",
+   "sv": "Albert Namatjira"
+  },
+  "country": "AU",
+  "year": 1902,
+  "fame": 3,
+  "fact": {
+   "en": "Albert Namatjira was an Aboriginal Australian painter famous for watercolours of the red Outback landscape.",
+   "sv": "Albert Namatjira var en aboriginsk konstnär, känd för akvareller av det röda australiska inlandet."
+  }
+ },
+ {
+  "id": "painter_qibaishi",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Qi Baishi",
+   "sv": "Qi Baishi"
+  },
+  "country": "CN",
+  "year": 1864,
+  "fame": 3,
+  "fact": {
+   "en": "Qi Baishi started as a carpenter and became famous for ink paintings of shrimps, crabs and flowers.",
+   "sv": "Qi Baishi började som snickare och blev berömd för tuschmålningar av räkor, krabbor och blommor."
+  }
+ },
+ {
+  "id": "painter_ravivarma",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Raja Ravi Varma",
+   "sv": "Raja Ravi Varma"
+  },
+  "country": "IN",
+  "year": 1848,
+  "fame": 3,
+  "fact": {
+   "en": "Raja Ravi Varma painted scenes from Indian myths and made cheap prints so ordinary people could own art.",
+   "sv": "Raja Ravi Varma målade scener ur indiska myter och gjorde billiga tryck så att vanligt folk kunde äga konst."
+  },
+  "wiki": "Raja Ravi Varma",
+  "photo": true
+ },
+ {
+  "id": "painter_stern",
+  "set": "painter",
+  "category": "culture",
+  "name": {
+   "en": "Irma Stern",
+   "sv": "Irma Stern"
+  },
+  "country": "ZA",
+  "year": 1894,
+  "fame": 3,
+  "fact": {
+   "en": "Irma Stern is one of South Africa's most famous painters. Her house in Cape Town is a museum.",
+   "sv": "Irma Stern är en av Sydafrikas mest kända konstnärer. Hennes hus i Kapstaden är museum."
+  }
+ },
+ {
+  "id": "painting_scream",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "The Scream",
+   "sv": "Skriet"
+  },
+  "country": "NO",
+  "city": {
+   "en": "Oslo",
+   "sv": "Oslo"
+  },
+  "year": 1893,
+  "fame": 1,
+  "fact": {
+   "en": "Edvard Munch made several versions of The Scream. The red sky was inspired by a sunset in Oslo.",
+   "sv": "Edvard Munch gjorde flera versioner av Skriet. Den röda himlen inspirerades av en solnedgång i Oslo."
+  },
+  "wiki": "The Scream",
+  "photo": true
+ },
+ {
+  "id": "painting_monalisa",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "Mona Lisa",
+   "sv": "Mona Lisa"
+  },
+  "country": "FR",
+  "city": {
+   "en": "Paris",
+   "sv": "Paris"
+  },
+  "year": 1503,
+  "fame": 1,
+  "fact": {
+   "en": "Leonardo da Vinci began the Mona Lisa around 1503. It hangs in the Louvre behind bulletproof glass.",
+   "sv": "Leonardo da Vinci började måla Mona Lisa omkring 1503. Den hänger på Louvren bakom skottsäkert glas."
+  },
+  "wiki": "Mona Lisa",
+  "photo": true
+ },
+ {
+  "id": "painting_starrynight",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "The Starry Night",
+   "sv": "Stjärnenatt"
+  },
+  "country": "US",
+  "city": {
+   "en": "New York",
+   "sv": "New York"
+  },
+  "year": 1889,
+  "fame": 1,
+  "fact": {
+   "en": "Vincent van Gogh painted The Starry Night from memory, based on the view from his window in southern France.",
+   "sv": "Vincent van Gogh målade Stjärnenatt ur minnet, efter utsikten från sitt fönster i södra Frankrike."
+  },
+  "wiki": "The Starry Night",
+  "photo": true
+ },
+ {
+  "id": "painting_pearlearring",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "Girl with a Pearl Earring",
+   "sv": "Flicka med pärlörhänge"
+  },
+  "country": "NL",
+  "city": {
+   "en": "The Hague",
+   "sv": "Haag"
+  },
+  "year": 1665,
+  "fame": 1,
+  "fact": {
+   "en": "Johannes Vermeer painted the girl around 1665. Nobody knows who she was.",
+   "sv": "Johannes Vermeer målade flickan omkring 1665. Ingen vet vem hon var."
+  },
+  "wiki": "Girl with a Pearl Earring",
+  "photo": true
+ },
+ {
+  "id": "painting_nightwatch",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "The Night Watch",
+   "sv": "Nattvakten"
+  },
+  "country": "NL",
+  "city": {
+   "en": "Amsterdam",
+   "sv": "Amsterdam"
+  },
+  "year": 1642,
+  "fame": 2,
+  "fact": {
+   "en": "Rembrandt's huge painting actually shows a daytime scene - it looked dark because of old, dirty varnish.",
+   "sv": "Rembrandts enorma målning visar egentligen en dagscen – den såg mörk ut på grund av gammal, smutsig fernissa."
+  },
+  "wiki": "The Night Watch",
+  "photo": true
+ },
+ {
+  "id": "painting_midvinterblot",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "Midvinterblot",
+   "sv": "Midvinterblot"
+  },
+  "country": "SE",
+  "city": {
+   "en": "Stockholm",
+   "sv": "Stockholm"
+  },
+  "year": 1915,
+  "fame": 2,
+  "fact": {
+   "en": "Carl Larsson's huge painting of a Viking-age sacrifice was long rejected, but now hangs in the stairway of Nationalmuseum.",
+   "sv": "Carl Larssons jättemålning av ett offer under fornnordisk tid refuserades länge, men hänger nu i Nationalmuseums trapphall."
+  },
+  "wiki": "Midvinterblot",
+  "photo": true
+ },
+ {
+  "id": "painting_kiss",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "The Kiss",
+   "sv": "Kyssen"
+  },
+  "country": "AT",
+  "city": {
+   "en": "Vienna",
+   "sv": "Wien"
+  },
+  "year": 1908,
+  "fame": 1,
+  "fact": {
+   "en": "Gustav Klimt used real gold leaf in The Kiss, which hangs in the Belvedere palace in Vienna.",
+   "sv": "Gustav Klimt använde äkta bladguld i Kyssen, som hänger i slottet Belvedere i Wien."
+  },
+  "wiki": "The Kiss (Klimt)",
+  "photo": true
+ },
+ {
+  "id": "painting_meninas",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "Las Meninas",
+   "sv": "Las Meninas"
+  },
+  "country": "ES",
+  "city": {
+   "en": "Madrid",
+   "sv": "Madrid"
+  },
+  "year": 1656,
+  "fame": 2,
+  "fact": {
+   "en": "Diego Velázquez painted a little princess and her maids - and himself at the easel. It hangs in the Prado.",
+   "sv": "Diego Velázquez målade en liten prinsessa med sina hovdamer – och sig själv vid staffliet. Den hänger på Prado."
+  },
+  "wiki": "Las Meninas",
+  "photo": true
+ },
+ {
+  "id": "painting_birthofvenus",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "The Birth of Venus",
+   "sv": "Venus födelse"
+  },
+  "country": "IT",
+  "city": {
+   "en": "Florence",
+   "sv": "Florens"
+  },
+  "year": 1485,
+  "fame": 1,
+  "fact": {
+   "en": "Sandro Botticelli painted the goddess Venus arriving on a giant scallop shell. It hangs in the Uffizi.",
+   "sv": "Sandro Botticelli målade gudinnan Venus som kommer till land på ett jättestort musselskal. Den hänger på Uffizierna."
+  },
+  "wiki": "The Birth of Venus",
+  "photo": true
+ },
+ {
+  "id": "painting_lastsupper",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "The Last Supper",
+   "sv": "Nattvarden"
+  },
+  "country": "IT",
+  "city": {
+   "en": "Milan",
+   "sv": "Milano"
+  },
+  "year": 1498,
+  "fame": 1,
+  "fact": {
+   "en": "Leonardo da Vinci painted The Last Supper directly on a wall of a monastery dining hall in Milan.",
+   "sv": "Leonardo da Vinci målade Nattvarden direkt på väggen i matsalen i ett kloster i Milano."
+  },
+  "wiki": "The Last Supper (Leonardo)",
+  "photo": true
+ },
+ {
+  "id": "painting_liberty",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "Liberty Leading the People",
+   "sv": "Friheten på barrikaderna"
+  },
+  "country": "FR",
+  "city": {
+   "en": "Paris",
+   "sv": "Paris"
+  },
+  "year": 1830,
+  "fame": 3,
+  "fact": {
+   "en": "Eugène Delacroix painted it after the July Revolution of 1830 in Paris. It hangs in the Louvre.",
+   "sv": "Eugène Delacroix målade den efter julirevolutionen 1830 i Paris. Den hänger på Louvren."
+  },
+  "wiki": "Liberty Leading the People",
+  "photo": true
+ },
+ {
+  "id": "painting_impression",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "Impression, Sunrise",
+   "sv": "Impression, soluppgång"
+  },
+  "country": "FR",
+  "city": {
+   "en": "Paris",
+   "sv": "Paris"
+  },
+  "year": 1872,
+  "fame": 2,
+  "fact": {
+   "en": "Claude Monet's painting of Le Havre harbour gave the whole art movement impressionism its name.",
+   "sv": "Claude Monets målning av hamnen i Le Havre gav hela konstriktningen impressionismen dess namn."
+  },
+  "wiki": "Impression, Sunrise",
+  "photo": true
+ },
+ {
+  "id": "painting_haywain",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "The Hay Wain",
+   "sv": "Höskrindan"
+  },
+  "country": "GB",
+  "city": {
+   "en": "London",
+   "sv": "London"
+  },
+  "year": 1821,
+  "fame": 3,
+  "fact": {
+   "en": "John Constable painted a hay cart crossing a river in the English countryside. It hangs in the National Gallery.",
+   "sv": "John Constable målade en höskrinda som korsar en å på den engelska landsbygden. Den hänger på National Gallery."
+  },
+  "wiki": "The Hay Wain",
+  "photo": true
+ },
+ {
+  "id": "painting_wanderer",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "Wanderer above the Sea of Fog",
+   "sv": "Vandraren över dimhavet"
+  },
+  "country": "DE",
+  "city": {
+   "en": "Hamburg",
+   "sv": "Hamburg"
+  },
+  "year": 1818,
+  "fame": 3,
+  "fact": {
+   "en": "Caspar David Friedrich painted a man seen from behind, looking out over misty mountains.",
+   "sv": "Caspar David Friedrich målade en man sedd bakifrån, som blickar ut över dimmiga berg."
+  },
+  "wiki": "Wanderer above the Sea of Fog",
+  "photo": true
+ },
+ {
+  "id": "painting_thirdofmay",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "The Third of May 1808",
+   "sv": "Den tredje maj 1808"
+  },
+  "country": "ES",
+  "city": {
+   "en": "Madrid",
+   "sv": "Madrid"
+  },
+  "year": 1814,
+  "fame": 3,
+  "fact": {
+   "en": "Francisco Goya painted Spanish civilians facing a firing squad during the war against Napoleon.",
+   "sv": "Francisco Goya målade spanska civila framför en exekutionspluton under kriget mot Napoleon."
+  },
+  "wiki": "The Third of May 1808",
+  "photo": true
+ },
+ {
+  "id": "painting_medusa",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "The Raft of the Medusa",
+   "sv": "Medusas flotte"
+  },
+  "country": "FR",
+  "city": {
+   "en": "Paris",
+   "sv": "Paris"
+  },
+  "year": 1819,
+  "fame": 3,
+  "fact": {
+   "en": "Théodore Géricault's huge painting shows survivors of a real shipwreck in 1816. It is about 7 metres wide.",
+   "sv": "Théodore Géricaults jättemålning visar överlevande från ett verkligt skeppsbrott 1816. Den är ungefär 7 meter bred."
+  },
+  "wiki": "The Raft of the Medusa",
+  "photo": true
+ },
+ {
+  "id": "painting_hunters",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "The Hunters in the Snow",
+   "sv": "Jägarna i snön"
+  },
+  "country": "AT",
+  "city": {
+   "en": "Vienna",
+   "sv": "Wien"
+  },
+  "year": 1565,
+  "fame": 3,
+  "fact": {
+   "en": "Pieter Bruegel the Elder painted tired hunters returning to a village where people skate on frozen ponds.",
+   "sv": "Pieter Bruegel den äldre målade trötta jägare som kommer hem till en by där folk åker skridskor på frusna dammar."
+  },
+  "wiki": "The Hunters in the Snow",
+  "photo": true
+ },
+ {
+  "id": "painting_ninthwave",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "The Ninth Wave",
+   "sv": "Den nionde vågen"
+  },
+  "country": "RU",
+  "city": {
+   "en": "Saint Petersburg",
+   "sv": "Sankt Petersburg"
+  },
+  "year": 1850,
+  "fame": 3,
+  "fact": {
+   "en": "Ivan Aivazovsky painted shipwreck survivors in a stormy sea. He painted about 6,000 pictures, mostly of the sea.",
+   "sv": "Ivan Ajvazovskij målade skeppsbrutna på ett stormigt hav. Han målade omkring 6 000 tavlor, mest av havet."
+  },
+  "wiki": "The Ninth Wave",
+  "photo": true
+ },
+ {
+  "id": "painting_bargehaulers",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "Barge Haulers on the Volga",
+   "sv": "Pråmdragarna på Volga"
+  },
+  "country": "RU",
+  "city": {
+   "en": "Saint Petersburg",
+   "sv": "Sankt Petersburg"
+  },
+  "year": 1873,
+  "fame": 3,
+  "fact": {
+   "en": "Ilya Repin painted exhausted men pulling a boat upstream on the Volga with ropes.",
+   "sv": "Ilja Repin målade utmattade män som med rep drar en pråm uppför floden Volga."
+  },
+  "wiki": "Barge Haulers on the Volga",
+  "photo": true
+ },
+ {
+  "id": "painting_earthlydelights",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "The Garden of Earthly Delights",
+   "sv": "Lustarnas trädgård"
+  },
+  "country": "ES",
+  "city": {
+   "en": "Madrid",
+   "sv": "Madrid"
+  },
+  "fame": 3,
+  "fact": {
+   "en": "Hieronymus Bosch filled this painting with hundreds of strange creatures, giant fruits and birds. It hangs in the Prado.",
+   "sv": "Hieronymus Bosch fyllde målningen med hundratals märkliga varelser, jättefrukter och fåglar. Den hänger på Prado."
+  },
+  "wiki": "The Garden of Earthly Delights",
+  "photo": true
+ },
+ {
+  "id": "painting_grandejatte",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "A Sunday Afternoon on the Island of La Grande Jatte",
+   "sv": "En söndagseftermiddag på ön La Grande Jatte"
+  },
+  "country": "US",
+  "city": {
+   "en": "Chicago",
+   "sv": "Chicago"
+  },
+  "year": 1886,
+  "fame": 3,
+  "fact": {
+   "en": "Georges Seurat painted it with millions of tiny dots of colour, a technique called pointillism.",
+   "sv": "Georges Seurat målade den med miljontals små färgprickar, en teknik som kallas pointillism."
+  },
+  "wiki": "A Sunday Afternoon on the Island of La Grande Jatte",
+  "photo": true
+ },
+ {
+  "id": "painting_whistlersmother",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "Whistler's Mother",
+   "sv": "Whistlers mor"
+  },
+  "country": "FR",
+  "city": {
+   "en": "Paris",
+   "sv": "Paris"
+  },
+  "year": 1871,
+  "fame": 3,
+  "fact": {
+   "en": "American painter James McNeill Whistler painted his mother. It hangs in the Musée d'Orsay in Paris.",
+   "sv": "Amerikanen James McNeill Whistler målade sin mamma. Tavlan hänger i Paris, på Musée d'Orsay."
+  },
+  "wiki": "Whistler's Mother",
+  "photo": true
+ },
+ {
+  "id": "painting_shearing",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "Shearing the Rams",
+   "sv": "Fårklippningen"
+  },
+  "country": "AU",
+  "city": {
+   "en": "Melbourne",
+   "sv": "Melbourne"
+  },
+  "year": 1890,
+  "fame": 3,
+  "fact": {
+   "en": "Tom Roberts painted sheep shearers at work in a woolshed. Wool made Australia rich in the 1800s.",
+   "sv": "Tom Roberts målade fårklippare i ett klippskjul. Ullen gjorde Australien rikt på 1800-talet."
+  },
+  "wiki": "Shearing the Rams",
+  "photo": true
+ },
+ {
+  "id": "painting_woundedangel",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "The Wounded Angel",
+   "sv": "Den sårade ängeln"
+  },
+  "country": "FI",
+  "city": {
+   "en": "Helsinki",
+   "sv": "Helsingfors"
+  },
+  "year": 1903,
+  "fame": 3,
+  "fact": {
+   "en": "Hugo Simberg painted two boys carrying an injured angel. Finns once voted it their national painting.",
+   "sv": "Hugo Simberg målade två pojkar som bär en skadad ängel. Finländarna har röstat fram den till sin nationalmålning."
+  },
+  "wiki": "The Wounded Angel",
+  "photo": true
+ },
+ {
+  "id": "painting_sampo",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "The Defense of the Sampo",
+   "sv": "Försvaret av Sampo"
+  },
+  "country": "FI",
+  "city": {
+   "en": "Turku",
+   "sv": "Åbo"
+  },
+  "year": 1896,
+  "fame": 3,
+  "fact": {
+   "en": "Akseli Gallen-Kallela painted a battle from the Kalevala over the Sampo, a magic mill that makes riches.",
+   "sv": "Akseli Gallen-Kallela målade en strid ur Kalevala om Sampo, en magisk kvarn som skapar rikedom."
+  },
+  "wiki": "The Defense of the Sampo",
+  "photo": true
+ },
+ {
+  "id": "painting_hiphurrah",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "Hip, Hip, Hurrah!",
+   "sv": "Hipp, hipp, hurra!"
+  },
+  "country": "SE",
+  "city": {
+   "en": "Gothenburg",
+   "sv": "Göteborg"
+  },
+  "year": 1888,
+  "fame": 3,
+  "fact": {
+   "en": "P.S. Krøyer painted the Skagen artists raising their glasses at a garden party. It hangs in Gothenburg Museum of Art.",
+   "sv": "P.S. Krøyer målade Skagenkonstnärerna som skålar på en trädgårdsfest. Den hänger på Göteborgs konstmuseum."
+  },
+  "wiki": "Hip, Hip, Hurrah!",
+  "photo": true
+ },
+ {
+  "id": "painting_qingming",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "Along the River During the Qingming Festival",
+   "sv": "Längs floden under Qingmingfestivalen"
+  },
+  "country": "CN",
+  "city": {
+   "en": "Beijing",
+   "sv": "Peking"
+  },
+  "fame": 3,
+  "fact": {
+   "en": "This scroll by Zhang Zeduan is over 5 metres long and shows daily life in a Chinese city about 900 years ago.",
+   "sv": "Rullmålningen av Zhang Zeduan är över 5 meter lång och visar vardagsliv i en kinesisk stad för omkring 900 år sedan."
+  },
+  "wiki": "Along the River During the Qingming Festival",
+  "photo": true
+ },
+ {
+  "id": "painting_arnolfini",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "The Arnolfini Portrait",
+   "sv": "Makarna Arnolfini"
+  },
+  "country": "GB",
+  "city": {
+   "en": "London",
+   "sv": "London"
+  },
+  "year": 1434,
+  "fame": 3,
+  "fact": {
+   "en": "Jan van Eyck painted a couple in their room. A tiny round mirror on the wall reflects the whole scene.",
+   "sv": "Jan van Eyck målade ett par i deras rum. En liten rund spegel på väggen speglar hela scenen."
+  },
+  "wiki": "Arnolfini Portrait",
+  "photo": true
+ },
+ {
+  "id": "painting_milkmaid",
+  "set": "painting",
+  "category": "culture",
+  "name": {
+   "en": "The Milkmaid",
+   "sv": "Mjölkerskan"
+  },
+  "country": "NL",
+  "city": {
+   "en": "Amsterdam",
+   "sv": "Amsterdam"
+  },
+  "year": 1658,
+  "fame": 3,
+  "fact": {
+   "en": "Johannes Vermeer painted a maid calmly pouring milk. It hangs in the Rijksmuseum in Amsterdam.",
+   "sv": "Johannes Vermeer målade en piga som lugnt häller upp mjölk. Den hänger på Rijksmuseum i Amsterdam."
+  },
+  "wiki": "The Milkmaid (Vermeer)",
+  "photo": true
+ },
+ {
+  "id": "writer_lindgren",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Astrid Lindgren",
+   "sv": "Astrid Lindgren"
+  },
+  "country": "SE",
+  "year": 1907,
+  "fame": 1,
+  "fact": {
+   "en": "Astrid Lindgren created Pippi Longstocking, Emil and Ronja. Her books are translated into over 100 languages.",
+   "sv": "Astrid Lindgren skapade Pippi Långstrump, Emil och Ronja. Hennes böcker finns på över 100 språk."
+  }
+ },
+ {
+  "id": "writer_lagerlof",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Selma Lagerlöf",
+   "sv": "Selma Lagerlöf"
+  },
+  "country": "SE",
+  "year": 1858,
+  "fame": 1,
+  "fact": {
+   "en": "Selma Lagerlöf wrote 'The Wonderful Adventures of Nils' and was the first woman to win the Nobel Prize in Literature.",
+   "sv": "Selma Lagerlöf skrev 'Nils Holgerssons underbara resa' och var första kvinnan att få Nobelpriset i litteratur."
+  },
+  "wiki": "Selma Lagerlöf",
+  "photo": true
+ },
+ {
+  "id": "writer_strindberg",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "August Strindberg",
+   "sv": "August Strindberg"
+  },
+  "country": "SE",
+  "year": 1849,
+  "fame": 2,
+  "fact": {
+   "en": "Strindberg wrote 'The Red Room' and many plays. He also painted and experimented with photography.",
+   "sv": "Strindberg skrev 'Röda rummet' och många pjäser. Han målade också och experimenterade med fotografi."
+  },
+  "wiki": "August Strindberg",
+  "photo": true
+ },
+ {
+  "id": "writer_moberg",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Vilhelm Moberg",
+   "sv": "Vilhelm Moberg"
+  },
+  "country": "SE",
+  "year": 1898,
+  "fame": 2,
+  "fact": {
+   "en": "Vilhelm Moberg wrote 'The Emigrants', about poor Swedes from Småland moving to America.",
+   "sv": "Vilhelm Moberg skrev 'Utvandrarna', om fattiga smålänningar som flyttar till Amerika."
+  }
+ },
+ {
+  "id": "writer_mankell",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Henning Mankell",
+   "sv": "Henning Mankell"
+  },
+  "country": "SE",
+  "year": 1948,
+  "fame": 2,
+  "fact": {
+   "en": "Henning Mankell wrote crime novels about detective Kurt Wallander in Ystad.",
+   "sv": "Henning Mankell skrev kriminalromaner om kommissarie Kurt Wallander i Ystad."
+  }
+ },
+ {
+  "id": "writer_stieglarsson",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Stieg Larsson",
+   "sv": "Stieg Larsson"
+  },
+  "country": "SE",
+  "year": 1954,
+  "fame": 2,
+  "fact": {
+   "en": "Stieg Larsson wrote the Millennium crime trilogy, but died before the books became world famous.",
+   "sv": "Stieg Larsson skrev Millenniumtrilogin, men dog innan böckerna blev världsberömda."
+  }
+ },
+ {
+  "id": "writer_andersen",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Hans Christian Andersen",
+   "sv": "H.C. Andersen"
+  },
+  "country": "DK",
+  "year": 1805,
+  "fame": 1,
+  "fact": {
+   "en": "H.C. Andersen from Odense wrote 'The Ugly Duckling' and 'The Little Mermaid'.",
+   "sv": "H.C. Andersen från Odense skrev 'Den fula ankungen' och 'Den lilla sjöjungfrun'."
+  },
+  "wiki": "Hans Christian Andersen",
+  "photo": true
+ },
+ {
+  "id": "writer_blixen",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Karen Blixen",
+   "sv": "Karen Blixen"
+  },
+  "country": "DK",
+  "year": 1885,
+  "fame": 3,
+  "fact": {
+   "en": "Karen Blixen wrote 'Out of Africa' about her coffee farm in Kenya. Her home north of Copenhagen is now a museum.",
+   "sv": "Karen Blixen skrev 'Den afrikanska farmen' om sin kaffefarm i Kenya. Hennes hem norr om Köpenhamn är i dag museum."
+  }
+ },
+ {
+  "id": "writer_jansson",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Tove Jansson",
+   "sv": "Tove Jansson"
+  },
+  "country": "FI",
+  "year": 1914,
+  "fame": 1,
+  "fact": {
+   "en": "Tove Jansson created the Moomins. She was a Finland-Swede and wrote in Swedish.",
+   "sv": "Tove Jansson skapade Mumintrollen. Hon var finlandssvensk och skrev på svenska."
+  }
+ },
+ {
+  "id": "writer_kivi",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Aleksis Kivi",
+   "sv": "Aleksis Kivi"
+  },
+  "country": "FI",
+  "year": 1834,
+  "fame": 3,
+  "fact": {
+   "en": "Aleksis Kivi wrote 'Seven Brothers', the first great novel written in Finnish.",
+   "sv": "Aleksis Kivi skrev 'Sju bröder', den första stora romanen på finska."
+  },
+  "wiki": "Aleksis Kivi",
+  "photo": true
+ },
+ {
+  "id": "writer_ibsen",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Henrik Ibsen",
+   "sv": "Henrik Ibsen"
+  },
+  "country": "NO",
+  "year": 1828,
+  "fame": 2,
+  "fact": {
+   "en": "Ibsen wrote 'A Doll's House' and 'Peer Gynt'. He is one of the most performed playwrights in the world.",
+   "sv": "Ibsen skrev 'Ett dockhem' och 'Peer Gynt'. Han är en av världens mest spelade dramatiker."
+  },
+  "wiki": "Henrik Ibsen",
+  "photo": true
+ },
+ {
+  "id": "writer_hamsun",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Knut Hamsun",
+   "sv": "Knut Hamsun"
+  },
+  "country": "NO",
+  "year": 1859,
+  "fame": 3,
+  "fact": {
+   "en": "Knut Hamsun wrote the novel 'Hunger' and won the Nobel Prize in Literature in 1920.",
+   "sv": "Knut Hamsun skrev romanen 'Svält' och fick Nobelpriset i litteratur 1920."
+  }
+ },
+ {
+  "id": "writer_undset",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Sigrid Undset",
+   "sv": "Sigrid Undset"
+  },
+  "country": "NO",
+  "year": 1882,
+  "fame": 3,
+  "fact": {
+   "en": "Sigrid Undset wrote 'Kristin Lavransdatter', set in medieval Norway, and won the Nobel Prize in 1928.",
+   "sv": "Sigrid Undset skrev 'Kristin Lavransdotter', som utspelar sig i medeltidens Norge, och fick Nobelpriset 1928."
+  },
+  "wiki": "Sigrid Undset",
+  "photo": true
+ },
+ {
+  "id": "writer_nesbo",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Jo Nesbø",
+   "sv": "Jo Nesbø"
+  },
+  "country": "NO",
+  "year": 1960,
+  "fame": 3,
+  "fact": {
+   "en": "Jo Nesbø writes crime novels about detective Harry Hole and was also a pop singer and footballer.",
+   "sv": "Jo Nesbø skriver deckare om Harry Hole och har även varit popsångare och fotbollsspelare."
+  }
+ },
+ {
+  "id": "writer_laxness",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Halldór Laxness",
+   "sv": "Halldór Laxness"
+  },
+  "country": "IS",
+  "year": 1902,
+  "fame": 3,
+  "fact": {
+   "en": "Halldór Laxness wrote 'Independent People' and is Iceland's only Nobel Prize winner in literature.",
+   "sv": "Halldór Laxness skrev 'Självständigt folk' och är Islands ende Nobelpristagare i litteratur."
+  }
+ },
+ {
+  "id": "writer_shakespeare",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "William Shakespeare",
+   "sv": "William Shakespeare"
+  },
+  "country": "GB",
+  "year": 1564,
+  "fame": 1,
+  "fact": {
+   "en": "Shakespeare wrote 'Romeo and Juliet' and 'Hamlet'. He invented many English words still used today.",
+   "sv": "Shakespeare skrev 'Romeo och Julia' och 'Hamlet'. Han hittade på många engelska ord som används än i dag."
+  },
+  "wiki": "William Shakespeare",
+  "photo": true
+ },
+ {
+  "id": "writer_dickens",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Charles Dickens",
+   "sv": "Charles Dickens"
+  },
+  "country": "GB",
+  "year": 1812,
+  "fame": 2,
+  "fact": {
+   "en": "Dickens wrote 'Oliver Twist' and 'A Christmas Carol', about grumpy Ebenezer Scrooge.",
+   "sv": "Dickens skrev 'Oliver Twist' och 'En julsaga', om den sure Ebenezer Scrooge."
+  },
+  "wiki": "Charles Dickens",
+  "photo": true
+ },
+ {
+  "id": "writer_austen",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Jane Austen",
+   "sv": "Jane Austen"
+  },
+  "country": "GB",
+  "year": 1775,
+  "fame": 2,
+  "fact": {
+   "en": "Jane Austen wrote 'Pride and Prejudice'. She is on the British 10-pound banknote.",
+   "sv": "Jane Austen skrev 'Stolthet och fördom'. Hon finns på den brittiska 10-pundssedeln."
+  }
+ },
+ {
+  "id": "writer_tolkien",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "J. R. R. Tolkien",
+   "sv": "J.R.R. Tolkien"
+  },
+  "country": "GB",
+  "year": 1892,
+  "fame": 1,
+  "fact": {
+   "en": "Tolkien wrote 'The Hobbit' and 'The Lord of the Rings', and invented whole elvish languages.",
+   "sv": "Tolkien skrev 'Bilbo' och 'Sagan om ringen', och hittade på hela alviska språk."
+  }
+ },
+ {
+  "id": "writer_conandoyle",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Arthur Conan Doyle",
+   "sv": "Arthur Conan Doyle"
+  },
+  "country": "GB",
+  "year": 1859,
+  "fame": 2,
+  "fact": {
+   "en": "Arthur Conan Doyle from Edinburgh created the detective Sherlock Holmes.",
+   "sv": "Arthur Conan Doyle från Edinburgh skapade detektiven Sherlock Holmes."
+  },
+  "wiki": "Arthur Conan Doyle",
+  "photo": true
+ },
+ {
+  "id": "writer_dahl",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Roald Dahl",
+   "sv": "Roald Dahl"
+  },
+  "country": "GB",
+  "year": 1916,
+  "fame": 1,
+  "fact": {
+   "en": "Roald Dahl was born in Wales to Norwegian parents and wrote 'Charlie and the Chocolate Factory'.",
+   "sv": "Roald Dahl föddes i Wales av norska föräldrar och skrev 'Kalle och chokladfabriken'."
+  }
+ },
+ {
+  "id": "writer_cervantes",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Miguel de Cervantes",
+   "sv": "Miguel de Cervantes"
+  },
+  "country": "ES",
+  "year": 1547,
+  "fame": 2,
+  "fact": {
+   "en": "Cervantes wrote 'Don Quixote', about a knight who fights windmills, believing they are giants.",
+   "sv": "Cervantes skrev 'Don Quijote', om en riddare som slåss mot väderkvarnar som han tror är jättar."
+  },
+  "wiki": "Miguel de Cervantes",
+  "photo": true
+ },
+ {
+  "id": "writer_tolstoy",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Leo Tolstoy",
+   "sv": "Lev Tolstoj"
+  },
+  "country": "RU",
+  "year": 1828,
+  "fame": 2,
+  "fact": {
+   "en": "Tolstoy wrote 'War and Peace', a novel of about 1,200 pages with over 500 characters.",
+   "sv": "Tolstoj skrev 'Krig och fred', en roman på omkring 1 200 sidor med över 500 personer."
+  },
+  "wiki": "Leo Tolstoy",
+  "photo": true
+ },
+ {
+  "id": "writer_dostoevsky",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Fyodor Dostoevsky",
+   "sv": "Fjodor Dostojevskij"
+  },
+  "country": "RU",
+  "year": 1821,
+  "fame": 3,
+  "fact": {
+   "en": "Dostoevsky wrote 'Crime and Punishment' and was once saved from execution at the last minute.",
+   "sv": "Dostojevskij skrev 'Brott och straff' och räddades en gång från avrättning i sista minuten."
+  },
+  "wiki": "Fyodor Dostoevsky",
+  "photo": true
+ },
+ {
+  "id": "writer_pushkin",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Alexander Pushkin",
+   "sv": "Aleksandr Pusjkin"
+  },
+  "country": "RU",
+  "year": 1799,
+  "fame": 3,
+  "fact": {
+   "en": "Pushkin is often called the father of modern Russian literature. He died after a duel.",
+   "sv": "Pusjkin kallas ofta den moderna ryska litteraturens fader. Han dog efter en duell."
+  },
+  "wiki": "Alexander Pushkin",
+  "photo": true
+ },
+ {
+  "id": "writer_goethe",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Johann Wolfgang von Goethe",
+   "sv": "Johann Wolfgang von Goethe"
+  },
+  "country": "DE",
+  "year": 1749,
+  "fame": 2,
+  "fact": {
+   "en": "Goethe wrote 'Faust'. Germany's cultural institutes around the world are named after him.",
+   "sv": "Goethe skrev 'Faust'. Tysklands kulturinstitut runt om i världen är uppkallade efter honom."
+  },
+  "wiki": "Johann Wolfgang von Goethe",
+  "photo": true
+ },
+ {
+  "id": "writer_grimm",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Brothers Grimm",
+   "sv": "Bröderna Grimm"
+  },
+  "country": "DE",
+  "fame": 1,
+  "fact": {
+   "en": "The brothers Jacob and Wilhelm Grimm collected fairy tales like 'Hansel and Gretel' and 'Snow White'.",
+   "sv": "Bröderna Jacob och Wilhelm Grimm samlade sagor som 'Hans och Greta' och 'Snövit'."
+  },
+  "wiki": "Brothers Grimm",
+  "photo": true
+ },
+ {
+  "id": "writer_kafka",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Franz Kafka",
+   "sv": "Franz Kafka"
+  },
+  "country": "CZ",
+  "year": 1883,
+  "fame": 2,
+  "fact": {
+   "en": "Franz Kafka from Prague wrote 'The Metamorphosis', about a man who wakes up as a giant insect.",
+   "sv": "Franz Kafka från Prag skrev 'Förvandlingen', om en man som vaknar upp som en jätteinsekt."
+  },
+  "wiki": "Franz Kafka",
+  "photo": true
+ },
+ {
+  "id": "writer_hugo",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Victor Hugo",
+   "sv": "Victor Hugo"
+  },
+  "country": "FR",
+  "year": 1802,
+  "fame": 2,
+  "fact": {
+   "en": "Victor Hugo wrote 'Les Misérables' and 'The Hunchback of Notre-Dame'.",
+   "sv": "Victor Hugo skrev 'De elända' och 'Ringaren i Notre-Dame'."
+  },
+  "wiki": "Victor Hugo",
+  "photo": true
+ },
+ {
+  "id": "writer_verne",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Jules Verne",
+   "sv": "Jules Verne"
+  },
+  "country": "FR",
+  "year": 1828,
+  "fame": 2,
+  "fact": {
+   "en": "Jules Verne wrote 'Around the World in Eighty Days' and imagined submarines and moon trips.",
+   "sv": "Jules Verne skrev 'Jorden runt på 80 dagar' och fantiserade om ubåtar och månresor."
+  },
+  "wiki": "Jules Verne",
+  "photo": true
+ },
+ {
+  "id": "writer_saintexupery",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Antoine de Saint-Exupéry",
+   "sv": "Antoine de Saint-Exupéry"
+  },
+  "country": "FR",
+  "year": 1900,
+  "fame": 2,
+  "fact": {
+   "en": "Saint-Exupéry was a pilot and wrote 'The Little Prince', one of the most translated books in the world.",
+   "sv": "Saint-Exupéry var pilot och skrev 'Lille prinsen', en av världens mest översatta böcker."
+  },
+  "wiki": "Antoine de Saint-Exupéry",
+  "photo": true
+ },
+ {
+  "id": "writer_dante",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Dante Alighieri",
+   "sv": "Dante Alighieri"
+  },
+  "country": "IT",
+  "year": 1265,
+  "fame": 3,
+  "fact": {
+   "en": "Dante from Florence wrote 'The Divine Comedy', a journey through Hell, Purgatory and Paradise.",
+   "sv": "Dante från Florens skrev 'Den gudomliga komedin', en resa genom helvetet, skärselden och paradiset."
+  },
+  "wiki": "Dante Alighieri",
+  "photo": true
+ },
+ {
+  "id": "writer_collodi",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Carlo Collodi",
+   "sv": "Carlo Collodi"
+  },
+  "country": "IT",
+  "year": 1826,
+  "fame": 3,
+  "fact": {
+   "en": "Carlo Collodi wrote 'Pinocchio', about a wooden puppet whose nose grows when he lies.",
+   "sv": "Carlo Collodi skrev 'Pinocchio', om en trädocka vars näsa växer när han ljuger."
+  },
+  "wiki": "Carlo Collodi",
+  "photo": true
+ },
+ {
+  "id": "writer_spyri",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Johanna Spyri",
+   "sv": "Johanna Spyri"
+  },
+  "country": "CH",
+  "year": 1827,
+  "fame": 3,
+  "fact": {
+   "en": "Johanna Spyri wrote 'Heidi', about a girl who lives with her grandfather in the Swiss Alps.",
+   "sv": "Johanna Spyri skrev 'Heidi', om en flicka som bor hos sin farfar i de schweiziska alperna."
+  },
+  "wiki": "Johanna Spyri",
+  "photo": true
+ },
+ {
+  "id": "writer_twain",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Mark Twain",
+   "sv": "Mark Twain"
+  },
+  "country": "US",
+  "year": 1835,
+  "fame": 2,
+  "fact": {
+   "en": "Mark Twain wrote 'The Adventures of Tom Sawyer'. His pen name comes from a term used by Mississippi riverboat pilots.",
+   "sv": "Mark Twain skrev 'Tom Sawyers äventyr'. Hans pseudonym kommer från ett uttryck bland flodbåtslotsar på Mississippi."
+  },
+  "wiki": "Mark Twain",
+  "photo": true
+ },
+ {
+  "id": "writer_montgomery",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Lucy Maud Montgomery",
+   "sv": "Lucy Maud Montgomery"
+  },
+  "country": "CA",
+  "year": 1874,
+  "fame": 3,
+  "fact": {
+   "en": "L.M. Montgomery wrote 'Anne of Green Gables', set on Prince Edward Island.",
+   "sv": "L.M. Montgomery skrev 'Anne på Grönkulla', som utspelar sig på Prince Edward Island."
+  },
+  "wiki": "Lucy Maud Montgomery",
+  "photo": true
+ },
+ {
+  "id": "writer_atwood",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Margaret Atwood",
+   "sv": "Margaret Atwood"
+  },
+  "country": "CA",
+  "year": 1939,
+  "fame": 3,
+  "fact": {
+   "en": "Margaret Atwood from Ottawa wrote 'The Handmaid's Tale' and has written more than 50 books.",
+   "sv": "Margaret Atwood från Ottawa skrev 'Tjänarinnans berättelse' och har skrivit över 50 böcker."
+  }
+ },
+ {
+  "id": "writer_garciamarquez",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Gabriel García Márquez",
+   "sv": "Gabriel García Márquez"
+  },
+  "country": "CO",
+  "year": 1927,
+  "fame": 2,
+  "fact": {
+   "en": "García Márquez wrote 'One Hundred Years of Solitude', set in the magical village of Macondo.",
+   "sv": "García Márquez skrev 'Hundra år av ensamhet', som utspelar sig i den magiska byn Macondo."
+  }
+ },
+ {
+  "id": "writer_neruda",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Pablo Neruda",
+   "sv": "Pablo Neruda"
+  },
+  "country": "CL",
+  "year": 1904,
+  "fame": 3,
+  "fact": {
+   "en": "Pablo Neruda was a Chilean poet who won the Nobel Prize in Literature in 1971.",
+   "sv": "Pablo Neruda var en chilensk poet som fick Nobelpriset i litteratur 1971."
+  }
+ },
+ {
+  "id": "writer_allende",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Isabel Allende",
+   "sv": "Isabel Allende"
+  },
+  "country": "CL",
+  "year": 1942,
+  "fame": 3,
+  "fact": {
+   "en": "Isabel Allende wrote 'The House of the Spirits' and is one of the most read Spanish-language authors.",
+   "sv": "Isabel Allende skrev 'Andarnas hus' och är en av de mest lästa spanskspråkiga författarna."
+  }
+ },
+ {
+  "id": "writer_borges",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Jorge Luis Borges",
+   "sv": "Jorge Luis Borges"
+  },
+  "country": "AR",
+  "year": 1899,
+  "fame": 3,
+  "fact": {
+   "en": "Borges from Buenos Aires wrote short stories about labyrinths, mirrors and endless libraries.",
+   "sv": "Borges från Buenos Aires skrev noveller om labyrinter, speglar och oändliga bibliotek."
+  }
+ },
+ {
+  "id": "writer_coelho",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Paulo Coelho",
+   "sv": "Paulo Coelho"
+  },
+  "country": "BR",
+  "year": 1947,
+  "fame": 2,
+  "fact": {
+   "en": "Paulo Coelho from Rio de Janeiro wrote 'The Alchemist', one of the best-selling books ever.",
+   "sv": "Paulo Coelho från Rio de Janeiro skrev 'Alkemisten', en av de mest sålda böckerna någonsin."
+  }
+ },
+ {
+  "id": "writer_machado",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Machado de Assis",
+   "sv": "Machado de Assis"
+  },
+  "country": "BR",
+  "year": 1839,
+  "fame": 3,
+  "fact": {
+   "en": "Machado de Assis is seen as Brazil's greatest writer. He founded the Brazilian Academy of Letters.",
+   "sv": "Machado de Assis räknas som Brasiliens största författare. Han grundade Brasilianska litteraturakademien."
+  },
+  "wiki": "Machado de Assis",
+  "photo": true
+ },
+ {
+  "id": "writer_achebe",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Chinua Achebe",
+   "sv": "Chinua Achebe"
+  },
+  "country": "NG",
+  "year": 1930,
+  "fame": 3,
+  "fact": {
+   "en": "Chinua Achebe wrote 'Things Fall Apart', one of the most widely read novels from Africa.",
+   "sv": "Chinua Achebe skrev 'Allt går sönder', en av de mest lästa romanerna från Afrika."
+  }
+ },
+ {
+  "id": "writer_soyinka",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Wole Soyinka",
+   "sv": "Wole Soyinka"
+  },
+  "country": "NG",
+  "year": 1934,
+  "fame": 3,
+  "fact": {
+   "en": "Wole Soyinka became the first African to win the Nobel Prize in Literature, in 1986.",
+   "sv": "Wole Soyinka blev 1986 den förste afrikanen att få Nobelpriset i litteratur."
+  }
+ },
+ {
+  "id": "writer_gordimer",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Nadine Gordimer",
+   "sv": "Nadine Gordimer"
+  },
+  "country": "ZA",
+  "year": 1923,
+  "fame": 3,
+  "fact": {
+   "en": "Nadine Gordimer from South Africa won the Nobel Prize in Literature in 1991.",
+   "sv": "Sydafrikanskan Nadine Gordimer fick Nobelpriset i litteratur 1991."
+  }
+ },
+ {
+  "id": "writer_ngugi",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Ngũgĩ wa Thiong'o",
+   "sv": "Ngũgĩ wa Thiong'o"
+  },
+  "country": "KE",
+  "year": 1938,
+  "fame": 3,
+  "fact": {
+   "en": "Ngũgĩ wa Thiong'o from Kenya first wrote in English, then chose to write in his mother tongue Gikuyu.",
+   "sv": "Ngũgĩ wa Thiong'o från Kenya skrev först på engelska men valde sedan att skriva på sitt modersmål kikuyu."
+  }
+ },
+ {
+  "id": "writer_mahfouz",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Naguib Mahfouz",
+   "sv": "Naguib Mahfouz"
+  },
+  "country": "EG",
+  "year": 1911,
+  "fame": 3,
+  "fact": {
+   "en": "Naguib Mahfouz wrote about everyday life in Cairo and was the first Arabic writer to win the Nobel Prize.",
+   "sv": "Naguib Mahfouz skrev om vardagslivet i Kairo och var den förste arabiskspråkige författaren att få Nobelpriset."
+  }
+ },
+ {
+  "id": "writer_murasaki",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Murasaki Shikibu",
+   "sv": "Murasaki Shikibu"
+  },
+  "country": "JP",
+  "fame": 3,
+  "fact": {
+   "en": "Murasaki Shikibu wrote 'The Tale of Genji' about 1,000 years ago. It is often called the world's first novel.",
+   "sv": "Murasaki Shikibu skrev 'Berättelsen om Genji' för omkring 1 000 år sedan. Den kallas ofta världens första roman."
+  }
+ },
+ {
+  "id": "writer_murakami",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Haruki Murakami",
+   "sv": "Haruki Murakami"
+  },
+  "country": "JP",
+  "year": 1949,
+  "fame": 2,
+  "fact": {
+   "en": "Haruki Murakami ran a jazz bar in Tokyo before becoming a writer. He is also a keen marathon runner.",
+   "sv": "Haruki Murakami drev en jazzbar i Tokyo innan han blev författare. Han springer också maraton."
+  }
+ },
+ {
+  "id": "writer_tagore",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Rabindranath Tagore",
+   "sv": "Rabindranath Tagore"
+  },
+  "country": "IN",
+  "year": 1861,
+  "fame": 3,
+  "fact": {
+   "en": "Tagore was the first non-European Nobel Prize winner in literature (1913) and wrote India's national anthem.",
+   "sv": "Tagore var den förste utomeuropeiske Nobelpristagaren i litteratur (1913) och skrev Indiens nationalsång."
+  },
+  "wiki": "Rabindranath Tagore",
+  "photo": true
+ },
+ {
+  "id": "writer_luxun",
+  "set": "writer",
+  "category": "culture",
+  "name": {
+   "en": "Lu Xun",
+   "sv": "Lu Xun"
+  },
+  "country": "CN",
+  "year": 1881,
+  "fame": 3,
+  "fact": {
+   "en": "Lu Xun is seen as the father of modern Chinese literature. He first trained as a doctor in Japan.",
+   "sv": "Lu Xun räknas som den moderna kinesiska litteraturens fader. Han utbildade sig först till läkare i Japan."
+  },
+  "wiki": "Lu Xun",
+  "photo": true
+ },
+ {
+  "id": "festival_midsommar",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Midsummer",
+   "sv": "midsommar"
+  },
+  "country": "SE",
+  "value": 6,
+  "fame": 1,
+  "fact": {
+   "en": "At Swedish Midsummer people dance like little frogs around a maypole and eat herring and new potatoes.",
+   "sv": "På midsommar dansar svenskarna små grodorna runt midsommarstången och äter sill och färskpotatis."
+  }
+ },
+ {
+  "id": "festival_lucia",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Lucia",
+   "sv": "lucia"
+  },
+  "country": "SE",
+  "value": 12,
+  "fame": 1,
+  "fact": {
+   "en": "On 13 December, Lucia wears a crown of candles and leads a procession singing in the dark winter morning.",
+   "sv": "Den 13 december bär Lucia en krona med ljus och leder ett luciatåg som sjunger i vintermörkret."
+  },
+  "wiki": "Saint Lucy's Day",
+  "photo": true
+ },
+ {
+  "id": "festival_kraftskiva",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Crayfish party",
+   "sv": "kräftskiva"
+  },
+  "country": "SE",
+  "value": 8,
+  "fame": 1,
+  "fact": {
+   "en": "At Swedish crayfish parties in August, people wear funny paper hats and sing drinking songs.",
+   "sv": "På kräftskivor i augusti bär man roliga pappershattar och sjunger snapsvisor."
+  },
+  "wiki": "Crayfish party",
+  "photo": true
+ },
+ {
+  "id": "festival_jokkmokk",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Jokkmokk Winter Market",
+   "sv": "Jokkmokks marknad"
+  },
+  "country": "SE",
+  "city": {
+   "en": "Jokkmokk",
+   "sv": "Jokkmokk"
+  },
+  "value": 2,
+  "fame": 2,
+  "fact": {
+   "en": "Jokkmokk's winter market in Lapland has been held for over 400 years, with Sámi handicraft and reindeer.",
+   "sv": "Jokkmokks marknad i Lappland har hållits i över 400 år, med samiskt hantverk och renar."
+  }
+ },
+ {
+  "id": "festival_oktoberfest",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Oktoberfest",
+   "sv": "Oktoberfest"
+  },
+  "country": "DE",
+  "city": {
+   "en": "Munich",
+   "sv": "München"
+  },
+  "value": 9,
+  "fame": 1,
+  "fact": {
+   "en": "Despite its name, Oktoberfest in Munich starts in September. It began as a royal wedding party in 1810.",
+   "sv": "Trots namnet börjar Oktoberfest i München i september. Den började som ett kungligt bröllop 1810."
+  },
+  "wiki": "Oktoberfest",
+  "photo": true
+ },
+ {
+  "id": "festival_riocarnival",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Rio Carnival",
+   "sv": "karnevalen i Rio"
+  },
+  "country": "BR",
+  "city": {
+   "en": "Rio de Janeiro",
+   "sv": "Rio de Janeiro"
+  },
+  "fame": 1,
+  "fact": {
+   "en": "In the Rio Carnival, samba schools parade through the Sambadrome with huge floats and costumes.",
+   "sv": "Under karnevalen i Rio paraderar sambaskolor genom Sambadromen med enorma vagnar och dräkter."
+  },
+  "wiki": "Rio Carnival",
+  "photo": true
+ },
+ {
+  "id": "festival_holi",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Holi",
+   "sv": "holi"
+  },
+  "country": "IN",
+  "fame": 1,
+  "fact": {
+   "en": "During Holi, the Hindu festival of colours, people throw coloured powder and water at each other to welcome spring.",
+   "sv": "Under holi, den hinduiska färgfesten, kastar man färgpulver och vatten på varandra för att välkomna våren."
+  },
+  "wiki": "Holi",
+  "photo": true
+ },
+ {
+  "id": "festival_diwali",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Diwali",
+   "sv": "diwali"
+  },
+  "country": "IN",
+  "fame": 1,
+  "fact": {
+   "en": "Diwali is the Hindu festival of lights, when homes are lit with small oil lamps called diyas.",
+   "sv": "Diwali är den hinduiska ljusfesten, då hemmen lyses upp med små oljelampor som kallas diyor."
+  },
+  "wiki": "Diwali",
+  "photo": true
+ },
+ {
+  "id": "festival_muertos",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Day of the Dead",
+   "sv": "de dödas dag"
+  },
+  "country": "MX",
+  "value": 11,
+  "fame": 1,
+  "fact": {
+   "en": "On Mexico's Day of the Dead, families decorate altars with marigolds and sugar skulls to remember loved ones.",
+   "sv": "På Mexikos de dödas dag smyckar familjer altare med tagetes och sockerdödskallar för att minnas sina nära."
+  },
+  "wiki": "Day of the Dead",
+  "photo": true
+ },
+ {
+  "id": "festival_tomatina",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "La Tomatina",
+   "sv": "La Tomatina"
+  },
+  "country": "ES",
+  "city": {
+   "en": "Buñol",
+   "sv": "Buñol"
+  },
+  "value": 8,
+  "fame": 2,
+  "fact": {
+   "en": "At La Tomatina in Buñol, thousands of people throw over 100 tonnes of tomatoes at each other.",
+   "sv": "Under La Tomatina i Buñol kastar tusentals människor över 100 ton tomater på varandra."
+  },
+  "wiki": "La Tomatina",
+  "photo": true
+ },
+ {
+  "id": "festival_sanfermin",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "San Fermín",
+   "sv": "San Fermín"
+  },
+  "country": "ES",
+  "city": {
+   "en": "Pamplona",
+   "sv": "Pamplona"
+  },
+  "value": 7,
+  "fame": 2,
+  "fact": {
+   "en": "During San Fermín in Pamplona, people dressed in white and red run in front of bulls through the streets.",
+   "sv": "Under San Fermín i Pamplona springer vit- och rödklädda människor framför tjurar genom gatorna."
+  },
+  "wiki": "San Fermín",
+  "photo": true
+ },
+ {
+  "id": "festival_fallas",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Las Fallas",
+   "sv": "Las Fallas"
+  },
+  "country": "ES",
+  "city": {
+   "en": "Valencia",
+   "sv": "Valencia"
+  },
+  "value": 3,
+  "fame": 3,
+  "fact": {
+   "en": "In Valencia, giant figures of wood and papier-mâché are burned on the last night of Las Fallas.",
+   "sv": "I Valencia bränns jättelika figurer av trä och papier-maché den sista natten av Las Fallas."
+  },
+  "wiki": "Falles",
+  "photo": true
+ },
+ {
+  "id": "festival_songkran",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Songkran",
+   "sv": "songkran"
+  },
+  "country": "TH",
+  "value": 4,
+  "fame": 2,
+  "fact": {
+   "en": "Songkran is the Thai New Year in April - the hottest month - celebrated with a giant water fight.",
+   "sv": "Songkran är det thailändska nyåret i april – årets varmaste månad – och firas med ett jättelikt vattenkrig."
+  }
+ },
+ {
+  "id": "festival_loykrathong",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Loy Krathong",
+   "sv": "loy krathong"
+  },
+  "country": "TH",
+  "fame": 3,
+  "fact": {
+   "en": "At Loy Krathong, Thais float small boats with candles and flowers on rivers under the full moon.",
+   "sv": "Under loy krathong låter thailändare små båtar med ljus och blommor flyta på floderna under fullmånen."
+  },
+  "wiki": "Loy Krathong",
+  "photo": true
+ },
+ {
+  "id": "festival_hogmanay",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Hogmanay",
+   "sv": "Hogmanay"
+  },
+  "country": "GB",
+  "city": {
+   "en": "Edinburgh",
+   "sv": "Edinburgh"
+  },
+  "value": 12,
+  "fame": 2,
+  "fact": {
+   "en": "Hogmanay is the Scottish New Year's Eve. People sing 'Auld Lang Syne' at midnight.",
+   "sv": "Hogmanay är den skotska nyårsaftonen. Vid midnatt sjunger man 'Auld Lang Syne'."
+  }
+ },
+ {
+  "id": "festival_uphellyaa",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Up Helly Aa",
+   "sv": "Up Helly Aa"
+  },
+  "country": "GB",
+  "city": {
+   "en": "Lerwick",
+   "sv": "Lerwick"
+  },
+  "value": 1,
+  "fame": 3,
+  "fact": {
+   "en": "On Shetland, people dressed as Vikings carry torches and set fire to a full-size Viking ship.",
+   "sv": "På Shetlandsöarna bär vikingautklädda människor facklor och tänder eld på ett vikingaskepp i full storlek."
+  },
+  "wiki": "Up Helly Aa",
+  "photo": true
+ },
+ {
+  "id": "festival_nottinghill",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Notting Hill Carnival",
+   "sv": "Notting Hill-karnevalen"
+  },
+  "country": "GB",
+  "city": {
+   "en": "London",
+   "sv": "London"
+  },
+  "value": 8,
+  "fame": 2,
+  "fact": {
+   "en": "Notting Hill Carnival in London was started by Caribbean immigrants and is one of Europe's biggest street parties.",
+   "sv": "Notting Hill-karnevalen i London startades av karibiska invandrare och är en av Europas största gatufester."
+  },
+  "wiki": "Notting Hill Carnival",
+  "photo": true
+ },
+ {
+  "id": "festival_eisteddfod",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "National Eisteddfod of Wales",
+   "sv": "National Eisteddfod"
+  },
+  "country": "GB",
+  "value": 8,
+  "fame": 3,
+  "fact": {
+   "en": "The Eisteddfod is a Welsh festival of poetry and music, held entirely in the Welsh language.",
+   "sv": "Eisteddfod är en walesisk festival för poesi och musik, som hålls helt på kymriska."
+  }
+ },
+ {
+  "id": "festival_stpatrick",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Saint Patrick's Day",
+   "sv": "S:t Patricks dag"
+  },
+  "country": "IE",
+  "value": 3,
+  "fame": 1,
+  "fact": {
+   "en": "On Saint Patrick's Day, 17 March, people wear green. In Chicago they even dye the river green.",
+   "sv": "På S:t Patricks dag, den 17 mars, klär man sig i grönt. I Chicago färgar man till och med floden grön."
+  }
+ },
+ {
+  "id": "festival_sapporo",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Sapporo Snow Festival",
+   "sv": "snöfestivalen i Sapporo"
+  },
+  "country": "JP",
+  "city": {
+   "en": "Sapporo",
+   "sv": "Sapporo"
+  },
+  "value": 2,
+  "fame": 2,
+  "fact": {
+   "en": "At the Sapporo Snow Festival, artists build huge snow and ice sculptures, some as big as buildings.",
+   "sv": "På snöfestivalen i Sapporo bygger konstnärer jättelika snö- och isskulpturer, vissa stora som hus."
+  },
+  "wiki": "Sapporo Snow Festival",
+  "photo": true
+ },
+ {
+  "id": "festival_hanami",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Hanami",
+   "sv": "hanami"
+  },
+  "country": "JP",
+  "fame": 1,
+  "fact": {
+   "en": "Hanami means 'flower viewing': in spring, Japanese families picnic under blooming cherry trees.",
+   "sv": "Hanami betyder 'blomsterskådning': på våren har japanska familjer picknick under blommande körsbärsträd."
+  },
+  "wiki": "Hanami",
+  "photo": true
+ },
+ {
+  "id": "festival_gion",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Gion Matsuri",
+   "sv": "Gion Matsuri"
+  },
+  "country": "JP",
+  "city": {
+   "en": "Kyoto",
+   "sv": "Kyoto"
+  },
+  "value": 7,
+  "fame": 3,
+  "fact": {
+   "en": "Gion Matsuri in Kyoto lasts all of July. Giant wooden floats up to 25 metres tall are pulled through the streets.",
+   "sv": "Gion Matsuri i Kyoto pågår hela juli. Jättelika trävagnar upp till 25 meter höga dras genom gatorna."
+  },
+  "wiki": "Gion Matsuri",
+  "photo": true
+ },
+ {
+  "id": "festival_tanabata",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Tanabata",
+   "sv": "tanabata"
+  },
+  "country": "JP",
+  "value": 7,
+  "fame": 3,
+  "fact": {
+   "en": "At the Japanese star festival Tanabata, people write wishes on paper strips and hang them on bamboo.",
+   "sv": "Under den japanska stjärnfestivalen tanabata skriver man önskningar på papperslappar och hänger dem på bambu."
+  }
+ },
+ {
+  "id": "festival_harbin",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Harbin Ice and Snow Festival",
+   "sv": "is- och snöfestivalen i Harbin"
+  },
+  "country": "CN",
+  "city": {
+   "en": "Harbin",
+   "sv": "Harbin"
+  },
+  "value": 1,
+  "fame": 2,
+  "fact": {
+   "en": "In Harbin, whole castles are built from blocks of ice from the frozen Songhua River and lit up in colours.",
+   "sv": "I Harbin byggs hela slott av isblock från den frusna floden Songhua och lyses upp i färger."
+  },
+  "wiki": "Harbin International Ice and Snow Sculpture Festival",
+  "photo": true
+ },
+ {
+  "id": "festival_tet",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Tết",
+   "sv": "tết"
+  },
+  "country": "VN",
+  "fame": 2,
+  "fact": {
+   "en": "Tết is the Vietnamese Lunar New Year. Families clean their homes and eat sticky rice cakes.",
+   "sv": "Tết är det vietnamesiska månnyåret. Familjer städar hemmen och äter kakor av klibbigt ris."
+  }
+ },
+ {
+  "id": "festival_boryeong",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Boryeong Mud Festival",
+   "sv": "lerfestivalen i Boryeong"
+  },
+  "country": "KR",
+  "city": {
+   "en": "Boryeong",
+   "sv": "Boryeong"
+  },
+  "value": 7,
+  "fame": 3,
+  "fact": {
+   "en": "At the Boryeong Mud Festival in South Korea, people slide, wrestle and bathe in mineral-rich mud.",
+   "sv": "På lerfestivalen i Boryeong i Sydkorea åker man rutschkana, brottas och badar i mineralrik lera."
+  },
+  "wiki": "Boryeong Mud Festival",
+  "photo": true
+ },
+ {
+  "id": "festival_naadam",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Naadam",
+   "sv": "naadam"
+  },
+  "country": "MN",
+  "city": {
+   "en": "Ulaanbaatar",
+   "sv": "Ulan Bator"
+  },
+  "value": 7,
+  "fame": 3,
+  "fact": {
+   "en": "Naadam in Mongolia has three 'manly games': wrestling, horse racing and archery. Today women compete too.",
+   "sv": "Naadam i Mongoliet har tre 'manliga lekar': brottning, hästkapplöpning och bågskytte. I dag tävlar även kvinnor."
+  },
+  "wiki": "Naadam",
+  "photo": true
+ },
+ {
+  "id": "festival_nyepi",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Nyepi",
+   "sv": "nyepi"
+  },
+  "country": "ID",
+  "fame": 3,
+  "fact": {
+   "en": "On Nyepi, the Balinese New Year, Bali goes completely silent for a day - even the airport closes.",
+   "sv": "På nyepi, det balinesiska nyåret, blir Bali helt tyst en dag – till och med flygplatsen stänger."
+  }
+ },
+ {
+  "id": "festival_venice",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Carnival of Venice",
+   "sv": "karnevalen i Venedig"
+  },
+  "country": "IT",
+  "city": {
+   "en": "Venice",
+   "sv": "Venedig"
+  },
+  "fame": 1,
+  "fact": {
+   "en": "At the Carnival of Venice, people wear beautiful masks and costumes, a tradition hundreds of years old.",
+   "sv": "Under karnevalen i Venedig bär man vackra masker och dräkter, en flera hundra år gammal tradition."
+  },
+  "wiki": "Carnival of Venice",
+  "photo": true
+ },
+ {
+  "id": "festival_palio",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Palio di Siena",
+   "sv": "Palio di Siena"
+  },
+  "country": "IT",
+  "city": {
+   "en": "Siena",
+   "sv": "Siena"
+  },
+  "fame": 3,
+  "fact": {
+   "en": "In the Palio, riders race bareback around Siena's main square. A horse can win even without its rider!",
+   "sv": "I Palion rider man barbacka runt Sienas stora torg. En häst kan vinna även utan sin ryttare!"
+  },
+  "wiki": "Palio di Siena",
+  "photo": true
+ },
+ {
+  "id": "festival_fetemusique",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Fête de la Musique",
+   "sv": "Fête de la Musique"
+  },
+  "country": "FR",
+  "value": 6,
+  "fame": 3,
+  "fact": {
+   "en": "On 21 June, France celebrates the Fête de la Musique with free concerts on streets everywhere.",
+   "sv": "Den 21 juni firar Frankrike Fête de la Musique med gratiskonserter på gatorna överallt."
+  }
+ },
+ {
+  "id": "festival_lumieres",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Fête des Lumières",
+   "sv": "Fête des Lumières"
+  },
+  "country": "FR",
+  "city": {
+   "en": "Lyon",
+   "sv": "Lyon"
+  },
+  "value": 12,
+  "fame": 3,
+  "fact": {
+   "en": "During the Fête des Lumières in Lyon, people put candles in their windows and buildings are lit up with art.",
+   "sv": "Under Fête des Lumières i Lyon ställer folk ljus i fönstren och husen lyses upp med ljuskonst."
+  },
+  "wiki": "Fête des Lumières",
+  "photo": true
+ },
+ {
+  "id": "festival_cannes",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Cannes Film Festival",
+   "sv": "filmfestivalen i Cannes"
+  },
+  "country": "FR",
+  "city": {
+   "en": "Cannes",
+   "sv": "Cannes"
+  },
+  "value": 5,
+  "fame": 2,
+  "fact": {
+   "en": "At the Cannes Film Festival, film stars walk the red carpet. The top prize is the Palme d'Or, the Golden Palm.",
+   "sv": "På filmfestivalen i Cannes går filmstjärnor på röda mattan. Högsta priset är Guldpalmen."
+  }
+ },
+ {
+  "id": "festival_busojaras",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Busójárás",
+   "sv": "Busójárás"
+  },
+  "country": "HU",
+  "city": {
+   "en": "Mohács",
+   "sv": "Mohács"
+  },
+  "fame": 3,
+  "fact": {
+   "en": "At Busójárás in Mohács, people in scary wooden masks and sheepskins chase winter away.",
+   "sv": "Under Busójárás i Mohács jagar människor i skrämmande trämasker och fårskinn bort vintern."
+  },
+  "wiki": "Busójárás",
+  "photo": true
+ },
+ {
+  "id": "festival_thorrablot",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Þorrablót",
+   "sv": "torrablot"
+  },
+  "country": "IS",
+  "fame": 3,
+  "fact": {
+   "en": "At the Icelandic midwinter feast Þorrablót, people eat old traditional food like fermented shark and sour ram's testicles.",
+   "sv": "Vid den isländska midvinterfesten torrablot äter man gammal traditionell mat som fermenterad haj och syrade baggtestiklar."
+  }
+ },
+ {
+  "id": "festival_calgary",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Calgary Stampede",
+   "sv": "Calgary Stampede"
+  },
+  "country": "CA",
+  "city": {
+   "en": "Calgary",
+   "sv": "Calgary"
+  },
+  "value": 7,
+  "fame": 3,
+  "fact": {
+   "en": "The Calgary Stampede is a giant rodeo where cowboys ride bucking broncos and race chuckwagons.",
+   "sv": "Calgary Stampede är en jätterodeo där cowboys rider bockande hästar och kör kapplöpning med vagnar."
+  },
+  "wiki": "Calgary Stampede",
+  "photo": true
+ },
+ {
+  "id": "festival_quebec",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Quebec Winter Carnival",
+   "sv": "vinterkarnevalen i Québec"
+  },
+  "country": "CA",
+  "city": {
+   "en": "Quebec City",
+   "sv": "Québec"
+  },
+  "value": 2,
+  "fame": 3,
+  "fact": {
+   "en": "The Quebec Winter Carnival's mascot is Bonhomme, a snowman with a red cap. There are canoe races across icy rivers.",
+   "sv": "Vinterkarnevalens maskot i Québec är snögubben Bonhomme med röd mössa. Man tävlar i kanot över isiga floder."
+  },
+  "wiki": "Quebec Winter Carnival",
+  "photo": true
+ },
+ {
+  "id": "festival_thanksgiving",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Thanksgiving",
+   "sv": "thanksgiving"
+  },
+  "country": "US",
+  "value": 11,
+  "fame": 1,
+  "fact": {
+   "en": "Americans celebrate Thanksgiving on the fourth Thursday in November, often with a roast turkey.",
+   "sv": "Amerikanerna firar thanksgiving den fjärde torsdagen i november, ofta med kalkon."
+  }
+ },
+ {
+  "id": "festival_mardigras",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Mardi Gras in New Orleans",
+   "sv": "Mardi Gras i New Orleans"
+  },
+  "country": "US",
+  "city": {
+   "en": "New Orleans",
+   "sv": "New Orleans"
+  },
+  "fame": 2,
+  "fact": {
+   "en": "During Mardi Gras in New Orleans, people on parade floats throw colourful bead necklaces to the crowds.",
+   "sv": "Under Mardi Gras i New Orleans kastar folk på paradvagnarna färgglada pärlhalsband till publiken."
+  }
+ },
+ {
+  "id": "festival_intiraymi",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Inti Raymi",
+   "sv": "Inti Raymi"
+  },
+  "country": "PE",
+  "city": {
+   "en": "Cusco",
+   "sv": "Cusco"
+  },
+  "value": 6,
+  "fame": 3,
+  "fact": {
+   "en": "Inti Raymi, the Inca festival of the Sun, is held in Cusco around the winter solstice on 24 June.",
+   "sv": "Inti Raymi, inkafolkets solfest, hålls i Cusco kring vintersolståndet den 24 juni."
+  },
+  "wiki": "Inti Raymi",
+  "photo": true
+ },
+ {
+  "id": "festival_oruro",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Carnival of Oruro",
+   "sv": "karnevalen i Oruro"
+  },
+  "country": "BO",
+  "city": {
+   "en": "Oruro",
+   "sv": "Oruro"
+  },
+  "fame": 3,
+  "fact": {
+   "en": "In the Carnival of Oruro in Bolivia, thousands of dancers wear devil masks in the 'Diablada' dance.",
+   "sv": "Under karnevalen i Oruro i Bolivia bär tusentals dansare djävulsmasker i dansen 'diablada'."
+  },
+  "wiki": "Carnival of Oruro",
+  "photo": true
+ },
+ {
+  "id": "festival_trinidad",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Trinidad and Tobago Carnival",
+   "sv": "karnevalen i Trinidad och Tobago"
+  },
+  "country": "TT",
+  "city": {
+   "en": "Port of Spain",
+   "sv": "Port of Spain"
+  },
+  "fame": 3,
+  "fact": {
+   "en": "Trinidad's carnival is famous for steelpan music - drums made from old oil barrels.",
+   "sv": "Karnevalen i Trinidad är känd för steelpan – trummor gjorda av gamla oljefat."
+  },
+  "wiki": "Trinidad and Tobago Carnival",
+  "photo": true
+ },
+ {
+  "id": "festival_junkanoo",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Junkanoo",
+   "sv": "junkanoo"
+  },
+  "country": "BS",
+  "city": {
+   "en": "Nassau",
+   "sv": "Nassau"
+  },
+  "fame": 3,
+  "fact": {
+   "en": "Junkanoo is a street parade in the Bahamas on Boxing Day and New Year's Day, with cowbells, drums and whistles.",
+   "sv": "Junkanoo är en gatuparad på Bahamas på annandag jul och nyårsdagen, med koskällor, trummor och visselpipor."
+  },
+  "wiki": "Junkanoo",
+  "photo": true
+ },
+ {
+  "id": "festival_guelaguetza",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Guelaguetza",
+   "sv": "Guelaguetza"
+  },
+  "country": "MX",
+  "city": {
+   "en": "Oaxaca",
+   "sv": "Oaxaca"
+  },
+  "value": 7,
+  "fame": 3,
+  "fact": {
+   "en": "At the Guelaguetza in Oaxaca, dancers from the region's Indigenous peoples perform and share gifts.",
+   "sv": "Under Guelaguetza i Oaxaca dansar grupper från regionens urfolk och delar ut gåvor."
+  },
+  "wiki": "Guelaguetza",
+  "photo": true
+ },
+ {
+  "id": "festival_timkat",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Timkat",
+   "sv": "timkat"
+  },
+  "country": "ET",
+  "value": 1,
+  "fame": 3,
+  "fact": {
+   "en": "Timkat is the Ethiopian Orthodox celebration of Jesus' baptism, usually on 19 January, with processions and water blessings.",
+   "sv": "Timkat är den etiopisk-ortodoxa högtiden för Jesu dop, oftast den 19 januari, med processioner och vattenvälsignelse."
+  },
+  "wiki": "Timkat",
+  "photo": true
+ },
+ {
+  "id": "festival_abusimbel",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Abu Simbel Sun Festival",
+   "sv": "solfestivalen i Abu Simbel"
+  },
+  "country": "EG",
+  "city": {
+   "en": "Abu Simbel",
+   "sv": "Abu Simbel"
+  },
+  "fame": 3,
+  "fact": {
+   "en": "Twice a year, the sunrise shines deep into the Abu Simbel temple and lights up the statues inside.",
+   "sv": "Två gånger om året lyser soluppgången långt in i templet i Abu Simbel och belyser statyerna där inne."
+  }
+ },
+ {
+  "id": "festival_argungu",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Argungu Fishing Festival",
+   "sv": "fiskefestivalen i Argungu"
+  },
+  "country": "NG",
+  "city": {
+   "en": "Argungu",
+   "sv": "Argungu"
+  },
+  "fame": 3,
+  "fact": {
+   "en": "At the Argungu Fishing Festival in Nigeria, thousands of fishermen jump into the river to catch the biggest fish by hand.",
+   "sv": "Under fiskefestivalen i Argungu i Nigeria hoppar tusentals fiskare i floden för att fånga största fisken med händerna."
+  }
+ },
+ {
+  "id": "festival_capetown",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Cape Town Minstrel Carnival",
+   "sv": "Kaapse Klopse"
+  },
+  "country": "ZA",
+  "city": {
+   "en": "Cape Town",
+   "sv": "Kapstaden"
+  },
+  "value": 1,
+  "fame": 3,
+  "fact": {
+   "en": "On 2 January, minstrel troupes in shiny costumes sing and dance through the streets of Cape Town.",
+   "sv": "Den 2 januari sjunger och dansar musikgrupper i glittrande dräkter genom Kapstadens gator."
+  }
+ },
+ {
+  "id": "festival_matariki",
+  "set": "festival",
+  "category": "culture",
+  "name": {
+   "en": "Matariki",
+   "sv": "Matariki"
+  },
+  "country": "NZ",
+  "fame": 3,
+  "fact": {
+   "en": "Matariki is the Māori New Year, celebrated when the Pleiades star cluster rises in midwinter.",
+   "sv": "Matariki är det maoriska nyåret, som firas när stjärnhopen Plejaderna stiger upp mitt i vintern."
+  }
+ },
+ {
+  "id": "dance_flamenco",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Flamenco",
+   "sv": "flamenco"
+  },
+  "country": "ES",
+  "fame": 1,
+  "fact": {
+   "en": "Flamenco comes from Andalusia in southern Spain. Dancers stamp their heels and clap to the guitar.",
+   "sv": "Flamenco kommer från Andalusien i södra Spanien. Dansarna stampar med klackarna och klappar takten till gitarren."
+  },
+  "wiki": "Flamenco",
+  "photo": true
+ },
+ {
+  "id": "dance_sardana",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Sardana",
+   "sv": "sardana"
+  },
+  "country": "ES",
+  "fame": 3,
+  "fact": {
+   "en": "In the sardana from Catalonia, dancers hold hands in a circle. Anyone can join in on a town square.",
+   "sv": "I sardana från Katalonien håller dansarna varandra i händerna i en ring. Vem som helst kan ansluta på torget."
+  }
+ },
+ {
+  "id": "dance_tango",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Tango",
+   "sv": "tango"
+  },
+  "country": "AR",
+  "fame": 1,
+  "fact": {
+   "en": "Tango was born in the 1800s in the port districts of Buenos Aires and Montevideo, by the Río de la Plata.",
+   "sv": "Tangon föddes på 1800-talet i hamnkvarteren i Buenos Aires och Montevideo, vid Río de la Plata."
+  },
+  "wiki": "Tango",
+  "photo": true
+ },
+ {
+  "id": "dance_samba",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Samba",
+   "sv": "samba"
+  },
+  "country": "BR",
+  "fame": 1,
+  "fact": {
+   "en": "Samba has African roots and is the heartbeat of the carnival in Rio de Janeiro.",
+   "sv": "Samba har afrikanska rötter och är hjärtat i karnevalen i Rio de Janeiro."
+  }
+ },
+ {
+  "id": "dance_capoeira",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Capoeira",
+   "sv": "capoeira"
+  },
+  "country": "BR",
+  "fame": 2,
+  "fact": {
+   "en": "Capoeira mixes martial arts, acrobatics and music. It was created by enslaved Africans in Brazil.",
+   "sv": "Capoeira blandar kampsport, akrobatik och musik. Den skapades av förslavade afrikaner i Brasilien."
+  },
+  "wiki": "Capoeira",
+  "photo": true
+ },
+ {
+  "id": "dance_haka",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Haka",
+   "sv": "haka"
+  },
+  "country": "NZ",
+  "fame": 1,
+  "fact": {
+   "en": "The haka is a Māori dance with stamping, shouting and fierce faces. New Zealand's rugby team performs it before matches.",
+   "sv": "Haka är en maoridans med stampningar, rop och vilda miner. Nya Zeelands rugbylag gör den före matcherna."
+  },
+  "wiki": "Haka",
+  "photo": true
+ },
+ {
+  "id": "dance_hula",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Hula",
+   "sv": "hula"
+  },
+  "country": "US",
+  "fame": 2,
+  "fact": {
+   "en": "Hula comes from Hawaii. The dancers' hand movements tell stories about nature, gods and history.",
+   "sv": "Hula kommer från Hawaii. Dansarnas handrörelser berättar historier om naturen, gudar och historia."
+  },
+  "wiki": "Hula",
+  "photo": true
+ },
+ {
+  "id": "dance_charleston",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Charleston",
+   "sv": "charleston"
+  },
+  "country": "US",
+  "fame": 2,
+  "fact": {
+   "en": "The Charleston was a wild jazz dance of the 1920s, named after the city of Charleston in South Carolina.",
+   "sv": "Charleston var en vild jazzdans på 1920-talet, uppkallad efter staden Charleston i South Carolina."
+  }
+ },
+ {
+  "id": "dance_polka",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Polka",
+   "sv": "polka"
+  },
+  "country": "CZ",
+  "fame": 1,
+  "fact": {
+   "en": "The polka is a lively dance from Bohemia in today's Czech Republic. It became a craze across Europe in the 1840s.",
+   "sv": "Polka är en livlig dans från Böhmen i nuvarande Tjeckien. Den blev en dille i hela Europa på 1840-talet."
+  }
+ },
+ {
+  "id": "dance_waltz",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Viennese waltz",
+   "sv": "wienervals"
+  },
+  "country": "AT",
+  "fame": 1,
+  "fact": {
+   "en": "The Viennese waltz spins quickly in three-four time. Vienna still holds hundreds of balls every winter.",
+   "sv": "Wienervalsen snurrar snabbt i tretakt. I Wien hålls fortfarande hundratals baler varje vinter."
+  }
+ },
+ {
+  "id": "dance_irishstep",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Irish stepdance",
+   "sv": "irländsk stepdans"
+  },
+  "country": "IE",
+  "fame": 2,
+  "fact": {
+   "en": "In Irish stepdance the dancers keep their arms still at their sides while their feet move super fast.",
+   "sv": "I irländsk stepdans håller dansarna armarna stilla längs sidorna medan fötterna rör sig blixtsnabbt."
+  },
+  "wiki": "Irish stepdance",
+  "photo": true
+ },
+ {
+  "id": "dance_highland",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Highland dance",
+   "sv": "skotsk höglandsdans"
+  },
+  "country": "GB",
+  "fame": 3,
+  "fact": {
+   "en": "Scottish Highland dance is done to bagpipe music, often in kilts, and is a sport at Highland games.",
+   "sv": "Skotsk höglandsdans dansas till säckpipa, ofta i kilt, och är en tävlingsgren på höglandsspelen."
+  },
+  "wiki": "Highland dance",
+  "photo": true
+ },
+ {
+  "id": "dance_morris",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Morris dance",
+   "sv": "morrisdans"
+  },
+  "country": "GB",
+  "fame": 3,
+  "fact": {
+   "en": "English Morris dancers wear bells on their legs and wave handkerchiefs or clash sticks.",
+   "sv": "Engelska morrisdansare har bjällror på benen och viftar med näsdukar eller slår ihop käppar."
+  },
+  "wiki": "Morris dance",
+  "photo": true
+ },
+ {
+  "id": "dance_sirtaki",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Sirtaki",
+   "sv": "sirtaki"
+  },
+  "country": "GR",
+  "fame": 2,
+  "fact": {
+   "en": "Sirtaki looks like an ancient Greek dance, but was invented for the film 'Zorba the Greek' in 1964.",
+   "sv": "Sirtaki ser ut som en urgammal grekisk dans, men skapades för filmen 'Zorba – grekisk bonde' 1964."
+  }
+ },
+ {
+  "id": "dance_bharatanatyam",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Bharatanatyam",
+   "sv": "bharatanatyam"
+  },
+  "country": "IN",
+  "fame": 3,
+  "fact": {
+   "en": "Bharatanatyam is a classical dance from Tamil Nadu in southern India, telling stories with hand gestures and facial expressions.",
+   "sv": "Bharatanatyam är en klassisk dans från Tamil Nadu i södra Indien, som berättar med handgester och ansiktsuttryck."
+  },
+  "wiki": "Bharatanatyam",
+  "photo": true
+ },
+ {
+  "id": "dance_kathak",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Kathak",
+   "sv": "kathak"
+  },
+  "country": "IN",
+  "fame": 3,
+  "fact": {
+   "en": "Kathak dancers from northern India wear up to hundreds of small bells around their ankles and spin very fast.",
+   "sv": "Kathakdansare från norra Indien bär upp till hundratals små bjällror runt fotlederna och snurrar mycket snabbt."
+  },
+  "wiki": "Kathak",
+  "photo": true
+ },
+ {
+  "id": "dance_salsa",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Salsa",
+   "sv": "salsa"
+  },
+  "country": "CU",
+  "fame": 1,
+  "fact": {
+   "en": "Salsa has its roots in Cuban son music. The name, meaning 'sauce', became popular in New York in the 1970s.",
+   "sv": "Salsa har sina rötter i kubansk son-musik. Namnet, som betyder 'sås', blev populärt i New York på 1970-talet."
+  }
+ },
+ {
+  "id": "dance_chachacha",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Cha-cha-cha",
+   "sv": "cha-cha-cha"
+  },
+  "country": "CU",
+  "fame": 2,
+  "fact": {
+   "en": "The cha-cha-cha was created in Cuba in the 1950s. Its name comes from the sound of the dancers' shuffling feet.",
+   "sv": "Cha-cha-cha skapades på Kuba på 1950-talet. Namnet kommer från ljudet av dansarnas släpande fötter."
+  }
+ },
+ {
+  "id": "dance_merengue",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Merengue",
+   "sv": "merengue"
+  },
+  "country": "DO",
+  "fame": 2,
+  "fact": {
+   "en": "Merengue is the national dance of the Dominican Republic, danced in pairs with lots of hip movement.",
+   "sv": "Merengue är Dominikanska republikens nationaldans, som dansas i par med mycket höftrörelser."
+  }
+ },
+ {
+  "id": "dance_bachata",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Bachata",
+   "sv": "bachata"
+  },
+  "country": "DO",
+  "fame": 3,
+  "fact": {
+   "en": "Bachata was born in the countryside of the Dominican Republic and was long played mostly on guitar.",
+   "sv": "Bachata föddes på landsbygden i Dominikanska republiken och spelades länge mest på gitarr."
+  }
+ },
+ {
+  "id": "dance_cumbia",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Cumbia",
+   "sv": "cumbia"
+  },
+  "country": "CO",
+  "fame": 2,
+  "fact": {
+   "en": "Cumbia comes from Colombia's Caribbean coast and mixes Indigenous, African and Spanish traditions.",
+   "sv": "Cumbia kommer från Colombias karibiska kust och blandar urfolks, afrikanska och spanska traditioner."
+  }
+ },
+ {
+  "id": "dance_cueca",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Cueca",
+   "sv": "cueca"
+  },
+  "country": "CL",
+  "fame": 3,
+  "fact": {
+   "en": "Cueca is Chile's national dance. Dancers wave handkerchiefs as the man courts the woman like a rooster and a hen.",
+   "sv": "Cueca är Chiles nationaldans. Dansarna viftar med näsdukar när mannen uppvaktar kvinnan som en tupp och en höna."
+  }
+ },
+ {
+  "id": "dance_marinera",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Marinera",
+   "sv": "marinera"
+  },
+  "country": "PE",
+  "fame": 3,
+  "fact": {
+   "en": "Marinera is Peru's national dance, an elegant handkerchief dance sometimes performed with a Peruvian Paso horse.",
+   "sv": "Marinera är Perus nationaldans, en elegant näsduksdans som ibland dansas tillsammans med en peruansk pasohäst."
+  }
+ },
+ {
+  "id": "dance_joropo",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Joropo",
+   "sv": "joropo"
+  },
+  "country": "VE",
+  "fame": 3,
+  "fact": {
+   "en": "Joropo is the national dance of Venezuela, danced to harp, the small four-stringed cuatro guitar and maracas.",
+   "sv": "Joropo är Venezuelas nationaldans och dansas till harpa, den lilla fyrsträngade gitarren cuatro och maracas."
+  }
+ },
+ {
+  "id": "dance_polska",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Polska",
+   "sv": "polska"
+  },
+  "country": "SE",
+  "fame": 1,
+  "fact": {
+   "en": "Polska is a Swedish folk dance in three-four time, danced in pairs who turn around and around.",
+   "sv": "Polska är en svensk folkdans i tretakt, som dansas i par som snurrar runt, runt."
+  }
+ },
+ {
+  "id": "dance_hambo",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Hambo",
+   "sv": "hambo"
+  },
+  "country": "SE",
+  "fame": 2,
+  "fact": {
+   "en": "The hambo is a Swedish couple dance. A big hambo contest is held every summer in Hälsingland.",
+   "sv": "Hambo är en svensk pardans. En stor hambotävling hålls varje sommar i Hälsingland."
+  }
+ },
+ {
+  "id": "dance_halling",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Halling",
+   "sv": "halling"
+  },
+  "country": "NO",
+  "fame": 3,
+  "fact": {
+   "en": "In the Norwegian halling dance, young men do acrobatic jumps and try to kick a hat off a stick held high up.",
+   "sv": "I den norska hallingdansen gör unga män akrobatiska hopp och försöker sparka ner en hatt från en käpp högt upp."
+  }
+ },
+ {
+  "id": "dance_jenkka",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Jenkka",
+   "sv": "jenkka"
+  },
+  "country": "FI",
+  "fame": 3,
+  "fact": {
+   "en": "Jenkka is a happy Finnish couple dance with hops, related to the Swedish schottis.",
+   "sv": "Jenkka är en glad finsk pardans med hopp, släkt med den svenska schottisen."
+  }
+ },
+ {
+  "id": "dance_kecak",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Kecak",
+   "sv": "kecak"
+  },
+  "country": "ID",
+  "fame": 3,
+  "fact": {
+   "en": "In the Balinese kecak, a circle of up to a hundred men chant 'cak-cak-cak' instead of playing instruments.",
+   "sv": "I den balinesiska kecaken sitter upp till hundra män i en ring och sjunger 'tjak-tjak-tjak' i stället för att spela instrument."
+  },
+  "wiki": "Kecak",
+  "photo": true
+ },
+ {
+  "id": "dance_tinikling",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Tinikling",
+   "sv": "tinikling"
+  },
+  "country": "PH",
+  "fame": 3,
+  "fact": {
+   "en": "In the Filipino tinikling, dancers hop between two bamboo poles that are clapped together - watch your feet!",
+   "sv": "I den filippinska tiniklingen hoppar dansarna mellan två bambustänger som slås ihop – akta fötterna!"
+  },
+  "wiki": "Tinikling",
+  "photo": true
+ },
+ {
+  "id": "dance_bonodori",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Bon Odori",
+   "sv": "bon odori"
+  },
+  "country": "JP",
+  "fame": 3,
+  "fact": {
+   "en": "Bon Odori is danced in circles at Japanese summer festivals to welcome the spirits of ancestors.",
+   "sv": "Bon odori dansas i ringar på japanska sommarfester för att välkomna förfädernas andar."
+  }
+ },
+ {
+  "id": "dance_buchaechum",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Fan dance (buchaechum)",
+   "sv": "koreansk solfjädersdans"
+  },
+  "country": "KR",
+  "fame": 3,
+  "fact": {
+   "en": "In the Korean fan dance buchaechum, dancers use large painted fans to form flowers and waves.",
+   "sv": "I den koreanska solfjädersdansen buchaechum formar dansarna blommor och vågor med stora målade solfjädrar."
+  }
+ },
+ {
+  "id": "dance_hopak",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Hopak",
+   "sv": "hopak"
+  },
+  "country": "UA",
+  "fame": 3,
+  "fact": {
+   "en": "Hopak is Ukraine's national dance, famous for the men's high jumps and squat kicks.",
+   "sv": "Hopak är Ukrainas nationaldans, känd för männens höga hopp och kosackspark på huk."
+  }
+ },
+ {
+  "id": "dance_csardas",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Csárdás",
+   "sv": "csárdás"
+  },
+  "country": "HU",
+  "fame": 3,
+  "fact": {
+   "en": "The Hungarian csárdás starts slowly and gets faster and faster. Its name comes from 'csárda', a country inn.",
+   "sv": "Den ungerska csárdásen börjar långsamt och blir snabbare och snabbare. Namnet kommer från 'csárda', ett värdshus på landet."
+  }
+ },
+ {
+  "id": "dance_mazurka",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Mazurka",
+   "sv": "mazurka"
+  },
+  "country": "PL",
+  "fame": 2,
+  "fact": {
+   "en": "The mazurka comes from the Mazovia region around Warsaw. Chopin wrote around 60 mazurkas for piano.",
+   "sv": "Mazurkan kommer från landskapet Masovien kring Warszawa. Chopin skrev omkring 60 mazurkor för piano."
+  }
+ },
+ {
+  "id": "dance_tarantella",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Tarantella",
+   "sv": "tarantella"
+  },
+  "country": "IT",
+  "fame": 2,
+  "fact": {
+   "en": "The fast Italian tarantella was said to cure the bite of the tarantula spider - which is not true!",
+   "sv": "Den snabba italienska tarantellan sades bota bettet från tarantelspindeln – vilket inte stämmer!"
+  }
+ },
+ {
+  "id": "dance_cancan",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Can-can",
+   "sv": "cancan"
+  },
+  "country": "FR",
+  "fame": 2,
+  "fact": {
+   "en": "The can-can, with its high kicks and swirling skirts, became famous at the Moulin Rouge in Paris.",
+   "sv": "Cancan, med höga sparkar och virvlande kjolar, blev berömd på Moulin Rouge i Paris."
+  }
+ },
+ {
+  "id": "dance_gumboot",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Gumboot dance",
+   "sv": "gummistövelsdans"
+  },
+  "country": "ZA",
+  "fame": 3,
+  "fact": {
+   "en": "The gumboot dance was created by South African miners, who slapped and stamped their rubber boots to communicate.",
+   "sv": "Gummistövelsdansen skapades av sydafrikanska gruvarbetare, som klappade och stampade på sina stövlar för att kommunicera."
+  }
+ },
+ {
+  "id": "dance_adumu",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Adumu",
+   "sv": "adumu"
+  },
+  "country": "KE",
+  "fame": 3,
+  "fact": {
+   "en": "In the adumu, the Maasai jumping dance, young warriors compete to jump the highest from a standing position.",
+   "sv": "I adumu, massajernas hoppdans, tävlar unga krigare om vem som hoppar högst utan ansats."
+  }
+ },
+ {
+  "id": "dance_kizomba",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Kizomba",
+   "sv": "kizomba"
+  },
+  "country": "AO",
+  "fame": 3,
+  "fact": {
+   "en": "Kizomba is a smooth, slow couple dance that was born in Angola in the 1980s.",
+   "sv": "Kizomba är en mjuk och långsam pardans som föddes i Angola på 1980-talet."
+  }
+ },
+ {
+  "id": "dance_apsara",
+  "set": "dance",
+  "category": "culture",
+  "name": {
+   "en": "Apsara dance",
+   "sv": "apsaradans"
+  },
+  "country": "KH",
+  "fame": 3,
+  "fact": {
+   "en": "Cambodian Apsara dancers copy poses of the heavenly dancers carved on the walls of Angkor Wat.",
+   "sv": "Kambodjanska apsaradansare härmar poserna hos de himmelska dansarna som är huggna i Angkor Wats väggar."
+  }
+ }
+]

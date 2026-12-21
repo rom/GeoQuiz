@@ -10,7 +10,7 @@ import { keyName } from './setup.js';
 
 const CAT_ICONS = { capitals: '🏛️', borders: '🧱', physical: '⛰️', climate: '🌦️', population: '👥', cities: '🏙️', landmarks: '🗽', records: '🏆',
   infrastructure: '🚄', history: '📜', culture: '🎭', language: '🗣️', currency: '💰', food: '🍲', animals: '🦒', sport: '⚽', science: '🔬',
-  flags: '🚩', maps: '🗺️', oddities: '🤪' };
+  flags: '🚩', maps: '🗺️', oddities: '🤪', national: '🏳️', tourism: '🧳' };
 
 let credits = null;
 async function loadCredits() {
@@ -112,15 +112,22 @@ export function playScreen(app, params) {
   }
 
   // ---- timers ----
+  // time attack: one clock for the whole game instead of one per question
+  const globalClock = () => game.v.id === 'timeattack' || !!(params.level && !params.level.count);
   function tick() {
     if (!alive) return;
     raf = requestAnimationFrame(tick);
     if (paused) return;
     const now = performance.now();
-    const globalClock = game.v.id === 'timeattack' || (params.level && !params.level.count);
-    if (globalClock && phase !== 'loading' && phase !== 'done') {
+    if (globalClock() && phase !== 'loading' && phase !== 'done') {
       const left = game.timeLeft - (phase === 'asking' ? (now - qStart) / 1000 : 0);
-      clock.textContent = Math.max(0, Math.ceil(left));
+      const secs = Math.max(0, Math.ceil(left));
+      if (clock.dataset.secs !== String(secs)) {
+        clock.dataset.secs = secs;
+        clock.textContent = `⏱ ${secs} s`;
+        clock.setAttribute('aria-label', t('play.secondsLeft', { n: secs }));
+      }
+      clock.classList.add('global');
       clock.classList.toggle('low', left < 10);
       timerBar.firstChild.style.transform = `scaleX(${Math.max(0, Math.min(1, left / (game.v.timeTotal || 90)))})`;
       if (left <= 0 && phase === 'asking') {
@@ -244,7 +251,7 @@ export function playScreen(app, params) {
     qTime = game.mode === 'buzzer' ? q.timeLimit + 10 : game.questionTime(q);
     qStart = performance.now();
     timerBar.firstChild.style.transform = 'scaleX(1)';
-    if (!qTime && !(game.v.id === 'timeattack' || (params.level && !params.level.count))) clock.textContent = '';
+    if (!qTime && !globalClock()) clock.textContent = '';
 
     if (game.mode === 'buzzer') {
       phase = 'buzzing';
@@ -334,7 +341,7 @@ export function playScreen(app, params) {
   }
 
   function niceRound(v, unit) {
-    if (unit === 'year') return Math.round(v);
+    if (unit === 'year' || unit === 'c') return Math.round(v);
     const mag = 10 ** Math.max(0, Math.floor(Math.log10(Math.abs(v) || 1)) - 1);
     return Math.round(v / mag) * mag;
   }
@@ -631,7 +638,7 @@ export function playScreen(app, params) {
       }
     }
     renderHud();
-    const fast = game.v.id === 'timeattack' || (params.level && !params.level.count);
+    const fast = globalClock();
     if (demo) later(() => afterReveal(), 4200);
     else if (fast) later(() => afterReveal(), ok ? 900 : 1800);
   }
@@ -748,8 +755,25 @@ export function playScreen(app, params) {
         if (!alive) return;
       }
     }
+    // time attack: explain the rules before the clock starts
+    if (globalClock() && !demo) {
+      await timeAttackRules();
+      if (!alive) return;
+    }
     raf = requestAnimationFrame(tick);
     nextQuestion();
+  }
+
+  function timeAttackRules() {
+    return new Promise((resolve) => {
+      const n = game.timeLeft || game.v.timeTotal || 90;
+      const close = app.modal(h('div', { class: 'pass rules' }, h('h2', {}, '⏱ ', t('play.taTitle')),
+        h('p', {}, h('b', {}, t('play.taRules', { n }))),
+        h('p', {}, t('play.taBonus')),
+        h('p', {}, t('play.taAuto')),
+        h('button', { class: 'btn big', type: 'button', onclick: () => close() }, t('play.taStart'))), { onClose: resolve });
+      later(() => document.querySelector('.overlay .rules .btn')?.focus(), 50);
+    });
   }
 
   function chooseJoker(p) {

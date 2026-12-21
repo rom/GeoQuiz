@@ -12,7 +12,18 @@ Owlington and his tiny globe friend Globby.
   borders, landscapes, landmarks, population, records and more. Questions are
   generated from the data, so a game rarely repeats: 212 countries, about 2600
   cities, 387 physical features, 126 landmarks, 820 hand-written
-  bilingual trivia questions and 576 photo subjects.
+  bilingual trivia questions, 576 photo subjects and over 800 airports,
+  airlines, vehicle makers, metros, trains, composers, painters, writers,
+  festivals, dances, national symbols and tourist sights.
+* **Climate** — real average temperatures (1991–2020) for 379 cities and
+  205 countries, plus summer water temperatures of lakes: "Which city is
+  coldest in January?", "When is it warmest in Sydney?", "Guess the July
+  average in Stockholm", in °C or °F.
+* **Transport, tourism, culture and national facts** — airport codes, flag
+  carriers, which metro opened first, famous trains and boats; the most
+  visited countries and holiday experiences; composers, painters, paintings
+  and where they hang, writers, festivals and dances; national flowers,
+  trees, instruments, sports and mottos.
 * **Photo questions** — "What is this?" and "Where does this come from?"
   with freely licensed Wikimedia Commons photos of minerals and metals,
   drinks, baking, dishes, pets, animals, plants, vehicles, houses,
@@ -55,16 +66,20 @@ Owlington and his tiny globe friend Globby.
 | Every answer is shown on the map, with a fact | Globe-onaire: the money ladder and lifelines |
 | ![World Tour](docs/images/worldtour.jpg) | ![Guesstimate](docs/images/estimate.jpg) |
 | The 100-level World Tour | Guesstimate: how many, how high, how long? |
-| ![Game setup](docs/images/setup.jpg) | ![Results](docs/images/results.jpg) |
-| Players, ruleset, area, difficulty | Results and what you learned |
-| ![Intro cutscene](docs/images/cutscene.jpg) | ![Swedish, night theme](docs/images/home-sv-night.jpg) |
-| Cutscenes | På svenska, Night flight theme |
-| ![Settings](docs/images/settings.jpg) | ![Built-in help](docs/images/help.jpg) |
-| Settings | Built-in help |
+| ![A photo question: what kind of vehicle is this?](docs/images/photo-name.jpg) | ![A photo answer revealed on the map](docs/images/photo-reveal.jpg) |
+| Photo questions: what is this? (every photo is credited) | Where does it come from? The answer lights up on the map |
+| ![World Tour picture round](docs/images/picture-round.jpg) | ![Results with ticks and crosses](docs/images/results.jpg) |
+| A World Tour picture round | What you learned: a green tick or a red cross for each question |
+| ![Game setup](docs/images/setup.jpg) | ![Intro cutscene](docs/images/cutscene.jpg) |
+| Players, ruleset, area, difficulty | Cutscenes |
+| ![Swedish, night theme](docs/images/home-sv-night.jpg) | ![Settings](docs/images/settings.jpg) |
+| På svenska, Night flight theme | Settings |
+| ![Built-in help](docs/images/help.jpg) | |
+| Built-in help | |
 
 <p align="center">
   <img src="docs/images/phone-home.jpg" width="260" alt="GeoQuiz on a phone">
-  <img src="docs/images/phone-play.jpg" width="260" alt="A question on a phone">
+  <img src="docs/images/phone-play.jpg" width="260" alt="A photo question on a phone">
 </p>
 
 ## Quick start

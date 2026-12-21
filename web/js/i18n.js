@@ -96,7 +96,7 @@ export function fromDisplay(unit, v) {
 }
 export function unitLabel(unit) {
   const imp = settings.units === 'imperial';
-  return ({ km: imp ? 'mi' : 'km', m: imp ? 'ft' : 'm', km2: imp ? 'sq mi' : 'km²', people: '', year: '', none: '' })[unit] ?? '';
+  return ({ km: imp ? 'mi' : 'km', m: imp ? 'ft' : 'm', km2: imp ? 'sq mi' : 'km²', c: imp ? '°F' : '°C', people: '', year: '', none: '' })[unit] ?? '';
 }
 
 // Apply translations to static markup: data-i18n="key", data-i18n-title.

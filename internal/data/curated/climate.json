@@ -1,0 +1,11047 @@
+{
+ "source": {
+  "cities": "Monthly mean temperatures (°C) from the climate tables of English Wikipedia city articles, mostly 1991-2020 normals",
+  "countries": "Average yearly temperature 1991-2020 (°C), World Bank Climate Change Knowledge Portal (CRU), via Wikipedia"
+ },
+ "countries": {
+  "AD": 8.27,
+  "AE": 28.17,
+  "AF": 13.04,
+  "AG": 27.2,
+  "AL": 12.44,
+  "AM": 7.82,
+  "AO": 21.77,
+  "AR": 16.3,
+  "AT": 7.44,
+  "AU": 22.05,
+  "AW": 29.17,
+  "AZ": 12.96,
+  "BA": 10.35,
+  "BB": 26.61,
+  "BD": 25.71,
+  "BE": 10.67,
+  "BF": 30.4,
+  "BG": 11.35,
+  "BH": 27.69,
+  "BI": 20.51,
+  "BJ": 28.02,
+  "BN": 26.95,
+  "BO": 20.76,
+  "BR": 25.44,
+  "BS": 25.58,
+  "BT": 10.38,
+  "BW": 22.09,
+  "BY": 7.45,
+  "BZ": 25.7,
+  "CA": -4.03,
+  "CD": 24.35,
+  "CF": 25.47,
+  "CG": 24.74,
+  "CH": 6.47,
+  "CI": 26.8,
+  "CL": 9.39,
+  "CM": 24.8,
+  "CN": 7.6,
+  "CO": 25.0,
+  "CR": 24.83,
+  "CU": 25.81,
+  "CV": 22.53,
+  "CW": 28.4,
+  "CY": 20.01,
+  "CZ": 8.6,
+  "DE": 9.58,
+  "DJ": 28.49,
+  "DK": 8.9,
+  "DM": 26.83,
+  "DO": 24.55,
+  "DZ": 23.6,
+  "EC": 21.43,
+  "EE": 6.34,
+  "EG": 23.14,
+  "ER": 26.63,
+  "ES": 13.07,
+  "ET": 23.36,
+  "FI": 2.46,
+  "FJ": 24.68,
+  "FM": 27.28,
+  "FR": 11.66,
+  "GA": 25.2,
+  "GB": 9.24,
+  "GD": 26.49,
+  "GE": 9.01,
+  "GG": 12.09,
+  "GH": 27.66,
+  "GL": -18.68,
+  "GM": 28.38,
+  "GN": 25.86,
+  "GQ": 24.66,
+  "GR": 13.17,
+  "GT": 23.65,
+  "GW": 27.98,
+  "GY": 26.12,
+  "HN": 24.72,
+  "HR": 11.96,
+  "HT": 24.95,
+  "HU": 11.5,
+  "ID": 25.96,
+  "IE": 9.73,
+  "IL": 20.25,
+  "IM": 9.65,
+  "IN": 24.94,
+  "IO": 27.61,
+  "IQ": 22.95,
+  "IR": 18.34,
+  "IS": 1.85,
+  "IT": 13.02,
+  "JE": 12.27,
+  "JM": 25.91,
+  "JO": 20.05,
+  "JP": 11.81,
+  "KE": 25.08,
+  "KG": 2.65,
+  "KH": 27.41,
+  "KI": 27.77,
+  "KM": 23.73,
+  "KN": 27.47,
+  "KP": 7.0,
+  "KR": 12.22,
+  "KW": 26.31,
+  "KZ": 7.11,
+  "LA": 24.16,
+  "LB": 15.45,
+  "LC": 27.0,
+  "LI": 7.55,
+  "LK": 27.25,
+  "LR": 25.45,
+  "LS": 12.38,
+  "LT": 7.38,
+  "LU": 10.02,
+  "LV": 6.87,
+  "LY": 22.81,
+  "MA": 18.14,
+  "MC": 13.05,
+  "MD": 10.89,
+  "ME": 9.93,
+  "MG": 22.64,
+  "MH": 28.01,
+  "MK": 10.79,
+  "ML": 29.21,
+  "MM": 23.82,
+  "MN": 1.07,
+  "MR": 28.82,
+  "MT": 20.06,
+  "MU": 23.33,
+  "MV": 28.11,
+  "MW": 22.66,
+  "MX": 21.31,
+  "MY": 26.38,
+  "MZ": 24.41,
+  "NA": 20.45,
+  "NC": 22.69,
+  "NE": 28.04,
+  "NG": 27.3,
+  "NI": 25.88,
+  "NL": 10.49,
+  "NO": 2.21,
+  "NP": 14.5,
+  "NR": 27.83,
+  "NZ": 10.46,
+  "OM": 27.64,
+  "PA": 25.6,
+  "PE": 20.07,
+  "PF": 24.3,
+  "PG": 24.74,
+  "PH": 27.1,
+  "PK": 21.38,
+  "PL": 8.78,
+  "PR": 25.04,
+  "PS": 20.04,
+  "PT": 15.85,
+  "PW": 27.9,
+  "PY": 23.92,
+  "QA": 28.02,
+  "RO": 10.18,
+  "RS": 11.4,
+  "RU": -3.79,
+  "RW": 20.03,
+  "SA": 25.94,
+  "SB": 25.92,
+  "SC": 27.09,
+  "SD": 27.95,
+  "SE": 3.23,
+  "SG": 27.68,
+  "SI": 9.86,
+  "SK": 8.83,
+  "SL": 26.54,
+  "SM": 12.83,
+  "SN": 28.9,
+  "SO": 26.95,
+  "SR": 26.58,
+  "SS": 27.97,
+  "ST": 24.49,
+  "SV": 25.23,
+  "SX": 27.71,
+  "SY": 18.75,
+  "SZ": 20.64,
+  "TD": 27.63,
+  "TG": 27.33,
+  "TH": 26.85,
+  "TJ": 3.85,
+  "TL": 24.57,
+  "TM": 16.66,
+  "TN": 20.53,
+  "TO": 25.01,
+  "TR": 11.66,
+  "TT": 26.55,
+  "TZ": 22.92,
+  "UA": 9.27,
+  "UG": 23.25,
+  "US": 9.46,
+  "UY": 17.97,
+  "UZ": 13.06,
+  "VC": 26.17,
+  "VE": 25.71,
+  "VN": 24.79,
+  "VU": 24.44,
+  "WS": 27.58,
+  "XK": 10.02,
+  "YE": 25.54,
+  "ZA": 18.23,
+  "ZM": 22.23,
+  "ZW": 21.9
+ },
+ "cities": [
+  {
+   "name": {
+    "en": "Andorra la Vella",
+    "sv": "Andorra la Vella"
+   },
+   "country": "AD",
+   "lat": 42.5,
+   "lon": 1.516,
+   "capital": true,
+   "pop": 53998,
+   "months": [
+    2.2,
+    3.5,
+    5.8,
+    7.5,
+    11.5,
+    15.4,
+    18.8,
+    18.5,
+    14.9,
+    10.3,
+    5.7,
+    3.0
+   ],
+   "station": "Andorra La Vella (Roc de Sant Pere), elevation: 1,075m (1971–2000, extremes 1934–present)",
+   "wiki": "Andorra la Vella"
+  },
+  {
+   "name": {
+    "en": "Abu Dhabi",
+    "sv": "Abu Dhabi"
+   },
+   "country": "AE",
+   "lat": 24.467,
+   "lon": 54.367,
+   "capital": true,
+   "pop": 603492,
+   "months": [
+    19.1,
+    20.6,
+    23.4,
+    27.7,
+    31.8,
+    33.7,
+    35.5,
+    35.9,
+    33.3,
+    29.7,
+    25.2,
+    21.1
+   ],
+   "station": "Abu Dhabi (Zayed International Airport), 1991–2020 normals",
+   "wiki": "Abu Dhabi"
+  },
+  {
+   "name": {
+    "en": "Kabul",
+    "sv": "Kabul"
+   },
+   "country": "AF",
+   "lat": 34.519,
+   "lon": 69.181,
+   "capital": true,
+   "pop": 3277000,
+   "months": [
+    -0.5,
+    1.6,
+    7.3,
+    13.0,
+    17.7,
+    22.8,
+    24.9,
+    24.4,
+    19.9,
+    13.4,
+    7.1,
+    2.4
+   ],
+   "station": "Kabul (1991-2020)",
+   "wiki": "Kabul"
+  },
+  {
+   "name": {
+    "en": "Saint John's",
+    "sv": "Saint John's"
+   },
+   "country": "AG",
+   "lat": 17.118,
+   "lon": -61.85,
+   "capital": true,
+   "pop": 35499,
+   "months": [
+    25.4,
+    25.2,
+    25.6,
+    26.3,
+    27.2,
+    27.9,
+    28.2,
+    28.3,
+    28.1,
+    27.5,
+    26.8,
+    25.9
+   ],
+   "station": "St. John's, Antigua and Barbuda (V. C. Bird International Airport)",
+   "wiki": "St. John's, Antigua and Barbuda"
+  },
+  {
+   "name": {
+    "en": "Tirana",
+    "sv": "Tirana"
+   },
+   "country": "AL",
+   "lat": 41.328,
+   "lon": 19.819,
+   "capital": true,
+   "pop": 895350,
+   "months": [
+    7.5,
+    8.6,
+    11.4,
+    14.8,
+    18.9,
+    23.1,
+    25.3,
+    25.6,
+    21.7,
+    17.2,
+    12.8,
+    9.1
+   ],
+   "station": "Tirana Airport (WMO #13615) — 1991–2020 normals",
+   "wiki": "Tirana"
+  },
+  {
+   "name": {
+    "en": "Yerevan",
+    "sv": "Jerevan"
+   },
+   "country": "AM",
+   "lat": 40.183,
+   "lon": 44.512,
+   "capital": true,
+   "pop": 1102000,
+   "months": [
+    -3.5,
+    0.0,
+    7.0,
+    12.9,
+    17.7,
+    23.1,
+    26.8,
+    26.7,
+    21.4,
+    14.0,
+    5.8,
+    -0.8
+   ],
+   "station": "Yerevan (1991–2020, extremes 1885–present)",
+   "wiki": "Yerevan"
+  },
+  {
+   "name": {
+    "en": "Luanda",
+    "sv": "Luanda"
+   },
+   "country": "AO",
+   "lat": -8.836,
+   "lon": 13.232,
+   "capital": true,
+   "pop": 5172900,
+   "months": [
+    27.3,
+    27.8,
+    28.1,
+    27.8,
+    26.6,
+    23.6,
+    22.0,
+    22.0,
+    23.5,
+    25.3,
+    26.6,
+    27.0
+   ],
+   "station": "Luanda (Quatro de Fevereiro Airport) (2001–2025 normals, extremes 1879–present)",
+   "wiki": "Luanda"
+  },
+  {
+   "name": {
+    "en": "Buenos Aires",
+    "sv": "Buenos Aires"
+   },
+   "country": "AR",
+   "lat": -34.601,
+   "lon": -58.399,
+   "capital": true,
+   "pop": 12795000,
+   "months": [
+    24.9,
+    23.8,
+    22.0,
+    18.2,
+    14.8,
+    12.0,
+    11.0,
+    13.0,
+    14.9,
+    17.9,
+    20.9,
+    23.6
+   ],
+   "station": "Buenos Aires Central Observatory, located in Agronomía (1991–2020, extremes 1906–present)",
+   "wiki": "Buenos Aires"
+  },
+  {
+   "name": {
+    "en": "Vienna",
+    "sv": "Wien"
+   },
+   "country": "AT",
+   "lat": 48.202,
+   "lon": 16.365,
+   "capital": true,
+   "pop": 2400000,
+   "months": [
+    2.1,
+    3.8,
+    7.7,
+    13.0,
+    17.3,
+    21.0,
+    23.0,
+    22.8,
+    17.7,
+    12.3,
+    7.2,
+    2.8
+   ],
+   "station": "Vienna (Innere Stadt), 1991–2020 normals, extremes 1775–present",
+   "wiki": "Vienna"
+  },
+  {
+   "name": {
+    "en": "Brisbane",
+    "sv": "Brisbane"
+   },
+   "country": "AU",
+   "lat": -27.453,
+   "lon": 153.033,
+   "capital": false,
+   "pop": 1860000,
+   "months": [
+    26.1,
+    25.9,
+    24.8,
+    22.3,
+    19.2,
+    17.0,
+    16.3,
+    17.3,
+    19.8,
+    21.8,
+    23.6,
+    25.1
+   ],
+   "station": "Brisbane (1999–2024 normals)",
+   "wiki": "Brisbane"
+  },
+  {
+   "name": {
+    "en": "Canberra",
+    "sv": "Canberra"
+   },
+   "country": "AU",
+   "lat": -35.283,
+   "lon": 149.129,
+   "capital": true,
+   "pop": 327700,
+   "months": [
+    21.4,
+    20.8,
+    17.9,
+    13.7,
+    10.0,
+    7.3,
+    6.2,
+    7.5,
+    10.4,
+    13.4,
+    16.5,
+    19.3
+   ],
+   "station": "Canberra Airport Comparison (1991–2010 averages, extremes 1939–2023); 578 m AMSL; 35.30° S, 149.20° E",
+   "wiki": "Canberra"
+  },
+  {
+   "name": {
+    "en": "Melbourne",
+    "sv": "Melbourne"
+   },
+   "country": "AU",
+   "lat": -37.818,
+   "lon": 144.973,
+   "capital": false,
+   "pop": 4170000,
+   "months": [
+    20.6,
+    20.6,
+    18.6,
+    15.4,
+    12.5,
+    10.2,
+    9.6,
+    10.4,
+    12.1,
+    14.3,
+    16.6,
+    18.5
+   ],
+   "station": "Melbourne Airport (1991–2020 averages, 1970–2024 extremes)",
+   "wiki": "Melbourne"
+  },
+  {
+   "name": {
+    "en": "Perth",
+    "sv": "Perth"
+   },
+   "country": "AU",
+   "lat": -31.953,
+   "lon": 115.838,
+   "capital": false,
+   "pop": 1532000,
+   "months": [
+    24.8,
+    25.0,
+    23.3,
+    19.9,
+    16.5,
+    14.1,
+    13.3,
+    13.9,
+    15.2,
+    17.6,
+    20.6,
+    23.1
+   ],
+   "station": "Perth Metro",
+   "wiki": "Perth"
+  },
+  {
+   "name": {
+    "en": "Sydney",
+    "sv": "Sydney"
+   },
+   "country": "AU",
+   "lat": -33.918,
+   "lon": 151.183,
+   "capital": false,
+   "pop": 4630000,
+   "months": [
+    23.5,
+    23.4,
+    22.1,
+    19.5,
+    16.6,
+    14.2,
+    13.4,
+    14.5,
+    17.0,
+    18.9,
+    20.4,
+    22.1
+   ],
+   "station": "Sydney",
+   "wiki": "Sydney"
+  },
+  {
+   "name": {
+    "en": "Baku",
+    "sv": "Baku"
+   },
+   "country": "AZ",
+   "lat": 40.397,
+   "lon": 49.86,
+   "capital": true,
+   "pop": 2122300,
+   "months": [
+    4.8,
+    4.7,
+    7.3,
+    11.9,
+    18.0,
+    23.2,
+    26.1,
+    26.5,
+    22.0,
+    16.7,
+    10.9,
+    6.6
+   ],
+   "station": "Baku (Maştağa) (1991–2020 normals, extremes 1987–present)",
+   "wiki": "Baku"
+  },
+  {
+   "name": {
+    "en": "Sarajevo",
+    "sv": "Sarajevo"
+   },
+   "country": "BA",
+   "lat": 43.85,
+   "lon": 18.383,
+   "capital": true,
+   "pop": 696731,
+   "months": [
+    0.6,
+    2.4,
+    6.5,
+    10.8,
+    15.2,
+    19.0,
+    21.0,
+    21.3,
+    16.5,
+    11.9,
+    6.7,
+    1.3
+   ],
+   "station": "Sarajevo (1991–2020 normals), extremes 1901-present",
+   "wiki": "Sarajevo"
+  },
+  {
+   "name": {
+    "en": "Bridgetown",
+    "sv": "Bridgetown"
+   },
+   "country": "BB",
+   "lat": 13.102,
+   "lon": -59.617,
+   "capital": true,
+   "pop": 191152,
+   "months": [
+    26.0,
+    25.9,
+    26.3,
+    27.0,
+    27.7,
+    27.8,
+    27.8,
+    27.9,
+    27.9,
+    27.7,
+    27.2,
+    26.6
+   ],
+   "station": "Bridgetown (Grantley Adams International Airport) 1991–2020, extremes 1944–present",
+   "wiki": "Bridgetown"
+  },
+  {
+   "name": {
+    "en": "Chattogram",
+    "sv": "Chittagong"
+   },
+   "country": "BD",
+   "lat": 22.332,
+   "lon": 91.798,
+   "capital": false,
+   "pop": 4529000,
+   "months": [
+    19.8,
+    22.5,
+    26.1,
+    28.2,
+    28.8,
+    28.6,
+    28.1,
+    28.2,
+    28.4,
+    27.8,
+    24.9,
+    21.2
+   ],
+   "station": "Chittagong (1991–2020 normals, extremes 1937–present)",
+   "wiki": "Chittagong"
+  },
+  {
+   "name": {
+    "en": "Dhaka",
+    "sv": "Dhaka"
+   },
+   "country": "BD",
+   "lat": 23.725,
+   "lon": 90.407,
+   "capital": true,
+   "pop": 12797394,
+   "months": [
+    18.4,
+    22.1,
+    26.4,
+    28.6,
+    28.9,
+    29.1,
+    28.9,
+    29.0,
+    28.7,
+    27.5,
+    24.0,
+    19.9
+   ],
+   "station": "Dhaka (1991–2020 normals, extremes 1949–present)",
+   "wiki": "Dhaka"
+  },
+  {
+   "name": {
+    "en": "Khulna",
+    "sv": "Khulna"
+   },
+   "country": "BD",
+   "lat": 22.842,
+   "lon": 89.558,
+   "capital": false,
+   "pop": 1553000,
+   "months": [
+    18.1,
+    22.0,
+    26.5,
+    29.2,
+    29.8,
+    29.5,
+    28.9,
+    29.0,
+    28.8,
+    27.7,
+    24.1,
+    19.6
+   ],
+   "station": "Khulna (1991–2020 normals, extremes 1921–present)",
+   "wiki": "Khulna"
+  },
+  {
+   "name": {
+    "en": "Brussels",
+    "sv": "Bryssel"
+   },
+   "country": "BE",
+   "lat": 50.835,
+   "lon": 4.331,
+   "capital": true,
+   "pop": 1743000,
+   "months": [
+    3.7,
+    4.2,
+    7.1,
+    10.4,
+    13.9,
+    16.7,
+    18.7,
+    18.4,
+    15.2,
+    11.3,
+    7.2,
+    4.3
+   ],
+   "station": "Brussels (Uccle), elevation:",
+   "wiki": "Brussels"
+  },
+  {
+   "name": {
+    "en": "Ouagadougou",
+    "sv": "Ouagadougou"
+   },
+   "country": "BF",
+   "lat": 12.372,
+   "lon": -1.527,
+   "capital": true,
+   "pop": 1149000,
+   "months": [
+    25.0,
+    28.1,
+    31.7,
+    33.5,
+    32.5,
+    30.1,
+    27.8,
+    26.8,
+    27.7,
+    29.6,
+    28.3,
+    25.7
+   ],
+   "station": "Ouagadougou (1991–2020, extremes 1902–present)",
+   "wiki": "Ouagadougou"
+  },
+  {
+   "name": {
+    "en": "Sofia",
+    "sv": "Sofia"
+   },
+   "country": "BG",
+   "lat": 42.685,
+   "lon": 23.315,
+   "capital": true,
+   "pop": 1185000,
+   "months": [
+    -0.5,
+    1.6,
+    5.8,
+    10.9,
+    15.5,
+    19.4,
+    21.6,
+    21.5,
+    16.8,
+    11.4,
+    5.9,
+    0.8
+   ],
+   "station": "Sofia (NIMH−",
+   "wiki": "Sofia"
+  },
+  {
+   "name": {
+    "en": "Manama",
+    "sv": "Manama"
+   },
+   "country": "BH",
+   "lat": 26.236,
+   "lon": 50.583,
+   "capital": true,
+   "pop": 563920,
+   "months": [
+    17.5,
+    18.4,
+    21.3,
+    26.0,
+    31.1,
+    34.0,
+    35.1,
+    35.1,
+    33.2,
+    29.9,
+    24.6,
+    19.7
+   ],
+   "station": "Manama (Bahrain International Airport) 1991–2020 normals, extremes 1902–present",
+   "wiki": "Manama"
+  },
+  {
+   "name": {
+    "en": "Bujumbura",
+    "sv": "Bujumbura"
+   },
+   "country": "BI",
+   "lat": -3.376,
+   "lon": 29.36,
+   "capital": true,
+   "pop": 331700,
+   "months": [
+    23.7,
+    23.7,
+    23.8,
+    23.7,
+    23.7,
+    23.2,
+    23.0,
+    24.0,
+    24.8,
+    24.6,
+    23.8,
+    23.7
+   ],
+   "station": "Bujumbura (1991–2020, extremes 1950–present)",
+   "wiki": "Bujumbura"
+  },
+  {
+   "name": {
+    "en": "Cotonou",
+    "sv": "Cotonou"
+   },
+   "country": "BJ",
+   "lat": 6.402,
+   "lon": 2.518,
+   "capital": true,
+   "pop": 762000,
+   "months": [
+    28.0,
+    29.2,
+    29.6,
+    29.2,
+    28.4,
+    27.1,
+    26.5,
+    26.2,
+    26.7,
+    27.3,
+    28.4,
+    28.4
+   ],
+   "station": "Cotonou (1991–2020, extremes 1910–present)",
+   "wiki": "Cotonou"
+  },
+  {
+   "name": {
+    "en": "Bandar Seri Begawan",
+    "sv": "Bandar Seri Begawan"
+   },
+   "country": "BN",
+   "lat": 4.883,
+   "lon": 114.933,
+   "capital": true,
+   "pop": 296500,
+   "months": [
+    27.0,
+    27.2,
+    27.6,
+    28.0,
+    28.1,
+    27.9,
+    27.7,
+    27.8,
+    27.6,
+    27.2,
+    27.2,
+    27.2
+   ],
+   "station": "Bandar Seri Begawan (Brunei Airport) (1991–2020 normals, extremes 1972–2020)",
+   "wiki": "Bandar Seri Begawan"
+  },
+  {
+   "name": {
+    "en": "La Paz",
+    "sv": "La Paz"
+   },
+   "country": "BO",
+   "lat": -16.496,
+   "lon": -68.152,
+   "capital": true,
+   "pop": 1590000,
+   "months": [
+    9.4,
+    9.4,
+    9.1,
+    8.3,
+    6.6,
+    5.3,
+    5.1,
+    6.0,
+    7.5,
+    8.8,
+    9.7,
+    9.9
+   ],
+   "station": "El Alto, Bolivia (El Alto International Airport), elevation",
+   "wiki": "La Paz"
+  },
+  {
+   "name": {
+    "en": "Santa Cruz de la Sierra",
+    "sv": "Santa Cruz de la Sierra"
+   },
+   "country": "BO",
+   "lat": -17.752,
+   "lon": -63.228,
+   "capital": false,
+   "pop": 2102998,
+   "months": [
+    26.8,
+    26.3,
+    26.2,
+    24.7,
+    22.4,
+    20.8,
+    21.1,
+    23.3,
+    25.6,
+    26.8,
+    27.1,
+    26.9
+   ],
+   "station": "Santa Cruz de la Sierra (El Trompillo Airport) 1991–2020 normals",
+   "wiki": "Santa Cruz de la Sierra"
+  },
+  {
+   "name": {
+    "en": "Sucre",
+    "sv": "Sucre"
+   },
+   "country": "BO",
+   "lat": -19.041,
+   "lon": -65.26,
+   "capital": true,
+   "pop": 224838,
+   "months": [
+    16.0,
+    15.8,
+    15.8,
+    15.2,
+    14.1,
+    12.8,
+    12.4,
+    13.6,
+    14.9,
+    16.2,
+    16.6,
+    16.4
+   ],
+   "station": "Sucre, elevation",
+   "wiki": "Sucre"
+  },
+  {
+   "name": {
+    "en": "Belo Horizonte",
+    "sv": "Belo Horizonte"
+   },
+   "country": "BR",
+   "lat": -19.913,
+   "lon": -43.917,
+   "capital": false,
+   "pop": 5575000,
+   "months": [
+    23.7,
+    24.0,
+    23.5,
+    22.6,
+    20.6,
+    19.6,
+    19.4,
+    20.5,
+    22.0,
+    23.0,
+    22.7,
+    23.3
+   ],
+   "station": "Belo Horizonte (1991–2020, extremes 1949–present)",
+   "wiki": "Belo Horizonte"
+  },
+  {
+   "name": {
+    "en": "Belém",
+    "sv": "Belém"
+   },
+   "country": "BR",
+   "lat": -1.448,
+   "lon": -48.482,
+   "capital": false,
+   "pop": 2167000,
+   "months": [
+    26.3,
+    26.1,
+    26.3,
+    26.5,
+    26.8,
+    26.9,
+    26.8,
+    27.1,
+    27.3,
+    27.3,
+    27.4,
+    27.0
+   ],
+   "station": "Belém (1991–2020 normals, extremes 1961–present)",
+   "wiki": "Belém"
+  },
+  {
+   "name": {
+    "en": "Brasília",
+    "sv": "Brasília"
+   },
+   "country": "BR",
+   "lat": -15.781,
+   "lon": -47.918,
+   "capital": true,
+   "pop": 3716996,
+   "months": [
+    21.9,
+    21.9,
+    21.8,
+    21.6,
+    20.3,
+    19.3,
+    19.3,
+    21.0,
+    22.8,
+    23.1,
+    21.7,
+    21.7
+   ],
+   "station": "Brasília (1991–2020, extremes 1961–present)",
+   "wiki": "Brasília"
+  },
+  {
+   "name": {
+    "en": "Campinas",
+    "sv": "Campinas"
+   },
+   "country": "BR",
+   "lat": -22.898,
+   "lon": -47.102,
+   "capital": false,
+   "pop": 2791000,
+   "months": [
+    24.6,
+    24.8,
+    24.3,
+    22.8,
+    19.7,
+    18.8,
+    18.8,
+    20.3,
+    22.0,
+    23.5,
+    23.7,
+    24.5
+   ],
+   "station": "Campinas, elevation",
+   "wiki": "Campinas"
+  },
+  {
+   "name": {
+    "en": "Curitiba",
+    "sv": "Curitiba"
+   },
+   "country": "BR",
+   "lat": -25.418,
+   "lon": -49.322,
+   "capital": false,
+   "pop": 3084000,
+   "months": [
+    21.3,
+    21.4,
+    20.8,
+    18.5,
+    15.5,
+    14.3,
+    13.8,
+    14.9,
+    16.0,
+    17.7,
+    18.9,
+    20.7
+   ],
+   "station": "Curitiba (1991–2020 normals, extremes 1885–present)",
+   "wiki": "Curitiba"
+  },
+  {
+   "name": {
+    "en": "Fortaleza",
+    "sv": "Fortaleza"
+   },
+   "country": "BR",
+   "lat": -3.748,
+   "lon": -38.582,
+   "capital": false,
+   "pop": 3602319,
+   "months": [
+    27.4,
+    27.3,
+    27.0,
+    26.8,
+    26.8,
+    26.4,
+    26.2,
+    26.6,
+    27.0,
+    27.4,
+    27.7,
+    27.8
+   ],
+   "station": "Fortaleza (1991–2020 normals, extremes 1931–present)",
+   "wiki": "Fortaleza"
+  },
+  {
+   "name": {
+    "en": "Goiânia",
+    "sv": "Goiânia"
+   },
+   "country": "BR",
+   "lat": -16.718,
+   "lon": -49.302,
+   "capital": false,
+   "pop": 2022000,
+   "months": [
+    24.7,
+    24.7,
+    24.7,
+    24.8,
+    23.3,
+    22.3,
+    22.5,
+    24.5,
+    26.3,
+    26.2,
+    25.0,
+    24.8
+   ],
+   "station": "Goiânia (1991–2020)",
+   "wiki": "Goiânia"
+  },
+  {
+   "name": {
+    "en": "Manaus",
+    "sv": "Manaus"
+   },
+   "country": "BR",
+   "lat": -3.098,
+   "lon": -60.002,
+   "capital": false,
+   "pop": 1753000,
+   "months": [
+    26.6,
+    26.6,
+    26.6,
+    26.7,
+    27.0,
+    27.3,
+    27.5,
+    28.2,
+    28.6,
+    28.5,
+    28.0,
+    27.2
+   ],
+   "station": "Manaus (1991–2020 normals, extremes 1872–present)",
+   "wiki": "Manaus"
+  },
+  {
+   "name": {
+    "en": "Porto Alegre",
+    "sv": "Porto Alegre"
+   },
+   "country": "BR",
+   "lat": -30.048,
+   "lon": -51.202,
+   "capital": false,
+   "pop": 3917000,
+   "months": [
+    25.0,
+    24.7,
+    23.5,
+    20.7,
+    17.2,
+    14.8,
+    14.1,
+    15.7,
+    17.2,
+    19.7,
+    21.7,
+    24.0
+   ],
+   "station": "Porto Alegre (1991–2020, extremes 1949–present)",
+   "wiki": "Porto Alegre"
+  },
+  {
+   "name": {
+    "en": "Rio de Janeiro",
+    "sv": "Rio de Janeiro"
+   },
+   "country": "BR",
+   "lat": -22.923,
+   "lon": -43.227,
+   "capital": false,
+   "pop": 11748000,
+   "months": [
+    27.8,
+    28.3,
+    27.6,
+    26.5,
+    24.3,
+    23.0,
+    22.6,
+    23.1,
+    23.2,
+    24.7,
+    25.9,
+    26.8
+   ],
+   "station": "Rio de Janeiro",
+   "wiki": "Rio de Janeiro"
+  },
+  {
+   "name": {
+    "en": "Salvador",
+    "sv": "Salvador"
+   },
+   "country": "BR",
+   "lat": -12.968,
+   "lon": -38.482,
+   "capital": false,
+   "pop": 3484000,
+   "months": [
+    26.9,
+    27.1,
+    27.1,
+    26.4,
+    25.3,
+    24.3,
+    23.7,
+    23.6,
+    24.3,
+    25.4,
+    26.1,
+    26.6
+   ],
+   "station": "Salvador (Bahia) 1991–2020 normals, extremes 1911–present",
+   "wiki": "Salvador, Bahia"
+  },
+  {
+   "name": {
+    "en": "Santos",
+    "sv": "Santos"
+   },
+   "country": "BR",
+   "lat": -23.952,
+   "lon": -46.335,
+   "capital": false,
+   "pop": 1709000,
+   "months": [
+    26.3,
+    26.4,
+    25.6,
+    24.3,
+    22.0,
+    20.2,
+    19.3,
+    19.2,
+    20.1,
+    22.0,
+    24.0,
+    25.0
+   ],
+   "station": "Santos, São Paulo (1981–2010 normals, extremes 1931–2017)",
+   "wiki": "Santos, São Paulo"
+  },
+  {
+   "name": {
+    "en": "São Paulo",
+    "sv": "São Paulo"
+   },
+   "country": "BR",
+   "lat": -23.557,
+   "lon": -46.627,
+   "capital": false,
+   "pop": 18845000,
+   "months": [
+    23.1,
+    22.5,
+    22.5,
+    21.2,
+    18.4,
+    17.0,
+    16.3,
+    18.1,
+    19.1,
+    20.5,
+    21.2,
+    22.3
+   ],
+   "station": "São Paulo",
+   "wiki": "São Paulo"
+  },
+  {
+   "name": {
+    "en": "Vitoria",
+    "sv": "Vitória"
+   },
+   "country": "BR",
+   "lat": -20.322,
+   "lon": -40.368,
+   "capital": false,
+   "pop": 1704000,
+   "months": [
+    27.1,
+    27.5,
+    27.1,
+    24.0,
+    23.1,
+    22.5,
+    22.6,
+    22.6,
+    23.4,
+    24.4,
+    25.0,
+    26.3
+   ],
+   "station": "Vitória (1991–2020)",
+   "wiki": "Vitória, Espírito Santo"
+  },
+  {
+   "name": {
+    "en": "Nassau",
+    "sv": "Nassau"
+   },
+   "country": "BS",
+   "lat": 25.083,
+   "lon": -77.35,
+   "capital": true,
+   "pop": 227940,
+   "months": [
+    22.2,
+    22.4,
+    23.1,
+    24.6,
+    26.2,
+    28.1,
+    28.9,
+    28.9,
+    28.3,
+    27.1,
+    24.7,
+    23.2
+   ],
+   "station": "Nassau (Lynden Pindling International Airport) 1991–2020, elevation:",
+   "wiki": "Nassau, Bahamas"
+  },
+  {
+   "name": {
+    "en": "Thimphu",
+    "sv": "Thimphu"
+   },
+   "country": "BT",
+   "lat": 27.473,
+   "lon": 89.639,
+   "capital": true,
+   "pop": 98676,
+   "months": [
+    6.3,
+    8.5,
+    11.6,
+    15.1,
+    18.2,
+    21.0,
+    21.8,
+    21.7,
+    20.3,
+    16.3,
+    11.5,
+    7.9
+   ],
+   "station": "Thimphu-Simtokha, elevation",
+   "wiki": "Thimphu"
+  },
+  {
+   "name": {
+    "en": "Gaborone",
+    "sv": "Gaborone"
+   },
+   "country": "BW",
+   "lat": -24.646,
+   "lon": 25.912,
+   "capital": true,
+   "pop": 208411,
+   "months": [
+    26.3,
+    25.7,
+    24.1,
+    20.8,
+    16.9,
+    13.7,
+    13.4,
+    16.8,
+    21.2,
+    24.5,
+    25.1,
+    25.9
+   ],
+   "station": "Gaborone (Sir Seretse Khama International Airport) 1991–2020 normals, extremes 1950–present",
+   "wiki": "Gaborone"
+  },
+  {
+   "name": {
+    "en": "Minsk",
+    "sv": "Minsk"
+   },
+   "country": "BY",
+   "lat": 53.902,
+   "lon": 27.565,
+   "capital": true,
+   "pop": 1805000,
+   "months": [
+    -4.2,
+    -3.6,
+    0.7,
+    7.6,
+    13.4,
+    17.1,
+    19.1,
+    18.2,
+    12.7,
+    6.7,
+    1.4,
+    -2.6
+   ],
+   "station": "Minsk (1991–2020 normals, extremes 1887–present)",
+   "wiki": "Minsk"
+  },
+  {
+   "name": {
+    "en": "Belmopan",
+    "sv": "Belmopan"
+   },
+   "country": "BZ",
+   "lat": 17.252,
+   "lon": -88.767,
+   "capital": true,
+   "pop": 15220,
+   "months": [
+    23.7,
+    24.4,
+    25.5,
+    27.6,
+    28.6,
+    28.3,
+    27.7,
+    27.9,
+    27.9,
+    26.8,
+    25.1,
+    24.2
+   ],
+   "station": "Belmopan (1991–2020)",
+   "wiki": "Belmopan"
+  },
+  {
+   "name": {
+    "en": "Montreal",
+    "sv": "Montréal"
+   },
+   "country": "CA",
+   "lat": 45.502,
+   "lon": -73.585,
+   "capital": false,
+   "pop": 3678000,
+   "months": [
+    -9.2,
+    -8.0,
+    -2.0,
+    6.2,
+    13.9,
+    19.0,
+    21.7,
+    20.6,
+    16.0,
+    8.9,
+    2.3,
+    -5.0
+   ],
+   "station": "Montreal (Montréal–Trudeau International Airport)",
+   "wiki": "Montreal"
+  },
+  {
+   "name": {
+    "en": "Ottawa",
+    "sv": "Ottawa"
+   },
+   "country": "CA",
+   "lat": 45.419,
+   "lon": -75.702,
+   "capital": true,
+   "pop": 1145000,
+   "months": [
+    -10.0,
+    -8.5,
+    -2.4,
+    5.9,
+    13.6,
+    18.7,
+    21.2,
+    20.1,
+    15.3,
+    8.2,
+    1.7,
+    -5.8
+   ],
+   "station": "",
+   "wiki": "Ottawa"
+  },
+  {
+   "name": {
+    "en": "Toronto",
+    "sv": "Toronto"
+   },
+   "country": "CA",
+   "lat": 43.702,
+   "lon": -79.422,
+   "capital": false,
+   "pop": 5213000,
+   "months": [
+    -3.5,
+    -2.7,
+    1.7,
+    7.8,
+    14.5,
+    19.8,
+    22.5,
+    21.9,
+    17.9,
+    11.2,
+    5.2,
+    -0.1
+   ],
+   "station": "Toronto (The Annex)",
+   "wiki": "Toronto"
+  },
+  {
+   "name": {
+    "en": "Vancouver",
+    "sv": "Vancouver"
+   },
+   "country": "CA",
+   "lat": 49.275,
+   "lon": -123.124,
+   "capital": false,
+   "pop": 2313328,
+   "months": [
+    4.1,
+    4.7,
+    6.7,
+    9.4,
+    13.0,
+    15.8,
+    18.2,
+    18.2,
+    15.2,
+    10.3,
+    6.4,
+    3.9
+   ],
+   "station": "Richmond (Vancouver International Airport)Climate ID: 1108447; coordinates",
+   "wiki": "Vancouver"
+  },
+  {
+   "name": {
+    "en": "Kinshasa",
+    "sv": "Kinshasa"
+   },
+   "country": "CD",
+   "lat": -4.328,
+   "lon": 15.313,
+   "capital": true,
+   "pop": 7843000,
+   "months": [
+    26.1,
+    26.4,
+    26.7,
+    26.3,
+    25.9,
+    23.8,
+    23.4,
+    24.2,
+    25.6,
+    26.0,
+    25.8,
+    25.6
+   ],
+   "station": "Kinshasa (N'djili Airport), elevation",
+   "wiki": "Kinshasa"
+  },
+  {
+   "name": {
+    "en": "Bangui",
+    "sv": "Bangui"
+   },
+   "country": "CF",
+   "lat": 4.367,
+   "lon": 18.558,
+   "capital": true,
+   "pop": 831925,
+   "months": [
+    25.2,
+    26.9,
+    27.6,
+    27.1,
+    26.4,
+    25.5,
+    25.0,
+    25.1,
+    25.1,
+    25.0,
+    25.4,
+    25.2
+   ],
+   "station": "Bangui (Bangui M'poko International Airport) 1991–2020, extremes 1982-present",
+   "wiki": "Bangui"
+  },
+  {
+   "name": {
+    "en": "Brazzaville",
+    "sv": "Brazzaville"
+   },
+   "country": "CG",
+   "lat": -4.257,
+   "lon": 15.283,
+   "capital": true,
+   "pop": 1355000,
+   "months": [
+    26.1,
+    26.6,
+    26.8,
+    26.7,
+    26.3,
+    24.1,
+    23.4,
+    24.1,
+    25.9,
+    26.2,
+    25.7,
+    25.9
+   ],
+   "station": "Brazzaville (1991-2020)",
+   "wiki": "Brazzaville"
+  },
+  {
+   "name": {
+    "en": "Bern",
+    "sv": "Bern"
+   },
+   "country": "CH",
+   "lat": 46.917,
+   "lon": 7.467,
+   "capital": true,
+   "pop": 275329,
+   "months": [
+    0.2,
+    1.1,
+    5.2,
+    9.0,
+    13.2,
+    16.9,
+    18.8,
+    18.4,
+    14.1,
+    9.5,
+    4.2,
+    0.9
+   ],
+   "station": "Bern (Zollikofen), elevation:",
+   "wiki": "Bern"
+  },
+  {
+   "name": {
+    "en": "Abidjan",
+    "sv": "Abidjan"
+   },
+   "country": "CI",
+   "lat": 5.322,
+   "lon": -4.042,
+   "capital": true,
+   "pop": 3802000,
+   "months": [
+    26.8,
+    27.7,
+    27.9,
+    27.7,
+    26.9,
+    25.8,
+    24.7,
+    24.5,
+    25.6,
+    26.8,
+    27.4,
+    27.0
+   ],
+   "station": "Abidjan, Cote d'Ivoire (1991-2020) normals",
+   "wiki": "Abidjan"
+  },
+  {
+   "name": {
+    "en": "Yamoussoukro",
+    "sv": "Yamoussoukro"
+   },
+   "country": "CI",
+   "lat": 6.818,
+   "lon": -5.276,
+   "capital": true,
+   "pop": 206499,
+   "months": [
+    25.2,
+    27.3,
+    27.6,
+    27.3,
+    26.5,
+    25.6,
+    24.5,
+    24.5,
+    24.8,
+    25.2,
+    25.5,
+    24.5
+   ],
+   "station": "Yamoussoukro (1991-2020) normals",
+   "wiki": "Yamoussoukro"
+  },
+  {
+   "name": {
+    "en": "Santiago",
+    "sv": "Santiago de Chile"
+   },
+   "country": "CL",
+   "lat": -33.448,
+   "lon": -70.669,
+   "capital": true,
+   "pop": 5720000,
+   "months": [
+    22.0,
+    21.4,
+    19.7,
+    16.1,
+    12.9,
+    10.4,
+    9.8,
+    11.2,
+    13.5,
+    15.8,
+    18.5,
+    20.6
+   ],
+   "station": "Quinta Normal, Santiago (1991–2020 normals, extremes 1911–present)",
+   "wiki": "Santiago"
+  },
+  {
+   "name": {
+    "en": "Douala",
+    "sv": "Douala"
+   },
+   "country": "CM",
+   "lat": 4.062,
+   "lon": 9.708,
+   "capital": false,
+   "pop": 1906000,
+   "months": [
+    28.5,
+    28.9,
+    28.5,
+    28.1,
+    27.9,
+    26.9,
+    25.9,
+    25.6,
+    26.2,
+    26.8,
+    27.5,
+    28.3
+   ],
+   "station": "Douala (1991-2020, extremes 1885–present)",
+   "wiki": "Douala"
+  },
+  {
+   "name": {
+    "en": "Yaoundé",
+    "sv": "Yaoundé"
+   },
+   "country": "CM",
+   "lat": 3.869,
+   "lon": 11.515,
+   "capital": true,
+   "pop": 1611000,
+   "months": [
+    24.8,
+    25.8,
+    25.5,
+    25.0,
+    24.8,
+    23.9,
+    23.1,
+    23.2,
+    23.7,
+    24.0,
+    24.5,
+    24.6
+   ],
+   "station": "Yaoundé (1991-2020), extremes 1913-present",
+   "wiki": "Yaoundé"
+  },
+  {
+   "name": {
+    "en": "Anshan",
+    "sv": "Anshan"
+   },
+   "country": "CN",
+   "lat": 41.117,
+   "lon": 122.938,
+   "capital": false,
+   "pop": 1639000,
+   "months": [
+    -7.6,
+    -3.3,
+    3.6,
+    12.1,
+    18.9,
+    23.3,
+    25.9,
+    25.0,
+    19.9,
+    12.1,
+    2.7,
+    -5.0
+   ],
+   "station": "Anshan, elevation",
+   "wiki": "Anshan"
+  },
+  {
+   "name": {
+    "en": "Baotou",
+    "sv": "Baotou"
+   },
+   "country": "CN",
+   "lat": 40.654,
+   "lon": 109.82,
+   "capital": false,
+   "pop": 2036000,
+   "months": [
+    -10.6,
+    -5.5,
+    2.1,
+    10.8,
+    17.3,
+    22.2,
+    24.0,
+    21.8,
+    15.9,
+    7.9,
+    -0.9,
+    -8.5
+   ],
+   "station": "Baotou, elevation",
+   "wiki": "Baotou"
+  },
+  {
+   "name": {
+    "en": "Beijing",
+    "sv": "Peking"
+   },
+   "country": "CN",
+   "lat": 39.931,
+   "lon": 116.386,
+   "capital": true,
+   "pop": 11106000,
+   "months": [
+    -2.7,
+    0.6,
+    7.4,
+    15.1,
+    21.2,
+    25.1,
+    26.9,
+    25.9,
+    20.8,
+    13.3,
+    4.9,
+    -1.1
+   ],
+   "station": "Beijing",
+   "wiki": "Beijing"
+  },
+  {
+   "name": {
+    "en": "Changchun",
+    "sv": "Changchun"
+   },
+   "country": "CN",
+   "lat": 43.867,
+   "lon": 125.338,
+   "capital": false,
+   "pop": 3183000,
+   "months": [
+    -14.3,
+    -9.3,
+    -1.0,
+    8.8,
+    16.2,
+    21.3,
+    23.7,
+    22.3,
+    16.5,
+    7.9,
+    -2.8,
+    -11.8
+   ],
+   "station": "Changchun, elevation",
+   "wiki": "Changchun"
+  },
+  {
+   "name": {
+    "en": "Changsha",
+    "sv": "Changsha"
+   },
+   "country": "CN",
+   "lat": 28.202,
+   "lon": 112.968,
+   "capital": false,
+   "pop": 2604000,
+   "months": [
+    5.2,
+    7.8,
+    11.9,
+    17.9,
+    22.5,
+    26.0,
+    29.3,
+    28.4,
+    24.2,
+    18.7,
+    13.1,
+    7.5
+   ],
+   "station": "Changsha, elevation",
+   "wiki": "Changsha"
+  },
+  {
+   "name": {
+    "en": "Chengdu",
+    "sv": "Chengdu"
+   },
+   "country": "CN",
+   "lat": 30.672,
+   "lon": 104.068,
+   "capital": false,
+   "pop": 4123000,
+   "months": [
+    6.0,
+    8.5,
+    12.6,
+    17.6,
+    21.6,
+    24.2,
+    25.8,
+    25.5,
+    21.9,
+    17.5,
+    12.8,
+    7.5
+   ],
+   "station": "Chengdu (Shuangliu District), elevation",
+   "wiki": "Chengdu"
+  },
+  {
+   "name": {
+    "en": "Chongqing",
+    "sv": "Chongqing"
+   },
+   "country": "CN",
+   "lat": 29.567,
+   "lon": 106.593,
+   "capital": false,
+   "pop": 6461000,
+   "months": [
+    8.1,
+    10.4,
+    14.5,
+    19.2,
+    22.6,
+    25.4,
+    28.9,
+    28.9,
+    24.4,
+    18.9,
+    14.5,
+    9.5
+   ],
+   "station": "Chongqing (Shapingba District), elevation",
+   "wiki": "Chongqing"
+  },
+  {
+   "name": {
+    "en": "Dalian",
+    "sv": "Dalian"
+   },
+   "country": "CN",
+   "lat": 38.925,
+   "lon": 121.628,
+   "capital": false,
+   "pop": 3167000,
+   "months": [
+    -3.3,
+    -0.9,
+    4.3,
+    10.9,
+    16.9,
+    21.0,
+    24.0,
+    24.8,
+    21.1,
+    14.3,
+    6.3,
+    -0.5
+   ],
+   "station": "Dalian, elevation",
+   "wiki": "Dalian"
+  },
+  {
+   "name": {
+    "en": "Daqing",
+    "sv": "Daqing"
+   },
+   "country": "CN",
+   "lat": 46.582,
+   "lon": 124.998,
+   "capital": false,
+   "pop": 1693000,
+   "months": [
+    -16.5,
+    -12.2,
+    -2.5,
+    7.8,
+    15.8,
+    21.4,
+    24.0,
+    22.2,
+    16.0,
+    6.9,
+    -4.8,
+    -14.6
+   ],
+   "station": "Daqing, elevation",
+   "wiki": "Daqing"
+  },
+  {
+   "name": {
+    "en": "Datong",
+    "sv": "Datong"
+   },
+   "country": "CN",
+   "lat": 40.082,
+   "lon": 113.298,
+   "capital": false,
+   "pop": 1873000,
+   "months": [
+    -10.5,
+    -5.8,
+    1.5,
+    9.7,
+    16.5,
+    21.0,
+    22.7,
+    20.8,
+    15.2,
+    7.7,
+    -1.0,
+    -8.4
+   ],
+   "station": "Datong, elevation",
+   "wiki": "Datong"
+  },
+  {
+   "name": {
+    "en": "Dongguan",
+    "sv": "Dongguan"
+   },
+   "country": "CN",
+   "lat": 23.051,
+   "lon": 113.743,
+   "capital": false,
+   "pop": 4528000,
+   "months": [
+    14.8,
+    16.3,
+    19.0,
+    22.8,
+    26.1,
+    28.0,
+    28.8,
+    28.7,
+    27.8,
+    25.2,
+    21.1,
+    16.4
+   ],
+   "station": "Dongguan, elevation",
+   "wiki": "Dongguan"
+  },
+  {
+   "name": {
+    "en": "Fuzhou",
+    "sv": "Fuzhou"
+   },
+   "country": "CN",
+   "lat": 26.082,
+   "lon": 119.298,
+   "capital": false,
+   "pop": 2606000,
+   "months": [
+    11.4,
+    12.0,
+    14.4,
+    19.0,
+    23.1,
+    26.6,
+    29.4,
+    28.9,
+    26.7,
+    22.7,
+    18.6,
+    13.7
+   ],
+   "station": "Fuzhou, elevation",
+   "wiki": "Fuzhou"
+  },
+  {
+   "name": {
+    "en": "Guangzhou",
+    "sv": "Guangzhou"
+   },
+   "country": "CN",
+   "lat": 23.147,
+   "lon": 113.323,
+   "capital": false,
+   "pop": 8829000,
+   "months": [
+    13.8,
+    15.5,
+    18.3,
+    22.5,
+    26.0,
+    27.9,
+    28.9,
+    28.6,
+    27.4,
+    24.4,
+    20.2,
+    15.4
+   ],
+   "station": "Guangzhou, elevation",
+   "wiki": "Guangzhou"
+  },
+  {
+   "name": {
+    "en": "Guiyang",
+    "sv": "Guiyang"
+   },
+   "country": "CN",
+   "lat": 26.582,
+   "lon": 106.718,
+   "capital": false,
+   "pop": 3662000,
+   "months": [
+    4.0,
+    6.7,
+    10.9,
+    15.6,
+    18.9,
+    21.2,
+    23.2,
+    22.8,
+    20.1,
+    15.6,
+    11.2,
+    5.7
+   ],
+   "station": "Guiyang, elevation",
+   "wiki": "Guiyang"
+  },
+  {
+   "name": {
+    "en": "Handan",
+    "sv": "Handan"
+   },
+   "country": "CN",
+   "lat": 36.582,
+   "lon": 114.478,
+   "capital": false,
+   "pop": 1631000,
+   "months": [
+    -0.7,
+    3.1,
+    9.5,
+    16.1,
+    22.0,
+    26.6,
+    27.8,
+    26.2,
+    21.8,
+    15.5,
+    7.3,
+    1.1
+   ],
+   "station": "Handan, elevation",
+   "wiki": "Handan"
+  },
+  {
+   "name": {
+    "en": "Hangzhou",
+    "sv": "Hangzhou"
+   },
+   "country": "CN",
+   "lat": 30.252,
+   "lon": 120.168,
+   "capital": false,
+   "pop": 3007000,
+   "months": [
+    5.0,
+    7.0,
+    11.1,
+    17.0,
+    22.0,
+    25.0,
+    29.3,
+    28.7,
+    24.5,
+    19.3,
+    13.3,
+    7.4
+   ],
+   "station": "Hangzhou, elevation",
+   "wiki": "Hangzhou"
+  },
+  {
+   "name": {
+    "en": "Harbin",
+    "sv": "Harbin"
+   },
+   "country": "CN",
+   "lat": 45.752,
+   "lon": 126.648,
+   "capital": false,
+   "pop": 3621000,
+   "months": [
+    -17.3,
+    -11.9,
+    -2.4,
+    8.0,
+    15.7,
+    21.3,
+    23.7,
+    21.9,
+    15.7,
+    6.8,
+    -4.6,
+    -14.6
+   ],
+   "station": "Harbin, elevation",
+   "wiki": "Harbin"
+  },
+  {
+   "name": {
+    "en": "Hefei",
+    "sv": "Hefei"
+   },
+   "country": "CN",
+   "lat": 31.852,
+   "lon": 117.278,
+   "capital": false,
+   "pop": 2035000,
+   "months": [
+    3.1,
+    5.7,
+    10.6,
+    16.8,
+    22.2,
+    25.6,
+    28.6,
+    27.9,
+    23.6,
+    17.9,
+    11.4,
+    5.3
+   ],
+   "station": "Hefei, elevation",
+   "wiki": "Hefei"
+  },
+  {
+   "name": {
+    "en": "Hohhot",
+    "sv": "Hohhot"
+   },
+   "country": "CN",
+   "lat": 40.822,
+   "lon": 111.658,
+   "capital": false,
+   "pop": 1726000,
+   "months": [
+    -10.7,
+    -5.7,
+    1.7,
+    10.0,
+    16.6,
+    21.4,
+    23.2,
+    21.4,
+    15.6,
+    7.7,
+    -1.3,
+    -8.8
+   ],
+   "station": "Hohhot, elevation",
+   "wiki": "Hohhot"
+  },
+  {
+   "name": {
+    "en": "Jilin City",
+    "sv": "Jilin"
+   },
+   "country": "CN",
+   "lat": 43.852,
+   "lon": 126.548,
+   "capital": false,
+   "pop": 2396000,
+   "months": [
+    -15.4,
+    -10.4,
+    -1.4,
+    8.3,
+    15.4,
+    20.7,
+    23.3,
+    21.9,
+    15.7,
+    7.6,
+    -2.8,
+    -12.2
+   ],
+   "station": "Jilin City, elevation",
+   "wiki": "Jilin City"
+  },
+  {
+   "name": {
+    "en": "Jinan",
+    "sv": "Jinan"
+   },
+   "country": "CN",
+   "lat": 36.677,
+   "lon": 116.993,
+   "capital": false,
+   "pop": 2798000,
+   "months": [
+    -0.7,
+    2.9,
+    9.1,
+    15.7,
+    21.5,
+    26.2,
+    27.4,
+    25.8,
+    21.6,
+    15.5,
+    7.9,
+    1.1
+   ],
+   "station": "Jinan (Changqing District), elevation",
+   "wiki": "Jinan"
+  },
+  {
+   "name": {
+    "en": "Kunming",
+    "sv": "Kunming"
+   },
+   "country": "CN",
+   "lat": 25.072,
+   "lon": 102.678,
+   "capital": false,
+   "pop": 2931000,
+   "months": [
+    9.3,
+    11.5,
+    14.8,
+    17.8,
+    19.6,
+    20.7,
+    20.5,
+    20.2,
+    18.8,
+    16.2,
+    12.5,
+    9.5
+   ],
+   "station": "Kunming, elevation",
+   "wiki": "Kunming"
+  },
+  {
+   "name": {
+    "en": "Lanzhou",
+    "sv": "Lanzhou"
+   },
+   "country": "CN",
+   "lat": 36.058,
+   "lon": 103.79,
+   "capital": false,
+   "pop": 2561000,
+   "months": [
+    -4.1,
+    0.6,
+    7.0,
+    13.2,
+    17.7,
+    21.7,
+    23.4,
+    22.2,
+    17.2,
+    10.7,
+    3.5,
+    -2.9
+   ],
+   "station": "Lanzhou, elevation",
+   "wiki": "Lanzhou"
+  },
+  {
+   "name": {
+    "en": "Linyi",
+    "sv": "Linyi"
+   },
+   "country": "CN",
+   "lat": 35.082,
+   "lon": 118.328,
+   "capital": false,
+   "pop": 2082000,
+   "months": [
+    -0.2,
+    2.6,
+    8.0,
+    14.6,
+    20.4,
+    24.3,
+    26.7,
+    25.9,
+    21.7,
+    15.8,
+    8.4,
+    1.9
+   ],
+   "station": "Linyi, elevation",
+   "wiki": "Linyi"
+  },
+  {
+   "name": {
+    "en": "Lu'an",
+    "sv": "Lu'an"
+   },
+   "country": "CN",
+   "lat": 31.752,
+   "lon": 116.478,
+   "capital": false,
+   "pop": 1690000,
+   "months": [
+    3.1,
+    5.8,
+    10.7,
+    17.0,
+    22.0,
+    25.3,
+    28.2,
+    27.3,
+    23.1,
+    17.6,
+    11.3,
+    5.3
+   ],
+   "station": "Lu'an, elevation",
+   "wiki": "Lu'an"
+  },
+  {
+   "name": {
+    "en": "Luoyang",
+    "sv": "Luoyang"
+   },
+   "country": "CN",
+   "lat": 34.682,
+   "lon": 112.468,
+   "capital": false,
+   "pop": 1715000,
+   "months": [
+    1.0,
+    4.5,
+    10.2,
+    16.7,
+    22.1,
+    26.7,
+    27.8,
+    26.3,
+    21.8,
+    15.9,
+    8.7,
+    2.8
+   ],
+   "station": "Luoyang",
+   "wiki": "Luoyang"
+  },
+  {
+   "name": {
+    "en": "Luzhou",
+    "sv": "Luzhou"
+   },
+   "country": "CN",
+   "lat": 28.882,
+   "lon": 105.378,
+   "capital": false,
+   "pop": 1537000,
+   "months": [
+    7.5,
+    9.9,
+    14.0,
+    18.8,
+    22.0,
+    24.2,
+    27.0,
+    27.0,
+    22.9,
+    18.0,
+    13.8,
+    8.8
+   ],
+   "station": "Luzhou (Naxi District), elevation",
+   "wiki": "Luzhou"
+  },
+  {
+   "name": {
+    "en": "Nanchang",
+    "sv": "Nanchang"
+   },
+   "country": "CN",
+   "lat": 28.682,
+   "lon": 115.878,
+   "capital": false,
+   "pop": 2350000,
+   "months": [
+    5.9,
+    8.4,
+    12.2,
+    18.4,
+    23.3,
+    26.2,
+    29.6,
+    29.2,
+    25.6,
+    20.3,
+    14.2,
+    8.2
+   ],
+   "station": "Nanchang, elevation",
+   "wiki": "Nanchang"
+  },
+  {
+   "name": {
+    "en": "Nanchong",
+    "sv": "Nanchong"
+   },
+   "country": "CN",
+   "lat": 30.782,
+   "lon": 106.128,
+   "capital": false,
+   "pop": 2174000,
+   "months": [
+    6.6,
+    9.1,
+    13.3,
+    18.5,
+    22.1,
+    24.9,
+    27.8,
+    27.6,
+    23.1,
+    17.9,
+    13.1,
+    8.0
+   ],
+   "station": "Nanchong (Gaoping District), elevation",
+   "wiki": "Nanchong"
+  },
+  {
+   "name": {
+    "en": "Nanjing",
+    "sv": "Nanjing"
+   },
+   "country": "CN",
+   "lat": 32.052,
+   "lon": 118.778,
+   "capital": false,
+   "pop": 3679000,
+   "months": [
+    3.1,
+    5.6,
+    10.1,
+    16.2,
+    21.5,
+    25.0,
+    28.4,
+    27.9,
+    23.7,
+    18.0,
+    11.5,
+    5.4
+   ],
+   "station": "Nanjing, elevation",
+   "wiki": "Nanjing"
+  },
+  {
+   "name": {
+    "en": "Nanning",
+    "sv": "Nanning"
+   },
+   "country": "CN",
+   "lat": 22.822,
+   "lon": 108.318,
+   "capital": false,
+   "pop": 2167000,
+   "months": [
+    12.8,
+    14.8,
+    17.8,
+    22.7,
+    26.1,
+    27.8,
+    28.3,
+    28.0,
+    26.7,
+    23.4,
+    19.1,
+    14.5
+   ],
+   "station": "Nanning, elevation",
+   "wiki": "Nanning"
+  },
+  {
+   "name": {
+    "en": "Ningbo",
+    "sv": "Ningbo"
+   },
+   "country": "CN",
+   "lat": 29.882,
+   "lon": 121.548,
+   "capital": false,
+   "pop": 1923000,
+   "months": [
+    5.8,
+    7.5,
+    11.1,
+    16.5,
+    21.5,
+    24.9,
+    29.1,
+    28.8,
+    24.8,
+    19.7,
+    14.1,
+    8.1
+   ],
+   "station": "Ningbo",
+   "wiki": "Ningbo"
+  },
+  {
+   "name": {
+    "en": "Qingdao",
+    "sv": "Qingdao"
+   },
+   "country": "CN",
+   "lat": 36.092,
+   "lon": 120.328,
+   "capital": false,
+   "pop": 2866000,
+   "months": [
+    0.2,
+    2.1,
+    6.2,
+    11.6,
+    17.1,
+    20.8,
+    24.7,
+    25.6,
+    22.3,
+    16.6,
+    9.5,
+    2.7
+   ],
+   "station": "Qingdao, elevation",
+   "wiki": "Qingdao"
+  },
+  {
+   "name": {
+    "en": "Qiqihar",
+    "sv": "Qiqihar"
+   },
+   "country": "CN",
+   "lat": 47.347,
+   "lon": 123.988,
+   "capital": false,
+   "pop": 1641000,
+   "months": [
+    -17.9,
+    -12.6,
+    -3.2,
+    7.4,
+    15.6,
+    21.3,
+    23.8,
+    21.7,
+    15.3,
+    6.0,
+    -6.0,
+    -15.8
+   ],
+   "station": "Qiqihar, elevation",
+   "wiki": "Qiqihar"
+  },
+  {
+   "name": {
+    "en": "Shanghai",
+    "sv": "Shanghai"
+   },
+   "country": "CN",
+   "lat": 31.218,
+   "lon": 121.435,
+   "capital": false,
+   "pop": 14987000,
+   "months": [
+    5.4,
+    7.0,
+    10.7,
+    16.1,
+    21.3,
+    24.7,
+    29.1,
+    28.8,
+    25.1,
+    19.9,
+    14.3,
+    7.9
+   ],
+   "station": "Shanghai (Xujiahui), elevation",
+   "wiki": "Shanghai"
+  },
+  {
+   "name": {
+    "en": "Shangqiu",
+    "sv": "Shangqiu"
+   },
+   "country": "CN",
+   "lat": 34.452,
+   "lon": 115.648,
+   "capital": false,
+   "pop": 1753000,
+   "months": [
+    0.2,
+    3.6,
+    9.1,
+    15.4,
+    20.9,
+    25.6,
+    27.3,
+    25.9,
+    21.3,
+    15.5,
+    8.3,
+    2.1
+   ],
+   "station": "Shangqiu, elevation",
+   "wiki": "Shangqiu"
+  },
+  {
+   "name": {
+    "en": "Shantou",
+    "sv": "Shantou"
+   },
+   "country": "CN",
+   "lat": 23.372,
+   "lon": 116.668,
+   "capital": false,
+   "pop": 1601000,
+   "months": [
+    14.8,
+    15.3,
+    17.7,
+    21.7,
+    25.3,
+    27.9,
+    29.1,
+    28.9,
+    27.9,
+    25.0,
+    21.1,
+    16.8
+   ],
+   "station": "Shantou, elevation",
+   "wiki": "Shantou"
+  },
+  {
+   "name": {
+    "en": "Shenyang",
+    "sv": "Shenyang"
+   },
+   "country": "CN",
+   "lat": 41.807,
+   "lon": 123.448,
+   "capital": false,
+   "pop": 4787000,
+   "months": [
+    -11.4,
+    -6.3,
+    1.7,
+    10.8,
+    17.8,
+    22.3,
+    24.9,
+    23.8,
+    17.9,
+    9.8,
+    0.3,
+    -8.4
+   ],
+   "station": "Shenyang, elevation",
+   "wiki": "Shenyang"
+  },
+  {
+   "name": {
+    "en": "Shenzhen",
+    "sv": "Shenzhen"
+   },
+   "country": "CN",
+   "lat": 22.554,
+   "lon": 114.12,
+   "capital": false,
+   "pop": 7581000,
+   "months": [
+    15.7,
+    16.8,
+    19.4,
+    23.1,
+    26.4,
+    28.3,
+    29.0,
+    28.8,
+    27.9,
+    25.5,
+    21.7,
+    17.4
+   ],
+   "station": "Shenzhen, elevation",
+   "wiki": "Shenzhen"
+  },
+  {
+   "name": {
+    "en": "Shijiazhuang",
+    "sv": "Shijiazhuang"
+   },
+   "country": "CN",
+   "lat": 38.052,
+   "lon": 114.478,
+   "capital": false,
+   "pop": 2417000,
+   "months": [
+    -1.4,
+    2.3,
+    9.0,
+    16.0,
+    22.1,
+    26.4,
+    27.7,
+    26.2,
+    21.6,
+    14.9,
+    6.5,
+    0.4
+   ],
+   "station": "Shijiazhuang, elevation",
+   "wiki": "Shijiazhuang"
+  },
+  {
+   "name": {
+    "en": "Tai'an",
+    "sv": "Tai'an"
+   },
+   "country": "CN",
+   "lat": 36.202,
+   "lon": 117.118,
+   "capital": false,
+   "pop": 1629000,
+   "months": [
+    -1.3,
+    2.1,
+    8.2,
+    14.9,
+    20.5,
+    25.1,
+    26.7,
+    25.5,
+    20.9,
+    14.4,
+    6.9,
+    0.5
+   ],
+   "station": "Tai'an, elevation",
+   "wiki": "Tai'an"
+  },
+  {
+   "name": {
+    "en": "Taiyuan",
+    "sv": "Taiyuan"
+   },
+   "country": "CN",
+   "lat": 37.877,
+   "lon": 112.543,
+   "capital": false,
+   "pop": 2913000,
+   "months": [
+    -4.7,
+    -0.7,
+    5.9,
+    13.2,
+    19.0,
+    22.7,
+    24.3,
+    22.6,
+    17.4,
+    10.8,
+    3.2,
+    -3.1
+   ],
+   "station": "Taiyuan, elevation",
+   "wiki": "Taiyuan"
+  },
+  {
+   "name": {
+    "en": "Tangshan",
+    "sv": "Tangshan"
+   },
+   "country": "CN",
+   "lat": 39.626,
+   "lon": 118.192,
+   "capital": false,
+   "pop": 1879000,
+   "months": [
+    -4.6,
+    -1.0,
+    5.9,
+    13.8,
+    20.0,
+    24.1,
+    26.4,
+    25.4,
+    20.6,
+    13.0,
+    4.2,
+    -2.6
+   ],
+   "station": "Tangshan, elevation",
+   "wiki": "Tangshan"
+  },
+  {
+   "name": {
+    "en": "Tianjin",
+    "sv": "Tianjin"
+   },
+   "country": "CN",
+   "lat": 39.132,
+   "lon": 117.198,
+   "capital": false,
+   "pop": 7180000,
+   "months": [
+    -2.8,
+    0.4,
+    7.0,
+    14.8,
+    21.0,
+    25.0,
+    27.2,
+    26.3,
+    21.7,
+    14.3,
+    5.7,
+    -0.9
+   ],
+   "station": "Tianjin (Dongli District), elevation",
+   "wiki": "Tianjin"
+  },
+  {
+   "name": {
+    "en": "Weifang",
+    "sv": "Weifang"
+   },
+   "country": "CN",
+   "lat": 36.722,
+   "lon": 119.098,
+   "capital": false,
+   "pop": 1553000,
+   "months": [
+    -2.3,
+    0.8,
+    6.7,
+    13.6,
+    19.6,
+    24.1,
+    26.7,
+    25.6,
+    21.2,
+    14.7,
+    6.8,
+    0.0
+   ],
+   "station": "Weifang, elevation",
+   "wiki": "Weifang"
+  },
+  {
+   "name": {
+    "en": "Wenzhou",
+    "sv": "Wenzhou"
+   },
+   "country": "CN",
+   "lat": 28.022,
+   "lon": 120.648,
+   "capital": false,
+   "pop": 2350000,
+   "months": [
+    8.7,
+    9.7,
+    12.6,
+    17.3,
+    21.8,
+    25.2,
+    28.7,
+    28.5,
+    25.7,
+    21.2,
+    16.4,
+    11.0
+   ],
+   "station": "Wenzhou, elevation",
+   "wiki": "Wenzhou"
+  },
+  {
+   "name": {
+    "en": "Wuhan",
+    "sv": "Wuhan"
+   },
+   "country": "CN",
+   "lat": 30.582,
+   "lon": 114.268,
+   "capital": false,
+   "pop": 7243000,
+   "months": [
+    4.1,
+    7.0,
+    11.6,
+    17.8,
+    22.7,
+    26.3,
+    29.3,
+    28.6,
+    24.3,
+    18.3,
+    12.0,
+    6.2
+   ],
+   "station": "Wuhan, elevation",
+   "wiki": "Wuhan"
+  },
+  {
+   "name": {
+    "en": "Wuxi",
+    "sv": "Wuxi"
+   },
+   "country": "CN",
+   "lat": 31.582,
+   "lon": 120.298,
+   "capital": false,
+   "pop": 1749000,
+   "months": [
+    3.9,
+    6.0,
+    10.2,
+    16.0,
+    21.4,
+    24.9,
+    28.9,
+    28.3,
+    24.2,
+    18.6,
+    12.6,
+    6.3
+   ],
+   "station": "Wuxi, elevation",
+   "wiki": "Wuxi"
+  },
+  {
+   "name": {
+    "en": "Xi'an",
+    "sv": "Xi'an"
+   },
+   "country": "CN",
+   "lat": 34.277,
+   "lon": 108.893,
+   "capital": false,
+   "pop": 4009000,
+   "months": [
+    -0.5,
+    3.3,
+    9.0,
+    15.1,
+    20.0,
+    24.9,
+    26.9,
+    25.0,
+    19.9,
+    13.7,
+    6.9,
+    1.1
+   ],
+   "station": "Xi'an",
+   "wiki": "Xi'an"
+  },
+  {
+   "name": {
+    "en": "Xiamen",
+    "sv": "Xiamen"
+   },
+   "country": "CN",
+   "lat": 24.452,
+   "lon": 118.078,
+   "capital": false,
+   "pop": 2519000,
+   "months": [
+    13.1,
+    13.5,
+    15.6,
+    19.8,
+    23.4,
+    26.4,
+    28.3,
+    28.0,
+    26.7,
+    23.5,
+    19.8,
+    15.3
+   ],
+   "station": "Xiamen, elevation",
+   "wiki": "Xiamen"
+  },
+  {
+   "name": {
+    "en": "Xinyang",
+    "sv": "Xinyang"
+   },
+   "country": "CN",
+   "lat": 32.132,
+   "lon": 114.068,
+   "capital": false,
+   "pop": 1541000,
+   "months": [
+    2.5,
+    5.5,
+    10.7,
+    16.9,
+    21.8,
+    25.4,
+    27.7,
+    26.6,
+    22.1,
+    16.7,
+    10.5,
+    4.8
+   ],
+   "station": "Xinyang, elevation",
+   "wiki": "Xinyang"
+  },
+  {
+   "name": {
+    "en": "Xuzhou",
+    "sv": "Xuzhou"
+   },
+   "country": "CN",
+   "lat": 34.282,
+   "lon": 117.178,
+   "capital": false,
+   "pop": 2091000,
+   "months": [
+    1.0,
+    4.1,
+    9.5,
+    16.0,
+    21.5,
+    25.8,
+    27.7,
+    26.8,
+    22.5,
+    16.5,
+    9.2,
+    2.9
+   ],
+   "station": "Xuzhou, elevation",
+   "wiki": "Xuzhou"
+  },
+  {
+   "name": {
+    "en": "Yantai",
+    "sv": "Yantai"
+   },
+   "country": "CN",
+   "lat": 37.532,
+   "lon": 121.398,
+   "capital": false,
+   "pop": 2116000,
+   "months": [
+    -0.9,
+    0.9,
+    6.0,
+    12.4,
+    18.5,
+    22.3,
+    25.2,
+    25.3,
+    21.7,
+    15.7,
+    8.5,
+    1.6
+   ],
+   "station": "Yantai, elevation",
+   "wiki": "Yantai"
+  },
+  {
+   "name": {
+    "en": "Zaozhuang",
+    "sv": "Zaozhuang"
+   },
+   "country": "CN",
+   "lat": 34.882,
+   "lon": 117.568,
+   "capital": false,
+   "pop": 2145000,
+   "months": [
+    0.5,
+    3.4,
+    8.9,
+    15.5,
+    21.1,
+    25.3,
+    27.2,
+    26.4,
+    22.3,
+    16.3,
+    8.8,
+    2.3
+   ],
+   "station": "Zaozhuang",
+   "wiki": "Zaozhuang"
+  },
+  {
+   "name": {
+    "en": "Zhanjiang",
+    "sv": "Zhanjiang"
+   },
+   "country": "CN",
+   "lat": 21.202,
+   "lon": 110.378,
+   "capital": false,
+   "pop": 1590000,
+   "months": [
+    16.0,
+    17.2,
+    20.0,
+    23.8,
+    27.2,
+    28.8,
+    28.9,
+    28.4,
+    27.5,
+    25.3,
+    21.9,
+    17.7
+   ],
+   "station": "Zhanjiang, elevation",
+   "wiki": "Zhanjiang"
+  },
+  {
+   "name": {
+    "en": "Zhengzhou",
+    "sv": "Zhengzhou"
+   },
+   "country": "CN",
+   "lat": 34.757,
+   "lon": 113.663,
+   "capital": false,
+   "pop": 2636000,
+   "months": [
+    1.0,
+    4.3,
+    10.1,
+    16.6,
+    22.3,
+    26.7,
+    27.8,
+    26.4,
+    21.8,
+    16.1,
+    8.9,
+    3.1
+   ],
+   "station": "Zhengzhou, elevation",
+   "wiki": "Zhengzhou"
+  },
+  {
+   "name": {
+    "en": "Zibo",
+    "sv": "Zibo"
+   },
+   "country": "CN",
+   "lat": 36.802,
+   "lon": 118.048,
+   "capital": false,
+   "pop": 3061000,
+   "months": [
+    -1.8,
+    1.6,
+    8.5,
+    14.7,
+    21.1,
+    25.7,
+    27.4,
+    25.9,
+    21.3,
+    14.7,
+    6.9,
+    0.0
+   ],
+   "station": "Zibo, elevation",
+   "wiki": "Zibo"
+  },
+  {
+   "name": {
+    "en": "Ürümqi",
+    "sv": "Ürümqi"
+   },
+   "country": "CN",
+   "lat": 43.807,
+   "lon": 87.573,
+   "capital": false,
+   "pop": 3575000,
+   "months": [
+    -12.2,
+    -8.9,
+    0.4,
+    11.5,
+    17.3,
+    22.4,
+    24.2,
+    22.9,
+    17.2,
+    8.8,
+    -0.9,
+    -9.2
+   ],
+   "station": "Ürümqi, elevation",
+   "wiki": "Ürümqi"
+  },
+  {
+   "name": {
+    "en": "Barranquilla",
+    "sv": "Barranquilla"
+   },
+   "country": "CO",
+   "lat": 10.962,
+   "lon": -74.802,
+   "capital": false,
+   "pop": 1798000,
+   "months": [
+    28.5,
+    28.7,
+    29.1,
+    29.9,
+    30.0,
+    29.9,
+    29.8,
+    29.9,
+    29.7,
+    29.1,
+    29.1,
+    29.0
+   ],
+   "station": "Barranquilla (Ernesto Cortissoz International Airport), elevation",
+   "wiki": "Barranquilla"
+  },
+  {
+   "name": {
+    "en": "Bogotá",
+    "sv": "Bogotá"
+   },
+   "country": "CO",
+   "lat": 4.598,
+   "lon": -74.085,
+   "capital": true,
+   "pop": 7772000,
+   "months": [
+    13.6,
+    14.0,
+    14.1,
+    14.3,
+    14.3,
+    14.2,
+    13.8,
+    13.8,
+    13.8,
+    13.7,
+    13.8,
+    13.7
+   ],
+   "station": "Bogotá (El Dorado International Airport), elevation",
+   "wiki": "Bogotá"
+  },
+  {
+   "name": {
+    "en": "Cali",
+    "sv": "Cali"
+   },
+   "country": "CO",
+   "lat": 3.402,
+   "lon": -76.502,
+   "capital": false,
+   "pop": 2254000,
+   "months": [
+    24.0,
+    24.2,
+    24.2,
+    23.9,
+    23.9,
+    23.9,
+    24.1,
+    24.3,
+    24.1,
+    23.5,
+    23.4,
+    23.6
+   ],
+   "station": "Cali (Alfonso Bonilla Aragón International Airport), elevation",
+   "wiki": "Cali"
+  },
+  {
+   "name": {
+    "en": "Medellin",
+    "sv": "Medellín"
+   },
+   "country": "CO",
+   "lat": 6.277,
+   "lon": -75.577,
+   "capital": false,
+   "pop": 3297000,
+   "months": [
+    23.0,
+    23.3,
+    23.1,
+    22.8,
+    23.0,
+    23.7,
+    24.0,
+    23.9,
+    23.2,
+    22.2,
+    22.0,
+    22.5
+   ],
+   "station": "Medellín (Olaya Herrera Airport), elevation",
+   "wiki": "Medellín"
+  },
+  {
+   "name": {
+    "en": "San José",
+    "sv": "San José"
+   },
+   "country": "CR",
+   "lat": 9.937,
+   "lon": -84.086,
+   "capital": true,
+   "pop": 1284000,
+   "months": [
+    22.6,
+    23.0,
+    23.5,
+    23.7,
+    22.9,
+    22.5,
+    22.6,
+    22.4,
+    22.0,
+    21.8,
+    21.9,
+    22.3
+   ],
+   "station": "San José (Juan Santamaría International Airport)",
+   "wiki": "San José, Costa Rica"
+  },
+  {
+   "name": {
+    "en": "Havana",
+    "sv": "Havanna"
+   },
+   "country": "CU",
+   "lat": 23.134,
+   "lon": -82.366,
+   "capital": true,
+   "pop": 2174000,
+   "months": [
+    22.2,
+    22.4,
+    23.7,
+    24.8,
+    26.1,
+    27.0,
+    27.6,
+    27.9,
+    27.4,
+    26.1,
+    24.5,
+    23.0
+   ],
+   "station": "Havana (Havana Province, Casa Blanca Station) 1991–2020 normals, extremes 1859–present)",
+   "wiki": "Havana"
+  },
+  {
+   "name": {
+    "en": "Praia",
+    "sv": "Praia"
+   },
+   "country": "CV",
+   "lat": 14.917,
+   "lon": -23.517,
+   "capital": true,
+   "pop": 113364,
+   "months": [
+    23.2,
+    23.2,
+    23.8,
+    24.2,
+    24.8,
+    25.7,
+    26.4,
+    27.4,
+    27.6,
+    27.5,
+    26.3,
+    24.4
+   ],
+   "station": "Praia (Nelson Mandela International Airport) 1991–2020",
+   "wiki": "Praia"
+  },
+  {
+   "name": {
+    "en": "Nicosia",
+    "sv": "Nicosia"
+   },
+   "country": "CY",
+   "lat": 35.167,
+   "lon": 33.367,
+   "capital": true,
+   "pop": 224300,
+   "months": [
+    10.7,
+    11.2,
+    13.8,
+    17.7,
+    22.6,
+    27.1,
+    30.0,
+    30.0,
+    26.7,
+    22.5,
+    16.8,
+    12.5
+   ],
+   "station": "Athalassa, Nicosia, elevation: 162 m (1991–2020) ([https://tools.wmflabs.org/geohack/geohack.php?pagename=Paralimni&params=35_09_0_N_33_24_0_E_region:CY_type:city Satellite view])",
+   "wiki": "Nicosia"
+  },
+  {
+   "name": {
+    "en": "Prague",
+    "sv": "Prag"
+   },
+   "country": "CZ",
+   "lat": 50.085,
+   "lon": 14.464,
+   "capital": true,
+   "pop": 1162000,
+   "months": [
+    1.8,
+    2.9,
+    6.5,
+    11.7,
+    16.2,
+    19.7,
+    21.6,
+    21.1,
+    16.2,
+    11.0,
+    6.3,
+    2.8
+   ],
+   "station": "Clementinum, Prague",
+   "wiki": "Prague"
+  },
+  {
+   "name": {
+    "en": "Berlin",
+    "sv": "Berlin"
+   },
+   "country": "DE",
+   "lat": 52.524,
+   "lon": 13.4,
+   "capital": true,
+   "pop": 3406000,
+   "months": [
+    0.7,
+    1.6,
+    4.6,
+    9.7,
+    14.2,
+    17.6,
+    19.6,
+    19.2,
+    14.7,
+    9.6,
+    4.9,
+    1.8
+   ],
+   "station": "Berlin (Brandenburg), 1991–2020, extremes 1957–present",
+   "wiki": "Berlin"
+  },
+  {
+   "name": {
+    "en": "Frankfurt",
+    "sv": "Frankfurt"
+   },
+   "country": "DE",
+   "lat": 50.1,
+   "lon": 8.675,
+   "capital": false,
+   "pop": 2895000,
+   "months": [
+    2.7,
+    3.5,
+    7.2,
+    11.5,
+    15.5,
+    18.9,
+    20.8,
+    20.5,
+    15.7,
+    10.8,
+    6.5,
+    3.4
+   ],
+   "station": "Frankfurt Airport, 1991–2020 normals, extremes 1949–present",
+   "wiki": "Frankfurt"
+  },
+  {
+   "name": {
+    "en": "Hamburg",
+    "sv": "Hamburg"
+   },
+   "country": "DE",
+   "lat": 53.552,
+   "lon": 9.998,
+   "capital": false,
+   "pop": 1757000,
+   "months": [
+    2.1,
+    2.4,
+    4.9,
+    9.1,
+    13.0,
+    16.0,
+    18.3,
+    18.0,
+    14.4,
+    10.0,
+    5.7,
+    2.9
+   ],
+   "station": "",
+   "wiki": "Hamburg"
+  },
+  {
+   "name": {
+    "en": "Copenhagen",
+    "sv": "Köpenhamn"
+   },
+   "country": "DK",
+   "lat": 55.681,
+   "lon": 12.562,
+   "capital": true,
+   "pop": 1085000,
+   "months": [
+    2.0,
+    2.3,
+    3.5,
+    7.7,
+    12.5,
+    15.6,
+    18.1,
+    17.7,
+    13.9,
+    9.8,
+    5.5,
+    2.5
+   ],
+   "station": "Copenhagen, Denmark (1981–2010 normals, extremes 1768–present)",
+   "wiki": "Copenhagen"
+  },
+  {
+   "name": {
+    "en": "Roseau",
+    "sv": "Roseau"
+   },
+   "country": "DM",
+   "lat": 15.301,
+   "lon": -61.387,
+   "capital": true,
+   "pop": 23336,
+   "months": [
+    25.7,
+    25.6,
+    26.1,
+    26.9,
+    27.8,
+    28.1,
+    28.0,
+    28.0,
+    27.9,
+    27.6,
+    27.1,
+    26.2
+   ],
+   "station": "Roseau (Canefield Airport) 1982-2011",
+   "wiki": "Roseau"
+  },
+  {
+   "name": {
+    "en": "Santo Domingo",
+    "sv": "Santo Domingo"
+   },
+   "country": "DO",
+   "lat": 18.472,
+   "lon": -69.902,
+   "capital": true,
+   "pop": 2154000,
+   "months": [
+    25.6,
+    25.6,
+    26.1,
+    26.7,
+    27.4,
+    28.0,
+    28.2,
+    28.3,
+    28.2,
+    27.9,
+    27.1,
+    26.2
+   ],
+   "station": "Santo Domingo (1991–2020, extremes 1909–present)",
+   "wiki": "Santo Domingo"
+  },
+  {
+   "name": {
+    "en": "Algiers",
+    "sv": "Alger"
+   },
+   "country": "DZ",
+   "lat": 36.765,
+   "lon": 3.049,
+   "capital": true,
+   "pop": 3354000,
+   "months": [
+    11.3,
+    11.5,
+    13.6,
+    15.6,
+    18.8,
+    22.6,
+    25.7,
+    26.6,
+    23.9,
+    20.4,
+    15.7,
+    12.6
+   ],
+   "station": "Algiers (Houari Boumediene Airport), 1991–2020, extremes 1838–present",
+   "wiki": "Algiers"
+  },
+  {
+   "name": {
+    "en": "Guayaquil",
+    "sv": "Guayaquil"
+   },
+   "country": "EC",
+   "lat": -2.218,
+   "lon": -79.922,
+   "capital": false,
+   "pop": 2514000,
+   "months": [
+    27.1,
+    27.0,
+    27.3,
+    27.5,
+    27.1,
+    25.9,
+    25.0,
+    25.0,
+    25.6,
+    25.9,
+    26.4,
+    27.1
+   ],
+   "station": "Guayaquil (1991–2020)",
+   "wiki": "Guayaquil"
+  },
+  {
+   "name": {
+    "en": "Quito",
+    "sv": "Quito"
+   },
+   "country": "EC",
+   "lat": -0.213,
+   "lon": -78.502,
+   "capital": true,
+   "pop": 1701000,
+   "months": [
+    13.9,
+    13.9,
+    14.1,
+    14.1,
+    14.2,
+    14.2,
+    14.3,
+    14.5,
+    14.5,
+    14.2,
+    13.8,
+    13.9
+   ],
+   "station": "Quito, (Mariscal Sucre International Airport) (1991–2020 normals), extremes 1891–present",
+   "wiki": "Quito"
+  },
+  {
+   "name": {
+    "en": "Tallinn",
+    "sv": "Tallinn"
+   },
+   "country": "EE",
+   "lat": 59.434,
+   "lon": 24.728,
+   "capital": true,
+   "pop": 394024,
+   "months": [
+    -2.9,
+    -3.6,
+    -0.6,
+    4.8,
+    10.2,
+    14.5,
+    17.6,
+    16.5,
+    12.0,
+    6.5,
+    2.0,
+    -0.9
+   ],
+   "station": "Tallinn, Estonia (normals 1991–2020 and extremes 1805–present)",
+   "wiki": "Tallinn"
+  },
+  {
+   "name": {
+    "en": "Alexandria",
+    "sv": "Alexandria"
+   },
+   "country": "EG",
+   "lat": 31.202,
+   "lon": 29.948,
+   "capital": false,
+   "pop": 4165000,
+   "months": [
+    14.0,
+    14.4,
+    16.4,
+    19.0,
+    22.2,
+    25.2,
+    27.1,
+    27.8,
+    26.4,
+    23.6,
+    19.6,
+    15.6
+   ],
+   "station": "Alexandria (El Nouzha Airport), 1991–2020 normals, extremes 1957–present",
+   "wiki": "Alexandria"
+  },
+  {
+   "name": {
+    "en": "Cairo",
+    "sv": "Kairo"
+   },
+   "country": "EG",
+   "lat": 30.052,
+   "lon": 31.248,
+   "capital": true,
+   "pop": 11893000,
+   "months": [
+    14.4,
+    15.6,
+    18.3,
+    21.8,
+    25.6,
+    28.2,
+    29.1,
+    29.2,
+    27.6,
+    24.6,
+    20.0,
+    15.9
+   ],
+   "station": "Cairo (Cairo International Airport), 1991–2020 normals",
+   "wiki": "Cairo"
+  },
+  {
+   "name": {
+    "en": "Asmara",
+    "sv": "Asmara"
+   },
+   "country": "ER",
+   "lat": 15.333,
+   "lon": 38.933,
+   "capital": true,
+   "pop": 620802,
+   "months": [
+    14.0,
+    14.9,
+    16.7,
+    17.0,
+    17.4,
+    17.7,
+    16.5,
+    16.2,
+    15.8,
+    15.0,
+    14.2,
+    14.0
+   ],
+   "station": "Asmara, Eritrea (1991–2020 normals, extremes 1903–present)",
+   "wiki": "Asmara"
+  },
+  {
+   "name": {
+    "en": "Barcelona",
+    "sv": "Barcelona"
+   },
+   "country": "ES",
+   "lat": 41.385,
+   "lon": 2.181,
+   "capital": false,
+   "pop": 4920000,
+   "months": [
+    9.7,
+    10.2,
+    12.3,
+    14.5,
+    17.8,
+    21.7,
+    24.5,
+    25.1,
+    22.1,
+    18.3,
+    13.3,
+    10.4
+   ],
+   "station": "",
+   "wiki": "Barcelona"
+  },
+  {
+   "name": {
+    "en": "Madrid",
+    "sv": "Madrid"
+   },
+   "country": "ES",
+   "lat": 40.402,
+   "lon": -3.685,
+   "capital": true,
+   "pop": 5567000,
+   "months": [
+    6.5,
+    8.0,
+    11.3,
+    13.6,
+    17.5,
+    22.8,
+    26.2,
+    25.7,
+    21.0,
+    15.4,
+    10.0,
+    7.0
+   ],
+   "station": "Madrid (667&nbsp;m), Buen Retiro Park in the city centre (1991–2020 normals, sunshine 1981–2010, extremes 1920–present)",
+   "wiki": "Madrid"
+  },
+  {
+   "name": {
+    "en": "Addis Ababa",
+    "sv": "Addis Abeba"
+   },
+   "country": "ET",
+   "lat": 9.035,
+   "lon": 38.698,
+   "capital": true,
+   "pop": 3100000,
+   "months": [
+    16.3,
+    17.6,
+    18.6,
+    18.8,
+    18.8,
+    17.5,
+    16.5,
+    16.4,
+    16.6,
+    16.5,
+    15.9,
+    15.5
+   ],
+   "station": "Addis Ababa (1991–2020, extremes 1898–present)",
+   "wiki": "Addis Ababa"
+  },
+  {
+   "name": {
+    "en": "Helsinki",
+    "sv": "Helsingfors"
+   },
+   "country": "FI",
+   "lat": 60.178,
+   "lon": 24.932,
+   "capital": true,
+   "pop": 1115000,
+   "months": [
+    -3.1,
+    -3.8,
+    -0.7,
+    4.4,
+    10.4,
+    14.9,
+    18.1,
+    16.9,
+    12.3,
+    6.6,
+    2.4,
+    -0.7
+   ],
+   "station": "Central Helsinki (Kaisaniemi), 1991–2020 normals, records 1844–present",
+   "wiki": "Helsinki"
+  },
+  {
+   "name": {
+    "en": "Suva",
+    "sv": "Suva"
+   },
+   "country": "FJ",
+   "lat": -18.133,
+   "lon": 178.442,
+   "capital": true,
+   "pop": 175399,
+   "months": [
+    27.9,
+    28.1,
+    28.0,
+    27.2,
+    25.9,
+    25.0,
+    24.2,
+    24.2,
+    24.7,
+    25.6,
+    26.5,
+    27.4
+   ],
+   "station": "Suva (Laucala Bay) (1991–2020 normals)",
+   "wiki": "Suva"
+  },
+  {
+   "name": {
+    "en": "Palikir",
+    "sv": "Palikir"
+   },
+   "country": "FM",
+   "lat": 6.917,
+   "lon": 158.15,
+   "capital": true,
+   "pop": 4645,
+   "months": [
+    26.8,
+    26.9,
+    27.1,
+    26.9,
+    26.9,
+    26.8,
+    26.6,
+    26.7,
+    26.8,
+    26.8,
+    26.8,
+    27.0
+   ],
+   "station": "Palikir",
+   "wiki": "Palikir"
+  },
+  {
+   "name": {
+    "en": "Paris",
+    "sv": "Paris"
+   },
+   "country": "FR",
+   "lat": 48.869,
+   "lon": 2.331,
+   "capital": true,
+   "pop": 9904000,
+   "months": [
+    5.4,
+    6.0,
+    9.2,
+    12.2,
+    15.6,
+    18.8,
+    20.9,
+    20.8,
+    17.2,
+    13.2,
+    8.7,
+    5.9
+   ],
+   "station": "Paris (Parc Montsouris), elevation:",
+   "wiki": "Paris"
+  },
+  {
+   "name": {
+    "en": "Libreville",
+    "sv": "Libreville"
+   },
+   "country": "GA",
+   "lat": 0.385,
+   "lon": 9.458,
+   "capital": true,
+   "pop": 578156,
+   "months": [
+    27.3,
+    27.5,
+    27.5,
+    27.5,
+    27.3,
+    25.9,
+    24.8,
+    25.3,
+    26.1,
+    26.4,
+    26.4,
+    27.0
+   ],
+   "station": "Libreville (1991&ndash;2020)",
+   "wiki": "Libreville"
+  },
+  {
+   "name": {
+    "en": "Birmingham",
+    "sv": "Birmingham"
+   },
+   "country": "GB",
+   "lat": 52.477,
+   "lon": -1.922,
+   "capital": false,
+   "pop": 2285000,
+   "months": [
+    4.3,
+    4.7,
+    6.6,
+    9.0,
+    11.9,
+    14.8,
+    16.8,
+    16.5,
+    13.9,
+    10.5,
+    6.9,
+    4.6
+   ],
+   "station": "Birmingham",
+   "wiki": "Birmingham"
+  },
+  {
+   "name": {
+    "en": "Leeds",
+    "sv": "Leeds"
+   },
+   "country": "GB",
+   "lat": 53.832,
+   "lon": -1.582,
+   "capital": false,
+   "pop": 1529000,
+   "months": [
+    3.1,
+    3.1,
+    5.2,
+    7.2,
+    10.3,
+    13.4,
+    15.2,
+    15.2,
+    13.0,
+    9.9,
+    5.9,
+    4.0
+   ],
+   "station": "Leeds Bradford, extremes 1985–2003",
+   "wiki": "Leeds"
+  },
+  {
+   "name": {
+    "en": "London",
+    "sv": "London"
+   },
+   "country": "GB",
+   "lat": 51.502,
+   "lon": -0.119,
+   "capital": true,
+   "pop": 8567000,
+   "months": [
+    5.6,
+    5.8,
+    7.9,
+    10.5,
+    13.7,
+    16.8,
+    19.0,
+    18.7,
+    15.9,
+    12.3,
+    8.4,
+    5.9
+   ],
+   "station": "London - Heathrow (LHR), elevation:",
+   "wiki": "London"
+  },
+  {
+   "name": {
+    "en": "Manchester",
+    "sv": "Manchester"
+   },
+   "country": "GB",
+   "lat": 53.502,
+   "lon": -2.25,
+   "capital": false,
+   "pop": 2230000,
+   "months": [
+    4.5,
+    5.1,
+    7.0,
+    8.9,
+    12.1,
+    14.5,
+    16.6,
+    16.7,
+    14.1,
+    10.4,
+    7.3,
+    4.6
+   ],
+   "station": "Manchester",
+   "wiki": "Manchester"
+  },
+  {
+   "name": {
+    "en": "St. George's",
+    "sv": "Saint George's"
+   },
+   "country": "GD",
+   "lat": 12.053,
+   "lon": -61.742,
+   "capital": true,
+   "pop": 33734,
+   "months": [
+    26.5,
+    26.6,
+    26.9,
+    27.6,
+    28.1,
+    27.9,
+    27.7,
+    28.0,
+    28.3,
+    28.0,
+    27.6,
+    27.0
+   ],
+   "station": "St. George's, Grenada (Maurice Bishop International Airport) (1991-2020)",
+   "wiki": "St. George's, Grenada"
+  },
+  {
+   "name": {
+    "en": "Tbilisi",
+    "sv": "Tbilisi"
+   },
+   "country": "GE",
+   "lat": 41.727,
+   "lon": 44.789,
+   "capital": true,
+   "pop": 1100000,
+   "months": [
+    2.7,
+    3.8,
+    7.9,
+    12.9,
+    17.8,
+    22.3,
+    25.3,
+    25.4,
+    20.4,
+    14.7,
+    7.9,
+    3.9
+   ],
+   "station": "Tbilisi (1991–2020 normals, extremes 1881–present)",
+   "wiki": "Tbilisi"
+  },
+  {
+   "name": {
+    "en": "Accra",
+    "sv": "Accra"
+   },
+   "country": "GH",
+   "lat": 5.552,
+   "lon": -0.219,
+   "capital": true,
+   "pop": 2121000,
+   "months": [
+    28.5,
+    29.2,
+    29.2,
+    29.0,
+    28.3,
+    26.8,
+    25.9,
+    25.6,
+    26.5,
+    27.5,
+    28.3,
+    28.6
+   ],
+   "station": "Accra (Accra International Airport), 1991–2020 normals, extremes 1936–present",
+   "wiki": "Accra"
+  },
+  {
+   "name": {
+    "en": "Kumasi",
+    "sv": "Kumasi"
+   },
+   "country": "GH",
+   "lat": 6.692,
+   "lon": -1.632,
+   "capital": false,
+   "pop": 1646000,
+   "months": [
+    27.4,
+    28.8,
+    28.5,
+    28.0,
+    27.5,
+    26.3,
+    25.3,
+    24.9,
+    25.8,
+    26.6,
+    27.4,
+    27.3
+   ],
+   "station": "Kumasi (1991–2020 normals, extremes 1961–present)",
+   "wiki": "Kumasi"
+  },
+  {
+   "name": {
+    "en": "Banjul",
+    "sv": "Banjul"
+   },
+   "country": "GM",
+   "lat": 13.454,
+   "lon": -16.592,
+   "capital": true,
+   "pop": 43094,
+   "months": [
+    25.3,
+    25.9,
+    26.3,
+    26.1,
+    26.5,
+    27.5,
+    27.7,
+    27.7,
+    27.9,
+    28.9,
+    28.4,
+    26.6
+   ],
+   "station": "Banjul (1991-2020)",
+   "wiki": "Banjul"
+  },
+  {
+   "name": {
+    "en": "Conakry",
+    "sv": "Conakry"
+   },
+   "country": "GN",
+   "lat": 9.533,
+   "lon": -13.682,
+   "capital": true,
+   "pop": 1494000,
+   "months": [
+    26.9,
+    27.6,
+    28.2,
+    28.4,
+    28.3,
+    27.0,
+    25.9,
+    25.7,
+    26.3,
+    26.8,
+    27.7,
+    27.6
+   ],
+   "station": "Conakry (1991–2020)",
+   "wiki": "Conakry"
+  },
+  {
+   "name": {
+    "en": "Malabo",
+    "sv": "Malabo"
+   },
+   "country": "GQ",
+   "lat": 3.75,
+   "lon": 8.783,
+   "capital": true,
+   "pop": 155963,
+   "months": [
+    26.9,
+    27.7,
+    27.6,
+    27.2,
+    26.7,
+    25.9,
+    25.3,
+    25.0,
+    25.1,
+    25.5,
+    26.1,
+    26.6
+   ],
+   "station": "Malabo",
+   "wiki": "Malabo"
+  },
+  {
+   "name": {
+    "en": "Athens",
+    "sv": "Aten"
+   },
+   "country": "GR",
+   "lat": 37.985,
+   "lon": 23.731,
+   "capital": true,
+   "pop": 3242000,
+   "months": [
+    10.2,
+    10.8,
+    13.1,
+    16.7,
+    21.8,
+    26.6,
+    29.3,
+    29.4,
+    25.0,
+    20.3,
+    15.6,
+    11.6
+   ],
+   "station": "downtown Athens (1991–2020 normals, extremes 1890–present)",
+   "wiki": "Athens"
+  },
+  {
+   "name": {
+    "en": "Guatemala City",
+    "sv": "Guatemala City"
+   },
+   "country": "GT",
+   "lat": 14.623,
+   "lon": -90.529,
+   "capital": true,
+   "pop": 1024000,
+   "months": [
+    18.2,
+    19.3,
+    20.8,
+    21.6,
+    21.4,
+    20.6,
+    20.3,
+    20.4,
+    20.0,
+    19.6,
+    18.8,
+    18.1
+   ],
+   "station": "Guatemala City (La Aurora International Airport) 1991–2020 normals, extremes 1951–present",
+   "wiki": "Guatemala City"
+  },
+  {
+   "name": {
+    "en": "Bissau",
+    "sv": "Bissau"
+   },
+   "country": "GW",
+   "lat": 11.865,
+   "lon": -15.598,
+   "capital": true,
+   "pop": 403339,
+   "months": [
+    25.3,
+    27.1,
+    28.2,
+    28.0,
+    28.5,
+    28.1,
+    27.2,
+    26.9,
+    27.3,
+    27.9,
+    27.7,
+    26.0
+   ],
+   "station": "Bissau (Osvaldo Vieira International Airport) 1991–2020",
+   "wiki": "Bissau"
+  },
+  {
+   "name": {
+    "en": "Georgetown",
+    "sv": "Georgetown"
+   },
+   "country": "GY",
+   "lat": 6.802,
+   "lon": -58.167,
+   "capital": true,
+   "pop": 264350,
+   "months": [
+    26.6,
+    26.8,
+    27.2,
+    27.5,
+    27.3,
+    27.0,
+    27.1,
+    27.6,
+    28.1,
+    28.2,
+    27.7,
+    27.0
+   ],
+   "station": "Georgetown (Guyana Botanical Gardens) (1991–2020)",
+   "wiki": "Georgetown, Guyana"
+  },
+  {
+   "name": {
+    "en": "Hong Kong",
+    "sv": "Hongkong"
+   },
+   "country": "HK",
+   "lat": 22.307,
+   "lon": 114.183,
+   "capital": false,
+   "pop": 7206000,
+   "months": [
+    16.5,
+    17.1,
+    19.5,
+    23.0,
+    26.3,
+    28.3,
+    28.9,
+    28.7,
+    27.9,
+    25.7,
+    22.2,
+    18.2
+   ],
+   "station": "Hong Kong (Hong Kong Observatory), normals 1991–2020",
+   "wiki": "Hong Kong"
+  },
+  {
+   "name": {
+    "en": "Tegucigalpa",
+    "sv": "Tegucigalpa"
+   },
+   "country": "HN",
+   "lat": 14.104,
+   "lon": -87.219,
+   "capital": true,
+   "pop": 946000,
+   "months": [
+    20.6,
+    21.1,
+    22.8,
+    24.4,
+    24.4,
+    23.9,
+    23.3,
+    23.9,
+    23.3,
+    22.8,
+    21.1,
+    19.7
+   ],
+   "station": "Tegucigalpa",
+   "wiki": "Tegucigalpa"
+  },
+  {
+   "name": {
+    "en": "Zagreb",
+    "sv": "Zagreb"
+   },
+   "country": "HR",
+   "lat": 45.8,
+   "lon": 16.0,
+   "capital": true,
+   "pop": 722526,
+   "months": [
+    1.4,
+    3.0,
+    7.4,
+    12.2,
+    16.7,
+    20.6,
+    22.2,
+    21.8,
+    16.7,
+    11.7,
+    6.8,
+    1.9
+   ],
+   "station": "Zagreb Maksimir (1991–2020, extremes 1861–present)",
+   "wiki": "Zagreb"
+  },
+  {
+   "name": {
+    "en": "Port-au-Prince",
+    "sv": "Port-au-Prince"
+   },
+   "country": "HT",
+   "lat": 18.543,
+   "lon": -72.338,
+   "capital": true,
+   "pop": 1998000,
+   "months": [
+    25.6,
+    25.8,
+    26.4,
+    26.9,
+    27.5,
+    28.3,
+    28.9,
+    28.6,
+    28.1,
+    27.5,
+    26.9,
+    26.1
+   ],
+   "station": "Port-au-Prince (1991-2020)",
+   "wiki": "Port-au-Prince"
+  },
+  {
+   "name": {
+    "en": "Budapest",
+    "sv": "Budapest"
+   },
+   "country": "HU",
+   "lat": 47.502,
+   "lon": 19.081,
+   "capital": true,
+   "pop": 1679000,
+   "months": [
+    1.3,
+    3.1,
+    7.5,
+    13.3,
+    17.6,
+    21.5,
+    23.3,
+    22.9,
+    17.8,
+    12.3,
+    7.2,
+    2.1
+   ],
+   "station": "Budapest (WMO station number:12840), (1991–2020 normals, extremes 1870–present)",
+   "wiki": "Budapest"
+  },
+  {
+   "name": {
+    "en": "Bandung",
+    "sv": "Bandung"
+   },
+   "country": "ID",
+   "lat": -6.948,
+   "lon": 107.568,
+   "capital": false,
+   "pop": 2394000,
+   "months": [
+    24.2,
+    24.0,
+    24.5,
+    24.8,
+    24.6,
+    24.2,
+    23.8,
+    24.0,
+    24.6,
+    24.9,
+    24.7,
+    24.4
+   ],
+   "station": "Bandung (Husein Sastranegara International Airport) (elevation",
+   "wiki": "Bandung"
+  },
+  {
+   "name": {
+    "en": "Jakarta",
+    "sv": "Jakarta"
+   },
+   "country": "ID",
+   "lat": -6.172,
+   "lon": 106.827,
+   "capital": true,
+   "pop": 9125000,
+   "months": [
+    27.5,
+    27.3,
+    28.0,
+    28.4,
+    28.7,
+    28.4,
+    28.2,
+    28.3,
+    28.6,
+    28.8,
+    28.4,
+    28.0
+   ],
+   "station": "Jakarta, 1991–2020 normals",
+   "wiki": "Jakarta"
+  },
+  {
+   "name": {
+    "en": "Medan",
+    "sv": "Medan"
+   },
+   "country": "ID",
+   "lat": 3.582,
+   "lon": 98.648,
+   "capital": false,
+   "pop": 2115000,
+   "months": [
+    26.7,
+    27.1,
+    27.7,
+    27.8,
+    28.0,
+    27.8,
+    27.5,
+    27.3,
+    26.9,
+    26.8,
+    26.8,
+    26.5
+   ],
+   "station": "Medan (Kualanamu International Airport) (1991–2020 normals)",
+   "wiki": "Medan"
+  },
+  {
+   "name": {
+    "en": "Palembang",
+    "sv": "Palembang"
+   },
+   "country": "ID",
+   "lat": -2.978,
+   "lon": 104.748,
+   "capital": false,
+   "pop": 1749000,
+   "months": [
+    26.5,
+    26.5,
+    26.9,
+    27.2,
+    27.5,
+    27.3,
+    27.0,
+    27.2,
+    27.3,
+    27.3,
+    27.1,
+    26.7
+   ],
+   "station": "Palembang (Sultan Mahmud Badaruddin II International Airport) (1991–2020 normals)",
+   "wiki": "Palembang"
+  },
+  {
+   "name": {
+    "en": "Surabaya",
+    "sv": "Surabaya"
+   },
+   "country": "ID",
+   "lat": -7.247,
+   "lon": 112.749,
+   "capital": false,
+   "pop": 2845000,
+   "months": [
+    27.3,
+    27.2,
+    27.7,
+    28.2,
+    28.3,
+    27.7,
+    27.1,
+    27.1,
+    27.8,
+    28.9,
+    28.8,
+    27.9
+   ],
+   "station": "Surabaya (Juanda International Airport) (1991–2020 normals)",
+   "wiki": "Surabaya"
+  },
+  {
+   "name": {
+    "en": "Dublin",
+    "sv": "Dublin"
+   },
+   "country": "IE",
+   "lat": 53.335,
+   "lon": -6.251,
+   "capital": true,
+   "pop": 1059000,
+   "months": [
+    6.5,
+    6.7,
+    7.9,
+    9.6,
+    12.2,
+    14.9,
+    16.8,
+    16.5,
+    14.3,
+    11.6,
+    8.6,
+    6.8
+   ],
+   "station": "Merrion Square, Dublin, (1991–2020), elevation:",
+   "wiki": "Dublin"
+  },
+  {
+   "name": {
+    "en": "Jerusalem",
+    "sv": "Jerusalem"
+   },
+   "country": "IL",
+   "lat": 31.778,
+   "lon": 35.207,
+   "capital": true,
+   "pop": 1029300,
+   "months": [
+    9.8,
+    10.7,
+    13.4,
+    17.3,
+    21.2,
+    23.5,
+    25.0,
+    25.3,
+    24.0,
+    21.6,
+    16.4,
+    11.9
+   ],
+   "station": "Jerusalem (1991–2020 normals)",
+   "wiki": "Jerusalem"
+  },
+  {
+   "name": {
+    "en": "Tel Aviv",
+    "sv": "Tel Aviv"
+   },
+   "country": "IL",
+   "lat": 32.082,
+   "lon": 34.768,
+   "capital": false,
+   "pop": 3112000,
+   "months": [
+    12.9,
+    13.4,
+    16.4,
+    19.2,
+    21.8,
+    24.8,
+    27.0,
+    27.8,
+    26.5,
+    22.7,
+    17.6,
+    13.9
+   ],
+   "station": "Tel Aviv (Temperature: 1987–2010, Precipitation: 1980–2010)",
+   "wiki": "Tel Aviv"
+  },
+  {
+   "name": {
+    "en": "Agra",
+    "sv": "Agra"
+   },
+   "country": "IN",
+   "lat": 27.172,
+   "lon": 78.013,
+   "capital": false,
+   "pop": 1592000,
+   "months": [
+    14.8,
+    18.3,
+    23.1,
+    29.2,
+    33.1,
+    33.3,
+    30.4,
+    28.5,
+    28.9,
+    26.7,
+    21.2,
+    15.9
+   ],
+   "station": "Agra (1991–2020, extremes 1901–2002)",
+   "wiki": "Agra"
+  },
+  {
+   "name": {
+    "en": "Ahmedabad",
+    "sv": "Ahmedabad"
+   },
+   "country": "IN",
+   "lat": 23.032,
+   "lon": 72.578,
+   "capital": false,
+   "pop": 5375000,
+   "months": [
+    20.1,
+    22.8,
+    27.7,
+    31.9,
+    34.5,
+    33.3,
+    29.8,
+    28.8,
+    29.3,
+    28.8,
+    25.1,
+    21.6
+   ],
+   "station": "Ahmedabad (1991–2020)",
+   "wiki": "Ahmedabad"
+  },
+  {
+   "name": {
+    "en": "Bengaluru",
+    "sv": "Bangalore"
+   },
+   "country": "IN",
+   "lat": 12.972,
+   "lon": 77.558,
+   "capital": false,
+   "pop": 6787000,
+   "months": [
+    22.3,
+    24.3,
+    26.8,
+    28.1,
+    27.4,
+    25.2,
+    24.2,
+    24.1,
+    24.3,
+    24.0,
+    22.9,
+    21.7
+   ],
+   "station": "Bengaluru (1991–2020, extremes 1883–present)",
+   "wiki": "Bengaluru"
+  },
+  {
+   "name": {
+    "en": "Bhopal",
+    "sv": "Bhopal"
+   },
+   "country": "IN",
+   "lat": 23.252,
+   "lon": 77.408,
+   "capital": false,
+   "pop": 1727000,
+   "months": [
+    17.6,
+    21.0,
+    26.0,
+    30.8,
+    34.0,
+    31.0,
+    26.9,
+    25.7,
+    26.6,
+    25.8,
+    22.3,
+    18.7
+   ],
+   "station": "Bhopal",
+   "wiki": "Bhopal"
+  },
+  {
+   "name": {
+    "en": "Coimbatore",
+    "sv": "Coimbatore"
+   },
+   "country": "IN",
+   "lat": 11.002,
+   "lon": 76.948,
+   "capital": false,
+   "pop": 1696000,
+   "months": [
+    25.0,
+    26.8,
+    29.0,
+    30.2,
+    29.5,
+    27.7,
+    26.9,
+    27.1,
+    27.5,
+    27.0,
+    25.9,
+    24.6
+   ],
+   "station": "Coimbatore (Coimbatore International Airport) 1991–2020, extremes 1948–2020)",
+   "wiki": "Coimbatore"
+  },
+  {
+   "name": {
+    "en": "Delhi",
+    "sv": "Delhi"
+   },
+   "country": "IN",
+   "lat": 28.672,
+   "lon": 77.228,
+   "capital": false,
+   "pop": 15926000,
+   "months": [
+    13.8,
+    17.4,
+    22.7,
+    28.9,
+    32.7,
+    33.3,
+    31.5,
+    30.4,
+    29.5,
+    26.2,
+    20.5,
+    15.6
+   ],
+   "station": "New Delhi",
+   "wiki": "Delhi"
+  },
+  {
+   "name": {
+    "en": "Hyderabad",
+    "sv": "Hyderabad"
+   },
+   "country": "IN",
+   "lat": 17.402,
+   "lon": 78.478,
+   "capital": false,
+   "pop": 6376000,
+   "months": [
+    22.8,
+    25.4,
+    28.8,
+    31.4,
+    33.2,
+    29.7,
+    27.2,
+    26.4,
+    26.8,
+    26.2,
+    24.1,
+    22.2
+   ],
+   "station": "Hyderabad (1991–2020 normals, extremes 1951–2020)",
+   "wiki": "Hyderabad"
+  },
+  {
+   "name": {
+    "en": "Indore",
+    "sv": "Indore"
+   },
+   "country": "IN",
+   "lat": 22.717,
+   "lon": 75.863,
+   "capital": false,
+   "pop": 2026000,
+   "months": [
+    18.3,
+    21.1,
+    25.8,
+    30.0,
+    32.6,
+    30.3,
+    26.5,
+    25.3,
+    25.9,
+    25.6,
+    22.6,
+    19.4
+   ],
+   "station": "Indore (1991–2020, extremes 1949–present)",
+   "wiki": "Indore"
+  },
+  {
+   "name": {
+    "en": "Jaipur",
+    "sv": "Jaipur"
+   },
+   "country": "IN",
+   "lat": 26.923,
+   "lon": 75.808,
+   "capital": false,
+   "pop": 2917000,
+   "months": [
+    15.3,
+    19.1,
+    24.9,
+    30.1,
+    34.1,
+    33.5,
+    30.1,
+    28.5,
+    28.8,
+    27.0,
+    21.9,
+    17.1
+   ],
+   "station": "Jaipur (Jaipur International Airport) 1991–2020, extremes 1952–present",
+   "wiki": "Jaipur"
+  },
+  {
+   "name": {
+    "en": "Kanpur",
+    "sv": "Kanpur"
+   },
+   "country": "IN",
+   "lat": 26.462,
+   "lon": 80.318,
+   "capital": false,
+   "pop": 3162000,
+   "months": [
+    15.2,
+    18.3,
+    22.8,
+    28.5,
+    32.8,
+    33.3,
+    30.8,
+    29.4,
+    28.5,
+    25.4,
+    20.6,
+    16.6
+   ],
+   "station": "Kanpur Airport (1991–2020, extremes 1901–present)",
+   "wiki": "Kanpur"
+  },
+  {
+   "name": {
+    "en": "Kochi",
+    "sv": "Cochin"
+   },
+   "country": "IN",
+   "lat": 10.017,
+   "lon": 76.222,
+   "capital": false,
+   "pop": 1519000,
+   "months": [
+    27.2,
+    28.2,
+    29.3,
+    29.5,
+    28.9,
+    27.1,
+    26.6,
+    26.8,
+    27.1,
+    27.5,
+    27.8,
+    27.4
+   ],
+   "station": "Kochi (Cochin International Airport) 1991–2020",
+   "wiki": "Kochi"
+  },
+  {
+   "name": {
+    "en": "Kolkata",
+    "sv": "Calcutta"
+   },
+   "country": "IN",
+   "lat": 22.497,
+   "lon": 88.323,
+   "capital": false,
+   "pop": 14787000,
+   "months": [
+    19.9,
+    23.8,
+    28.2,
+    30.6,
+    31.2,
+    30.6,
+    29.5,
+    29.4,
+    29.4,
+    28.3,
+    25.1,
+    21.1
+   ],
+   "station": "Kolkata (Alipore) 1991–2020 normals, extremes 1901–present",
+   "wiki": "Kolkata"
+  },
+  {
+   "name": {
+    "en": "Lucknow",
+    "sv": "Lucknow"
+   },
+   "country": "IN",
+   "lat": 26.857,
+   "lon": 80.913,
+   "capital": false,
+   "pop": 2695000,
+   "months": [
+    14.6,
+    18.6,
+    23.8,
+    29.6,
+    32.4,
+    32.5,
+    30.1,
+    29.5,
+    28.9,
+    26.2,
+    21.2,
+    16.3
+   ],
+   "station": "Lucknow (Chaudhary Charan Singh International Airport) 1991–2020, extremes 1952–present",
+   "wiki": "Lucknow"
+  },
+  {
+   "name": {
+    "en": "Ludhiana",
+    "sv": "Ludhiana"
+   },
+   "country": "IN",
+   "lat": 30.93,
+   "lon": 75.87,
+   "capital": false,
+   "pop": 1649000,
+   "months": [
+    11.9,
+    14.5,
+    19.5,
+    25.9,
+    30.6,
+    32.0,
+    30.4,
+    29.6,
+    28.4,
+    24.3,
+    18.9,
+    13.8
+   ],
+   "station": "Ludhiana (Punjab Agricultural University) 1981–2010 normals, extremes 1966–2011",
+   "wiki": "Ludhiana"
+  },
+  {
+   "name": {
+    "en": "Mumbai",
+    "sv": "Bombay"
+   },
+   "country": "IN",
+   "lat": 19.019,
+   "lon": 72.855,
+   "capital": false,
+   "pop": 18978000,
+   "months": [
+    24.6,
+    25.3,
+    27.6,
+    28.8,
+    30.2,
+    29.3,
+    27.9,
+    27.8,
+    27.9,
+    29.0,
+    28.0,
+    25.8
+   ],
+   "station": "Mumbai (Chhatrapati Shivaji Maharaj International Airport",
+   "wiki": "Mumbai"
+  },
+  {
+   "name": {
+    "en": "New Delhi",
+    "sv": "New Delhi"
+   },
+   "country": "IN",
+   "lat": 28.6,
+   "lon": 77.2,
+   "capital": true,
+   "pop": 317797,
+   "months": [
+    13.4,
+    17.6,
+    23.1,
+    28.9,
+    33.4,
+    33.8,
+    31.1,
+    30.0,
+    29.2,
+    26.4,
+    21.2,
+    15.2
+   ],
+   "station": "New Delhi (Ayanagar) 1971–2020, extremes 1967–present",
+   "wiki": "New Delhi"
+  },
+  {
+   "name": {
+    "en": "Patna",
+    "sv": "Patna"
+   },
+   "country": "IN",
+   "lat": 25.627,
+   "lon": 85.128,
+   "capital": false,
+   "pop": 2158000,
+   "months": [
+    15.7,
+    19.3,
+    24.6,
+    29.6,
+    31.4,
+    31.5,
+    29.9,
+    29.8,
+    29.1,
+    27.1,
+    22.2,
+    17.5
+   ],
+   "station": "Patna Airport (1991–2020, extremes 1951–2013)",
+   "wiki": "Patna"
+  },
+  {
+   "name": {
+    "en": "Pune",
+    "sv": "Pune"
+   },
+   "country": "IN",
+   "lat": 18.532,
+   "lon": 73.848,
+   "capital": false,
+   "pop": 4672000,
+   "months": [
+    20.5,
+    22.5,
+    25.8,
+    29.0,
+    30.1,
+    27.6,
+    25.4,
+    24.7,
+    25.2,
+    25.3,
+    22.9,
+    20.6
+   ],
+   "station": "Pune (1991–2020, extremes 1901–present)",
+   "wiki": "Pune"
+  },
+  {
+   "name": {
+    "en": "Surat",
+    "sv": "Surat"
+   },
+   "country": "IN",
+   "lat": 21.202,
+   "lon": 72.838,
+   "capital": false,
+   "pop": 3842000,
+   "months": [
+    22.6,
+    24.7,
+    28.0,
+    30.3,
+    31.4,
+    30.3,
+    28.7,
+    28.1,
+    28.6,
+    29.0,
+    26.8,
+    23.7
+   ],
+   "station": "Surat (1991–2020, extremes 1877–2012)",
+   "wiki": "Surat"
+  },
+  {
+   "name": {
+    "en": "Vadodara",
+    "sv": "Vadodara"
+   },
+   "country": "IN",
+   "lat": 22.312,
+   "lon": 73.178,
+   "capital": false,
+   "pop": 1756000,
+   "months": [
+    21.3,
+    23.8,
+    28.1,
+    31.8,
+    33.8,
+    32.5,
+    29.4,
+    28.6,
+    29.2,
+    29.2,
+    25.9,
+    22.6
+   ],
+   "station": "Vadodara Airport (1991-2020, extremes 1952-present)",
+   "wiki": "Vadodara"
+  },
+  {
+   "name": {
+    "en": "Visakhapatnam",
+    "sv": "Visakhapatnam"
+   },
+   "country": "IN",
+   "lat": 17.732,
+   "lon": 83.303,
+   "capital": false,
+   "pop": 1529000,
+   "months": [
+    24.3,
+    25.9,
+    27.9,
+    29.3,
+    30.5,
+    30.1,
+    28.9,
+    28.9,
+    28.8,
+    28.4,
+    26.8,
+    24.9
+   ],
+   "station": "Visakhapatnam (1991–2020)",
+   "wiki": "Visakhapatnam"
+  },
+  {
+   "name": {
+    "en": "Baghdad",
+    "sv": "Bagdad"
+   },
+   "country": "IQ",
+   "lat": 33.341,
+   "lon": 44.392,
+   "capital": true,
+   "pop": 5054000,
+   "months": [
+    10.0,
+    12.8,
+    17.5,
+    23.4,
+    29.5,
+    33.4,
+    35.8,
+    35.3,
+    31.2,
+    25.1,
+    16.5,
+    11.7
+   ],
+   "station": "London",
+   "wiki": "Baghdad"
+  },
+  {
+   "name": {
+    "en": "Isfahan",
+    "sv": "Esfahan"
+   },
+   "country": "IR",
+   "lat": 32.702,
+   "lon": 51.698,
+   "capital": false,
+   "pop": 1628000,
+   "months": [
+    3.4,
+    6.8,
+    11.4,
+    16.8,
+    22.3,
+    27.9,
+    30.3,
+    28.5,
+    24.4,
+    17.9,
+    9.9,
+    4.9
+   ],
+   "station": "Isfahan (1991–2020, records 1951-present)",
+   "wiki": "Isfahan"
+  },
+  {
+   "name": {
+    "en": "Mashhad",
+    "sv": "Mashhad"
+   },
+   "country": "IR",
+   "lat": 36.272,
+   "lon": 59.568,
+   "capital": false,
+   "pop": 2469000,
+   "months": [
+    2.8,
+    4.7,
+    9.5,
+    15.4,
+    21.1,
+    26.4,
+    28.5,
+    26.7,
+    21.9,
+    15.5,
+    8.9,
+    4.6
+   ],
+   "station": "Mashhad (1991–2020, extremes 1951–2020; elevation:",
+   "wiki": "Mashhad"
+  },
+  {
+   "name": {
+    "en": "Tehran",
+    "sv": "Teheran"
+   },
+   "country": "IR",
+   "lat": 35.674,
+   "lon": 51.422,
+   "capital": true,
+   "pop": 7873000,
+   "months": [
+    4.2,
+    6.2,
+    10.7,
+    16.3,
+    21.9,
+    27.8,
+    30.5,
+    29.5,
+    25.4,
+    18.8,
+    10.8,
+    6.0
+   ],
+   "station": "Tehran Geophysic, altitude:",
+   "wiki": "Tehran"
+  },
+  {
+   "name": {
+    "en": "Reykjavík",
+    "sv": "Reykjavík"
+   },
+   "country": "IS",
+   "lat": 64.15,
+   "lon": -21.95,
+   "capital": true,
+   "pop": 166212,
+   "months": [
+    0.7,
+    0.5,
+    1.2,
+    3.7,
+    6.7,
+    9.8,
+    11.6,
+    11.0,
+    8.5,
+    4.9,
+    2.2,
+    0.8
+   ],
+   "station": "Reykjavík, 1991–2020 normals, extremes 1829–present",
+   "wiki": "Reykjavík"
+  },
+  {
+   "name": {
+    "en": "Milan",
+    "sv": "Milano"
+   },
+   "country": "IT",
+   "lat": 45.472,
+   "lon": 9.203,
+   "capital": false,
+   "pop": 2945000,
+   "months": [
+    3.2,
+    5.2,
+    9.9,
+    13.8,
+    18.5,
+    22.7,
+    25.1,
+    24.4,
+    19.9,
+    14.4,
+    8.7,
+    3.9
+   ],
+   "station": "Linate Airport, Milan (1991–2020 normals, extremes 1946–present)",
+   "wiki": "Milan"
+  },
+  {
+   "name": {
+    "en": "Naples",
+    "sv": "Neapel"
+   },
+   "country": "IT",
+   "lat": 40.842,
+   "lon": 14.243,
+   "capital": false,
+   "pop": 2250000,
+   "months": [
+    9.1,
+    9.4,
+    11.9,
+    14.7,
+    19.0,
+    23.1,
+    25.6,
+    26.2,
+    22.2,
+    18.4,
+    13.9,
+    10.1
+   ],
+   "station": "Naples (Naples International Airport) (1991–2020 normals, extremes 1971–present)",
+   "wiki": "Naples"
+  },
+  {
+   "name": {
+    "en": "Rome",
+    "sv": "Rom"
+   },
+   "country": "IT",
+   "lat": 41.898,
+   "lon": 12.481,
+   "capital": true,
+   "pop": 3339000,
+   "months": [
+    7.9,
+    8.6,
+    11.2,
+    14.2,
+    18.7,
+    23.1,
+    26.0,
+    26.1,
+    21.9,
+    17.4,
+    12.4,
+    8.7
+   ],
+   "station": "Rome Urbe Airport (1991–2020 averages, extremes 1862–present)",
+   "wiki": "Rome"
+  },
+  {
+   "name": {
+    "en": "Turin",
+    "sv": "Turin"
+   },
+   "country": "IT",
+   "lat": 45.072,
+   "lon": 7.668,
+   "capital": false,
+   "pop": 1652000,
+   "months": [
+    3.3,
+    4.9,
+    9.2,
+    12.6,
+    16.9,
+    21.0,
+    23.2,
+    22.8,
+    18.6,
+    13.5,
+    7.9,
+    3.8
+   ],
+   "station": "Torino Caselle Airport, (1991–2020 normals, extremes 1753–present)",
+   "wiki": "Turin"
+  },
+  {
+   "name": {
+    "en": "Kingston",
+    "sv": "Kingston"
+   },
+   "country": "JM",
+   "lat": 17.977,
+   "lon": -76.767,
+   "capital": true,
+   "pop": 937700,
+   "months": [
+    26.6,
+    26.6,
+    26.8,
+    27.6,
+    28.2,
+    29.1,
+    29.3,
+    29.4,
+    29.1,
+    28.5,
+    27.9,
+    27.1
+   ],
+   "station": "Kingston, Jamaica (Norman Manley International Airport) 1991–2020, extremes 1852–present",
+   "wiki": "Kingston, Jamaica"
+  },
+  {
+   "name": {
+    "en": "Amman",
+    "sv": "Amman"
+   },
+   "country": "JO",
+   "lat": 31.952,
+   "lon": 35.931,
+   "capital": true,
+   "pop": 1060000,
+   "months": [
+    8.5,
+    9.4,
+    12.4,
+    17.1,
+    21.4,
+    24.6,
+    26.5,
+    26.6,
+    24.6,
+    21.0,
+    15.0,
+    10.2
+   ],
+   "station": "East Amman, Amman Civil Airport, elevation: 779 m or 2555 ft 1989-2018",
+   "wiki": "Amman"
+  },
+  {
+   "name": {
+    "en": "Fukuoka",
+    "sv": "Fukuoka"
+   },
+   "country": "JP",
+   "lat": 33.597,
+   "lon": 130.408,
+   "capital": false,
+   "pop": 2792000,
+   "months": [
+    6.9,
+    7.8,
+    10.8,
+    15.4,
+    19.9,
+    23.3,
+    27.4,
+    28.4,
+    24.7,
+    19.6,
+    14.2,
+    9.1
+   ],
+   "station": "Fukuoka (1991−2020 normals, extremes 1890−present)",
+   "wiki": "Fukuoka"
+  },
+  {
+   "name": {
+    "en": "Hiroshima",
+    "sv": "Hiroshima"
+   },
+   "country": "JP",
+   "lat": 34.39,
+   "lon": 132.441,
+   "capital": false,
+   "pop": 2045000,
+   "months": [
+    5.4,
+    6.2,
+    9.5,
+    14.8,
+    19.6,
+    23.2,
+    27.2,
+    28.5,
+    24.7,
+    18.8,
+    12.9,
+    7.5
+   ],
+   "station": "Hiroshima (1991–2020 normals, extremes 1879–present)",
+   "wiki": "Hiroshima"
+  },
+  {
+   "name": {
+    "en": "Kyoto",
+    "sv": "Kyoto"
+   },
+   "country": "JP",
+   "lat": 35.032,
+   "lon": 135.748,
+   "capital": false,
+   "pop": 1805000,
+   "months": [
+    4.8,
+    5.4,
+    8.8,
+    14.4,
+    19.5,
+    23.3,
+    27.3,
+    28.5,
+    24.4,
+    18.4,
+    12.5,
+    7.2
+   ],
+   "station": "Kyoto (1991−2020 normals, extremes 1880−present)",
+   "wiki": "Kyoto"
+  },
+  {
+   "name": {
+    "en": "Nagoya",
+    "sv": "Nagoya"
+   },
+   "country": "JP",
+   "lat": 35.157,
+   "lon": 136.913,
+   "capital": false,
+   "pop": 3230000,
+   "months": [
+    4.8,
+    5.5,
+    9.2,
+    14.6,
+    19.4,
+    23.0,
+    26.9,
+    28.2,
+    24.5,
+    18.6,
+    12.6,
+    7.2
+   ],
+   "station": "Nagoya (1991–2020 normals, extremes 1890–present)",
+   "wiki": "Nagoya"
+  },
+  {
+   "name": {
+    "en": "Osaka",
+    "sv": "Osaka"
+   },
+   "country": "JP",
+   "lat": 34.752,
+   "lon": 135.458,
+   "capital": false,
+   "pop": 11294000,
+   "months": [
+    6.2,
+    6.6,
+    9.9,
+    15.2,
+    20.1,
+    23.6,
+    27.7,
+    29.0,
+    25.2,
+    19.5,
+    13.8,
+    8.7
+   ],
+   "station": "Osaka (1991–2020 normals, extremes 1883–present)",
+   "wiki": "Osaka"
+  },
+  {
+   "name": {
+    "en": "Sapporo",
+    "sv": "Sapporo"
+   },
+   "country": "JP",
+   "lat": 43.077,
+   "lon": 141.338,
+   "capital": false,
+   "pop": 2544000,
+   "months": [
+    -3.2,
+    -2.7,
+    1.1,
+    7.3,
+    13.0,
+    17.0,
+    21.1,
+    22.3,
+    18.6,
+    12.1,
+    5.2,
+    -0.9
+   ],
+   "station": "Sapporo (elevation 17.4 m, 1991–2020 normals, extremes 1876–present)",
+   "wiki": "Sapporo"
+  },
+  {
+   "name": {
+    "en": "Sendai",
+    "sv": "Sendai"
+   },
+   "country": "JP",
+   "lat": 38.289,
+   "lon": 141.02,
+   "capital": false,
+   "pop": 2250000,
+   "months": [
+    2.0,
+    2.4,
+    5.5,
+    10.7,
+    15.6,
+    19.2,
+    22.9,
+    24.4,
+    21.2,
+    15.7,
+    9.8,
+    4.5
+   ],
+   "station": "Sendai (elevation 38.9 m, 1991–2020 normals, extremes 1926–present)",
+   "wiki": "Sendai"
+  },
+  {
+   "name": {
+    "en": "Tokyo",
+    "sv": "Tokyo prefektur"
+   },
+   "country": "JP",
+   "lat": 35.687,
+   "lon": 139.749,
+   "capital": true,
+   "pop": 35676000,
+   "months": [
+    5.4,
+    6.1,
+    9.4,
+    14.3,
+    18.8,
+    21.9,
+    25.7,
+    26.9,
+    23.3,
+    18.0,
+    12.5,
+    7.7
+   ],
+   "station": "Kitanomaru Park, Chiyoda, Tokyo (1991–2020 normals, extremes 1875–present)The JMA",
+   "wiki": "Tokyo"
+  },
+  {
+   "name": {
+    "en": "Nairobi",
+    "sv": "Nairobi"
+   },
+   "country": "KE",
+   "lat": -1.281,
+   "lon": 36.815,
+   "capital": true,
+   "pop": 3010000,
+   "months": [
+    20.5,
+    20.8,
+    21.6,
+    20.8,
+    19.8,
+    18.5,
+    17.7,
+    18.2,
+    19.4,
+    20.6,
+    19.9,
+    19.7
+   ],
+   "station": "Nairobi (Jomo Kenyatta International Airport), elevation",
+   "wiki": "Nairobi"
+  },
+  {
+   "name": {
+    "en": "Bishkek",
+    "sv": "Bisjkek"
+   },
+   "country": "KG",
+   "lat": 42.875,
+   "lon": 74.583,
+   "capital": true,
+   "pop": 837000,
+   "months": [
+    -2.7,
+    -0.5,
+    6.2,
+    12.8,
+    17.8,
+    22.9,
+    25.5,
+    24.2,
+    18.7,
+    11.6,
+    4.2,
+    -1.1
+   ],
+   "station": "Bishkek (1991–2020, extremes 1936–present)",
+   "wiki": "Bishkek"
+  },
+  {
+   "name": {
+    "en": "Phnom Penh",
+    "sv": "Phnom Penh"
+   },
+   "country": "KH",
+   "lat": 11.552,
+   "lon": 104.915,
+   "capital": true,
+   "pop": 1466000,
+   "months": [
+    26.7,
+    28.1,
+    29.6,
+    30.6,
+    30.4,
+    29.6,
+    29.0,
+    28.8,
+    28.4,
+    28.0,
+    27.6,
+    26.6
+   ],
+   "station": "Phnom Penh (temperature: 1991–2020, extremes: 1906–present)",
+   "wiki": "Phnom Penh"
+  },
+  {
+   "name": {
+    "en": "South Tarawa",
+    "sv": "South Tarawa"
+   },
+   "country": "KI",
+   "lat": 1.338,
+   "lon": 173.018,
+   "capital": true,
+   "pop": 28802,
+   "months": [
+    28.2,
+    28.1,
+    28.1,
+    28.2,
+    28.4,
+    28.3,
+    28.2,
+    28.3,
+    28.4,
+    28.6,
+    28.5,
+    28.2
+   ],
+   "station": "Tarawa Airport (South Tarawa)",
+   "wiki": "South Tarawa"
+  },
+  {
+   "name": {
+    "en": "Basseterre",
+    "sv": "Basseterre"
+   },
+   "country": "KN",
+   "lat": 17.302,
+   "lon": -62.717,
+   "capital": true,
+   "pop": 21887,
+   "months": [
+    26.0,
+    25.9,
+    26.2,
+    27.0,
+    27.7,
+    28.5,
+    28.6,
+    28.9,
+    28.8,
+    28.4,
+    27.5,
+    26.6
+   ],
+   "station": "Basseterre (Robert L. Bradshaw International Airport) (1991–2020)",
+   "wiki": "Basseterre"
+  },
+  {
+   "name": {
+    "en": "Pyongyang",
+    "sv": "Pyongyang"
+   },
+   "country": "KP",
+   "lat": 39.021,
+   "lon": 125.753,
+   "capital": true,
+   "pop": 3300000,
+   "months": [
+    -5.4,
+    -2.0,
+    4.0,
+    11.4,
+    17.4,
+    21.9,
+    24.7,
+    25.0,
+    20.2,
+    12.9,
+    4.8,
+    -2.9
+   ],
+   "station": "Pyongyang (1991–2020 normals, extremes 1961–present)",
+   "wiki": "Pyongyang"
+  },
+  {
+   "name": {
+    "en": "Busan",
+    "sv": "Busan"
+   },
+   "country": "KR",
+   "lat": 35.097,
+   "lon": 129.008,
+   "capital": false,
+   "pop": 3480000,
+   "months": [
+    3.6,
+    5.4,
+    9.1,
+    13.8,
+    17.9,
+    21.0,
+    24.4,
+    26.1,
+    22.6,
+    17.9,
+    11.9,
+    5.8
+   ],
+   "station": "Busan (1991–2020 normals, extremes 1904–present)",
+   "wiki": "Busan"
+  },
+  {
+   "name": {
+    "en": "Daegu",
+    "sv": "Daegu"
+   },
+   "country": "KR",
+   "lat": 35.869,
+   "lon": 128.605,
+   "capital": false,
+   "pop": 2460000,
+   "months": [
+    1.1,
+    3.5,
+    8.4,
+    14.5,
+    19.7,
+    23.4,
+    26.3,
+    26.7,
+    22.1,
+    16.2,
+    9.4,
+    3.0
+   ],
+   "station": "Daegu (1991–2020 normals, extremes 1907–present)",
+   "wiki": "Daegu"
+  },
+  {
+   "name": {
+    "en": "Incheon",
+    "sv": "Incheon"
+   },
+   "country": "KR",
+   "lat": 37.478,
+   "lon": 126.64,
+   "capital": false,
+   "pop": 2550000,
+   "months": [
+    -1.5,
+    0.7,
+    5.6,
+    11.5,
+    16.8,
+    21.3,
+    24.4,
+    25.6,
+    21.5,
+    15.3,
+    7.9,
+    0.7
+   ],
+   "station": "Incheon (1991–2020 normals, extremes 1904–present)",
+   "wiki": "Incheon"
+  },
+  {
+   "name": {
+    "en": "Seoul",
+    "sv": "Seoul"
+   },
+   "country": "KR",
+   "lat": 37.568,
+   "lon": 126.998,
+   "capital": true,
+   "pop": 9796000,
+   "months": [
+    -2.0,
+    0.7,
+    6.1,
+    12.6,
+    18.2,
+    22.7,
+    25.3,
+    26.1,
+    21.7,
+    15.0,
+    7.5,
+    0.2
+   ],
+   "station": "Seoul (1991–2020 normals, extremes 1907–present)",
+   "wiki": "Seoul"
+  },
+  {
+   "name": {
+    "en": "Kuwait City",
+    "sv": "Kuwait"
+   },
+   "country": "KW",
+   "lat": 29.372,
+   "lon": 47.976,
+   "capital": true,
+   "pop": 2063000,
+   "months": [
+    13.5,
+    15.3,
+    19.8,
+    25.9,
+    32.6,
+    37.2,
+    38.7,
+    38.2,
+    34.7,
+    28.4,
+    20.8,
+    15.3
+   ],
+   "station": "Kuwait City (1991–2020, extremes 1956–present)",
+   "wiki": "Kuwait City"
+  },
+  {
+   "name": {
+    "en": "Nur-Sultan",
+    "sv": "Nur-Sultan"
+   },
+   "country": "KZ",
+   "lat": 51.181,
+   "lon": 71.428,
+   "capital": true,
+   "pop": 345604,
+   "months": [
+    -14.5,
+    -13.6,
+    -6.0,
+    6.5,
+    14.5,
+    19.6,
+    20.6,
+    19.1,
+    12.6,
+    5.0,
+    -5.2,
+    -12.0
+   ],
+   "station": "Astana (1991–2020, extremes 1881–present)",
+   "wiki": "Astana"
+  },
+  {
+   "name": {
+    "en": "Vientiane",
+    "sv": "Vientiane"
+   },
+   "country": "LA",
+   "lat": 17.967,
+   "lon": 102.6,
+   "capital": true,
+   "pop": 754000,
+   "months": [
+    22.9,
+    24.8,
+    27.4,
+    29.1,
+    28.7,
+    28.4,
+    27.9,
+    27.6,
+    27.6,
+    27.2,
+    25.5,
+    22.9
+   ],
+   "station": "Vientiane (1991–2020, extremes 1907–)",
+   "wiki": "Vientiane"
+  },
+  {
+   "name": {
+    "en": "Beirut",
+    "sv": "Beirut"
+   },
+   "country": "LB",
+   "lat": 33.874,
+   "lon": 35.508,
+   "capital": true,
+   "pop": 1846000,
+   "months": [
+    14.0,
+    14.0,
+    16.0,
+    18.7,
+    21.7,
+    24.9,
+    27.1,
+    27.8,
+    26.8,
+    24.1,
+    19.5,
+    15.8
+   ],
+   "station": "Beirut International Airport",
+   "wiki": "Beirut"
+  },
+  {
+   "name": {
+    "en": "Castries",
+    "sv": "Castries"
+   },
+   "country": "LC",
+   "lat": 14.002,
+   "lon": -61.0,
+   "capital": true,
+   "pop": 37963,
+   "months": [
+    26.1,
+    26.1,
+    26.5,
+    27.3,
+    28.1,
+    28.1,
+    28.0,
+    28.1,
+    28.2,
+    27.9,
+    27.4,
+    26.6
+   ],
+   "station": "George F. L. Charles Airport (1991–2020)",
+   "wiki": "Castries"
+  },
+  {
+   "name": {
+    "en": "Vaduz",
+    "sv": "Vaduz"
+   },
+   "country": "LI",
+   "lat": 47.134,
+   "lon": 9.517,
+   "capital": true,
+   "pop": 36281,
+   "months": [
+    1.4,
+    2.7,
+    6.8,
+    10.7,
+    14.7,
+    17.9,
+    19.4,
+    19.1,
+    15.0,
+    11.1,
+    5.7,
+    2.2
+   ],
+   "station": "Vaduz, elevation",
+   "wiki": "Vaduz"
+  },
+  {
+   "name": {
+    "en": "Colombo",
+    "sv": "Colombo"
+   },
+   "country": "LK",
+   "lat": 6.932,
+   "lon": 79.858,
+   "capital": true,
+   "pop": 217000,
+   "months": [
+    27.2,
+    27.6,
+    28.4,
+    28.7,
+    28.9,
+    28.4,
+    28.1,
+    28.1,
+    27.9,
+    27.5,
+    27.3,
+    27.2
+   ],
+   "station": "Colombo, Sri Lanka (1991–2020 normals, extremes 1961–2020)",
+   "wiki": "Colombo"
+  },
+  {
+   "name": {
+    "en": "Monrovia",
+    "sv": "Monrovia"
+   },
+   "country": "LR",
+   "lat": 6.315,
+   "lon": -10.8,
+   "capital": true,
+   "pop": 1041000,
+   "months": [
+    26.9,
+    27.5,
+    27.9,
+    27.5,
+    26.9,
+    26.1,
+    25.3,
+    25.0,
+    25.5,
+    26.4,
+    26.7,
+    27.0
+   ],
+   "station": "Roberts International Airport",
+   "wiki": "Monrovia"
+  },
+  {
+   "name": {
+    "en": "Maseru",
+    "sv": "Maseru"
+   },
+   "country": "LS",
+   "lat": -29.317,
+   "lon": 27.483,
+   "capital": true,
+   "pop": 361324,
+   "months": [
+    21.4,
+    20.6,
+    18.8,
+    14.8,
+    11.2,
+    8.1,
+    7.9,
+    11.2,
+    15.5,
+    17.6,
+    19.1,
+    20.6
+   ],
+   "station": "",
+   "wiki": "Maseru"
+  },
+  {
+   "name": {
+    "en": "Vilnius",
+    "sv": "Vilnius"
+   },
+   "country": "LT",
+   "lat": 54.683,
+   "lon": 25.317,
+   "capital": true,
+   "pop": 542366,
+   "months": [
+    -3.7,
+    -3.1,
+    0.7,
+    7.4,
+    12.9,
+    16.3,
+    18.5,
+    17.6,
+    12.6,
+    6.8,
+    1.9,
+    -2.0
+   ],
+   "station": "Vilnius (1991–2020 normals, extremes 1777–present)",
+   "wiki": "Vilnius"
+  },
+  {
+   "name": {
+    "en": "Riga",
+    "sv": "Riga"
+   },
+   "country": "LV",
+   "lat": 56.95,
+   "lon": 24.1,
+   "capital": true,
+   "pop": 742572,
+   "months": [
+    -2.1,
+    -2.0,
+    1.5,
+    7.4,
+    13.0,
+    16.7,
+    19.3,
+    18.3,
+    13.4,
+    7.5,
+    3.0,
+    -0.3
+   ],
+   "station": "Riga (1991–2020 normals, extremes 1885–present)",
+   "wiki": "Riga"
+  },
+  {
+   "name": {
+    "en": "Tripoli",
+    "sv": "Tripoli"
+   },
+   "country": "LY",
+   "lat": 32.892,
+   "lon": 13.18,
+   "capital": true,
+   "pop": 2189000,
+   "months": [
+    13.8,
+    14.6,
+    16.6,
+    19.4,
+    22.8,
+    26.3,
+    27.6,
+    28.5,
+    27.2,
+    23.9,
+    19.0,
+    15.1
+   ],
+   "station": "Tripoli (1991–2020, extremes 1944–present)",
+   "wiki": "Tripoli, Libya"
+  },
+  {
+   "name": {
+    "en": "Casablanca",
+    "sv": "Casablanca"
+   },
+   "country": "MA",
+   "lat": 33.602,
+   "lon": -7.618,
+   "capital": false,
+   "pop": 3181000,
+   "months": [
+    13.3,
+    13.9,
+    15.7,
+    17.0,
+    19.4,
+    21.7,
+    23.3,
+    23.9,
+    22.7,
+    20.6,
+    17.0,
+    14.7
+   ],
+   "station": "Casablanca (1991–2020 normals, extremes 1941–present)",
+   "wiki": "Casablanca"
+  },
+  {
+   "name": {
+    "en": "Rabat",
+    "sv": "Rabat"
+   },
+   "country": "MA",
+   "lat": 34.025,
+   "lon": -6.836,
+   "capital": true,
+   "pop": 1705000,
+   "months": [
+    12.3,
+    13.0,
+    14.8,
+    16.0,
+    18.5,
+    20.8,
+    22.6,
+    23.1,
+    21.7,
+    19.6,
+    15.9,
+    13.7
+   ],
+   "station": "Rabat (Rabat–Salé Airport) 1991–2020, extremes 1943–present",
+   "wiki": "Rabat"
+  },
+  {
+   "name": {
+    "en": "Monaco",
+    "sv": "Monaco"
+   },
+   "country": "MC",
+   "lat": 43.74,
+   "lon": 7.407,
+   "capital": true,
+   "pop": 36371,
+   "months": [
+    10.2,
+    10.2,
+    12.0,
+    13.8,
+    17.5,
+    20.9,
+    23.8,
+    24.2,
+    21.1,
+    17.9,
+    13.8,
+    11.2
+   ],
+   "station": "Monaco (1981–2010 averages, extremes 1966–present)",
+   "wiki": "Monaco"
+  },
+  {
+   "name": {
+    "en": "Chișinău",
+    "sv": "Chișinău"
+   },
+   "country": "MD",
+   "lat": 47.005,
+   "lon": 28.858,
+   "capital": true,
+   "pop": 688134,
+   "months": [
+    -1.8,
+    -0.2,
+    4.5,
+    11.0,
+    16.8,
+    20.7,
+    22.9,
+    22.6,
+    17.0,
+    10.8,
+    4.8,
+    -0.2
+   ],
+   "station": "Chișinău",
+   "wiki": "Chișinău"
+  },
+  {
+   "name": {
+    "en": "Podgorica",
+    "sv": "Podgorica"
+   },
+   "country": "ME",
+   "lat": 42.466,
+   "lon": 19.266,
+   "capital": true,
+   "pop": 145850,
+   "months": [
+    6.6,
+    8.0,
+    11.4,
+    15.3,
+    20.1,
+    24.8,
+    27.8,
+    28.1,
+    22.7,
+    17.6,
+    11.9,
+    7.7
+   ],
+   "station": "Podgorica (1991–2020, extremes 1947–present)",
+   "wiki": "Podgorica"
+  },
+  {
+   "name": {
+    "en": "Antananarivo",
+    "sv": "Antananarivo"
+   },
+   "country": "MG",
+   "lat": -18.915,
+   "lon": 47.515,
+   "capital": true,
+   "pop": 1697000,
+   "months": [
+    21.9,
+    21.9,
+    21.7,
+    20.7,
+    18.8,
+    16.5,
+    15.6,
+    16.3,
+    18.0,
+    20.2,
+    21.5,
+    22.1
+   ],
+   "station": "Antananarivo (1991–2020)",
+   "wiki": "Antananarivo"
+  },
+  {
+   "name": {
+    "en": "Majuro",
+    "sv": "Majuro"
+   },
+   "country": "MH",
+   "lat": 7.103,
+   "lon": 171.38,
+   "capital": true,
+   "pop": 25400,
+   "months": [
+    27.7,
+    27.8,
+    27.9,
+    27.9,
+    28.0,
+    27.9,
+    28.0,
+    28.1,
+    28.1,
+    28.1,
+    27.9,
+    27.9
+   ],
+   "station": "Majuro (Marshall Islands International Airport) 1991–2020 normals, extremes 1955–present",
+   "wiki": "Majuro"
+  },
+  {
+   "name": {
+    "en": "Skopje",
+    "sv": "Skopje"
+   },
+   "country": "MK",
+   "lat": 42.0,
+   "lon": 21.433,
+   "capital": true,
+   "pop": 494087,
+   "months": [
+    0.2,
+    3.0,
+    7.7,
+    12.4,
+    17.2,
+    21.7,
+    24.1,
+    24.1,
+    19.0,
+    13.1,
+    6.9,
+    1.8
+   ],
+   "station": "Skopje International Airport (1991–2020 normals, extremes 1949–present)",
+   "wiki": "Skopje"
+  },
+  {
+   "name": {
+    "en": "Bamako",
+    "sv": "Bamako"
+   },
+   "country": "ML",
+   "lat": 12.652,
+   "lon": -8.002,
+   "capital": true,
+   "pop": 1494000,
+   "months": [
+    24.9,
+    27.9,
+    30.6,
+    32.3,
+    31.6,
+    29.1,
+    26.8,
+    26.1,
+    26.7,
+    27.8,
+    26.7,
+    25.1
+   ],
+   "station": "Bamako (1991–2020, extremes 1949–present)",
+   "wiki": "Bamako"
+  },
+  {
+   "name": {
+    "en": "Naypyidaw",
+    "sv": "Naypyidaw"
+   },
+   "country": "MM",
+   "lat": 19.769,
+   "lon": 96.117,
+   "capital": true,
+   "pop": 930000,
+   "months": [
+    21.5,
+    24.2,
+    28.0,
+    30.6,
+    28.2,
+    25.7,
+    25.1,
+    25.0,
+    25.5,
+    25.7,
+    24.4,
+    22.1
+   ],
+   "station": "Naypyidaw, Myanmar",
+   "wiki": "Naypyidaw"
+  },
+  {
+   "name": {
+    "en": "Yangon",
+    "sv": "Rangoon"
+   },
+   "country": "MM",
+   "lat": 16.785,
+   "lon": 96.165,
+   "capital": false,
+   "pop": 4088000,
+   "months": [
+    24.9,
+    26.6,
+    28.9,
+    30.6,
+    29.2,
+    27.3,
+    26.7,
+    26.6,
+    27.0,
+    27.7,
+    27.4,
+    25.4
+   ],
+   "station": "Yangon (Kaba–Aye) 1991–2020",
+   "wiki": "Yangon"
+  },
+  {
+   "name": {
+    "en": "Ulaanbaatar",
+    "sv": "Ulan Bator"
+   },
+   "country": "MN",
+   "lat": 47.919,
+   "lon": 106.915,
+   "capital": true,
+   "pop": 885000,
+   "months": [
+    -21.3,
+    -16.2,
+    -6.7,
+    3.0,
+    10.2,
+    16.6,
+    19.0,
+    16.6,
+    10.0,
+    0.9,
+    -10.6,
+    -19.0
+   ],
+   "station": "Ulaanbaatar, elevation",
+   "wiki": "Ulaanbaatar"
+  },
+  {
+   "name": {
+    "en": "Nouakchott",
+    "sv": "Nouakchott"
+   },
+   "country": "MR",
+   "lat": 18.086,
+   "lon": -15.975,
+   "capital": true,
+   "pop": 742144,
+   "months": [
+    21.8,
+    23.0,
+    24.5,
+    25.5,
+    26.7,
+    27.9,
+    27.3,
+    28.3,
+    29.6,
+    29.1,
+    26.2,
+    22.9
+   ],
+   "station": "Nouakchott (Oumtounsy Airport) (1991–2020, extremes 1934–present)",
+   "wiki": "Nouakchott"
+  },
+  {
+   "name": {
+    "en": "Valletta",
+    "sv": "Valletta"
+   },
+   "country": "MT",
+   "lat": 35.9,
+   "lon": 14.515,
+   "capital": true,
+   "pop": 368250,
+   "months": [
+    12.9,
+    12.6,
+    14.1,
+    16.4,
+    20.1,
+    24.2,
+    26.9,
+    27.5,
+    24.9,
+    21.8,
+    17.9,
+    14.5
+   ],
+   "station": "Malta (Luqa Airport in the suburbs of Valletta, 1991–2020)",
+   "wiki": "Valletta"
+  },
+  {
+   "name": {
+    "en": "Port Louis",
+    "sv": "Port Louis"
+   },
+   "country": "MU",
+   "lat": -20.167,
+   "lon": 57.5,
+   "capital": true,
+   "pop": 595491,
+   "months": [
+    27.8,
+    27.7,
+    27.7,
+    26.9,
+    25.4,
+    23.8,
+    23.0,
+    23.0,
+    23.6,
+    24.6,
+    26.0,
+    27.2
+   ],
+   "station": "Port Louis",
+   "wiki": "Port Louis"
+  },
+  {
+   "name": {
+    "en": "Malé",
+    "sv": "Malé"
+   },
+   "country": "MV",
+   "lat": 4.167,
+   "lon": 73.5,
+   "capital": true,
+   "pop": 112927,
+   "months": [
+    28.2,
+    28.6,
+    29.2,
+    29.6,
+    29.3,
+    29.0,
+    28.7,
+    28.6,
+    28.4,
+    28.3,
+    28.1,
+    28.0
+   ],
+   "station": "Malé (Velana International Airport) 1991–2020, extremes 1966–present",
+   "wiki": "Malé"
+  },
+  {
+   "name": {
+    "en": "Lilongwe",
+    "sv": "Lilongwe"
+   },
+   "country": "MW",
+   "lat": -13.983,
+   "lon": 33.783,
+   "capital": true,
+   "pop": 646750,
+   "months": [
+    22.0,
+    21.8,
+    21.7,
+    20.3,
+    18.5,
+    16.3,
+    15.4,
+    17.3,
+    20.1,
+    22.6,
+    23.5,
+    22.9
+   ],
+   "station": "Lilongwe (1991-2020, extremes 1981–present)",
+   "wiki": "Lilongwe"
+  },
+  {
+   "name": {
+    "en": "Guadalajara",
+    "sv": "Guadalajara"
+   },
+   "country": "MX",
+   "lat": 20.672,
+   "lon": -103.332,
+   "capital": false,
+   "pop": 4198000,
+   "months": [
+    17.4,
+    19.0,
+    21.0,
+    23.1,
+    24.6,
+    23.7,
+    21.8,
+    21.8,
+    21.5,
+    21.0,
+    19.3,
+    17.7
+   ],
+   "station": "Guadalajara, Mexico (1991–2020)",
+   "wiki": "Guadalajara"
+  },
+  {
+   "name": {
+    "en": "Mexico City",
+    "sv": "Mexico City"
+   },
+   "country": "MX",
+   "lat": 19.444,
+   "lon": -99.133,
+   "capital": true,
+   "pop": 19028000,
+   "months": [
+    15.4,
+    16.9,
+    18.6,
+    20.3,
+    20.4,
+    19.8,
+    18.8,
+    18.9,
+    18.4,
+    17.6,
+    16.4,
+    15.4
+   ],
+   "station": "Ciudad de México (Tacubaya), normals 1991–2020, extremes 1877–2024",
+   "wiki": "Mexico City"
+  },
+  {
+   "name": {
+    "en": "Monterrey",
+    "sv": "Monterrey"
+   },
+   "country": "MX",
+   "lat": 25.672,
+   "lon": -100.332,
+   "capital": false,
+   "pop": 3712000,
+   "months": [
+    15.2,
+    17.8,
+    20.9,
+    24.2,
+    26.5,
+    28.6,
+    28.8,
+    28.9,
+    26.1,
+    23.1,
+    18.9,
+    15.6
+   ],
+   "station": "Monterrey (1991–2020 normals, extremes 1929–present)",
+   "wiki": "Monterrey"
+  },
+  {
+   "name": {
+    "en": "Puebla City",
+    "sv": "Puebla"
+   },
+   "country": "MX",
+   "lat": 19.052,
+   "lon": -98.202,
+   "capital": false,
+   "pop": 2195000,
+   "months": [
+    14.2,
+    15.9,
+    17.8,
+    19.7,
+    20.4,
+    19.6,
+    19.0,
+    19.1,
+    18.5,
+    17.7,
+    16.2,
+    14.7
+   ],
+   "station": "Puebla, Mexico (1991–2020)",
+   "wiki": "Puebla (city)"
+  },
+  {
+   "name": {
+    "en": "Tijuana",
+    "sv": "Tijuana"
+   },
+   "country": "MX",
+   "lat": 32.502,
+   "lon": -117.082,
+   "capital": false,
+   "pop": 1553000,
+   "months": [
+    13.6,
+    14.3,
+    14.8,
+    16.1,
+    18.0,
+    19.8,
+    22.2,
+    22.8,
+    22.0,
+    19.5,
+    16.6,
+    14.0
+   ],
+   "station": "Tijuana (Tijuana International Airport)",
+   "wiki": "Tijuana"
+  },
+  {
+   "name": {
+    "en": "Toluca",
+    "sv": "Toluca de Lerdo"
+   },
+   "country": "MX",
+   "lat": 19.332,
+   "lon": -99.672,
+   "capital": false,
+   "pop": 1531000,
+   "months": [
+    10.0,
+    11.5,
+    13.1,
+    14.8,
+    15.7,
+    15.6,
+    15.3,
+    15.0,
+    14.4,
+    13.7,
+    11.6,
+    10.2
+   ],
+   "station": "Toluca (1991–2020 normals, extremes since 1951)",
+   "wiki": "Toluca"
+  },
+  {
+   "name": {
+    "en": "Kuala Lumpur",
+    "sv": "Kuala Lumpur"
+   },
+   "country": "MY",
+   "lat": 3.169,
+   "lon": 101.698,
+   "capital": true,
+   "pop": 1448000,
+   "months": [
+    27.3,
+    27.8,
+    28.1,
+    28.1,
+    28.5,
+    28.4,
+    28.0,
+    28.0,
+    27.7,
+    27.5,
+    27.1,
+    27.1
+   ],
+   "station": "Kuala Lumpur (Sultan Abdul Aziz Shah Airport) (1991–2020 normals, extremes 1963–2020)",
+   "wiki": "Kuala Lumpur"
+  },
+  {
+   "name": {
+    "en": "Maputo",
+    "sv": "Maputo"
+   },
+   "country": "MZ",
+   "lat": -25.953,
+   "lon": 32.587,
+   "capital": true,
+   "pop": 1446000,
+   "months": [
+    26.6,
+    26.8,
+    26.1,
+    23.9,
+    21.9,
+    20.0,
+    19.7,
+    20.4,
+    22.2,
+    23.1,
+    24.3,
+    25.9
+   ],
+   "station": "Maputo (Maputo International Airport) (1991–2020 normals, extremes 2007–2023)",
+   "wiki": "Maputo"
+  },
+  {
+   "name": {
+    "en": "Windhoek",
+    "sv": "Windhoek"
+   },
+   "country": "NA",
+   "lat": -22.57,
+   "lon": 17.084,
+   "capital": true,
+   "pop": 268132,
+   "months": [
+    23.8,
+    22.8,
+    21.6,
+    19.4,
+    16.5,
+    13.9,
+    13.7,
+    16.3,
+    20.6,
+    22.6,
+    23.3,
+    24.1
+   ],
+   "station": "Windhoek (Eros Airport) 1991–2020 normals, extremes 1897–present",
+   "wiki": "Windhoek"
+  },
+  {
+   "name": {
+    "en": "Niamey",
+    "sv": "Niamey"
+   },
+   "country": "NE",
+   "lat": 13.519,
+   "lon": 2.115,
+   "capital": true,
+   "pop": 915000,
+   "months": [
+    24.6,
+    27.8,
+    31.9,
+    34.7,
+    34.5,
+    32.2,
+    29.5,
+    28.1,
+    29.6,
+    31.5,
+    29.0,
+    25.5
+   ],
+   "station": "Niamey Airport (1991–2020, extremes 1961–present)",
+   "wiki": "Niamey"
+  },
+  {
+   "name": {
+    "en": "Abuja",
+    "sv": "Abuja"
+   },
+   "country": "NG",
+   "lat": 9.085,
+   "lon": 7.531,
+   "capital": true,
+   "pop": 1576000,
+   "months": [
+    26.9,
+    29.3,
+    30.7,
+    30.0,
+    28.1,
+    26.6,
+    25.7,
+    25.2,
+    25.7,
+    26.5,
+    26.9,
+    26.3
+   ],
+   "station": "Abuja, Nigeria (1991-2020)",
+   "wiki": "Abuja"
+  },
+  {
+   "name": {
+    "en": "Ibadan",
+    "sv": "Ibadan"
+   },
+   "country": "NG",
+   "lat": 7.382,
+   "lon": 3.928,
+   "capital": false,
+   "pop": 2628000,
+   "months": [
+    28.1,
+    29.6,
+    29.5,
+    28.6,
+    27.7,
+    26.5,
+    25.4,
+    24.9,
+    25.7,
+    26.5,
+    28.1,
+    28.1
+   ],
+   "station": "Ibadan (1991-2020)",
+   "wiki": "Ibadan"
+  },
+  {
+   "name": {
+    "en": "Kano",
+    "sv": "Kano"
+   },
+   "country": "NG",
+   "lat": 12.002,
+   "lon": 8.518,
+   "capital": false,
+   "pop": 3140000,
+   "months": [
+    21.3,
+    24.7,
+    28.8,
+    32.0,
+    31.8,
+    29.2,
+    26.9,
+    25.9,
+    27.1,
+    27.7,
+    25.0,
+    21.9
+   ],
+   "station": "Kano (1991–2020)",
+   "wiki": "Kano (city)"
+  },
+  {
+   "name": {
+    "en": "Managua",
+    "sv": "Managua"
+   },
+   "country": "NI",
+   "lat": 12.155,
+   "lon": -86.27,
+   "capital": true,
+   "pop": 920000,
+   "months": [
+    26.5,
+    27.2,
+    28.3,
+    29.3,
+    28.9,
+    27.8,
+    27.5,
+    27.6,
+    27.3,
+    26.9,
+    26.6,
+    26.3
+   ],
+   "station": "Managua (Augusto C. Sandino International Airport) (1991-2020 normals, extremes 1952-present)",
+   "wiki": "Managua"
+  },
+  {
+   "name": {
+    "en": "Amsterdam",
+    "sv": "Amsterdam"
+   },
+   "country": "NL",
+   "lat": 52.352,
+   "lon": 4.915,
+   "capital": true,
+   "pop": 1031000,
+   "months": [
+    3.8,
+    4.1,
+    6.5,
+    9.8,
+    13.3,
+    16.0,
+    18.1,
+    18.0,
+    15.1,
+    11.3,
+    7.4,
+    4.6
+   ],
+   "station": "Amsterdam - Schiphol",
+   "wiki": "Amsterdam"
+  },
+  {
+   "name": {
+    "en": "Oslo",
+    "sv": "Oslo"
+   },
+   "country": "NO",
+   "lat": 59.919,
+   "lon": 10.748,
+   "capital": true,
+   "pop": 835000,
+   "months": [
+    -2.3,
+    -1.9,
+    1.3,
+    6.2,
+    11.4,
+    15.3,
+    17.6,
+    16.5,
+    12.1,
+    6.5,
+    2.1,
+    -1.4
+   ],
+   "station": "Oslo (Blindern",
+   "wiki": "Oslo"
+  },
+  {
+   "name": {
+    "en": "Kathmandu",
+    "sv": "Katmandu"
+   },
+   "country": "NP",
+   "lat": 27.719,
+   "lon": 85.315,
+   "capital": true,
+   "pop": 895000,
+   "months": [
+    11.0,
+    13.7,
+    17.4,
+    20.5,
+    22.7,
+    24.4,
+    24.5,
+    24.6,
+    23.7,
+    20.6,
+    16.0,
+    12.2
+   ],
+   "station": "Kathmandu (Tribhuvan International Airport), elevation",
+   "wiki": "Kathmandu"
+  },
+  {
+   "name": {
+    "en": "Wellington",
+    "sv": "Wellington"
+   },
+   "country": "NZ",
+   "lat": -41.3,
+   "lon": 174.783,
+   "capital": true,
+   "pop": 393400,
+   "months": [
+    17.0,
+    17.3,
+    15.9,
+    13.8,
+    12.0,
+    9.9,
+    9.2,
+    9.7,
+    10.9,
+    12.1,
+    13.5,
+    15.6
+   ],
+   "station": "Wellington",
+   "wiki": "Wellington"
+  },
+  {
+   "name": {
+    "en": "Muscat",
+    "sv": "Muskat"
+   },
+   "country": "OM",
+   "lat": 23.613,
+   "lon": 58.593,
+   "capital": true,
+   "pop": 734697,
+   "months": [
+    21.1,
+    22.2,
+    24.9,
+    29.5,
+    34.2,
+    34.8,
+    33.2,
+    31.6,
+    30.8,
+    29.4,
+    25.7,
+    22.5
+   ],
+   "station": "Muscat (Muscat International Airport) (1991–2020 normals, extremes 1961–1990)",
+   "wiki": "Muscat"
+  },
+  {
+   "name": {
+    "en": "Panama City",
+    "sv": "Panama City"
+   },
+   "country": "PA",
+   "lat": 8.97,
+   "lon": -79.535,
+   "capital": true,
+   "pop": 1281000,
+   "months": [
+    26.8,
+    27.1,
+    27.5,
+    28.0,
+    27.6,
+    27.2,
+    27.2,
+    27.2,
+    26.9,
+    26.6,
+    26.6,
+    26.9
+   ],
+   "station": "Panama City (1991–2020)",
+   "wiki": "Panama City"
+  },
+  {
+   "name": {
+    "en": "Lima",
+    "sv": "Lima"
+   },
+   "country": "PE",
+   "lat": -12.046,
+   "lon": -77.052,
+   "capital": true,
+   "pop": 8012000,
+   "months": [
+    23.7,
+    24.6,
+    24.2,
+    22.2,
+    20.2,
+    18.6,
+    17.8,
+    17.3,
+    17.5,
+    18.5,
+    19.8,
+    21.6
+   ],
+   "station": "Lima (Jorge Chávez International Airport), elevation",
+   "wiki": "Lima"
+  },
+  {
+   "name": {
+    "en": "Port Moresby",
+    "sv": "Port Moresby"
+   },
+   "country": "PG",
+   "lat": -9.465,
+   "lon": 147.193,
+   "capital": true,
+   "pop": 283733,
+   "months": [
+    27.4,
+    27.3,
+    27.1,
+    27.0,
+    26.9,
+    26.1,
+    25.7,
+    26.1,
+    26.5,
+    27.5,
+    27.6,
+    27.8
+   ],
+   "station": "Port Moresby, Papua New Guinea",
+   "wiki": "Port Moresby"
+  },
+  {
+   "name": {
+    "en": "Manila",
+    "sv": "Manila"
+   },
+   "country": "PH",
+   "lat": 14.606,
+   "lon": 120.98,
+   "capital": true,
+   "pop": 11100000,
+   "months": [
+    26.9,
+    27.5,
+    28.7,
+    30.3,
+    30.3,
+    29.7,
+    28.7,
+    28.5,
+    28.4,
+    28.6,
+    28.3,
+    27.4
+   ],
+   "station": "Port Area, Manila (1991–2020 normals, extremes 1885–2024)",
+   "wiki": "Manila"
+  },
+  {
+   "name": {
+    "en": "Faisalabad",
+    "sv": "Faisalabad"
+   },
+   "country": "PK",
+   "lat": 31.412,
+   "lon": 73.108,
+   "capital": false,
+   "pop": 2617000,
+   "months": [
+    11.8,
+    14.8,
+    20.0,
+    26.2,
+    31.5,
+    33.5,
+    32.3,
+    31.5,
+    29.8,
+    25.2,
+    19.1,
+    13.7
+   ],
+   "station": "Faisalabad (1980-2015)",
+   "wiki": "Faisalabad"
+  },
+  {
+   "name": {
+    "en": "Gujranwala",
+    "sv": "Gujranwala"
+   },
+   "country": "PK",
+   "lat": 32.162,
+   "lon": 74.183,
+   "capital": false,
+   "pop": 1513000,
+   "months": [
+    12.2,
+    15.0,
+    20.3,
+    26.0,
+    31.0,
+    33.8,
+    31.4,
+    30.2,
+    29.5,
+    25.4,
+    18.6,
+    13.4
+   ],
+   "station": "Gujranwala",
+   "wiki": "Gujranwala"
+  },
+  {
+   "name": {
+    "en": "Islamabad",
+    "sv": "Islamabad"
+   },
+   "country": "PK",
+   "lat": 33.702,
+   "lon": 73.165,
+   "capital": true,
+   "pop": 780000,
+   "months": [
+    10.7,
+    13.4,
+    18.1,
+    23.6,
+    28.7,
+    31.4,
+    30.1,
+    29.1,
+    27.6,
+    23.3,
+    17.3,
+    12.5
+   ],
+   "station": "Islamabad (1991–2020 normals)",
+   "wiki": "Islamabad"
+  },
+  {
+   "name": {
+    "en": "Karachi",
+    "sv": "Karachi"
+   },
+   "country": "PK",
+   "lat": 24.872,
+   "lon": 66.988,
+   "capital": false,
+   "pop": 12130000,
+   "months": [
+    18.9,
+    21.7,
+    25.9,
+    29.4,
+    31.4,
+    32.2,
+    30.8,
+    29.6,
+    29.7,
+    29.4,
+    25.2,
+    20.9
+   ],
+   "station": "Karachi (1991–2020 normals)",
+   "wiki": "Karachi"
+  },
+  {
+   "name": {
+    "en": "Lahore",
+    "sv": "Lahore"
+   },
+   "country": "PK",
+   "lat": 31.562,
+   "lon": 74.348,
+   "capital": false,
+   "pop": 6577000,
+   "months": [
+    13.1,
+    16.5,
+    21.6,
+    27.7,
+    32.3,
+    33.2,
+    31.3,
+    30.8,
+    29.9,
+    26.3,
+    20.4,
+    15.1
+   ],
+   "station": "Lahore (1991–2020 normals, extremes 1931–present)",
+   "wiki": "Lahore"
+  },
+  {
+   "name": {
+    "en": "Multan",
+    "sv": "Multan"
+   },
+   "country": "PK",
+   "lat": 30.202,
+   "lon": 71.453,
+   "capital": false,
+   "pop": 1522000,
+   "months": [
+    12.7,
+    16.2,
+    21.5,
+    28.6,
+    33.4,
+    35.3,
+    34.1,
+    32.4,
+    31.0,
+    26.8,
+    20.3,
+    14.9
+   ],
+   "station": "Multan (1991–2020)",
+   "wiki": "Multan"
+  },
+  {
+   "name": {
+    "en": "Rawalpindi",
+    "sv": "Rawalpindi"
+   },
+   "country": "PK",
+   "lat": 33.602,
+   "lon": 73.038,
+   "capital": false,
+   "pop": 1858000,
+   "months": [
+    10.6,
+    12.9,
+    17.6,
+    23.2,
+    28.4,
+    31.1,
+    29.9,
+    28.8,
+    27.4,
+    22.7,
+    17.1,
+    12.3
+   ],
+   "station": "Rawalpindi",
+   "wiki": "Rawalpindi"
+  },
+  {
+   "name": {
+    "en": "Warsaw",
+    "sv": "Warszawa"
+   },
+   "country": "PL",
+   "lat": 52.252,
+   "lon": 20.998,
+   "capital": true,
+   "pop": 1707000,
+   "months": [
+    -1.5,
+    -0.4,
+    3.2,
+    9.2,
+    14.3,
+    17.7,
+    19.7,
+    19.1,
+    14.0,
+    8.7,
+    3.8,
+    -0.1
+   ],
+   "station": "Warsaw",
+   "wiki": "Warsaw"
+  },
+  {
+   "name": {
+    "en": "San Juan",
+    "sv": "San Juan"
+   },
+   "country": "PR",
+   "lat": 18.44,
+   "lon": -66.13,
+   "capital": false,
+   "pop": 2478905,
+   "months": [
+    25.3,
+    25.4,
+    25.9,
+    26.7,
+    27.6,
+    28.4,
+    28.4,
+    28.6,
+    28.6,
+    28.2,
+    26.9,
+    26.0
+   ],
+   "station": "San Juan, Puerto Rico (Luis Muñoz Marín International Airport), 1991–2020 normals",
+   "wiki": "San Juan, Puerto Rico"
+  },
+  {
+   "name": {
+    "en": "Lisbon",
+    "sv": "Lissabon"
+   },
+   "country": "PT",
+   "lat": 38.725,
+   "lon": -9.147,
+   "capital": true,
+   "pop": 2812000,
+   "months": [
+    11.8,
+    12.8,
+    14.9,
+    16.3,
+    18.8,
+    21.5,
+    23.2,
+    23.8,
+    22.1,
+    19.1,
+    15.0,
+    12.4
+   ],
+   "station": "Lisbon (Instituto Geofísico D. Luís) (1991–2020 normals, extremes 1854–present)",
+   "wiki": "Lisbon"
+  },
+  {
+   "name": {
+    "en": "Asunción",
+    "sv": "Asunción"
+   },
+   "country": "PY",
+   "lat": -25.294,
+   "lon": -57.643,
+   "capital": true,
+   "pop": 1870000,
+   "months": [
+    28.0,
+    26.9,
+    25.9,
+    23.2,
+    19.4,
+    18.3,
+    17.1,
+    19.6,
+    21.5,
+    24.1,
+    25.2,
+    26.9
+   ],
+   "station": "Asunción (1991–2020, extremes 1940–present)",
+   "wiki": "Asunción"
+  },
+  {
+   "name": {
+    "en": "Doha",
+    "sv": "Doha"
+   },
+   "country": "QA",
+   "lat": 25.287,
+   "lon": 51.533,
+   "capital": true,
+   "pop": 1450000,
+   "months": [
+    18.3,
+    19.4,
+    22.6,
+    27.4,
+    33.7,
+    36.4,
+    37.4,
+    36.6,
+    34.5,
+    31.0,
+    25.4,
+    20.6
+   ],
+   "station": "Doha (1992–2021, extremes 1962–2013)",
+   "wiki": "Doha"
+  },
+  {
+   "name": {
+    "en": "Bucharest",
+    "sv": "Bukarest"
+   },
+   "country": "RO",
+   "lat": 44.435,
+   "lon": 26.098,
+   "capital": true,
+   "pop": 1942000,
+   "months": [
+    -1.5,
+    0.6,
+    5.6,
+    11.4,
+    16.8,
+    21.1,
+    23.0,
+    22.4,
+    16.8,
+    10.7,
+    5.3,
+    0.0
+   ],
+   "station": "Bucharest Băneasa (1991–2020 normals, extremes 1929–present)",
+   "wiki": "Bucharest"
+  },
+  {
+   "name": {
+    "en": "Belgrade",
+    "sv": "Belgrad"
+   },
+   "country": "RS",
+   "lat": 44.821,
+   "lon": 20.466,
+   "capital": true,
+   "pop": 1099000,
+   "months": [
+    1.9,
+    3.8,
+    8.3,
+    13.6,
+    18.2,
+    21.9,
+    23.8,
+    23.8,
+    18.5,
+    13.3,
+    8.1,
+    3.0
+   ],
+   "station": "Belgrade (1991–2020, extremes 1920–present)",
+   "wiki": "Belgrade"
+  },
+  {
+   "name": {
+    "en": "Moscow",
+    "sv": "Moskva"
+   },
+   "country": "RU",
+   "lat": 55.754,
+   "lon": 37.614,
+   "capital": true,
+   "pop": 10452000,
+   "months": [
+    -9.3,
+    -7.7,
+    -2.2,
+    5.8,
+    13.1,
+    16.6,
+    18.2,
+    16.4,
+    11.1,
+    5.1,
+    -1.2,
+    -6.1
+   ],
+   "station": "Moscow",
+   "wiki": "Moscow"
+  },
+  {
+   "name": {
+    "en": "Saint Petersburg",
+    "sv": "Sankt Petersburg"
+   },
+   "country": "RU",
+   "lat": 59.941,
+   "lon": 30.314,
+   "capital": false,
+   "pop": 4553000,
+   "months": [
+    -4.8,
+    -5.0,
+    -1.0,
+    5.2,
+    11.5,
+    16.1,
+    19.1,
+    17.4,
+    12.4,
+    6.2,
+    0.9,
+    -2.5
+   ],
+   "station": "Saint Petersburg (1991–2020 normals, extremes 1743–present)",
+   "wiki": "Saint Petersburg"
+  },
+  {
+   "name": {
+    "en": "Kigali",
+    "sv": "Kigali"
+   },
+   "country": "RW",
+   "lat": -1.952,
+   "lon": 30.059,
+   "capital": true,
+   "pop": 860000,
+   "months": [
+    21.9,
+    22.0,
+    21.7,
+    21.5,
+    21.5,
+    21.3,
+    21.4,
+    22.3,
+    22.3,
+    21.9,
+    21.2,
+    21.5
+   ],
+   "station": "Kigali Airport (1991–2020)",
+   "wiki": "Kigali"
+  },
+  {
+   "name": {
+    "en": "Dammam",
+    "sv": "Dammam"
+   },
+   "country": "SA",
+   "lat": 26.43,
+   "lon": 50.098,
+   "capital": false,
+   "pop": 2054710,
+   "months": [
+    15.3,
+    17.1,
+    21.4,
+    26.9,
+    32.6,
+    35.8,
+    37.1,
+    36.3,
+    33.2,
+    28.8,
+    22.2,
+    17.0
+   ],
+   "station": "Dammam (1991–2020)",
+   "wiki": "Dammam"
+  },
+  {
+   "name": {
+    "en": "Jeddah",
+    "sv": "Jeddah"
+   },
+   "country": "SA",
+   "lat": 21.519,
+   "lon": 39.217,
+   "capital": false,
+   "pop": 3012000,
+   "months": [
+    23.4,
+    24.0,
+    25.5,
+    28.3,
+    30.7,
+    31.8,
+    33.2,
+    33.2,
+    31.9,
+    30.2,
+    27.6,
+    25.2
+   ],
+   "station": "Jeddah (1991–2020, extremes 1991-present)",
+   "wiki": "Jeddah"
+  },
+  {
+   "name": {
+    "en": "Riyadh",
+    "sv": "Riyadh"
+   },
+   "country": "SA",
+   "lat": 24.643,
+   "lon": 46.771,
+   "capital": true,
+   "pop": 4465000,
+   "months": [
+    14.6,
+    17.5,
+    21.5,
+    27.2,
+    33.0,
+    36.0,
+    36.8,
+    36.9,
+    33.7,
+    28.5,
+    21.4,
+    16.4
+   ],
+   "station": "Riyadh Old (1991–2020 normals)",
+   "wiki": "Riyadh"
+  },
+  {
+   "name": {
+    "en": "Honiara",
+    "sv": "Honiara"
+   },
+   "country": "SB",
+   "lat": -9.438,
+   "lon": 159.95,
+   "capital": true,
+   "pop": 76328,
+   "months": [
+    27.6,
+    27.5,
+    27.4,
+    27.3,
+    27.3,
+    26.9,
+    26.7,
+    26.6,
+    26.9,
+    27.0,
+    27.3,
+    27.5
+   ],
+   "station": "Honiara International Airport (1991–2020)",
+   "wiki": "Honiara"
+  },
+  {
+   "name": {
+    "en": "Victoria",
+    "sv": "Victoria"
+   },
+   "country": "SC",
+   "lat": -4.617,
+   "lon": 55.45,
+   "capital": true,
+   "pop": 33576,
+   "months": [
+    27.1,
+    27.8,
+    28.2,
+    28.5,
+    28.2,
+    27.1,
+    26.3,
+    26.3,
+    26.8,
+    27.2,
+    27.3,
+    27.3
+   ],
+   "station": "Victoria (Seychelles International Airport) 1991–2020",
+   "wiki": "Victoria, Seychelles"
+  },
+  {
+   "name": {
+    "en": "Khartoum",
+    "sv": "Khartoum"
+   },
+   "country": "SD",
+   "lat": 15.59,
+   "lon": 32.532,
+   "capital": true,
+   "pop": 4754000,
+   "months": [
+    23.6,
+    25.9,
+    29.1,
+    32.8,
+    35.0,
+    34.9,
+    32.7,
+    31.1,
+    32.7,
+    32.9,
+    28.8,
+    25.0
+   ],
+   "station": "Khartoum (1991–2020)",
+   "wiki": "Khartoum"
+  },
+  {
+   "name": {
+    "en": "Stockholm",
+    "sv": "Stockholm"
+   },
+   "country": "SE",
+   "lat": 59.353,
+   "lon": 18.095,
+   "capital": true,
+   "pop": 1264000,
+   "months": [
+    -1.0,
+    -1.0,
+    1.6,
+    6.3,
+    11.4,
+    15.7,
+    18.7,
+    17.7,
+    13.1,
+    7.7,
+    3.6,
+    0.6
+   ],
+   "station": "Stockholm (Observatorielunden), 1991–2020 normals, extremes since 1901",
+   "wiki": "Stockholm"
+  },
+  {
+   "name": {
+    "en": "Ljubljana",
+    "sv": "Ljubljana"
+   },
+   "country": "SI",
+   "lat": 46.055,
+   "lon": 14.515,
+   "capital": true,
+   "pop": 314807,
+   "months": [
+    -1.1,
+    0.3,
+    4.6,
+    9.5,
+    14.3,
+    18.3,
+    19.7,
+    19.2,
+    14.1,
+    9.5,
+    4.6,
+    -0.5
+   ],
+   "station": "London}}",
+   "wiki": "Ljubljana"
+  },
+  {
+   "name": {
+    "en": "Bratislava",
+    "sv": "Bratislava"
+   },
+   "country": "SK",
+   "lat": 48.15,
+   "lon": 17.117,
+   "capital": true,
+   "pop": 423737,
+   "months": [
+    0.3,
+    1.9,
+    6.1,
+    11.7,
+    16.2,
+    20.2,
+    22.0,
+    21.5,
+    16.2,
+    10.7,
+    5.7,
+    1.1
+   ],
+   "station": "Bratislava Airport (1991–2020 normals, extremes 1951–present)",
+   "wiki": "Bratislava"
+  },
+  {
+   "name": {
+    "en": "Freetown",
+    "sv": "Freetown"
+   },
+   "country": "SL",
+   "lat": 8.472,
+   "lon": -13.236,
+   "capital": true,
+   "pop": 827000,
+   "months": [
+    27.3,
+    27.6,
+    28.1,
+    28.5,
+    28.3,
+    27.4,
+    26.3,
+    25.9,
+    26.4,
+    27.1,
+    27.7,
+    27.5
+   ],
+   "station": "Freetown, Sierra Leone (1961–1990, extremes 1947–1990)",
+   "wiki": "Freetown"
+  },
+  {
+   "name": {
+    "en": "San Marino",
+    "sv": "San Marino"
+   },
+   "country": "SM",
+   "lat": 43.936,
+   "lon": 12.442,
+   "capital": true,
+   "pop": 29579,
+   "months": [
+    4.2,
+    4.7,
+    7.3,
+    11.6,
+    15.7,
+    20.8,
+    23.5,
+    22.5,
+    17.5,
+    13.0,
+    8.6,
+    5.2
+   ],
+   "station": "San Marino (2006–2023)",
+   "wiki": "San Marino"
+  },
+  {
+   "name": {
+    "en": "Dakar",
+    "sv": "Dakar"
+   },
+   "country": "SN",
+   "lat": 14.718,
+   "lon": -17.475,
+   "capital": true,
+   "pop": 2604000,
+   "months": [
+    22.2,
+    21.6,
+    21.8,
+    22.1,
+    23.4,
+    26.1,
+    27.6,
+    27.9,
+    28.0,
+    28.4,
+    26.8,
+    24.4
+   ],
+   "station": "Dakar (1991–2020)",
+   "wiki": "Dakar"
+  },
+  {
+   "name": {
+    "en": "Mogadishu",
+    "sv": "Mogadishu"
+   },
+   "country": "SO",
+   "lat": 2.069,
+   "lon": 45.365,
+   "capital": true,
+   "pop": 1100000,
+   "months": [
+    26.6,
+    26.9,
+    28.0,
+    28.9,
+    28.2,
+    26.7,
+    25.4,
+    25.9,
+    26.5,
+    27.3,
+    27.5,
+    26.9
+   ],
+   "station": "Mogadishu",
+   "wiki": "Mogadishu"
+  },
+  {
+   "name": {
+    "en": "Paramaribo",
+    "sv": "Paramaribo"
+   },
+   "country": "SR",
+   "lat": 5.835,
+   "lon": -55.167,
+   "capital": true,
+   "pop": 254169,
+   "months": [
+    27.1,
+    27.3,
+    27.7,
+    27.9,
+    27.6,
+    27.4,
+    27.8,
+    28.7,
+    29.3,
+    29.3,
+    28.5,
+    27.5
+   ],
+   "station": "Paramaribo (Zorg en Hoop Airport) (1991–2020)",
+   "wiki": "Paramaribo"
+  },
+  {
+   "name": {
+    "en": "São Tomé",
+    "sv": "São Tomé"
+   },
+   "country": "ST",
+   "lat": 0.333,
+   "lon": 6.733,
+   "capital": true,
+   "pop": 88219,
+   "months": [
+    25.9,
+    26.2,
+    26.4,
+    26.4,
+    26.0,
+    24.7,
+    23.8,
+    24.1,
+    25.0,
+    25.2,
+    25.5,
+    25.6
+   ],
+   "station": "São Tomé (São Tomé International Airport)",
+   "wiki": "São Tomé"
+  },
+  {
+   "name": {
+    "en": "San Salvador",
+    "sv": "San Salvador"
+   },
+   "country": "SV",
+   "lat": 13.712,
+   "lon": -89.205,
+   "capital": true,
+   "pop": 1433000,
+   "months": [
+    23.1,
+    23.9,
+    24.7,
+    25.4,
+    24.9,
+    24.3,
+    24.3,
+    24.2,
+    23.7,
+    23.6,
+    23.3,
+    23.1
+   ],
+   "station": "San Salvador (Ilopango International Airport) 1991–2020, extremes 1957–present",
+   "wiki": "San Salvador"
+  },
+  {
+   "name": {
+    "en": "Aleppo",
+    "sv": "Aleppo"
+   },
+   "country": "SY",
+   "lat": 36.232,
+   "lon": 37.168,
+   "capital": false,
+   "pop": 2738000,
+   "months": [
+    6.6,
+    8.1,
+    11.9,
+    16.6,
+    22.2,
+    27.0,
+    29.8,
+    29.8,
+    26.5,
+    20.9,
+    13.1,
+    8.0
+   ],
+   "station": "Aleppo (Aleppo International Airport)",
+   "wiki": "Aleppo"
+  },
+  {
+   "name": {
+    "en": "Damascus",
+    "sv": "Damaskus"
+   },
+   "country": "SY",
+   "lat": 33.502,
+   "lon": 36.298,
+   "capital": true,
+   "pop": 2466000,
+   "months": [
+    5.9,
+    7.8,
+    11.0,
+    15.5,
+    20.2,
+    24.4,
+    26.3,
+    26.0,
+    23.2,
+    18.1,
+    11.8,
+    7.2
+   ],
+   "station": "Damascus (Damascus International Airport), 1991–2020 normals",
+   "wiki": "Damascus"
+  },
+  {
+   "name": {
+    "en": "Mbabane",
+    "sv": "Mbabane"
+   },
+   "country": "SZ",
+   "lat": -26.317,
+   "lon": 31.133,
+   "capital": true,
+   "pop": 90138,
+   "months": [
+    20.4,
+    20.0,
+    19.5,
+    17.5,
+    14.9,
+    12.6,
+    12.5,
+    14.5,
+    16.8,
+    18.1,
+    18.9,
+    19.9
+   ],
+   "station": "Mbabane (1991-2020 normals, extremes 1957-present)",
+   "wiki": "Mbabane"
+  },
+  {
+   "name": {
+    "en": "N'Djamena",
+    "sv": "N'Djamena"
+   },
+   "country": "TD",
+   "lat": 12.115,
+   "lon": 15.047,
+   "capital": true,
+   "pop": 989000,
+   "months": [
+    23.6,
+    26.8,
+    31.1,
+    34.1,
+    34.2,
+    31.9,
+    28.8,
+    27.3,
+    28.6,
+    30.1,
+    28.1,
+    24.4
+   ],
+   "station": "N'Djamena (1991–2020, extremes 1985–present)",
+   "wiki": "N'Djamena"
+  },
+  {
+   "name": {
+    "en": "Lomé",
+    "sv": "Lomé"
+   },
+   "country": "TG",
+   "lat": 6.134,
+   "lon": 1.221,
+   "capital": true,
+   "pop": 1452000,
+   "months": [
+    28.4,
+    29.4,
+    29.6,
+    29.3,
+    28.6,
+    27.3,
+    26.5,
+    26.2,
+    26.9,
+    27.7,
+    28.8,
+    28.8
+   ],
+   "station": "Lomé (Lomé Airport) 1991-2020 normals, extremes 1892-present",
+   "wiki": "Lomé"
+  },
+  {
+   "name": {
+    "en": "Bangkok",
+    "sv": "Bangkok"
+   },
+   "country": "TH",
+   "lat": 13.752,
+   "lon": 100.515,
+   "capital": true,
+   "pop": 6704000,
+   "months": [
+    27.4,
+    28.6,
+    29.7,
+    30.7,
+    30.3,
+    29.7,
+    29.2,
+    29.2,
+    28.6,
+    28.4,
+    28.4,
+    27.3
+   ],
+   "station": "Thailand",
+   "wiki": "Bangkok"
+  },
+  {
+   "name": {
+    "en": "Dushanbe",
+    "sv": "Dusjanbe"
+   },
+   "country": "TJ",
+   "lat": 38.56,
+   "lon": 68.774,
+   "capital": true,
+   "pop": 1086244,
+   "months": [
+    3.1,
+    5.0,
+    10.5,
+    15.8,
+    20.1,
+    25.1,
+    27.4,
+    26.0,
+    21.2,
+    14.7,
+    9.0,
+    4.6
+   ],
+   "station": "Dushanbe (1991–2020, extremes 1926–present)",
+   "wiki": "Dushanbe"
+  },
+  {
+   "name": {
+    "en": "Dili",
+    "sv": "Dili"
+   },
+   "country": "TL",
+   "lat": -8.559,
+   "lon": 125.579,
+   "capital": true,
+   "pop": 234331,
+   "months": [
+    27.7,
+    27.5,
+    27.4,
+    27.7,
+    27.6,
+    26.8,
+    26.2,
+    26.1,
+    26.7,
+    27.6,
+    28.3,
+    28.1
+   ],
+   "station": "Dili (Presidente Nicolau Lobato International Airport) 1991–2020 normals, extremes 1950–present",
+   "wiki": "Dili"
+  },
+  {
+   "name": {
+    "en": "Ashgabat",
+    "sv": "Asjchabad"
+   },
+   "country": "TM",
+   "lat": 37.95,
+   "lon": 58.383,
+   "capital": true,
+   "pop": 727700,
+   "months": [
+    3.9,
+    5.7,
+    11.1,
+    17.6,
+    24.1,
+    29.6,
+    31.7,
+    30.0,
+    24.3,
+    17.1,
+    9.7,
+    5.0
+   ],
+   "station": "Ashgabat (1991–2020, extremes 1893–present)",
+   "wiki": "Ashgabat"
+  },
+  {
+   "name": {
+    "en": "Tunis",
+    "sv": "Tunis"
+   },
+   "country": "TN",
+   "lat": 36.803,
+   "lon": 10.18,
+   "capital": true,
+   "pop": 2412500,
+   "months": [
+    12.3,
+    12.5,
+    14.6,
+    17.2,
+    21.0,
+    25.1,
+    28.1,
+    28.7,
+    25.6,
+    22.0,
+    17.2,
+    13.5
+   ],
+   "station": "Tunis (Tunis–Carthage International Airport) 1991–2020, extremes 1943—present",
+   "wiki": "Tunis"
+  },
+  {
+   "name": {
+    "en": "Nuku'alofa",
+    "sv": "Nuku'alofa"
+   },
+   "country": "TO",
+   "lat": -21.139,
+   "lon": -175.221,
+   "capital": true,
+   "pop": 42620,
+   "months": [
+    26.4,
+    26.8,
+    26.6,
+    25.3,
+    23.6,
+    22.7,
+    21.5,
+    21.5,
+    22.0,
+    23.1,
+    24.4,
+    25.6
+   ],
+   "station": "Nukuʻalofa (Elevation: 2m)",
+   "wiki": "Nukuʻalofa"
+  },
+  {
+   "name": {
+    "en": "Ankara",
+    "sv": "Ankara"
+   },
+   "country": "TR",
+   "lat": 39.929,
+   "lon": 32.862,
+   "capital": true,
+   "pop": 3716000,
+   "months": [
+    0.9,
+    2.7,
+    6.7,
+    11.5,
+    16.5,
+    20.6,
+    24.2,
+    24.3,
+    19.6,
+    13.9,
+    7.3,
+    2.8
+   ],
+   "station": "Ankara",
+   "wiki": "Ankara"
+  },
+  {
+   "name": {
+    "en": "Istanbul",
+    "sv": "Istanbul"
+   },
+   "country": "TR",
+   "lat": 41.107,
+   "lon": 29.008,
+   "capital": false,
+   "pop": 10061000,
+   "months": [
+    5.9,
+    6.1,
+    8.0,
+    11.5,
+    16.3,
+    21.1,
+    23.7,
+    24.2,
+    20.5,
+    16.2,
+    11.7,
+    7.9
+   ],
+   "station": "Kireçburnu (normals 1991–2020, precipitation days and sunshine 1981–2010; see",
+   "wiki": "Istanbul"
+  },
+  {
+   "name": {
+    "en": "İzmir",
+    "sv": "Izmir"
+   },
+   "country": "TR",
+   "lat": 38.438,
+   "lon": 27.15,
+   "capital": false,
+   "pop": 2587000,
+   "months": [
+    9.0,
+    9.9,
+    12.4,
+    16.2,
+    21.1,
+    26.0,
+    28.6,
+    28.5,
+    24.2,
+    19.5,
+    14.4,
+    10.5
+   ],
+   "station": "İzmir (1991–2020, extremes 1938–present)",
+   "wiki": "İzmir"
+  },
+  {
+   "name": {
+    "en": "Port of Spain",
+    "sv": "Port of Spain"
+   },
+   "country": "TT",
+   "lat": 10.652,
+   "lon": -61.517,
+   "capital": true,
+   "pop": 294934,
+   "months": [
+    26.6,
+    26.7,
+    27.3,
+    28.2,
+    28.5,
+    28.0,
+    28.0,
+    28.2,
+    28.5,
+    28.3,
+    27.7,
+    27.0
+   ],
+   "station": "Port of Spain (Piarco International Airport) (1991-2020 normals, extremes 1961-2020)",
+   "wiki": "Port of Spain"
+  },
+  {
+   "name": {
+    "en": "Kaohsiung",
+    "sv": "Kaohsiung"
+   },
+   "country": "TW",
+   "lat": 22.633,
+   "lon": 120.267,
+   "capital": false,
+   "pop": 2769072,
+   "months": [
+    19.7,
+    20.7,
+    23.0,
+    25.7,
+    27.8,
+    28.9,
+    29.4,
+    28.9,
+    28.5,
+    26.9,
+    24.5,
+    21.2
+   ],
+   "station": "Kaohsiung City (1991–2020 normals, extremes 1931–present)",
+   "wiki": "Kaohsiung"
+  },
+  {
+   "name": {
+    "en": "Taichung",
+    "sv": "Taichung"
+   },
+   "country": "TW",
+   "lat": 24.152,
+   "lon": 120.682,
+   "capital": false,
+   "pop": 2629323,
+   "months": [
+    17.0,
+    17.7,
+    20.1,
+    23.5,
+    26.4,
+    28.1,
+    28.9,
+    28.4,
+    27.8,
+    25.5,
+    22.6,
+    18.7
+   ],
+   "station": "Taichung (1991–2020 normals, extremes 1897–present）",
+   "wiki": "Taichung"
+  },
+  {
+   "name": {
+    "en": "Tainan",
+    "sv": "Tainan"
+   },
+   "country": "TW",
+   "lat": 23.0,
+   "lon": 120.2,
+   "capital": false,
+   "pop": 1876312,
+   "months": [
+    17.8,
+    18.9,
+    21.6,
+    24.9,
+    27.5,
+    28.9,
+    29.4,
+    28.9,
+    28.6,
+    26.3,
+    23.4,
+    19.6
+   ],
+   "station": "Tainan (1991–2020 normals, extremes 1897–present）",
+   "wiki": "Tainan"
+  },
+  {
+   "name": {
+    "en": "Taipei",
+    "sv": "Taipei"
+   },
+   "country": "TW",
+   "lat": 25.036,
+   "lon": 121.568,
+   "capital": true,
+   "pop": 6900273,
+   "months": [
+    16.4,
+    16.9,
+    18.8,
+    22.3,
+    25.6,
+    28.2,
+    29.9,
+    29.5,
+    27.7,
+    24.6,
+    21.9,
+    18.2
+   ],
+   "station": "Taipei (1991&ndash;2020 normals, extremes 1897&ndash;present)",
+   "wiki": "Taipei"
+  },
+  {
+   "name": {
+    "en": "Dar es Salaam",
+    "sv": "Dar es-Salaam"
+   },
+   "country": "TZ",
+   "lat": -6.798,
+   "lon": 39.266,
+   "capital": true,
+   "pop": 2930000,
+   "months": [
+    28.2,
+    28.2,
+    27.7,
+    26.7,
+    26.0,
+    24.6,
+    23.8,
+    24.1,
+    24.9,
+    26.1,
+    26.9,
+    27.9
+   ],
+   "station": "Dar es Salaam (Julius Nyerere International Airport) 1991–2020",
+   "wiki": "Dar es Salaam"
+  },
+  {
+   "name": {
+    "en": "Kyiv",
+    "sv": "Kiev"
+   },
+   "country": "UA",
+   "lat": 50.435,
+   "lon": 30.515,
+   "capital": true,
+   "pop": 2709000,
+   "months": [
+    -3.2,
+    -2.3,
+    2.5,
+    10.0,
+    15.8,
+    19.5,
+    21.3,
+    20.5,
+    14.9,
+    8.6,
+    2.6,
+    -1.8
+   ],
+   "station": "Kyiv (1991–2020, extremes 1881–present)",
+   "wiki": "Kyiv"
+  },
+  {
+   "name": {
+    "en": "Kampala",
+    "sv": "Kampala"
+   },
+   "country": "UG",
+   "lat": 0.319,
+   "lon": 32.581,
+   "capital": true,
+   "pop": 1420000,
+   "months": [
+    22.0,
+    22.5,
+    22.3,
+    21.8,
+    21.5,
+    21.2,
+    20.7,
+    20.8,
+    21.4,
+    21.6,
+    21.7,
+    21.9
+   ],
+   "station": "Kampala (Makerere University) (1991–2020 normals, extremes 1950–present)",
+   "wiki": "Kampala"
+  },
+  {
+   "name": {
+    "en": "Atlanta",
+    "sv": "Atlanta"
+   },
+   "country": "US",
+   "lat": 33.832,
+   "lon": -84.402,
+   "capital": false,
+   "pop": 4506000,
+   "months": [
+    7.1,
+    9.2,
+    13.1,
+    17.3,
+    21.8,
+    25.5,
+    27.2,
+    26.8,
+    23.8,
+    18.2,
+    12.3,
+    8.5
+   ],
+   "station": "Atlanta",
+   "wiki": "Atlanta"
+  },
+  {
+   "name": {
+    "en": "Baltimore",
+    "sv": "Baltimore"
+   },
+   "country": "US",
+   "lat": 39.302,
+   "lon": -76.622,
+   "capital": false,
+   "pop": 2255000,
+   "months": [
+    1.3,
+    2.6,
+    6.8,
+    12.8,
+    18.0,
+    23.1,
+    25.7,
+    24.6,
+    20.7,
+    14.1,
+    8.3,
+    3.7
+   ],
+   "station": "Baltimore (Baltimore/Washington International Airport) 1991−2020 normals",
+   "wiki": "Baltimore"
+  },
+  {
+   "name": {
+    "en": "Boston",
+    "sv": "Boston"
+   },
+   "country": "US",
+   "lat": 42.332,
+   "lon": -71.072,
+   "capital": false,
+   "pop": 4467000,
+   "months": [
+    -1.2,
+    -0.1,
+    3.5,
+    9.2,
+    14.7,
+    20.0,
+    23.4,
+    22.6,
+    18.7,
+    12.7,
+    7.1,
+    2.1
+   ],
+   "station": "Boston, Massachusetts",
+   "wiki": "Boston"
+  },
+  {
+   "name": {
+    "en": "Chicago",
+    "sv": "Chicago"
+   },
+   "country": "US",
+   "lat": 41.832,
+   "lon": -87.752,
+   "capital": false,
+   "pop": 8990000,
+   "months": [
+    -3.2,
+    -1.2,
+    4.4,
+    10.5,
+    16.6,
+    22.2,
+    24.8,
+    23.9,
+    19.9,
+    12.9,
+    5.8,
+    -0.3
+   ],
+   "station": "Chicago (Midway International Airport), 1991–2020 normals",
+   "wiki": "Chicago"
+  },
+  {
+   "name": {
+    "en": "Cincinnati",
+    "sv": "Cincinnati"
+   },
+   "country": "US",
+   "lat": 39.164,
+   "lon": -84.459,
+   "capital": false,
+   "pop": 1636000,
+   "months": [
+    -0.3,
+    1.5,
+    6.4,
+    12.6,
+    17.8,
+    22.4,
+    24.4,
+    23.8,
+    20.1,
+    13.4,
+    6.9,
+    2.0
+   ],
+   "station": "Cincinnati",
+   "wiki": "Cincinnati"
+  },
+  {
+   "name": {
+    "en": "Cleveland",
+    "sv": "Cleveland"
+   },
+   "country": "US",
+   "lat": 41.472,
+   "lon": -81.697,
+   "capital": false,
+   "pop": 1890000,
+   "months": [
+    -1.6,
+    -0.5,
+    3.8,
+    10.2,
+    16.2,
+    21.3,
+    23.6,
+    22.8,
+    19.1,
+    12.8,
+    6.7,
+    1.3
+   ],
+   "station": "Cleveland",
+   "wiki": "Cleveland"
+  },
+  {
+   "name": {
+    "en": "Dallas",
+    "sv": "Dallas"
+   },
+   "country": "US",
+   "lat": 32.822,
+   "lon": -96.842,
+   "capital": false,
+   "pop": 4798000,
+   "months": [
+    8.8,
+    11.1,
+    15.3,
+    19.5,
+    24.1,
+    28.5,
+    30.7,
+    30.7,
+    26.7,
+    20.6,
+    14.3,
+    9.7
+   ],
+   "station": "Dallas",
+   "wiki": "Dallas"
+  },
+  {
+   "name": {
+    "en": "Denver",
+    "sv": "Denver"
+   },
+   "country": "US",
+   "lat": 39.741,
+   "lon": -104.986,
+   "capital": false,
+   "pop": 2313000,
+   "months": [
+    1.6,
+    1.9,
+    6.5,
+    10.1,
+    15.2,
+    21.4,
+    24.8,
+    23.8,
+    19.0,
+    11.5,
+    5.4,
+    1.1
+   ],
+   "station": "Denver Water Department (elevation 5225 ft), 1991–2020 normals, extremes 1997–present",
+   "wiki": "Denver"
+  },
+  {
+   "name": {
+    "en": "Detroit",
+    "sv": "Detroit"
+   },
+   "country": "US",
+   "lat": 42.332,
+   "lon": -83.082,
+   "capital": false,
+   "pop": 4101000,
+   "months": [
+    -3.4,
+    -2.2,
+    2.9,
+    9.4,
+    15.7,
+    21.1,
+    23.4,
+    22.4,
+    18.3,
+    11.7,
+    5.1,
+    -0.4
+   ],
+   "station": "Detroit (DTW), 1991–2020 normals",
+   "wiki": "Detroit"
+  },
+  {
+   "name": {
+    "en": "Houston",
+    "sv": "Houston"
+   },
+   "country": "US",
+   "lat": 29.822,
+   "lon": -95.342,
+   "capital": false,
+   "pop": 4459000,
+   "months": [
+    12.8,
+    14.9,
+    18.2,
+    21.4,
+    25.3,
+    28.3,
+    29.3,
+    29.5,
+    27.3,
+    22.8,
+    17.4,
+    13.8
+   ],
+   "station": "Houston (William P. Hobby Airport), 1991–2020 normals, extremes 1930–present",
+   "wiki": "Houston"
+  },
+  {
+   "name": {
+    "en": "Las Vegas",
+    "sv": "Las Vegas"
+   },
+   "country": "US",
+   "lat": 36.212,
+   "lon": -115.222,
+   "capital": false,
+   "pop": 1823000,
+   "months": [
+    9.7,
+    11.9,
+    16.0,
+    19.8,
+    25.2,
+    30.9,
+    34.0,
+    33.2,
+    28.7,
+    21.3,
+    14.0,
+    9.0
+   ],
+   "station": "Harry Reid International Airport (Paradise, Nevada), 1991–2020 normals",
+   "wiki": "Las Vegas"
+  },
+  {
+   "name": {
+    "en": "Los Angeles",
+    "sv": "Los Angeles"
+   },
+   "country": "US",
+   "lat": 33.992,
+   "lon": -118.182,
+   "capital": false,
+   "pop": 12500000,
+   "months": [
+    14.7,
+    15.0,
+    16.2,
+    17.6,
+    18.8,
+    20.7,
+    22.9,
+    23.7,
+    23.1,
+    20.7,
+    17.2,
+    14.3
+   ],
+   "station": "Los Angeles (Dodger Stadium",
+   "wiki": "Los Angeles"
+  },
+  {
+   "name": {
+    "en": "Miami",
+    "sv": "Miami"
+   },
+   "country": "US",
+   "lat": 25.79,
+   "lon": -80.226,
+   "capital": false,
+   "pop": 5585000,
+   "months": [
+    20.3,
+    21.5,
+    22.8,
+    24.8,
+    26.7,
+    28.2,
+    28.9,
+    29.0,
+    28.3,
+    26.7,
+    23.8,
+    21.8
+   ],
+   "station": "Miami International Airport, 1991−2020 normals",
+   "wiki": "Miami"
+  },
+  {
+   "name": {
+    "en": "Minneapolis",
+    "sv": "Minneapolis"
+   },
+   "country": "US",
+   "lat": 44.982,
+   "lon": -93.254,
+   "capital": false,
+   "pop": 2616000,
+   "months": [
+    -8.8,
+    -6.3,
+    0.7,
+    8.4,
+    15.3,
+    20.9,
+    23.5,
+    22.1,
+    17.5,
+    9.7,
+    1.6,
+    -5.6
+   ],
+   "station": "Minneapolis–Saint Paul International Airport, Minnesota (1991–2020 normals",
+   "wiki": "Minneapolis"
+  },
+  {
+   "name": {
+    "en": "Philadelphia",
+    "sv": "Philadelphia"
+   },
+   "country": "US",
+   "lat": 40.002,
+   "lon": -75.172,
+   "capital": false,
+   "pop": 5492000,
+   "months": [
+    0.9,
+    2.2,
+    6.4,
+    12.5,
+    17.9,
+    23.1,
+    25.9,
+    24.9,
+    21.1,
+    14.6,
+    8.6,
+    3.7
+   ],
+   "station": "Philadelphia",
+   "wiki": "Philadelphia"
+  },
+  {
+   "name": {
+    "en": "Phoenix",
+    "sv": "Phoenix"
+   },
+   "country": "US",
+   "lat": 33.542,
+   "lon": -112.072,
+   "capital": false,
+   "pop": 3551000,
+   "months": [
+    13.8,
+    15.5,
+    19.1,
+    22.9,
+    27.8,
+    33.0,
+    35.3,
+    34.7,
+    31.8,
+    25.2,
+    18.4,
+    13.2
+   ],
+   "station": "",
+   "wiki": "Phoenix, Arizona"
+  },
+  {
+   "name": {
+    "en": "Pittsburgh",
+    "sv": "Pittsburgh"
+   },
+   "country": "US",
+   "lat": 40.432,
+   "lon": -80.002,
+   "capital": false,
+   "pop": 1838000,
+   "months": [
+    -1.8,
+    -0.3,
+    4.3,
+    10.8,
+    16.2,
+    20.8,
+    22.9,
+    22.1,
+    18.3,
+    11.9,
+    5.9,
+    0.9
+   ],
+   "station": "Pittsburgh (Pittsburgh International Airport), 1991–2020 normals",
+   "wiki": "Pittsburgh"
+  },
+  {
+   "name": {
+    "en": "Sacramento",
+    "sv": "Sacramento"
+   },
+   "country": "US",
+   "lat": 38.577,
+   "lon": -121.472,
+   "capital": false,
+   "pop": 1604000,
+   "months": [
+    8.7,
+    10.8,
+    13.0,
+    15.3,
+    18.9,
+    22.3,
+    24.4,
+    24.1,
+    22.5,
+    18.1,
+    12.2,
+    8.5
+   ],
+   "station": "Sacramento, California (Sacramento Executive Airport), 1991–2020 normals",
+   "wiki": "Sacramento, California"
+  },
+  {
+   "name": {
+    "en": "San Bernardino",
+    "sv": "San Bernardino"
+   },
+   "country": "US",
+   "lat": 34.122,
+   "lon": -117.302,
+   "capital": false,
+   "pop": 1745000,
+   "months": [
+    13.1,
+    13.6,
+    15.1,
+    17.5,
+    20.5,
+    23.5,
+    26.6,
+    27.1,
+    24.9,
+    20.6,
+    15.5,
+    12.4
+   ],
+   "station": "San Bernardino, California, 1981–2010 normals, extremes 1893–2004",
+   "wiki": "San Bernardino, California"
+  },
+  {
+   "name": {
+    "en": "San Diego",
+    "sv": "San Diego"
+   },
+   "country": "US",
+   "lat": 32.822,
+   "lon": -117.182,
+   "capital": false,
+   "pop": 2916000,
+   "months": [
+    14.7,
+    15.0,
+    15.9,
+    17.2,
+    18.2,
+    19.6,
+    21.5,
+    22.4,
+    22.1,
+    20.1,
+    17.1,
+    14.4
+   ],
+   "station": "",
+   "wiki": "San Diego"
+  },
+  {
+   "name": {
+    "en": "San Francisco",
+    "sv": "San Francisco"
+   },
+   "country": "US",
+   "lat": 37.769,
+   "lon": -122.417,
+   "capital": false,
+   "pop": 3450000,
+   "months": [
+    11.2,
+    12.3,
+    13.1,
+    13.6,
+    14.3,
+    15.4,
+    15.7,
+    16.5,
+    17.2,
+    16.7,
+    14.0,
+    11.4
+   ],
+   "station": "San Francisco (downtown)",
+   "wiki": "San Francisco"
+  },
+  {
+   "name": {
+    "en": "San Jose",
+    "sv": "San Jos"
+   },
+   "country": "US",
+   "lat": 37.302,
+   "lon": -121.852,
+   "capital": false,
+   "pop": 1668000,
+   "months": [
+    10.4,
+    11.8,
+    13.4,
+    14.9,
+    17.2,
+    19.6,
+    20.8,
+    21.1,
+    20.6,
+    17.9,
+    13.3,
+    10.3
+   ],
+   "station": "San Jose International Airport (KSJC), California (1991–2020 normals, extremes 1893–present)",
+   "wiki": "San Jose, California"
+  },
+  {
+   "name": {
+    "en": "Seattle",
+    "sv": "Seattle"
+   },
+   "country": "US",
+   "lat": 47.572,
+   "lon": -122.342,
+   "capital": false,
+   "pop": 3074000,
+   "months": [
+    6.0,
+    6.7,
+    8.4,
+    10.7,
+    14.2,
+    16.7,
+    19.5,
+    19.7,
+    17.0,
+    12.1,
+    8.1,
+    5.6
+   ],
+   "station": "Seattle (SeaTac Airport), 1991–2020 normals",
+   "wiki": "Seattle"
+  },
+  {
+   "name": {
+    "en": "St. Louis",
+    "sv": "Saint Louis"
+   },
+   "country": "US",
+   "lat": 38.637,
+   "lon": -90.242,
+   "capital": false,
+   "pop": 2199000,
+   "months": [
+    0.1,
+    2.6,
+    8.1,
+    14.2,
+    19.7,
+    24.7,
+    26.9,
+    26.0,
+    21.7,
+    15.1,
+    8.1,
+    2.5
+   ],
+   "station": "St. Louis, Missouri",
+   "wiki": "St. Louis"
+  },
+  {
+   "name": {
+    "en": "Tampa",
+    "sv": "Tampa"
+   },
+   "country": "US",
+   "lat": 27.949,
+   "lon": -82.461,
+   "capital": false,
+   "pop": 2314000,
+   "months": [
+    16.7,
+    18.2,
+    20.3,
+    23.3,
+    26.4,
+    28.3,
+    28.8,
+    28.9,
+    28.2,
+    25.2,
+    21.0,
+    18.3
+   ],
+   "station": "Tampa, Florida",
+   "wiki": "Tampa, Florida"
+  },
+  {
+   "name": {
+    "en": "Montevideo",
+    "sv": "Montevideo"
+   },
+   "country": "UY",
+   "lat": -34.856,
+   "lon": -56.173,
+   "capital": true,
+   "pop": 1513000,
+   "months": [
+    23.3,
+    22.8,
+    21.2,
+    18.1,
+    14.8,
+    11.9,
+    11.0,
+    12.6,
+    13.9,
+    16.5,
+    19.2,
+    21.8
+   ],
+   "station": "Montevideo",
+   "wiki": "Montevideo"
+  },
+  {
+   "name": {
+    "en": "Tashkent",
+    "sv": "Tasjkent"
+   },
+   "country": "UZ",
+   "lat": 41.314,
+   "lon": 69.293,
+   "capital": true,
+   "pop": 2184000,
+   "months": [
+    2.3,
+    4.2,
+    10.2,
+    15.9,
+    21.1,
+    26.2,
+    28.3,
+    26.6,
+    21.0,
+    14.4,
+    8.1,
+    3.5
+   ],
+   "station": "Tashkent (1991–2020 normals, extremes 1867–present)",
+   "wiki": "Tashkent"
+  },
+  {
+   "name": {
+    "en": "Kingstown",
+    "sv": "Kingstown"
+   },
+   "country": "VC",
+   "lat": 13.148,
+   "lon": -61.212,
+   "capital": true,
+   "pop": 49485,
+   "months": [
+    24.8,
+    24.7,
+    25.0,
+    25.6,
+    26.2,
+    26.2,
+    26.1,
+    26.4,
+    26.7,
+    26.5,
+    26.0,
+    25.5
+   ],
+   "station": "Kingstown（temperature, precipitation, humidity 1991～2021/sunshine hours 1999～2019）",
+   "wiki": "Kingstown"
+  },
+  {
+   "name": {
+    "en": "Caracas",
+    "sv": "Caracas"
+   },
+   "country": "VE",
+   "lat": 10.503,
+   "lon": -66.919,
+   "capital": true,
+   "pop": 2985000,
+   "months": [
+    21.7,
+    22.1,
+    23.1,
+    24.1,
+    24.5,
+    24.1,
+    23.5,
+    23.7,
+    24.3,
+    24.1,
+    23.5,
+    22.3
+   ],
+   "station": "Caracas, Venezuela",
+   "wiki": "Caracas"
+  },
+  {
+   "name": {
+    "en": "Maracaibo",
+    "sv": "Maracaibo"
+   },
+   "country": "VE",
+   "lat": 10.732,
+   "lon": -71.662,
+   "capital": false,
+   "pop": 2072000,
+   "months": [
+    27.0,
+    27.3,
+    27.9,
+    28.7,
+    28.7,
+    29.4,
+    29.4,
+    29.8,
+    28.9,
+    27.9,
+    27.0,
+    27.3
+   ],
+   "station": "Maracaibo (1991–2020, extremes 1961–2020)",
+   "wiki": "Maracaibo"
+  },
+  {
+   "name": {
+    "en": "Valencia",
+    "sv": "Valencia"
+   },
+   "country": "VE",
+   "lat": 10.232,
+   "lon": -67.982,
+   "capital": false,
+   "pop": 1770000,
+   "months": [
+    24.9,
+    25.3,
+    26.1,
+    26.4,
+    26.3,
+    25.5,
+    24.9,
+    24.8,
+    25.2,
+    25.4,
+    25.5,
+    25.3
+   ],
+   "station": "Valencia (Arturo Michelena International Airport) (1991–2020)",
+   "wiki": "Valencia, Venezuela"
+  },
+  {
+   "name": {
+    "en": "Haiphong",
+    "sv": "Hai Phong"
+   },
+   "country": "VN",
+   "lat": 20.832,
+   "lon": 106.678,
+   "capital": false,
+   "pop": 1969000,
+   "months": [
+    16.3,
+    17.0,
+    19.4,
+    23.1,
+    26.6,
+    28.2,
+    28.4,
+    27.8,
+    26.9,
+    24.7,
+    21.5,
+    18.1
+   ],
+   "station": "Haiphong (Phù Liễn, Kiến An district)",
+   "wiki": "Haiphong"
+  },
+  {
+   "name": {
+    "en": "Hanoi",
+    "sv": "Hanoi"
+   },
+   "country": "VN",
+   "lat": 21.035,
+   "lon": 105.848,
+   "capital": true,
+   "pop": 4378000,
+   "months": [
+    16.4,
+    17.2,
+    20.0,
+    23.9,
+    27.4,
+    28.9,
+    29.2,
+    28.6,
+    27.5,
+    24.9,
+    21.5,
+    18.2
+   ],
+   "station": "downtown Hanoi (Láng) (extremes 1910 - now) located in (Đống Đa district)",
+   "wiki": "Hanoi"
+  },
+  {
+   "name": {
+    "en": "Ho Chi Minh City",
+    "sv": "Ho Chi Minh-staden"
+   },
+   "country": "VN",
+   "lat": 10.782,
+   "lon": 106.693,
+   "capital": false,
+   "pop": 5314000,
+   "months": [
+    27.3,
+    27.5,
+    28.1,
+    29.3,
+    29.5,
+    28.8,
+    28.4,
+    28.3,
+    28.1,
+    28.0,
+    28.0,
+    27.3
+   ],
+   "station": "Ho Chi Minh City (Tan Son Nhat International Airport)",
+   "wiki": "Ho Chi Minh City"
+  },
+  {
+   "name": {
+    "en": "Port Vila",
+    "sv": "Port Vila"
+   },
+   "country": "VU",
+   "lat": -17.733,
+   "lon": 168.317,
+   "capital": true,
+   "pop": 44040,
+   "months": [
+    26.4,
+    26.5,
+    26.3,
+    25.3,
+    24.1,
+    23.0,
+    22.1,
+    22.0,
+    22.7,
+    23.4,
+    24.6,
+    25.7
+   ],
+   "station": "Port Vila, Vanuatu (Bauerfield International Airport)",
+   "wiki": "Port Vila"
+  },
+  {
+   "name": {
+    "en": "Apia",
+    "sv": "Apia"
+   },
+   "country": "WS",
+   "lat": -13.842,
+   "lon": -171.739,
+   "capital": true,
+   "pop": 61916,
+   "months": [
+    27.6,
+    27.7,
+    27.7,
+    27.8,
+    27.3,
+    27.1,
+    26.6,
+    26.6,
+    26.8,
+    27.0,
+    27.4,
+    27.5
+   ],
+   "station": "Apia (Elevation:",
+   "wiki": "Apia"
+  },
+  {
+   "name": {
+    "en": "Sanaa",
+    "sv": "Sanaa"
+   },
+   "country": "YE",
+   "lat": 15.357,
+   "lon": 44.205,
+   "capital": true,
+   "pop": 2008000,
+   "months": [
+    12.6,
+    14.1,
+    16.3,
+    16.6,
+    18.0,
+    19.3,
+    20.0,
+    19.6,
+    17.8,
+    15.0,
+    12.9,
+    12.4
+   ],
+   "station": "Sanaa, Yemen",
+   "wiki": "Sanaa"
+  },
+  {
+   "name": {
+    "en": "Bloemfontein",
+    "sv": "Bloemfontein"
+   },
+   "country": "ZA",
+   "lat": -29.12,
+   "lon": 26.23,
+   "capital": true,
+   "pop": 463064,
+   "months": [
+    22.9,
+    22.2,
+    20.0,
+    15.8,
+    11.8,
+    8.2,
+    7.9,
+    10.7,
+    14.9,
+    18.3,
+    20.1,
+    22.2
+   ],
+   "station": "Bloemfontein, elevation",
+   "wiki": "Bloemfontein"
+  },
+  {
+   "name": {
+    "en": "Cape Town",
+    "sv": "Kapstaden"
+   },
+   "country": "ZA",
+   "lat": -33.918,
+   "lon": 18.433,
+   "capital": true,
+   "pop": 3215000,
+   "months": [
+    23.1,
+    22.2,
+    20.5,
+    17.9,
+    15.4,
+    13.2,
+    12.7,
+    13.0,
+    14.5,
+    16.9,
+    18.6,
+    20.7
+   ],
+   "station": "Cape Town (Cape Town International Airport) (1991–2020 normals)",
+   "wiki": "Cape Town"
+  },
+  {
+   "name": {
+    "en": "Durban",
+    "sv": "Durban"
+   },
+   "country": "ZA",
+   "lat": -29.863,
+   "lon": 30.978,
+   "capital": false,
+   "pop": 2729000,
+   "months": [
+    24.5,
+    25.0,
+    24.1,
+    22.0,
+    19.6,
+    17.4,
+    16.9,
+    18.2,
+    19.5,
+    20.4,
+    21.8,
+    23.4
+   ],
+   "station": "Durban (Durban International Airport) (1991–2020 normals, extremes 1961–1990)",
+   "wiki": "Durban"
+  },
+  {
+   "name": {
+    "en": "Johannesburg",
+    "sv": "Johannesburg"
+   },
+   "country": "ZA",
+   "lat": -26.168,
+   "lon": 28.028,
+   "capital": false,
+   "pop": 3435000,
+   "months": [
+    20.0,
+    19.8,
+    18.6,
+    16.1,
+    13.5,
+    10.7,
+    9.7,
+    13.1,
+    16.7,
+    17.1,
+    17.9,
+    19.0
+   ],
+   "station": "Johannesburg (O. R. Tambo International Airport), elevation",
+   "wiki": "Johannesburg"
+  },
+  {
+   "name": {
+    "en": "Pretoria",
+    "sv": "Pretoria"
+   },
+   "country": "ZA",
+   "lat": -25.705,
+   "lon": 28.227,
+   "capital": true,
+   "pop": 1338000,
+   "months": [
+    23.2,
+    23.2,
+    21.8,
+    18.7,
+    15.2,
+    12.2,
+    11.9,
+    15.4,
+    19.7,
+    21.4,
+    22.1,
+    22.7
+   ],
+   "station": "Pretoria, elevation",
+   "wiki": "Pretoria"
+  },
+  {
+   "name": {
+    "en": "Lusaka",
+    "sv": "Lusaka"
+   },
+   "country": "ZM",
+   "lat": -15.415,
+   "lon": 28.281,
+   "capital": true,
+   "pop": 1328000,
+   "months": [
+    22.1,
+    21.9,
+    22.0,
+    21.0,
+    19.2,
+    17.3,
+    18.3,
+    21.3,
+    23.6,
+    24.8,
+    24.4,
+    22.5
+   ],
+   "station": "Lusaka City Airport (1991–2020)",
+   "wiki": "Lusaka"
+  },
+  {
+   "name": {
+    "en": "Harare",
+    "sv": "Harare"
+   },
+   "country": "ZW",
+   "lat": -17.816,
+   "lon": 31.043,
+   "capital": true,
+   "pop": 1572000,
+   "months": [
+    21.0,
+    20.7,
+    20.3,
+    18.8,
+    16.1,
+    13.7,
+    13.4,
+    15.5,
+    18.6,
+    20.8,
+    21.2,
+    20.9
+   ],
+   "station": "Harare (1961–1990, extremes 1897–present)",
+   "wiki": "Harare"
+  }
+ ],
+ "lakes": [
+  {
+   "id": "baikal",
+   "name": {
+    "en": "Lake Baikal",
+    "sv": "Bajkalsjön"
+   },
+   "countries": [
+    "RU"
+   ],
+   "lat": 53.5,
+   "lon": 108.0,
+   "summerC": 12,
+   "fame": 1,
+   "fact": {
+    "en": "The world's deepest lake stays chilly even in August, though shallow bays can reach 20 °C.",
+    "sv": "Världens djupaste sjö är kylig även i augusti, men grunda vikar kan bli 20 °C."
+   }
+  },
+  {
+   "id": "superior",
+   "name": {
+    "en": "Lake Superior",
+    "sv": "Övre sjön"
+   },
+   "countries": [
+    "US",
+    "CA"
+   ],
+   "lat": 47.7,
+   "lon": -87.5,
+   "summerC": 14,
+   "fame": 1,
+   "fact": {
+    "en": "The biggest of the Great Lakes is so cold and deep that shipwrecks on its bottom barely decay.",
+    "sv": "Den största av de stora sjöarna är så kall och djup att skeppsvrak på botten knappt bryts ner."
+   }
+  },
+  {
+   "id": "michigan",
+   "name": {
+    "en": "Lake Michigan",
+    "sv": "Michigansjön"
+   },
+   "countries": [
+    "US"
+   ],
+   "lat": 44.0,
+   "lon": -87.0,
+   "summerC": 21,
+   "fame": 2,
+   "fact": {
+    "en": "Chicago's beaches lie on Lake Michigan, the only Great Lake entirely inside the USA.",
+    "sv": "Chicagos stränder ligger vid Michigansjön, den enda av de stora sjöarna som ligger helt i USA."
+   }
+  },
+  {
+   "id": "erie",
+   "name": {
+    "en": "Lake Erie",
+    "sv": "Eriesjön"
+   },
+   "countries": [
+    "US",
+    "CA"
+   ],
+   "lat": 42.2,
+   "lon": -81.2,
+   "summerC": 24,
+   "fame": 2,
+   "fact": {
+    "en": "The shallowest Great Lake warms up fastest in summer – and is the first to freeze in winter.",
+    "sv": "Den grundaste av de stora sjöarna värms upp snabbast på sommaren – och fryser först på vintern."
+   }
+  },
+  {
+   "id": "victoria",
+   "name": {
+    "en": "Lake Victoria",
+    "sv": "Victoriasjön"
+   },
+   "countries": [
+    "UG",
+    "KE",
+    "TZ"
+   ],
+   "lat": -1.0,
+   "lon": 33.0,
+   "summerC": 26,
+   "fame": 1,
+   "fact": {
+    "en": "Right on the equator, Africa's biggest lake is warm all year round.",
+    "sv": "Afrikas största sjö ligger på ekvatorn och är varm hela året."
+   }
+  },
+  {
+   "id": "tanganyika",
+   "name": {
+    "en": "Lake Tanganyika",
+    "sv": "Tanganyikasjön"
+   },
+   "countries": [
+    "TZ",
+    "CD",
+    "BI",
+    "ZM"
+   ],
+   "lat": -6.0,
+   "lon": 29.5,
+   "summerC": 27,
+   "fame": 2,
+   "fact": {
+    "en": "The world's longest freshwater lake is warm on top but has had no oxygen in its depths for millions of years.",
+    "sv": "Världens längsta sötvattensjö är varm i ytan men har saknat syre på djupet i miljontals år."
+   }
+  },
+  {
+   "id": "malawi",
+   "name": {
+    "en": "Lake Malawi",
+    "sv": "Malawisjön"
+   },
+   "countries": [
+    "MW",
+    "MZ",
+    "TZ"
+   ],
+   "lat": -12.0,
+   "lon": 34.5,
+   "summerC": 28,
+   "fame": 2,
+   "fact": {
+    "en": "Bath-warm and crystal clear, it has more kinds of fish than any other lake on Earth.",
+    "sv": "Badvarm och kristallklar – den har fler fiskarter än någon annan sjö på jorden."
+   }
+  },
+  {
+   "id": "titicaca",
+   "name": {
+    "en": "Lake Titicaca",
+    "sv": "Titicacasjön"
+   },
+   "countries": [
+    "PE",
+    "BO"
+   ],
+   "lat": -15.8,
+   "lon": -69.4,
+   "summerC": 13,
+   "fame": 1,
+   "fact": {
+    "en": "At 3,800 m above sea level the air is thin and the water cool, even in the tropics.",
+    "sv": "På 3 800 meters höjd är luften tunn och vattnet svalt, trots att sjön ligger i tropikerna."
+   }
+  },
+  {
+   "id": "vanern",
+   "name": {
+    "en": "Lake Vänern",
+    "sv": "Vänern"
+   },
+   "countries": [
+    "SE"
+   ],
+   "lat": 58.9,
+   "lon": 13.3,
+   "summerC": 18,
+   "fame": 2,
+   "fact": {
+    "en": "The EU's largest lake is big enough to have real waves – and its own archipelago of 22,000 islands.",
+    "sv": "EU:s största sjö är så stor att den får riktiga vågor – och har en egen skärgård med 22 000 öar."
+   }
+  },
+  {
+   "id": "vattern",
+   "name": {
+    "en": "Lake Vättern",
+    "sv": "Vättern"
+   },
+   "countries": [
+    "SE"
+   ],
+   "lat": 58.4,
+   "lon": 14.6,
+   "summerC": 15,
+   "fame": 2,
+   "fact": {
+    "en": "Deep, clear and cold: the water is so clean that people drink it straight from the lake.",
+    "sv": "Djup, klar och kall: vattnet är så rent att det används som dricksvatten direkt från sjön."
+   }
+  },
+  {
+   "id": "malaren",
+   "name": {
+    "en": "Lake Mälaren",
+    "sv": "Mälaren"
+   },
+   "countries": [
+    "SE"
+   ],
+   "lat": 59.4,
+   "lon": 17.0,
+   "summerC": 20,
+   "fame": 2,
+   "fact": {
+    "en": "Stockholm's lake was a bay of the Baltic Sea until the land rose about 1,000 years ago.",
+    "sv": "Stockholms sjö var en vik av Östersjön tills landet höjde sig för cirka 1 000 år sedan."
+   }
+  },
+  {
+   "id": "ladoga",
+   "name": {
+    "en": "Lake Ladoga",
+    "sv": "Ladoga"
+   },
+   "countries": [
+    "RU"
+   ],
+   "lat": 61.0,
+   "lon": 31.5,
+   "summerC": 16,
+   "fame": 2,
+   "fact": {
+    "en": "Europe's largest lake was the 'Road of Life' that supplied besieged Leningrad over the ice in WWII.",
+    "sv": "Europas största sjö var 'Livets väg' som försörjde det belägrade Leningrad över isen under andra världskriget."
+   }
+  },
+  {
+   "id": "inari",
+   "name": {
+    "en": "Lake Inari",
+    "sv": "Enare träsk"
+   },
+   "countries": [
+    "FI"
+   ],
+   "lat": 69.0,
+   "lon": 27.9,
+   "summerC": 13,
+   "fame": 3,
+   "fact": {
+    "en": "North of the Arctic Circle, it is frozen for more than half the year.",
+    "sv": "Den ligger norr om polcirkeln och är isbelagd mer än halva året."
+   }
+  },
+  {
+   "id": "saimaa",
+   "name": {
+    "en": "Lake Saimaa",
+    "sv": "Saimen"
+   },
+   "countries": [
+    "FI"
+   ],
+   "lat": 61.2,
+   "lon": 28.3,
+   "summerC": 20,
+   "fame": 2,
+   "fact": {
+    "en": "Home of the rare Saimaa ringed seal, which lives only in this lake.",
+    "sv": "Här bor den sällsynta saimenvikaren, en säl som bara finns i den här sjön."
+   }
+  },
+  {
+   "id": "geneva",
+   "name": {
+    "en": "Lake Geneva",
+    "sv": "Genèvesjön"
+   },
+   "countries": [
+    "CH",
+    "FR"
+   ],
+   "lat": 46.45,
+   "lon": 6.55,
+   "summerC": 22,
+   "fame": 1,
+   "fact": {
+    "en": "Its famous Jet d'Eau fountain shoots lake water 140 m into the air.",
+    "sv": "Den berömda fontänen Jet d'Eau sprutar sjövatten 140 meter upp i luften."
+   }
+  },
+  {
+   "id": "constance",
+   "name": {
+    "en": "Lake Constance",
+    "sv": "Bodensjön"
+   },
+   "countries": [
+    "DE",
+    "AT",
+    "CH"
+   ],
+   "lat": 47.6,
+   "lon": 9.4,
+   "summerC": 22,
+   "fame": 2,
+   "fact": {
+    "en": "Germany, Austria and Switzerland share it – and have never agreed exactly where the borders run.",
+    "sv": "Tyskland, Österrike och Schweiz delar på den – och har aldrig kommit överens om exakt var gränserna går."
+   }
+  },
+  {
+   "id": "garda",
+   "name": {
+    "en": "Lake Garda",
+    "sv": "Gardasjön"
+   },
+   "countries": [
+    "IT"
+   ],
+   "lat": 45.6,
+   "lon": 10.65,
+   "summerC": 24,
+   "fame": 2,
+   "fact": {
+    "en": "Italy's largest lake is so mild that lemons and olives grow on its shores.",
+    "sv": "Italiens största sjö har så milt klimat att citroner och oliver växer vid stränderna."
+   }
+  },
+  {
+   "id": "balaton",
+   "name": {
+    "en": "Lake Balaton",
+    "sv": "Balaton"
+   },
+   "countries": [
+    "HU"
+   ],
+   "lat": 46.85,
+   "lon": 17.7,
+   "summerC": 26,
+   "fame": 2,
+   "fact": {
+    "en": "Only about 3 m deep on average, the 'Hungarian Sea' warms up like a bathtub.",
+    "sv": "Bara cirka 3 meter djup i genomsnitt – 'Ungerns hav' värms upp som ett badkar."
+   }
+  },
+  {
+   "id": "ohrid",
+   "name": {
+    "en": "Lake Ohrid",
+    "sv": "Ohridsjön"
+   },
+   "countries": [
+    "MK",
+    "AL"
+   ],
+   "lat": 41.0,
+   "lon": 20.75,
+   "summerC": 23,
+   "fame": 3,
+   "fact": {
+    "en": "One of the oldest lakes in the world, more than a million years old.",
+    "sv": "En av världens äldsta sjöar, mer än en miljon år gammal."
+   }
+  },
+  {
+   "id": "loch_ness",
+   "name": {
+    "en": "Loch Ness",
+    "sv": "Loch Ness"
+   },
+   "countries": [
+    "GB"
+   ],
+   "lat": 57.3,
+   "lon": -4.45,
+   "summerC": 12,
+   "fame": 1,
+   "fact": {
+    "en": "Cold, dark and deep – a perfect hiding place for a monster, if there was one.",
+    "sv": "Kall, mörk och djup – ett perfekt gömställe för ett monster, om det fanns något."
+   }
+  },
+  {
+   "id": "tahoe",
+   "name": {
+    "en": "Lake Tahoe",
+    "sv": "Lake Tahoe"
+   },
+   "countries": [
+    "US"
+   ],
+   "lat": 39.1,
+   "lon": -120.04,
+   "summerC": 19,
+   "fame": 2,
+   "fact": {
+    "en": "So clear that you can see a white plate about 20 m down.",
+    "sv": "Så klar att man kan se en vit tallrik på cirka 20 meters djup."
+   }
+  },
+  {
+   "id": "dead_sea",
+   "name": {
+    "en": "Dead Sea",
+    "sv": "Döda havet"
+   },
+   "countries": [
+    "JO",
+    "IL"
+   ],
+   "lat": 31.5,
+   "lon": 35.5,
+   "summerC": 31,
+   "fame": 1,
+   "fact": {
+    "en": "Ten times saltier than the ocean, the water is warm as a bath and you float like a cork.",
+    "sv": "Tio gånger saltare än havet – vattnet är varmt som ett bad och man flyter som en kork."
+   }
+  },
+  {
+   "id": "toba",
+   "name": {
+    "en": "Lake Toba",
+    "sv": "Tobasjön"
+   },
+   "countries": [
+    "ID"
+   ],
+   "lat": 2.6,
+   "lon": 98.8,
+   "summerC": 25,
+   "fame": 3,
+   "fact": {
+    "en": "It fills the crater of a supervolcano that erupted about 74,000 years ago.",
+    "sv": "Den fyller kratern efter en supervulkan som fick ett utbrott för cirka 74 000 år sedan."
+   }
+  },
+  {
+   "id": "taupo",
+   "name": {
+    "en": "Lake Taupō",
+    "sv": "Tauposjön"
+   },
+   "countries": [
+    "NZ"
+   ],
+   "lat": -38.8,
+   "lon": 175.9,
+   "summerC": 19,
+   "fame": 3,
+   "fact": {
+    "en": "New Zealand's largest lake is also the crater of a giant volcano.",
+    "sv": "Nya Zeelands största sjö är också kratern efter en jättevulkan."
+   }
+  },
+  {
+   "id": "lake_louise",
+   "name": {
+    "en": "Lake Louise",
+    "sv": "Lake Louise"
+   },
+   "countries": [
+    "CA"
+   ],
+   "lat": 51.42,
+   "lon": -116.22,
+   "summerC": 4,
+   "fame": 2,
+   "fact": {
+    "en": "Fed by glaciers, it is turquoise from rock flour – and only about 4 °C even in summer.",
+    "sv": "Den matas av glaciärer, är turkos av stenmjöl – och bara cirka 4 °C även på sommaren."
+   }
+  },
+  {
+   "id": "bled",
+   "name": {
+    "en": "Lake Bled",
+    "sv": "Bledsjön"
+   },
+   "countries": [
+    "SI"
+   ],
+   "lat": 46.36,
+   "lon": 14.09,
+   "summerC": 24,
+   "fame": 2,
+   "fact": {
+    "en": "Slovenia's only natural island sits in the lake, with a church you reach by rowing boat.",
+    "sv": "Sloveniens enda naturliga ö ligger i sjön, med en kyrka man når med roddbåt."
+   }
+  },
+  {
+   "id": "como",
+   "name": {
+    "en": "Lake Como",
+    "sv": "Comosjön"
+   },
+   "countries": [
+    "IT"
+   ],
+   "lat": 46.0,
+   "lon": 9.27,
+   "summerC": 23,
+   "fame": 2,
+   "fact": {
+    "en": "Shaped like an upside-down Y, and over 400 m deep.",
+    "sv": "Den är formad som ett upp-och-nedvänt Y och över 400 meter djup."
+   }
+  },
+  {
+   "id": "nasser",
+   "name": {
+    "en": "Lake Nasser",
+    "sv": "Nassersjön"
+   },
+   "countries": [
+    "EG",
+    "SD"
+   ],
+   "lat": 22.5,
+   "lon": 31.8,
+   "summerC": 29,
+   "fame": 3,
+   "fact": {
+    "en": "A huge reservoir in the desert, made by the Aswan High Dam on the Nile.",
+    "sv": "En jättelik reservoar i öknen, skapad av Assuandammen i Nilen."
+   }
+  },
+  {
+   "id": "caspian",
+   "name": {
+    "en": "Caspian Sea",
+    "sv": "Kaspiska havet"
+   },
+   "countries": [
+    "RU",
+    "KZ",
+    "TM",
+    "IR",
+    "AZ"
+   ],
+   "lat": 41.7,
+   "lon": 50.6,
+   "summerC": 25,
+   "fame": 1,
+   "fact": {
+    "en": "The world's largest lake is called a sea because its water is a little salty.",
+    "sv": "Världens största sjö kallas hav eftersom vattnet är lite salt."
+   }
+  },
+  {
+   "id": "peipus",
+   "name": {
+    "en": "Lake Peipus",
+    "sv": "Peipus"
+   },
+   "countries": [
+    "EE",
+    "RU"
+   ],
+   "lat": 58.7,
+   "lon": 27.5,
+   "summerC": 20,
+   "fame": 3,
+   "fact": {
+    "en": "Shallow and big, it is shared by Estonia and Russia.",
+    "sv": "Grund och stor – den delas av Estland och Ryssland."
+   }
+  },
+  {
+   "id": "mjosa",
+   "name": {
+    "en": "Lake Mjøsa",
+    "sv": "Mjøsa"
+   },
+   "countries": [
+    "NO"
+   ],
+   "lat": 60.7,
+   "lon": 10.9,
+   "summerC": 16,
+   "fame": 3,
+   "fact": {
+    "en": "Norway's largest lake, where the world's oldest working paddle steamer, Skibladner, still sails.",
+    "sv": "Norges största sjö, där världens äldsta skovelhjulsångare i trafik, Skibladner, fortfarande går."
+   }
+  },
+  {
+   "id": "winnipeg",
+   "name": {
+    "en": "Lake Winnipeg",
+    "sv": "Winnipegsjön"
+   },
+   "countries": [
+    "CA"
+   ],
+   "lat": 52.0,
+   "lon": -97.5,
+   "summerC": 20,
+   "fame": 3,
+   "fact": {
+    "en": "Wide but shallow, it warms up in summer and freezes thick in winter.",
+    "sv": "Bred men grund – den värms upp på sommaren och får tjock is på vintern."
+   }
+  }
+ ]
+}

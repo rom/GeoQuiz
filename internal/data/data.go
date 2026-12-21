@@ -165,6 +165,69 @@ func (p *Picture) Asks(kind string) bool {
 	return false
 }
 
+// Item is one entry of the curated "items" sets (curated/items_*.json):
+// airports, airlines, car makers, metros, trains, boats, composers, painters,
+// paintings, writers, festivals, dances, national symbols, tourism and so on.
+// Every set is tied to countries, so the same few question shapes work for
+// all of them ("Which country is X from?", "Which of these is from Y?").
+type Item struct {
+	ID      string   `json:"id"`
+	Set     string   `json:"set"`
+	Name    L10n     `json:"name"`
+	Country string   `json:"country"`
+	City    L10n     `json:"city,omitempty"`
+	Code    string   `json:"code,omitempty"`
+	Year    *int     `json:"year,omitempty"`
+	Value   *float64 `json:"value,omitempty"`
+	Fame    int      `json:"fame"`
+	Fact    L10n     `json:"fact"`
+	Wiki    string   `json:"wiki,omitempty"`
+	Photo   bool     `json:"photo,omitempty"`
+	Image   string   `json:"-"`
+}
+
+// ClimateCity holds a city's monthly mean temperatures (°C, January first).
+type ClimateCity struct {
+	Name    L10n      `json:"name"`
+	Country string    `json:"country"`
+	Lat     float64   `json:"lat"`
+	Lon     float64   `json:"lon"`
+	Capital bool      `json:"capital"`
+	Pop     int64     `json:"pop"`
+	Months  []float64 `json:"months"`
+	Station string    `json:"station"`
+	Wiki    string    `json:"wiki"`
+}
+
+// Year is the yearly mean temperature.
+func (c *ClimateCity) Year() float64 {
+	s := 0.0
+	for _, m := range c.Months {
+		s += m
+	}
+	return s / float64(len(c.Months))
+}
+
+// ClimateLake is a lake with its typical surface water temperature in the
+// warmest month.
+type ClimateLake struct {
+	ID        string   `json:"id"`
+	Name      L10n     `json:"name"`
+	Countries []string `json:"countries"`
+	Lat       float64  `json:"lat"`
+	Lon       float64  `json:"lon"`
+	SummerC   float64  `json:"summerC"`
+	Fame      int      `json:"fame"`
+	Fact      L10n     `json:"fact"`
+}
+
+// Climate is curated/climate.json (see tools/fetch-climate.py).
+type Climate struct {
+	Countries map[string]float64 `json:"countries"` // yearly mean °C
+	Cities    []*ClimateCity     `json:"cities"`
+	Lakes     []*ClimateLake     `json:"lakes"`
+}
+
 // Currency of a country.
 type Currency struct {
 	Code string `json:"code"`
@@ -223,6 +286,8 @@ type DB struct {
 	Animals    []*Animal
 	Foods      []*Food
 	Pictures   []*Picture
+	Items      []*Item
+	Climate    Climate
 	Facts      map[string]*CountryFacts
 	Trivia     []*Trivia
 	Images     map[string]string // "landmarks/eiffel_tower" -> served path
@@ -294,6 +359,18 @@ func Load(images map[string]bool) (*DB, error) {
 	if err := opt("curated/pictures.json", &db.Pictures); err != nil {
 		return nil, err
 	}
+	if err := opt("curated/climate.json", &db.Climate); err != nil {
+		return nil, err
+	}
+	itemFiles, _ := fs.Glob(files, "curated/items_*.json")
+	sort.Strings(itemFiles)
+	for _, n := range itemFiles {
+		var items []*Item
+		if err := readJSON(n, &items); err != nil {
+			return nil, err
+		}
+		db.Items = append(db.Items, items...)
+	}
 	if err := opt("curated/countryfacts.json", &db.Facts); err != nil {
 		return nil, err
 	}
@@ -314,6 +391,14 @@ func Load(images map[string]bool) (*DB, error) {
 	}
 	for _, f := range db.Foods {
 		f.Image = img("food", f.ID)
+	}
+	for _, it := range db.Items {
+		if it.Photo {
+			it.Image = img("items", it.ID)
+		}
+		if it.Fame == 0 {
+			it.Fame = 2
+		}
 	}
 	for _, p := range db.Pictures {
 		p.Image = img("pictures", p.ID)
@@ -351,8 +436,10 @@ func (db *DB) Stats() map[string]int {
 	return map[string]int{
 		"countries": len(db.Countries), "cities": len(db.Cities), "features": len(db.Features),
 		"landmarks": len(db.Landmarks), "animals": len(db.Animals), "foods": len(db.Foods),
-		"pictures":     len(db.Pictures),
-		"countryFacts": len(db.Facts), "trivia": len(db.Trivia),
+		"pictures":      len(db.Pictures),
+		"items":         len(db.Items),
+		"climateCities": len(db.Climate.Cities),
+		"countryFacts":  len(db.Facts), "trivia": len(db.Trivia),
 	}
 }
 

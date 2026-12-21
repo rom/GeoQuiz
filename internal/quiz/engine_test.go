@@ -26,6 +26,11 @@ func testEngine(t *testing.T) *Engine {
 	for _, an := range db.Animals {
 		an.Image = "/img/animals/" + an.ID + ".webp"
 	}
+	for _, it := range db.Items {
+		if it.Photo {
+			it.Image = "/img/items/" + it.ID + ".webp"
+		}
+	}
 	return New(db)
 }
 

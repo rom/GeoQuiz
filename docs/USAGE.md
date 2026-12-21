@@ -99,7 +99,7 @@ The flags at the top switch between English and Swedish at any time.
 | Variant | Rules |
 |---|---|
 | 🌍 Classic | Ten mixed questions against the clock. |
-| ⏱️ Time Attack | 90 seconds; a right answer adds 2 s, a wrong one costs 5 s. |
+| ⏱️ Time Attack | 90 seconds; a right answer adds 2 s, a wrong one costs 5 s. A rules card comes first; the questions then follow on by themselves (no Next button) and the clock at the top shows the seconds left. |
 | ❤️ Survival | Three lives (one on Insane); questions slowly get harder. |
 | 💰 Globe-onaire | Climb a 15-step money ladder; safe havens at steps 5 and 10; lifelines 50:50, ask the audience and phone Atlas; walk away whenever you like. |
 | ↕️ Higher or Lower | Which is bigger, higher, longer, more populous? Build a streak. |

@@ -5,7 +5,7 @@ GO      ?= go
 BIN     := bin/geoquiz
 LDFLAGS := -s -w -X main.version=$(VERSION)
 
-.PHONY: images-missing all build run test vet check images install clean
+.PHONY: climate images-missing all build run test vet check images install clean
 
 all: build
 
@@ -30,6 +30,10 @@ images:
 
 images-missing:
 	python3 tools/fetch-images.py --missing
+
+# re-read the city and country temperatures from Wikipedia
+climate:
+	python3 tools/fetch-climate.py
 
 install: build
 	sudo scripts/install.sh
