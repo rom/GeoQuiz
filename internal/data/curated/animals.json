@@ -1,0 +1,1764 @@
+[
+  {
+    "id": "red_kangaroo",
+    "name": {
+      "en": "Red kangaroo",
+      "sv": "Röd jättekänguru"
+    },
+    "wiki": "Red kangaroo",
+    "native": [
+      "AU"
+    ],
+    "continents": [
+      "Oceania"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "A newborn kangaroo is about the size of a jelly bean and crawls into its mother's pouch all by itself.",
+      "sv": "En nyfödd känguru är ungefär lika stor som en gelégodis och kryper helt själv in i mammans pung."
+    },
+    "nationalAnimalOf": [
+      "AU"
+    ]
+  },
+  {
+    "id": "koala",
+    "name": {
+      "en": "Koala",
+      "sv": "Koala"
+    },
+    "wiki": "Koala",
+    "native": [
+      "AU"
+    ],
+    "continents": [
+      "Oceania"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "Koalas sleep up to 20 hours a day, partly because their eucalyptus diet gives them so little energy.",
+      "sv": "Koalor sover upp till 20 timmar om dygnet, bland annat för att eukalyptusbladen ger så lite energi."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "platypus",
+    "name": {
+      "en": "Platypus",
+      "sv": "Näbbdjur"
+    },
+    "wiki": "Platypus",
+    "native": [
+      "AU"
+    ],
+    "continents": [
+      "Oceania"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "It lays eggs, has a duck-like bill, and the males have venomous spurs on their hind legs.",
+      "sv": "Det lägger ägg, har en ankliknande näbb, och hanarna har giftsporrar på bakbenen."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "common_wombat",
+    "name": {
+      "en": "Common wombat",
+      "sv": "Vombat"
+    },
+    "wiki": "Common wombat",
+    "native": [
+      "AU"
+    ],
+    "continents": [
+      "Oceania"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "Wombats produce cube-shaped poo, which they stack up to mark their territory.",
+      "sv": "Vombater bajsar kubformade lortar, som de staplar för att märka ut sitt revir."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "tasmanian_devil",
+    "name": {
+      "en": "Tasmanian devil",
+      "sv": "Tasmansk djävul"
+    },
+    "wiki": "Tasmanian devil",
+    "native": [
+      "AU"
+    ],
+    "continents": [
+      "Oceania"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "Its spine-chilling night-time screeches earned it its devilish name.",
+      "sv": "Dess kusliga skrik om nätterna gav den dess djävulska namn."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "dingo",
+    "name": {
+      "en": "Dingo",
+      "sv": "Dingo"
+    },
+    "wiki": "Dingo",
+    "native": [
+      "AU"
+    ],
+    "continents": [
+      "Oceania"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "Dingoes rarely bark — they howl instead.",
+      "sv": "Dingor skäller sällan – de ylar i stället."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "emu",
+    "name": {
+      "en": "Emu",
+      "sv": "Emu"
+    },
+    "wiki": "Emu",
+    "native": [
+      "AU"
+    ],
+    "continents": [
+      "Oceania"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "In 1932 soldiers armed with machine guns waged an 'Emu War' against these birds — and lost.",
+      "sv": "År 1932 förde soldater med kulsprutor ett 'emukrig' mot de här fåglarna – och förlorade."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "southern_cassowary",
+    "name": {
+      "en": "Southern cassowary",
+      "sv": "Hjälmkasuar"
+    },
+    "wiki": "Southern cassowary",
+    "native": [
+      "AU",
+      "PG",
+      "ID"
+    ],
+    "continents": [
+      "Oceania",
+      "Asia"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "Its dagger-like inner claw makes it one of the most dangerous birds in the world.",
+      "sv": "Den dolkliknande inre klon gör den till en av världens farligaste fåglar."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "saltwater_crocodile",
+    "name": {
+      "en": "Saltwater crocodile",
+      "sv": "Saltvattenkrokodil"
+    },
+    "wiki": "Saltwater crocodile",
+    "native": [
+      "AU",
+      "PG",
+      "SB",
+      "ID",
+      "MY",
+      "PH",
+      "IN",
+      "BD",
+      "LK",
+      "MM"
+    ],
+    "continents": [
+      "Oceania",
+      "Asia"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "It is the largest living reptile, and big males can be more than 6 metres long.",
+      "sv": "Det är världens största nu levande kräldjur, och stora hanar kan bli över sex meter långa."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "kiwi",
+    "name": {
+      "en": "Kiwi",
+      "sv": "Kivi"
+    },
+    "wiki": "Kiwi (bird)",
+    "native": [
+      "NZ"
+    ],
+    "continents": [
+      "Oceania"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "A kiwi egg is enormous — about 20% of the mother's body weight.",
+      "sv": "Ett kiviägg är enormt – omkring 20 % av honans kroppsvikt."
+    },
+    "nationalAnimalOf": [
+      "NZ"
+    ]
+  },
+  {
+    "id": "kea",
+    "name": {
+      "en": "Kea",
+      "sv": "Kea"
+    },
+    "wiki": "Kea",
+    "native": [
+      "NZ"
+    ],
+    "continents": [
+      "Oceania"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "This cheeky mountain parrot is notorious for ripping the rubber seals off parked cars.",
+      "sv": "Den fräcka bergspapegojan är ökänd för att slita loss gummilisterna från parkerade bilar."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "kakapo",
+    "name": {
+      "en": "Kākāpō",
+      "sv": "Kakapo"
+    },
+    "wiki": "Kākāpō",
+    "native": [
+      "NZ"
+    ],
+    "continents": [
+      "Oceania"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "The world's only flightless parrot is also the heaviest, and it smells a bit like honey.",
+      "sv": "Världens enda flygoförmögna papegoja är också den tyngsta, och den doftar lite som honung."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "tuatara",
+    "name": {
+      "en": "Tuatara",
+      "sv": "Tuatara"
+    },
+    "wiki": "Tuatara",
+    "native": [
+      "NZ"
+    ],
+    "continents": [
+      "Oceania"
+    ],
+    "fame": 3,
+    "fact": {
+      "en": "It looks like a lizard but is the last survivor of a reptile group that thrived alongside the dinosaurs.",
+      "sv": "Den ser ut som en ödla men är den sista överlevande av en kräldjursgrupp som levde samtidigt som dinosaurierna."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "ring_tailed_lemur",
+    "name": {
+      "en": "Ring-tailed lemur",
+      "sv": "Kattlemur"
+    },
+    "wiki": "Ring-tailed lemur",
+    "native": [
+      "MG"
+    ],
+    "continents": [
+      "Africa"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "Males hold 'stink fights', wafting tails soaked in smelly scent at their rivals.",
+      "sv": "Hanarna har 'stinkstrider' där de viftar med svansar indränkta i illaluktande doft mot rivalerna."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "fossa",
+    "name": {
+      "en": "Fossa",
+      "sv": "Fossa"
+    },
+    "wiki": "Fossa (animal)",
+    "native": [
+      "MG"
+    ],
+    "continents": [
+      "Africa"
+    ],
+    "fame": 3,
+    "fact": {
+      "en": "It looks like a small puma but is more closely related to mongooses.",
+      "sv": "Den ser ut som en liten puma men är närmare släkt med manguster."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "giant_panda",
+    "name": {
+      "en": "Giant panda",
+      "sv": "Jättepanda"
+    },
+    "wiki": "Giant panda",
+    "native": [
+      "CN"
+    ],
+    "continents": [
+      "Asia"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "Pandas spend up to 14 hours a day munching bamboo.",
+      "sv": "Pandor ägnar upp till 14 timmar om dagen åt att mumsa bambu."
+    },
+    "nationalAnimalOf": [
+      "CN"
+    ]
+  },
+  {
+    "id": "red_panda",
+    "name": {
+      "en": "Red panda",
+      "sv": "Röd panda"
+    },
+    "wiki": "Red panda",
+    "native": [
+      "NP",
+      "IN",
+      "BT",
+      "CN",
+      "MM"
+    ],
+    "continents": [
+      "Asia"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "It was called a 'panda' about 50 years before the giant panda was.",
+      "sv": "Den kallades 'panda' ungefär 50 år innan jättepandan fick det namnet."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "snow_leopard",
+    "name": {
+      "en": "Snow leopard",
+      "sv": "Snöleopard"
+    },
+    "wiki": "Snow leopard",
+    "native": [
+      "AF",
+      "BT",
+      "CN",
+      "IN",
+      "KZ",
+      "KG",
+      "MN",
+      "NP",
+      "PK",
+      "RU",
+      "TJ",
+      "UZ"
+    ],
+    "continents": [
+      "Asia"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "It wraps its long, thick tail around its face like a scarf to keep warm.",
+      "sv": "Den lindar sin långa, tjocka svans runt ansiktet som en halsduk för att hålla värmen."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "wild_yak",
+    "name": {
+      "en": "Wild yak",
+      "sv": "Vild jak"
+    },
+    "wiki": "Wild yak",
+    "native": [
+      "CN",
+      "IN"
+    ],
+    "continents": [
+      "Asia"
+    ],
+    "fame": 3,
+    "fact": {
+      "en": "It thrives above 4,000 metres and shrugs off temperatures of −40 °C.",
+      "sv": "Den trivs på över 4 000 meters höjd och klarar temperaturer på −40 °C."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "bengal_tiger",
+    "name": {
+      "en": "Bengal tiger",
+      "sv": "Bengalisk tiger"
+    },
+    "wiki": "Bengal tiger",
+    "native": [
+      "IN",
+      "BD",
+      "NP",
+      "BT"
+    ],
+    "continents": [
+      "Asia"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "No two tigers have the same stripes — and the stripes are on their skin too, not just the fur.",
+      "sv": "Inga två tigrar har samma ränder – och ränderna finns även på huden, inte bara i pälsen."
+    },
+    "nationalAnimalOf": [
+      "IN",
+      "BD"
+    ]
+  },
+  {
+    "id": "indian_peafowl",
+    "name": {
+      "en": "Indian peafowl",
+      "sv": "Blå påfågel"
+    },
+    "wiki": "Indian peafowl",
+    "native": [
+      "IN",
+      "PK",
+      "NP",
+      "BD",
+      "LK"
+    ],
+    "continents": [
+      "Asia"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "Only the males carry the spectacular tail, which can show more than 150 'eyes'.",
+      "sv": "Bara hanarna har den praktfulla stjärten, som kan ha över 150 'ögon'."
+    },
+    "nationalAnimalOf": [
+      "IN"
+    ]
+  },
+  {
+    "id": "indian_rhinoceros",
+    "name": {
+      "en": "Indian rhinoceros",
+      "sv": "Indisk noshörning"
+    },
+    "wiki": "Indian rhinoceros",
+    "native": [
+      "IN",
+      "NP"
+    ],
+    "continents": [
+      "Asia"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "Unlike its African cousins, it has only one horn.",
+      "sv": "Till skillnad från sina afrikanska kusiner har den bara ett horn."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "komodo_dragon",
+    "name": {
+      "en": "Komodo dragon",
+      "sv": "Komodovaran"
+    },
+    "wiki": "Komodo dragon",
+    "native": [
+      "ID"
+    ],
+    "continents": [
+      "Asia"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "The world's largest lizard can smell a carcass from several kilometres away.",
+      "sv": "Världens största ödla kan känna lukten av ett kadaver flera kilometer bort."
+    },
+    "nationalAnimalOf": [
+      "ID"
+    ]
+  },
+  {
+    "id": "bornean_orangutan",
+    "name": {
+      "en": "Bornean orangutan",
+      "sv": "Borneoorangutang"
+    },
+    "wiki": "Bornean orangutan",
+    "native": [
+      "ID",
+      "MY"
+    ],
+    "continents": [
+      "Asia"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "Its name comes from Malay words meaning 'person of the forest'.",
+      "sv": "Namnet kommer från malajiska ord som betyder 'skogens människa'."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "proboscis_monkey",
+    "name": {
+      "en": "Proboscis monkey",
+      "sv": "Näsapa"
+    },
+    "wiki": "Proboscis monkey",
+    "native": [
+      "ID",
+      "MY",
+      "BN"
+    ],
+    "continents": [
+      "Asia"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "Males with the biggest noses are the most attractive to females.",
+      "sv": "Hanarna med störst näsor är mest attraktiva för honorna."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "japanese_macaque",
+    "name": {
+      "en": "Japanese macaque",
+      "sv": "Japansk makak"
+    },
+    "wiki": "Japanese macaque",
+    "native": [
+      "JP"
+    ],
+    "continents": [
+      "Asia"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "These 'snow monkeys' warm up in winter by bathing in hot springs.",
+      "sv": "De här 'snöaporna' värmer sig på vintern genom att bada i varma källor."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "philippine_tarsier",
+    "name": {
+      "en": "Philippine tarsier",
+      "sv": "Filippinsk spökdjur"
+    },
+    "wiki": "Philippine tarsier",
+    "native": [
+      "PH"
+    ],
+    "continents": [
+      "Asia"
+    ],
+    "fame": 3,
+    "fact": {
+      "en": "Each of its eyes is about as big as its entire brain.",
+      "sv": "Vart och ett av ögonen är ungefär lika stort som hela hjärnan."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "markhor",
+    "name": {
+      "en": "Markhor",
+      "sv": "Markhor"
+    },
+    "wiki": "Markhor",
+    "native": [
+      "PK",
+      "AF",
+      "IN",
+      "TJ",
+      "UZ"
+    ],
+    "continents": [
+      "Asia"
+    ],
+    "fame": 3,
+    "fact": {
+      "en": "Its spectacular corkscrew horns can grow up to 1.5 metres long.",
+      "sv": "De spektakulära korkskruvshornen kan bli upp till 1,5 meter långa."
+    },
+    "nationalAnimalOf": [
+      "PK"
+    ]
+  },
+  {
+    "id": "arabian_oryx",
+    "name": {
+      "en": "Arabian oryx",
+      "sv": "Arabisk oryx"
+    },
+    "wiki": "Arabian oryx",
+    "native": [
+      "OM",
+      "SA",
+      "AE",
+      "JO",
+      "IL"
+    ],
+    "continents": [
+      "Asia"
+    ],
+    "fame": 3,
+    "fact": {
+      "en": "It went extinct in the wild in 1972 and was saved by captive breeding.",
+      "sv": "Den dog ut i det vilda 1972 och räddades genom avel i fångenskap."
+    },
+    "nationalAnimalOf": [
+      "QA"
+    ]
+  },
+  {
+    "id": "polar_bear",
+    "name": {
+      "en": "Polar bear",
+      "sv": "Isbjörn"
+    },
+    "wiki": "Polar bear",
+    "native": [
+      "CA",
+      "GL",
+      "NO",
+      "RU",
+      "US"
+    ],
+    "continents": [
+      "North America",
+      "Europe",
+      "Asia"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "Under its white fur, a polar bear has black skin to soak up the Sun's heat.",
+      "sv": "Under den vita pälsen har isbjörnen svart hud som suger upp solens värme."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "moose",
+    "name": {
+      "en": "Moose",
+      "sv": "Älg"
+    },
+    "wiki": "Moose",
+    "native": [
+      "SE",
+      "NO",
+      "FI",
+      "EE",
+      "LV",
+      "LT",
+      "PL",
+      "BY",
+      "RU",
+      "MN",
+      "CN",
+      "CA",
+      "US"
+    ],
+    "continents": [
+      "Europe",
+      "Asia",
+      "North America"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "Moose are excellent swimmers and can dive about 6 metres down to eat water plants.",
+      "sv": "Älgar är utmärkta simmare och kan dyka cirka sex meter för att äta vattenväxter."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "reindeer",
+    "name": {
+      "en": "Reindeer",
+      "sv": "Ren"
+    },
+    "wiki": "Reindeer",
+    "native": [
+      "NO",
+      "SE",
+      "FI",
+      "RU",
+      "CA",
+      "US",
+      "GL"
+    ],
+    "continents": [
+      "Europe",
+      "Asia",
+      "North America"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "Reindeer eyes change from golden in summer to deep blue in winter to see better in the dark.",
+      "sv": "Renens ögon skiftar från guldgula på sommaren till djupblå på vintern för att se bättre i mörkret."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "arctic_fox",
+    "name": {
+      "en": "Arctic fox",
+      "sv": "Fjällräv"
+    },
+    "wiki": "Arctic fox",
+    "native": [
+      "SE",
+      "NO",
+      "FI",
+      "IS",
+      "GL",
+      "CA",
+      "US",
+      "RU"
+    ],
+    "continents": [
+      "Europe",
+      "North America",
+      "Asia"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "Its fur changes from brown in summer to snow white in winter.",
+      "sv": "Pälsen skiftar från brun på sommaren till snövit på vintern."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "wolverine",
+    "name": {
+      "en": "Wolverine",
+      "sv": "Järv"
+    },
+    "wiki": "Wolverine",
+    "native": [
+      "SE",
+      "NO",
+      "FI",
+      "RU",
+      "MN",
+      "CN",
+      "CA",
+      "US"
+    ],
+    "continents": [
+      "Europe",
+      "Asia",
+      "North America"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "Though only the size of a medium dog, it has been seen chasing bears away from their food.",
+      "sv": "Fast den bara är stor som en mellanstor hund har den setts jaga bort björnar från deras mat."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "muskox",
+    "name": {
+      "en": "Muskox",
+      "sv": "Myskoxe"
+    },
+    "wiki": "Muskox",
+    "native": [
+      "CA",
+      "GL",
+      "US",
+      "NO",
+      "SE",
+      "RU"
+    ],
+    "continents": [
+      "North America",
+      "Europe",
+      "Asia"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "Its soft underwool, qiviut, is said to be about eight times warmer than sheep's wool.",
+      "sv": "Den mjuka underullen, qiviut, sägs vara ungefär åtta gånger varmare än fårull."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "atlantic_puffin",
+    "name": {
+      "en": "Atlantic puffin",
+      "sv": "Lunnefågel"
+    },
+    "wiki": "Atlantic puffin",
+    "native": [
+      "IS",
+      "NO",
+      "GB",
+      "IE",
+      "GL",
+      "CA",
+      "RU"
+    ],
+    "continents": [
+      "Europe",
+      "North America",
+      "Asia"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "It can carry more than ten small fish crosswise in its colourful beak at once.",
+      "sv": "Den kan bära mer än tio små fiskar på tvären i sin färgglada näbb på en gång."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "european_bison",
+    "name": {
+      "en": "European bison",
+      "sv": "Visent"
+    },
+    "wiki": "European bison",
+    "native": [
+      "PL",
+      "BY",
+      "LT",
+      "LV",
+      "RU",
+      "UA",
+      "RO",
+      "SK"
+    ],
+    "continents": [
+      "Europe"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "Europe's heaviest land animal was saved from extinction thanks to a few zoo animals.",
+      "sv": "Europas tyngsta landdjur räddades från utrotning tack vare några få djurparksdjur."
+    },
+    "nationalAnimalOf": [
+      "PL",
+      "BY"
+    ]
+  },
+  {
+    "id": "barbary_macaque",
+    "name": {
+      "en": "Barbary macaque",
+      "sv": "Berberapa"
+    },
+    "wiki": "Barbary macaque",
+    "native": [
+      "MA",
+      "DZ"
+    ],
+    "continents": [
+      "Africa"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "A small colony on the Rock of Gibraltar makes it the only wild monkey living in Europe.",
+      "sv": "En liten koloni på Gibraltarklippan gör den till den enda vilda apan som lever i Europa."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "american_bison",
+    "name": {
+      "en": "American bison",
+      "sv": "Amerikansk bison"
+    },
+    "wiki": "American bison",
+    "native": [
+      "US",
+      "CA"
+    ],
+    "continents": [
+      "North America"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "Despite weighing up to 900 kg, it can gallop at about 55 km/h.",
+      "sv": "Trots att den kan väga 900 kg kan den galoppera i cirka 55 km/h."
+    },
+    "nationalAnimalOf": [
+      "US"
+    ]
+  },
+  {
+    "id": "bald_eagle",
+    "name": {
+      "en": "Bald eagle",
+      "sv": "Vithövdad havsörn"
+    },
+    "wiki": "Bald eagle",
+    "native": [
+      "US",
+      "CA",
+      "MX"
+    ],
+    "continents": [
+      "North America"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "It isn't actually bald — 'bald' comes from an old word meaning 'white-headed'.",
+      "sv": "Den är inte alls skallig – det engelska namnet kommer från ett gammalt ord för 'vithövdad'."
+    },
+    "nationalAnimalOf": [
+      "US"
+    ]
+  },
+  {
+    "id": "raccoon",
+    "name": {
+      "en": "Raccoon",
+      "sv": "Tvättbjörn"
+    },
+    "wiki": "Raccoon",
+    "native": [
+      "CA",
+      "US",
+      "MX",
+      "GT",
+      "BZ",
+      "HN",
+      "SV",
+      "NI",
+      "CR",
+      "PA"
+    ],
+    "continents": [
+      "North America"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "Its front paws are so sensitive that it 'sees' with its fingers underwater.",
+      "sv": "Framtassarna är så känsliga att den 'ser' med fingrarna under vattnet."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "american_alligator",
+    "name": {
+      "en": "American alligator",
+      "sv": "Mississippialligator"
+    },
+    "wiki": "American alligator",
+    "native": [
+      "US"
+    ],
+    "continents": [
+      "North America"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "The temperature of the nest decides whether the eggs hatch as males or females.",
+      "sv": "Temperaturen i boet avgör om äggen kläcks som hanar eller honor."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "axolotl",
+    "name": {
+      "en": "Axolotl",
+      "sv": "Axolotl"
+    },
+    "wiki": "Axolotl",
+    "native": [
+      "MX"
+    ],
+    "continents": [
+      "North America"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "It can regrow lost legs, parts of its heart and even parts of its brain.",
+      "sv": "Den kan återskapa förlorade ben, delar av hjärtat och till och med delar av hjärnan."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "resplendent_quetzal",
+    "name": {
+      "en": "Resplendent quetzal",
+      "sv": "Praktquetzal"
+    },
+    "wiki": "Resplendent quetzal",
+    "native": [
+      "MX",
+      "GT",
+      "HN",
+      "SV",
+      "NI",
+      "CR",
+      "PA"
+    ],
+    "continents": [
+      "North America"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "A whole national currency is named after this shimmering green bird.",
+      "sv": "En hel nationell valuta är uppkallad efter den skimrande gröna fågeln."
+    },
+    "nationalAnimalOf": [
+      "GT"
+    ]
+  },
+  {
+    "id": "nine_banded_armadillo",
+    "name": {
+      "en": "Nine-banded armadillo",
+      "sv": "Niobandad bältdjur"
+    },
+    "wiki": "Nine-banded armadillo",
+    "native": [
+      "US",
+      "MX",
+      "GT",
+      "BZ",
+      "HN",
+      "SV",
+      "NI",
+      "CR",
+      "PA",
+      "CO",
+      "VE",
+      "GY",
+      "SR",
+      "EC",
+      "PE",
+      "BO",
+      "BR",
+      "PY",
+      "AR",
+      "UY"
+    ],
+    "continents": [
+      "North America",
+      "South America"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "It almost always gives birth to identical quadruplets.",
+      "sv": "Den föder nästan alltid enäggsfyrlingar."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "jaguar",
+    "name": {
+      "en": "Jaguar",
+      "sv": "Jaguar"
+    },
+    "wiki": "Jaguar",
+    "native": [
+      "MX",
+      "GT",
+      "BZ",
+      "HN",
+      "NI",
+      "CR",
+      "PA",
+      "CO",
+      "VE",
+      "GY",
+      "SR",
+      "EC",
+      "PE",
+      "BO",
+      "BR",
+      "PY",
+      "AR"
+    ],
+    "continents": [
+      "North America",
+      "South America"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "Its bite is powerful enough to crack a turtle shell.",
+      "sv": "Bettet är så kraftigt att det kan knäcka ett sköldpaddsskal."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "brown_throated_sloth",
+    "name": {
+      "en": "Three-toed sloth",
+      "sv": "Tretåig sengångare"
+    },
+    "wiki": "Brown-throated sloth",
+    "native": [
+      "HN",
+      "NI",
+      "CR",
+      "PA",
+      "CO",
+      "VE",
+      "EC",
+      "PE",
+      "BO",
+      "BR"
+    ],
+    "continents": [
+      "North America",
+      "South America"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "Sloths move so slowly that algae grow in their fur, giving them green camouflage.",
+      "sv": "Sengångare rör sig så långsamt att alger växer i pälsen och ger dem ett grönt kamouflage."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "capybara",
+    "name": {
+      "en": "Capybara",
+      "sv": "Kapybara"
+    },
+    "wiki": "Capybara",
+    "native": [
+      "PA",
+      "CO",
+      "VE",
+      "GY",
+      "SR",
+      "EC",
+      "PE",
+      "BO",
+      "BR",
+      "PY",
+      "AR",
+      "UY"
+    ],
+    "continents": [
+      "North America",
+      "South America"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "The world's largest rodent is so relaxed that birds and monkeys often sit on its back.",
+      "sv": "Världens största gnagare är så avslappnad att fåglar och apor ofta sitter på dess rygg."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "toco_toucan",
+    "name": {
+      "en": "Toco toucan",
+      "sv": "Tokotukan"
+    },
+    "wiki": "Toco toucan",
+    "native": [
+      "BR",
+      "BO",
+      "PY",
+      "AR",
+      "GY",
+      "SR"
+    ],
+    "continents": [
+      "South America"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "Its giant beak is mostly hollow and works like a radiator to shed heat.",
+      "sv": "Den jättelika näbben är mest ihålig och fungerar som ett element som släpper ut värme."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "galapagos_tortoise",
+    "name": {
+      "en": "Galápagos tortoise",
+      "sv": "Galápagossköldpadda"
+    },
+    "wiki": "Galápagos tortoise",
+    "native": [
+      "EC"
+    ],
+    "continents": [
+      "South America"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "Some of these giant tortoises live for more than 150 years.",
+      "sv": "Vissa av de här jättesköldpaddorna blir över 150 år gamla."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "andean_condor",
+    "name": {
+      "en": "Andean condor",
+      "sv": "Kondor"
+    },
+    "wiki": "Andean condor",
+    "native": [
+      "VE",
+      "CO",
+      "EC",
+      "PE",
+      "BO",
+      "CL",
+      "AR"
+    ],
+    "continents": [
+      "South America"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "With wings spanning over 3 metres, it can soar for hours without flapping.",
+      "sv": "Med ett vingspann på över tre meter kan den glidflyga i timmar utan att flaxa."
+    },
+    "nationalAnimalOf": [
+      "BO",
+      "CL",
+      "CO",
+      "EC"
+    ]
+  },
+  {
+    "id": "llama",
+    "name": {
+      "en": "Llama",
+      "sv": "Lama"
+    },
+    "wiki": "Llama",
+    "native": [
+      "PE",
+      "BO",
+      "EC",
+      "CL",
+      "AR"
+    ],
+    "continents": [
+      "South America"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "These domesticated Andean animals hum to each other and spit when annoyed.",
+      "sv": "De tama djuren från Anderna nynnar till varandra och spottar när de blir irriterade."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "vicuna",
+    "name": {
+      "en": "Vicuña",
+      "sv": "Vikunja"
+    },
+    "wiki": "Vicuña",
+    "native": [
+      "PE",
+      "BO",
+      "AR",
+      "CL",
+      "EC"
+    ],
+    "continents": [
+      "South America"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "Its wool is among the finest and most expensive in the world.",
+      "sv": "Dess ull hör till världens finaste och dyraste."
+    },
+    "nationalAnimalOf": [
+      "PE"
+    ]
+  },
+  {
+    "id": "golden_lion_tamarin",
+    "name": {
+      "en": "Golden lion tamarin",
+      "sv": "Gyllene lejontamarin"
+    },
+    "wiki": "Golden lion tamarin",
+    "native": [
+      "BR"
+    ],
+    "continents": [
+      "South America"
+    ],
+    "fame": 3,
+    "fact": {
+      "en": "In this tiny monkey's family, dads and older siblings do most of the baby-carrying.",
+      "sv": "Hos den lilla apan är det pappor och äldre syskon som bär runt på ungarna mest."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "amazon_river_dolphin",
+    "name": {
+      "en": "Amazon river dolphin",
+      "sv": "Amazondelfin"
+    },
+    "wiki": "Amazon river dolphin",
+    "native": [
+      "BR",
+      "PE",
+      "CO",
+      "EC",
+      "BO",
+      "VE"
+    ],
+    "continents": [
+      "South America"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "Adult males turn bright pink, partly from scars earned while play-fighting.",
+      "sv": "Vuxna hanar blir klart rosa, delvis av ärr från lekslagsmål."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "magellanic_penguin",
+    "name": {
+      "en": "Magellanic penguin",
+      "sv": "Magellanpingvin"
+    },
+    "wiki": "Magellanic penguin",
+    "native": [
+      "AR",
+      "CL",
+      "FK"
+    ],
+    "continents": [
+      "South America"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "Couples return to the very same burrow year after year.",
+      "sv": "Paren återvänder till exakt samma bohåla år efter år."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "african_bush_elephant",
+    "name": {
+      "en": "African elephant",
+      "sv": "Afrikansk elefant"
+    },
+    "wiki": "African bush elephant",
+    "native": [
+      "KE",
+      "TZ",
+      "UG",
+      "ZA",
+      "BW",
+      "NA",
+      "ZW",
+      "ZM",
+      "MZ",
+      "AO",
+      "MW",
+      "ET",
+      "SS",
+      "RW"
+    ],
+    "continents": [
+      "Africa"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "Elephants can pick up rumbles from other elephants through the soles of their feet.",
+      "sv": "Elefanter kan uppfatta mullrande läten från andra elefanter genom fotsulorna."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "lion",
+    "name": {
+      "en": "Lion",
+      "sv": "Lejon"
+    },
+    "wiki": "Lion",
+    "native": [
+      "KE",
+      "TZ",
+      "UG",
+      "ZA",
+      "BW",
+      "NA",
+      "ZW",
+      "ZM",
+      "MZ",
+      "AO",
+      "ET",
+      "SS",
+      "CF",
+      "TD",
+      "CM",
+      "NE",
+      "NG",
+      "SN",
+      "BJ",
+      "BF",
+      "MW",
+      "CD",
+      "RW",
+      "IN"
+    ],
+    "continents": [
+      "Africa",
+      "Asia"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "A lion's roar can be heard up to 8 km away.",
+      "sv": "Ett lejons rytande kan höras upp till åtta kilometer bort."
+    },
+    "nationalAnimalOf": [
+      "BE",
+      "BG",
+      "CZ",
+      "ET",
+      "KE",
+      "LU",
+      "NL",
+      "SG"
+    ]
+  },
+  {
+    "id": "giraffe",
+    "name": {
+      "en": "Giraffe",
+      "sv": "Giraff"
+    },
+    "wiki": "Giraffe",
+    "native": [
+      "KE",
+      "TZ",
+      "UG",
+      "ZA",
+      "BW",
+      "NA",
+      "ZW",
+      "ZM",
+      "NE",
+      "CM",
+      "TD",
+      "ET",
+      "SS"
+    ],
+    "continents": [
+      "Africa"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "A giraffe has the same number of neck bones as a human: seven.",
+      "sv": "En giraff har lika många halskotor som en människa: sju."
+    },
+    "nationalAnimalOf": [
+      "TZ"
+    ]
+  },
+  {
+    "id": "plains_zebra",
+    "name": {
+      "en": "Zebra",
+      "sv": "Zebra"
+    },
+    "wiki": "Plains zebra",
+    "native": [
+      "KE",
+      "TZ",
+      "UG",
+      "ZA",
+      "BW",
+      "NA",
+      "ZW",
+      "ZM",
+      "MZ",
+      "AO",
+      "ET",
+      "MW",
+      "RW",
+      "SS"
+    ],
+    "continents": [
+      "Africa"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "Every zebra's stripe pattern is unique, like a fingerprint.",
+      "sv": "Varje zebras randmönster är unikt, precis som ett fingeravtryck."
+    },
+    "nationalAnimalOf": [
+      "BW"
+    ]
+  },
+  {
+    "id": "hippopotamus",
+    "name": {
+      "en": "Hippopotamus",
+      "sv": "Flodhäst"
+    },
+    "wiki": "Hippopotamus",
+    "native": [
+      "KE",
+      "TZ",
+      "UG",
+      "ZA",
+      "BW",
+      "ZW",
+      "ZM",
+      "MZ",
+      "MW",
+      "CD",
+      "SS",
+      "ET",
+      "RW"
+    ],
+    "continents": [
+      "Africa"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "Hippos ooze a reddish fluid, nicknamed 'blood sweat', that works as sunscreen.",
+      "sv": "Flodhästar utsöndrar en rödaktig vätska, kallad 'blodsvett', som fungerar som solskydd."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "okapi",
+    "name": {
+      "en": "Okapi",
+      "sv": "Okapi"
+    },
+    "wiki": "Okapi",
+    "native": [
+      "CD"
+    ],
+    "continents": [
+      "Africa"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "It has zebra-like stripes, but its closest living relative is the giraffe.",
+      "sv": "Den har zebraliknande ränder, men dess närmaste nu levande släkting är giraffen."
+    },
+    "nationalAnimalOf": [
+      "CD"
+    ]
+  },
+  {
+    "id": "mountain_gorilla",
+    "name": {
+      "en": "Mountain gorilla",
+      "sv": "Bergsgorilla"
+    },
+    "wiki": "Mountain gorilla",
+    "native": [
+      "RW",
+      "UG",
+      "CD"
+    ],
+    "continents": [
+      "Africa"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "Gorillas build a fresh nest to sleep in every single night.",
+      "sv": "Gorillor bygger ett nytt bo att sova i varenda natt."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "meerkat",
+    "name": {
+      "en": "Meerkat",
+      "sv": "Surikat"
+    },
+    "wiki": "Meerkat",
+    "native": [
+      "ZA",
+      "BW",
+      "NA",
+      "AO"
+    ],
+    "continents": [
+      "Africa"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "Meerkats take turns standing guard while the rest of the gang looks for food.",
+      "sv": "Surikater turas om att stå vakt medan resten av gänget letar mat."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "common_ostrich",
+    "name": {
+      "en": "Ostrich",
+      "sv": "Struts"
+    },
+    "wiki": "Common ostrich",
+    "native": [
+      "KE",
+      "TZ",
+      "ZA",
+      "BW",
+      "NA",
+      "ET"
+    ],
+    "continents": [
+      "Africa"
+    ],
+    "fame": 1,
+    "fact": {
+      "en": "An ostrich's eye is bigger than its brain.",
+      "sv": "Ett strutsöga är större än strutsens hjärna."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "springbok",
+    "name": {
+      "en": "Springbok",
+      "sv": "Springbock"
+    },
+    "wiki": "Springbok",
+    "native": [
+      "ZA",
+      "BW",
+      "NA",
+      "AO"
+    ],
+    "continents": [
+      "Africa"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "It bounces straight up to about 3.5 metres in the air in a display called 'pronking'.",
+      "sv": "Den studsar rakt upp till cirka 3,5 meter i luften i ett beteende som kallas 'pronking'."
+    },
+    "nationalAnimalOf": [
+      "ZA"
+    ]
+  },
+  {
+    "id": "fennec_fox",
+    "name": {
+      "en": "Fennec fox",
+      "sv": "Ökenräv"
+    },
+    "wiki": "Fennec fox",
+    "native": [
+      "DZ",
+      "MA",
+      "TN",
+      "LY",
+      "EG",
+      "EH",
+      "MR",
+      "ML",
+      "NE",
+      "TD",
+      "SD"
+    ],
+    "continents": [
+      "Africa"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "Its huge ears help it hear prey underground and get rid of desert heat.",
+      "sv": "De enorma öronen hjälper den att höra byten under marken och att bli av med ökenvärmen."
+    },
+    "nationalAnimalOf": [
+      "DZ"
+    ]
+  },
+  {
+    "id": "nile_crocodile",
+    "name": {
+      "en": "Nile crocodile",
+      "sv": "Nilkrokodil"
+    },
+    "wiki": "Nile crocodile",
+    "native": [
+      "EG",
+      "SD",
+      "SS",
+      "ET",
+      "KE",
+      "UG",
+      "TZ",
+      "ZM",
+      "ZW",
+      "MZ",
+      "ZA",
+      "BW",
+      "MG"
+    ],
+    "continents": [
+      "Africa"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "After a big meal it can go for months without eating.",
+      "sv": "Efter en stor måltid kan den klara sig i månader utan att äta."
+    },
+    "nationalAnimalOf": []
+  },
+  {
+    "id": "african_penguin",
+    "name": {
+      "en": "African penguin",
+      "sv": "Glasögonpingvin"
+    },
+    "wiki": "African penguin",
+    "native": [
+      "ZA",
+      "NA"
+    ],
+    "continents": [
+      "Africa"
+    ],
+    "fame": 2,
+    "fact": {
+      "en": "Yes, penguins live on African beaches — and this one brays like a donkey.",
+      "sv": "Ja, pingviner bor på afrikanska stränder – och den här låter som en åsna."
+    },
+    "nationalAnimalOf": []
+  }
+]

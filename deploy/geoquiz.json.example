@@ -1,0 +1,33 @@
+{
+  "addr": "127.0.0.1",
+  "port": 8080,
+  "dataDir": "/var/lib/geoquiz",
+  "tlsCert": "",
+  "tlsKey": "",
+  "trustProxy": false,
+  "logLevel": "info",
+  "defaultLang": "en",
+  "units": "metric",
+  "demo": false,
+  "mapProvider": "openfreemap",
+  "mapStyleURL": "",
+  "tileURL": "",
+  "protomapsKey": "",
+  "maxRooms": 200,
+  "maxPlayersPerRoom": 12,
+  "roomIdleMinutes": 60,
+  "scoreFile": "scores.json",
+  "sandbox": {
+    "enabled": true,
+    "strict": false,
+    "landlock": true,
+    "seccomp": true,
+    "dropCapabilities": true,
+    "noNewPrivs": true
+  },
+  "rateLimit": {
+    "perMinute": 240
+  },
+  "cspExtraConnect": [],
+  "cspExtraImg": []
+}

@@ -1,0 +1,4533 @@
+[
+ {
+  "id": "bz_english",
+  "cat": "language",
+  "strict": false,
+  "countries": [
+   "BZ"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Central America"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which is the only Central American country with English as its official language?",
+   "sv": "Vilket är det enda centralamerikanska landet med engelska som officiellt språk?"
+  },
+  "a": {
+   "en": [
+    "Belize",
+    "Honduras",
+    "Panama",
+    "Costa Rica"
+   ],
+   "sv": [
+    "Belize",
+    "Honduras",
+    "Panama",
+    "Costa Rica"
+   ]
+  },
+  "fact": {
+   "en": "Belize was called British Honduras until 1973. Spanish and Kriol are widely spoken too.",
+   "sv": "Belize hette Brittiska Honduras fram till 1973. Spanska och kreol talas också mycket."
+  }
+ },
+ {
+  "id": "sv_smallest",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "SV"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Central America"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which is the smallest country in mainland Central America by area?",
+   "sv": "Vilket är det minsta landet till ytan på det centralamerikanska fastlandet?"
+  },
+  "a": {
+   "en": [
+    "El Salvador",
+    "Belize",
+    "Costa Rica",
+    "Panama"
+   ],
+   "sv": [
+    "El Salvador",
+    "Belize",
+    "Costa Rica",
+    "Panama"
+   ]
+  },
+  "fact": {
+   "en": "El Salvador is only about {km2:21000} – and it's the only Central American country without a Caribbean coast.",
+   "sv": "El Salvador är bara cirka {km2:21000} – och det enda centralamerikanska landet utan kust mot Karibiska havet."
+  },
+  "lat": 13.79,
+  "lon": -88.9
+ },
+ {
+  "id": "sv_bitcoin",
+  "cat": "currency",
+  "strict": false,
+  "countries": [
+   "SV"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Central America"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "In 2021, which country became the first to make Bitcoin legal tender?",
+   "sv": "Vilket land blev 2021 först i världen med att göra bitcoin till lagligt betalmedel?"
+  },
+  "a": {
+   "en": [
+    "El Salvador",
+    "Switzerland",
+    "Estonia",
+    "Singapore"
+   ],
+   "sv": [
+    "El Salvador",
+    "Schweiz",
+    "Estland",
+    "Singapore"
+   ]
+  },
+  "fact": {
+   "en": "El Salvador already used the US dollar. It later scaled back the Bitcoin law in 2025.",
+   "sv": "El Salvador använde redan US-dollar. Bitcoinlagen tonades senare ner 2025."
+  }
+ },
+ {
+  "id": "gt_tikal",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "GT"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Central America"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "The great Maya city of Tikal, with temples rising above the jungle, is in which country?",
+   "sv": "Den stora mayastaden Tikal, med tempel som reser sig över djungeln, ligger i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Guatemala",
+    "Mexico",
+    "Belize",
+    "Honduras"
+   ],
+   "sv": [
+    "Guatemala",
+    "Mexico",
+    "Belize",
+    "Honduras"
+   ]
+  },
+  "fact": {
+   "en": "Tikal's temples peek out above the rainforest canopy. It even appeared as a rebel base in the first Star Wars film.",
+   "sv": "Tikals tempel sticker upp över regnskogens trädtak. Det syns till och med som rebellbas i den första Star Wars-filmen."
+  },
+  "lat": 17.22,
+  "lon": -89.62
+ },
+ {
+  "id": "ni_largest",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "NI"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Central America"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Which is the largest country in Central America by area?",
+   "sv": "Vilket är Centralamerikas största land till ytan?"
+  },
+  "a": {
+   "en": [
+    "Nicaragua",
+    "Honduras",
+    "Guatemala",
+    "Panama"
+   ],
+   "sv": [
+    "Nicaragua",
+    "Honduras",
+    "Guatemala",
+    "Panama"
+   ]
+  },
+  "fact": {
+   "en": "Nicaragua (about {km2:130000}) also has Central America's largest lake, Lake Nicaragua, where bull sharks swim in from the sea!",
+   "sv": "Nicaragua (cirka {km2:130000}) har också Centralamerikas största sjö, Nicaraguasjön, där tjurhajar simmar in från havet!"
+  },
+  "lat": 12.0,
+  "lon": -85.0
+ },
+ {
+  "id": "cu_largest",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "CU"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Caribbean"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which is the largest island in the Caribbean?",
+   "sv": "Vilken är Karibiens största ö?"
+  },
+  "a": {
+   "en": [
+    "Cuba",
+    "Jamaica",
+    "Hispaniola",
+    "Puerto Rico"
+   ],
+   "sv": [
+    "Kuba",
+    "Jamaica",
+    "Hispaniola",
+    "Puerto Rico"
+   ]
+  },
+  "fact": {
+   "en": "Cuba is about {km2:105000}. From the air its long shape is said to look like a crocodile.",
+   "sv": "Kuba är cirka {km2:105000}. Från luften sägs den långa formen likna en krokodil."
+  },
+  "lat": 21.5,
+  "lon": -79.5
+ },
+ {
+  "id": "hispaniola",
+  "cat": "borders",
+  "strict": true,
+  "countries": [
+   "HT",
+   "DO"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Caribbean"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "The island of Hispaniola is shared by the Dominican Republic and which country?",
+   "sv": "Ön Hispaniola delas av Dominikanska republiken och vilket land?"
+  },
+  "a": {
+   "en": [
+    "Haiti",
+    "Cuba",
+    "Jamaica",
+    "Puerto Rico"
+   ],
+   "sv": [
+    "Haiti",
+    "Kuba",
+    "Jamaica",
+    "Puerto Rico"
+   ]
+  },
+  "fact": {
+   "en": "From space you can see the border: Haiti's side has lost much more of its forest.",
+   "sv": "Från rymden syns gränsen: på Haitis sida har mycket mer av skogen huggits ned."
+  },
+  "lat": 19.0,
+  "lon": -71.0
+ },
+ {
+  "id": "ht_independence",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "HT"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Caribbean"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "In 1804, which country became the first to be founded after a successful revolt by enslaved people?",
+   "sv": "Vilket land blev 1804 det första som grundades efter ett lyckat uppror av förslavade människor?"
+  },
+  "a": {
+   "en": [
+    "Haiti",
+    "Jamaica",
+    "Cuba",
+    "Brazil"
+   ],
+   "sv": [
+    "Haiti",
+    "Jamaica",
+    "Kuba",
+    "Brasilien"
+   ]
+  },
+  "fact": {
+   "en": "Haiti was also the second independent country in the Americas, after the USA.",
+   "sv": "Haiti blev också det andra självständiga landet i Amerika, efter USA."
+  }
+ },
+ {
+  "id": "jm_bolt",
+  "cat": "sport",
+  "strict": false,
+  "countries": [
+   "JM"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Caribbean"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Usain Bolt, the world's fastest sprinter, comes from which country?",
+   "sv": "Usain Bolt, världens snabbaste sprinter, kommer från vilket land?"
+  },
+  "a": {
+   "en": [
+    "Jamaica",
+    "USA",
+    "Trinidad and Tobago",
+    "Bahamas"
+   ],
+   "sv": [
+    "Jamaica",
+    "USA",
+    "Trinidad och Tobago",
+    "Bahamas"
+   ]
+  },
+  "fact": {
+   "en": "Bolt ran 100 metres in 9.58 seconds in 2009 – reaching top speeds over {kmh:44}.",
+   "sv": "Bolt sprang 100 meter på 9,58 sekunder 2009 – med en topphastighet på över {kmh:44}."
+  }
+ },
+ {
+  "id": "jm_reggae",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "JM"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Caribbean"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Reggae music, made famous by Bob Marley, comes from which country?",
+   "sv": "Reggaemusiken, gjord känd av Bob Marley, kommer från vilket land?"
+  },
+  "a": {
+   "en": [
+    "Jamaica",
+    "Cuba",
+    "Brazil",
+    "Barbados"
+   ],
+   "sv": [
+    "Jamaica",
+    "Kuba",
+    "Brasilien",
+    "Barbados"
+   ]
+  },
+  "fact": {
+   "en": "Reggae was added to UNESCO's list of intangible cultural heritage in 2018.",
+   "sv": "Reggae lades till på UNESCO:s lista över immateriellt kulturarv 2018."
+  }
+ },
+ {
+  "id": "pr_territory",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "PR",
+   "US"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Caribbean"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Puerto Rico is a territory of which country?",
+   "sv": "Puerto Rico är ett territorium som tillhör vilket land?"
+  },
+  "a": {
+   "en": [
+    "USA",
+    "Spain",
+    "Mexico",
+    "United Kingdom"
+   ],
+   "sv": [
+    "USA",
+    "Spanien",
+    "Mexiko",
+    "Storbritannien"
+   ]
+  },
+  "fact": {
+   "en": "Puerto Ricans are US citizens, but the island isn't a state. Spanish is the main language.",
+   "sv": "Puertoricaner är amerikanska medborgare, men ön är ingen delstat. Spanska är huvudspråket."
+  },
+  "lat": 18.22,
+  "lon": -66.59
+ },
+ {
+  "id": "do_baseball",
+  "cat": "sport",
+  "strict": false,
+  "countries": [
+   "DO"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Caribbean"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which Caribbean country has produced more Major League Baseball players than any other country outside the USA?",
+   "sv": "Vilket karibiskt land har producerat fler basebollspelare till MLB än något annat land utanför USA?"
+  },
+  "a": {
+   "en": [
+    "Dominican Republic",
+    "Jamaica",
+    "Barbados",
+    "Haiti"
+   ],
+   "sv": [
+    "Dominikanska republiken",
+    "Jamaica",
+    "Barbados",
+    "Haiti"
+   ]
+  },
+  "fact": {
+   "en": "Baseball is almost a religion there; the town of San Pedro de Macorís alone has produced dozens of major leaguers.",
+   "sv": "Baseboll är nästan en religion där; bara staden San Pedro de Macorís har fostrat dussintals MLB-spelare."
+  }
+ },
+ {
+  "id": "cu_cigars",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "CU"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Caribbean"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which Caribbean island is world-famous for its hand-rolled cigars?",
+   "sv": "Vilken karibisk ö är världsberömd för sina handrullade cigarrer?"
+  },
+  "a": {
+   "en": [
+    "Cuba",
+    "Jamaica",
+    "Barbados",
+    "Bahamas"
+   ],
+   "sv": [
+    "Kuba",
+    "Jamaica",
+    "Barbados",
+    "Bahamas"
+   ]
+  },
+  "fact": {
+   "en": "The best tobacco grows in the Vuelta Abajo region in western Cuba.",
+   "sv": "Den bästa tobaken växer i regionen Vuelta Abajo på västra Kuba."
+  }
+ },
+ {
+  "id": "bs_pigs",
+  "cat": "oddities",
+  "strict": false,
+  "countries": [
+   "BS"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Caribbean"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "In which country can you swim with pigs on a beach called Pig Beach?",
+   "sv": "I vilket land kan man bada med grisar på en strand som kallas Pig Beach?"
+  },
+  "a": {
+   "en": [
+    "Bahamas",
+    "Fiji",
+    "Greece",
+    "Thailand"
+   ],
+   "sv": [
+    "Bahamas",
+    "Fiji",
+    "Grekland",
+    "Thailand"
+   ]
+  },
+  "fact": {
+   "en": "Nobody knows exactly how the pigs got to Big Major Cay in the Exumas – sailors? A shipwreck? – but they love tourists with snacks.",
+   "sv": "Ingen vet exakt hur grisarna kom till Big Major Cay i Exuma – sjömän? Ett skeppsbrott? – men de älskar turister med snacks."
+  },
+  "lat": 24.18,
+  "lon": -76.46
+ },
+ {
+  "id": "w_everest",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "NP",
+   "CN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the highest mountain on Earth (above sea level)?",
+   "sv": "Vilket är jordens högsta berg (över havet)?"
+  },
+  "a": {
+   "en": [
+    "Mount Everest",
+    "K2",
+    "Kilimanjaro",
+    "Mont Blanc"
+   ],
+   "sv": [
+    "Mount Everest",
+    "K2",
+    "Kilimanjaro",
+    "Mont Blanc"
+   ]
+  },
+  "fact": {
+   "en": "Everest is about {m:8849} high – and still growing a few millimetres a year as India pushes into Asia.",
+   "sv": "Everest är cirka {m:8849} högt – och växer fortfarande några millimeter per år när Indien trycker in i Asien."
+  },
+  "lat": 27.99,
+  "lon": 86.93,
+  "num": {
+   "value": 8849,
+   "unit": "m"
+  }
+ },
+ {
+  "id": "w_everest_height",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "NP",
+   "CN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Roughly how high is Mount Everest?",
+   "sv": "Ungefär hur högt är Mount Everest?"
+  },
+  "a": {
+   "en": [
+    "About {m:8849}",
+    "About {m:6500}",
+    "About {m:11000}",
+    "About {m:7200}"
+   ],
+   "sv": [
+    "Cirka {m:8849}",
+    "Cirka {m:6500}",
+    "Cirka {m:11000}",
+    "Cirka {m:7200}"
+   ]
+  },
+  "fact": {
+   "en": "In 2020 China and Nepal jointly measured it at {m:8848.86}. Planes cruise only a little higher.",
+   "sv": "2020 mätte Kina och Nepal tillsammans upp det till {m:8848.86}. Flygplan flyger bara lite högre."
+  },
+  "lat": 27.99,
+  "lon": 86.93,
+  "num": {
+   "value": 8849,
+   "unit": "m"
+  }
+ },
+ {
+  "id": "w_mariana",
+  "cat": "records",
+  "strict": true,
+  "countries": [],
+  "continents": [
+   "Oceania"
+  ],
+  "regions": [
+   "Pacific"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Where is the deepest known point in the oceans?",
+   "sv": "Var ligger den djupaste kända punkten i haven?"
+  },
+  "a": {
+   "en": [
+    "The Mariana Trench (Pacific)",
+    "The Puerto Rico Trench (Atlantic)",
+    "The Java Trench (Indian Ocean)",
+    "Under the North Pole"
+   ],
+   "sv": [
+    "Marianergraven (Stilla havet)",
+    "Puerto Rico-graven (Atlanten)",
+    "Javagraven (Indiska oceanen)",
+    "Under nordpolen"
+   ]
+  },
+  "fact": {
+   "en": "The Challenger Deep is about {m:10900} deep – if Everest were dropped in, its peak would still be over {km:2} under water.",
+   "sv": "Challengerdjupet är cirka {m:10900} djupt – om Everest sänktes ner där skulle toppen fortfarande ligga över {km:2} under vattnet."
+  },
+  "lat": 11.35,
+  "lon": 142.2,
+  "num": {
+   "value": 10935,
+   "unit": "m"
+  }
+ },
+ {
+  "id": "w_nile",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "EG",
+   "SD"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "regions": [
+   "Middle East"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which river is traditionally considered the longest in the world?",
+   "sv": "Vilken flod räknas traditionellt som världens längsta?"
+  },
+  "a": {
+   "en": [
+    "The Nile",
+    "The Amazon",
+    "The Yangtze",
+    "The Mississippi"
+   ],
+   "sv": [
+    "Nilen",
+    "Amazonfloden",
+    "Yangtze",
+    "Mississippi"
+   ]
+  },
+  "fact": {
+   "en": "The Nile is about {km:6650} long – but some studies argue the Amazon is longer. Geographers still debate it!",
+   "sv": "Nilen är cirka {km:6650} lång – men vissa studier hävdar att Amazonfloden är längre. Geograferna bråkar fortfarande!"
+  },
+  "lat": 30.0,
+  "lon": 31.2,
+  "num": {
+   "value": 6650,
+   "unit": "km"
+  }
+ },
+ {
+  "id": "w_amazon_volume",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "BR",
+   "PE",
+   "CO"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which river carries more water than any other – more than the next several combined?",
+   "sv": "Vilken flod för mer vatten än någon annan – mer än de närmast följande tillsammans?"
+  },
+  "a": {
+   "en": [
+    "The Amazon",
+    "The Nile",
+    "The Congo",
+    "The Yangtze"
+   ],
+   "sv": [
+    "Amazonfloden",
+    "Nilen",
+    "Kongofloden",
+    "Yangtze"
+   ]
+  },
+  "fact": {
+   "en": "The Amazon pours about a fifth of all river water that reaches the oceans. Its mouth is so wide there's an island about the size of Switzerland in it (Marajó).",
+   "sv": "Amazonfloden står för ungefär en femtedel av allt flodvatten som når haven. Mynningen är så bred att där ligger en ö ungefär lika stor som Schweiz (Marajó)."
+  },
+  "lat": -0.5,
+  "lon": -50.0
+ },
+ {
+  "id": "w_amazon_forest",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "BR",
+   "PE",
+   "CO"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the largest tropical rainforest in the world?",
+   "sv": "Vilken är världens största tropiska regnskog?"
+  },
+  "a": {
+   "en": [
+    "The Amazon",
+    "The Congo Basin",
+    "Borneo's rainforest",
+    "The Daintree"
+   ],
+   "sv": [
+    "Amazonas",
+    "Kongobäckenet",
+    "Borneos regnskog",
+    "Daintree"
+   ]
+  },
+  "fact": {
+   "en": "The Amazon covers around {km2:5500000} across nine countries and holds about one in ten known species.",
+   "sv": "Amazonas täcker omkring {km2:5500000} i nio länder och rymmer ungefär var tionde känd art."
+  },
+  "lat": -3.4,
+  "lon": -62.2
+ },
+ {
+  "id": "w_largest_country",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "RU"
+  ],
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which is the largest country in the world by area?",
+   "sv": "Vilket är världens största land till ytan?"
+  },
+  "a": {
+   "en": [
+    "Russia",
+    "Canada",
+    "China",
+    "USA"
+   ],
+   "sv": [
+    "Ryssland",
+    "Kanada",
+    "Kina",
+    "USA"
+   ]
+  },
+  "fact": {
+   "en": "Russia is about {km2:17100000} – bigger than Pluto's surface area!",
+   "sv": "Ryssland är cirka {km2:17100000} – större än Plutos yta!"
+  }
+ },
+ {
+  "id": "w_second_country",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "CA"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which is the second largest country in the world by area?",
+   "sv": "Vilket är världens näst största land till ytan?"
+  },
+  "a": {
+   "en": [
+    "Canada",
+    "USA",
+    "China",
+    "Brazil"
+   ],
+   "sv": [
+    "Kanada",
+    "USA",
+    "Kina",
+    "Brasilien"
+   ]
+  },
+  "fact": {
+   "en": "Canada is about {km2:9980000}, just ahead of the USA and China.",
+   "sv": "Kanada är cirka {km2:9980000}, strax före USA och Kina."
+  }
+ },
+ {
+  "id": "w_smallest_country",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "VA"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which is the smallest country in the world?",
+   "sv": "Vilket är världens minsta land?"
+  },
+  "a": {
+   "en": [
+    "Vatican City",
+    "Monaco",
+    "San Marino",
+    "Liechtenstein"
+   ],
+   "sv": [
+    "Vatikanstaten",
+    "Monaco",
+    "San Marino",
+    "Liechtenstein"
+   ]
+  },
+  "fact": {
+   "en": "Vatican City is about {km2:0.44} with only a few hundred residents – and it has its own post office, radio and railway station.",
+   "sv": "Vatikanstaten är cirka {km2:0.44} med bara några hundra invånare – och har eget postkontor, egen radio och egen järnvägsstation."
+  },
+  "lat": 41.9,
+  "lon": 12.45
+ },
+ {
+  "id": "w_most_populous",
+  "cat": "population",
+  "strict": true,
+  "countries": [
+   "IN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which country has had the largest population in the world since 2023?",
+   "sv": "Vilket land har haft världens största befolkning sedan 2023?"
+  },
+  "a": {
+   "en": [
+    "India",
+    "China",
+    "USA",
+    "Indonesia"
+   ],
+   "sv": [
+    "Indien",
+    "Kina",
+    "USA",
+    "Indonesien"
+   ]
+  },
+  "fact": {
+   "en": "India passed China in 2023 according to UN estimates – both have over 1.4 billion people.",
+   "sv": "Indien gick om Kina 2023 enligt FN:s beräkningar – båda har över 1,4 miljarder invånare."
+  }
+ },
+ {
+  "id": "w_world_pop",
+  "cat": "population",
+  "strict": true,
+  "countries": [],
+  "continents": [],
+  "difficulty": 1,
+  "q": {
+   "en": "About how many people live on Earth?",
+   "sv": "Ungefär hur många människor bor på jorden?"
+  },
+  "a": {
+   "en": [
+    "About 8 billion",
+    "About 800 million",
+    "About 80 billion",
+    "About 2 billion"
+   ],
+   "sv": [
+    "Cirka 8 miljarder",
+    "Cirka 800 miljoner",
+    "Cirka 80 miljarder",
+    "Cirka 2 miljarder"
+   ]
+  },
+  "fact": {
+   "en": "The UN marked the 8 billion milestone in November 2022. In 1900 there were only about 1.6 billion of us.",
+   "sv": "FN markerade 8 miljarder i november 2022. År 1900 var vi bara cirka 1,6 miljarder."
+  }
+ },
+ {
+  "id": "w_pacific",
+  "cat": "records",
+  "strict": true,
+  "countries": [],
+  "continents": [],
+  "regions": [
+   "Pacific"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the largest ocean?",
+   "sv": "Vilken är den största oceanen?"
+  },
+  "a": {
+   "en": [
+    "The Pacific",
+    "The Atlantic",
+    "The Indian Ocean",
+    "The Arctic Ocean"
+   ],
+   "sv": [
+    "Stilla havet",
+    "Atlanten",
+    "Indiska oceanen",
+    "Norra ishavet"
+   ]
+  },
+  "fact": {
+   "en": "The Pacific is bigger than all the land on Earth put together. Magellan named it 'peaceful' after a calm crossing.",
+   "sv": "Stilla havet är större än all landyta på jorden tillsammans. Magellan döpte det till 'det fridfulla' efter en lugn överfart."
+  }
+ },
+ {
+  "id": "w_caspian",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "RU",
+   "KZ",
+   "TM",
+   "IR",
+   "AZ"
+  ],
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "regions": [
+   "Central Asia",
+   "Middle East"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the largest lake in the world by area?",
+   "sv": "Vilken är världens största sjö till ytan?"
+  },
+  "a": {
+   "en": [
+    "The Caspian Sea",
+    "Lake Superior",
+    "Lake Victoria",
+    "Lake Baikal"
+   ],
+   "sv": [
+    "Kaspiska havet",
+    "Övre sjön (Lake Superior)",
+    "Victoriasjön",
+    "Bajkalsjön"
+   ]
+  },
+  "fact": {
+   "en": "Despite its name the Caspian Sea is a lake – about {km2:371000}. Its water is slightly salty.",
+   "sv": "Trots namnet är Kaspiska havet en sjö – cirka {km2:371000}. Vattnet är lätt salt."
+  },
+  "lat": 41.0,
+  "lon": 51.0
+ },
+ {
+  "id": "w_baikal",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "RU"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which is the deepest lake in the world?",
+   "sv": "Vilken är världens djupaste sjö?"
+  },
+  "a": {
+   "en": [
+    "Lake Baikal",
+    "Lake Tanganyika",
+    "Lake Superior",
+    "Crater Lake"
+   ],
+   "sv": [
+    "Bajkalsjön",
+    "Tanganyikasjön",
+    "Lake Superior",
+    "Crater Lake"
+   ]
+  },
+  "fact": {
+   "en": "Baikal in Siberia is about {m:1642} deep and holds roughly a fifth of the world's unfrozen surface fresh water.",
+   "sv": "Bajkal i Sibirien är cirka {m:1642} djup och rymmer ungefär en femtedel av världens ofrusna sötvatten på ytan."
+  },
+  "lat": 53.5,
+  "lon": 108.0,
+  "num": {
+   "value": 1642,
+   "unit": "m"
+  }
+ },
+ {
+  "id": "w_baikal_seal",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "RU"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which animal lives only in Lake Baikal?",
+   "sv": "Vilket djur lever bara i Bajkalsjön?"
+  },
+  "a": {
+   "en": [
+    "The Baikal seal (nerpa)",
+    "The beluga whale",
+    "The sea otter",
+    "The walrus"
+   ],
+   "sv": [
+    "Bajkalsälen (nerpa)",
+    "Vitvalen",
+    "Havsuttern",
+    "Valrossen"
+   ]
+  },
+  "fact": {
+   "en": "It's one of the only true freshwater seals. How it got there, thousands of kilometres from the sea, is still a puzzle.",
+   "sv": "Den är en av mycket få sälar som bara lever i sötvatten. Hur den kom dit, tusentals kilometer från havet, är fortfarande en gåta."
+  },
+  "lat": 53.5,
+  "lon": 108.0
+ },
+ {
+  "id": "w_greenland",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "GL"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Nordic",
+   "Arctic"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the largest island in the world (not counting continents)?",
+   "sv": "Vilken är världens största ö (kontinenter oräknade)?"
+  },
+  "a": {
+   "en": [
+    "Greenland",
+    "New Guinea",
+    "Borneo",
+    "Madagascar"
+   ],
+   "sv": [
+    "Grönland",
+    "Nya Guinea",
+    "Borneo",
+    "Madagaskar"
+   ]
+  },
+  "fact": {
+   "en": "Greenland is about {km2:2166000}. On common map projections it looks as big as Africa – in reality Africa is 14 times larger!",
+   "sv": "Grönland är cirka {km2:2166000}. På vanliga kartprojektioner ser den lika stor ut som Afrika – i verkligheten är Afrika 14 gånger större!"
+  },
+  "lat": 72.0,
+  "lon": -40.0
+ },
+ {
+  "id": "w_coldest",
+  "cat": "climate",
+  "strict": true,
+  "countries": [
+   "AQ"
+  ],
+  "continents": [
+   "Antarctica"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "What is the lowest temperature ever measured by a weather station on Earth?",
+   "sv": "Vilken är den lägsta temperatur som någonsin uppmätts av en väderstation på jorden?"
+  },
+  "a": {
+   "en": [
+    "{c:-89.2}",
+    "{c:-52.6}",
+    "{c:-67.8}",
+    "{c:-120.0}"
+   ],
+   "sv": [
+    "{c:-89.2}",
+    "{c:-52.6}",
+    "{c:-67.8}",
+    "{c:-120.0}"
+   ]
+  },
+  "fact": {
+   "en": "Measured at Russia's Vostok Station in Antarctica on 21 July 1983. Satellites have detected even colder spots on the ice sheet.",
+   "sv": "Uppmätt vid den ryska Vostokstationen i Antarktis den 21 juli 1983. Satelliter har sett ännu kallare fläckar på inlandsisen."
+  },
+  "lat": -78.46,
+  "lon": 106.84,
+  "num": {
+   "value": -89.2,
+   "unit": "c"
+  }
+ },
+ {
+  "id": "w_hottest",
+  "cat": "climate",
+  "strict": true,
+  "countries": [
+   "US"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Where was the highest official air temperature on Earth recorded, {c:56.7} in 1913?",
+   "sv": "Var uppmättes jordens högsta officiella lufttemperatur, {c:56.7} år 1913?"
+  },
+  "a": {
+   "en": [
+    "Death Valley, USA",
+    "Sahara, Libya",
+    "Dallol, Ethiopia",
+    "Kuwait City"
+   ],
+   "sv": [
+    "Death Valley, USA",
+    "Sahara, Libyen",
+    "Dallol, Etiopien",
+    "Kuwait City"
+   ]
+  },
+  "fact": {
+   "en": "Furnace Creek in Death Valley holds the record. A 1922 reading from Libya was thrown out in 2012 as unreliable.",
+   "sv": "Furnace Creek i Death Valley har rekordet. En mätning från Libyen 1922 underkändes 2012 som opålitlig."
+  },
+  "lat": 36.46,
+  "lon": -116.87,
+  "num": {
+   "value": 56.7,
+   "unit": "c"
+  }
+ },
+ {
+  "id": "w_wettest",
+  "cat": "climate",
+  "strict": true,
+  "countries": [
+   "IN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which village in India is often called the wettest place on Earth?",
+   "sv": "Vilken by i Indien kallas ofta den blötaste platsen på jorden?"
+  },
+  "a": {
+   "en": [
+    "Mawsynram",
+    "Mumbai",
+    "Darjeeling",
+    "Shimla"
+   ],
+   "sv": [
+    "Mawsynram",
+    "Mumbai",
+    "Darjeeling",
+    "Shimla"
+   ]
+  },
+  "fact": {
+   "en": "Mawsynram gets around {m:11.8} of rain a year on average. Locals use full-body umbrellas called 'knups' made of bamboo and leaves.",
+   "sv": "Mawsynram får i genomsnitt runt {m:11.8} regn per år. Invånarna använder helkroppsparaplyer av bambu och blad, så kallade 'knups'."
+  },
+  "lat": 25.3,
+  "lon": 91.58
+ },
+ {
+  "id": "w_highest_capital",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "BO"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which city is the highest seat of government in the world?",
+   "sv": "Vilken stad är världens högst belägna regeringssäte?"
+  },
+  "a": {
+   "en": [
+    "La Paz",
+    "Quito",
+    "Bogotá",
+    "Kathmandu"
+   ],
+   "sv": [
+    "La Paz",
+    "Quito",
+    "Bogotá",
+    "Kathmandu"
+   ]
+  },
+  "fact": {
+   "en": "La Paz sits at about {m:3640}. Its cable-car network, Mi Teleférico, is one of the longest urban cable-car systems in the world.",
+   "sv": "La Paz ligger på cirka {m:3640}. Linbanenätet Mi Teleférico är ett av världens längsta i en stad."
+  },
+  "lat": -16.5,
+  "lon": -68.15
+ },
+ {
+  "id": "w_dead_sea",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "IL",
+   "JO"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Middle East"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Where is the lowest point on dry land on Earth?",
+   "sv": "Var ligger den lägsta punkten på torra land på jorden?"
+  },
+  "a": {
+   "en": [
+    "The shore of the Dead Sea",
+    "Death Valley",
+    "Lake Assal",
+    "The Caspian Sea"
+   ],
+   "sv": [
+    "Döda havets strand",
+    "Death Valley",
+    "Assalsjön",
+    "Kaspiska havet"
+   ]
+  },
+  "fact": {
+   "en": "About {m:-430} and dropping, as the Dead Sea shrinks. The water is so salty that you float like a cork.",
+   "sv": "Cirka {m:-430} och sjunkande, eftersom Döda havet krymper. Vattnet är så salt att man flyter som en kork."
+  },
+  "lat": 31.5,
+  "lon": 35.5,
+  "num": {
+   "value": -430,
+   "unit": "m"
+  }
+ },
+ {
+  "id": "w_transsib",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "RU"
+  ],
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the longest railway line in the world?",
+   "sv": "Vilken är världens längsta järnvägslinje?"
+  },
+  "a": {
+   "en": [
+    "The Trans-Siberian Railway",
+    "The Orient Express route",
+    "The Indian Pacific",
+    "The Canadian"
+   ],
+   "sv": [
+    "Transsibiriska järnvägen",
+    "Orientexpressens linje",
+    "Indian Pacific",
+    "The Canadian"
+   ]
+  },
+  "fact": {
+   "en": "From Moscow to Vladivostok it's about {km:9289}, crossing eight time zones in about a week.",
+   "sv": "Från Moskva till Vladivostok är den cirka {km:9289} och korsar åtta tidszoner på ungefär en vecka."
+  },
+  "lat": 55.0,
+  "lon": 83.0
+ },
+ {
+  "id": "w_transsib_len",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "RU"
+  ],
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Roughly how long is the Trans-Siberian Railway from Moscow to Vladivostok?",
+   "sv": "Ungefär hur lång är Transsibiriska järnvägen från Moskva till Vladivostok?"
+  },
+  "a": {
+   "en": [
+    "About {km:9300}",
+    "About {km:3500}",
+    "About {km:15000}",
+    "About {km:6000}"
+   ],
+   "sv": [
+    "Cirka {km:9300}",
+    "Cirka {km:3500}",
+    "Cirka {km:15000}",
+    "Cirka {km:6000}"
+   ]
+  },
+  "fact": {
+   "en": "{km:9289} – further than from Stockholm to Tokyo as the crow flies.",
+   "sv": "{km:9289} – längre än från Stockholm till Tokyo fågelvägen."
+  },
+  "lat": 43.12,
+  "lon": 131.9,
+  "num": {
+   "value": 9289,
+   "unit": "km"
+  }
+ },
+ {
+  "id": "w_gotthard",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "CH"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Alps"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "The world's longest railway tunnel, the Gotthard Base Tunnel, is in which country?",
+   "sv": "Världens längsta järnvägstunnel, Gotthard-bastunneln, ligger i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Switzerland",
+    "Austria",
+    "Japan",
+    "Norway"
+   ],
+   "sv": [
+    "Schweiz",
+    "Österrike",
+    "Japan",
+    "Norge"
+   ]
+  },
+  "fact": {
+   "en": "Opened in 2016 and about {km:57} long, it runs up to {m:2300} below the Alps' peaks. Trains zip under the mountains in about 20 minutes.",
+   "sv": "Den öppnade 2016, är cirka {km:57} lång och går upp till {m:2300} under Alpernas toppar. Tågen susar igenom på ungefär 20 minuter."
+  },
+  "lat": 46.6,
+  "lon": 8.78,
+  "num": {
+   "value": 57,
+   "unit": "km"
+  }
+ },
+ {
+  "id": "w_seikan",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "JP"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "The Seikan Tunnel, which runs under the sea, connects which two Japanese islands?",
+   "sv": "Seikantunneln, som går under havet, förbinder vilka två japanska öar?"
+  },
+  "a": {
+   "en": [
+    "Honshu and Hokkaido",
+    "Honshu and Kyushu",
+    "Kyushu and Shikoku",
+    "Okinawa and Honshu"
+   ],
+   "sv": [
+    "Honshu och Hokkaido",
+    "Honshu och Kyushu",
+    "Kyushu och Shikoku",
+    "Okinawa och Honshu"
+   ]
+  },
+  "fact": {
+   "en": "About {km:54} long, with roughly {km:23} under the seabed. It was the world's longest railway tunnel until Gotthard opened.",
+   "sv": "Cirka {km:54} lång, varav ungefär {km:23} under havsbottnen. Den var världens längsta järnvägstunnel tills Gotthard öppnade."
+  },
+  "lat": 41.32,
+  "lon": 140.33
+ },
+ {
+  "id": "w_burj",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "AE"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Middle East"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "The world's tallest building, the Burj Khalifa, is in which city?",
+   "sv": "Världens högsta byggnad, Burj Khalifa, ligger i vilken stad?"
+  },
+  "a": {
+   "en": [
+    "Dubai",
+    "Shanghai",
+    "New York",
+    "Kuala Lumpur"
+   ],
+   "sv": [
+    "Dubai",
+    "Shanghai",
+    "New York",
+    "Kuala Lumpur"
+   ]
+  },
+  "fact": {
+   "en": "At about {m:828}, you can watch the sunset from the ground, take the fast lift up and watch it set again!",
+   "sv": "Med cirka {m:828} kan man se solnedgången från marken, ta den snabba hissen upp och se solen gå ner en gång till!"
+  },
+  "lat": 25.2,
+  "lon": 55.27,
+  "num": {
+   "value": 828,
+   "unit": "m"
+  }
+ },
+ {
+  "id": "w_bridge",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "CN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "The world's longest bridge, the Danyang–Kunshan Grand Bridge (about {km:164}), carries what?",
+   "sv": "Världens längsta bro, Danyang–Kunshan-bron (cirka {km:164}), bär vad?"
+  },
+  "a": {
+   "en": [
+    "A high-speed railway",
+    "A motorway",
+    "A pipeline",
+    "A canal"
+   ],
+   "sv": [
+    "En höghastighetsjärnväg",
+    "En motorväg",
+    "En rörledning",
+    "En kanal"
+   ]
+  },
+  "fact": {
+   "en": "It's part of the Beijing–Shanghai high-speed railway, built mostly as a viaduct over rice paddies, rivers and lakes.",
+   "sv": "Den är en del av höghastighetsbanan Peking–Shanghai och byggdes mest som viadukt över risfält, floder och sjöar."
+  },
+  "lat": 31.5,
+  "lon": 120.5
+ },
+ {
+  "id": "w_suspension",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "TR"
+  ],
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "regions": [
+   "Middle East"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Which country has the suspension bridge with the world's longest main span (over {m:2000}), opened in 2022?",
+   "sv": "Vilket land har hängbron med världens längsta huvudspann (över {m:2000}), öppnad 2022?"
+  },
+  "a": {
+   "en": [
+    "Turkey",
+    "Japan",
+    "China",
+    "Denmark"
+   ],
+   "sv": [
+    "Turkiet",
+    "Japan",
+    "Kina",
+    "Danmark"
+   ]
+  },
+  "fact": {
+   "en": "The 1915 Çanakkale Bridge crosses the Dardanelles. Its {m:2023} span honours the Turkish Republic's centenary in 2023.",
+   "sv": "1915 Çanakkale-bron korsar Dardanellerna. Spannet på {m:2023} hedrar Turkiska republikens hundraårsjubileum 2023."
+  },
+  "lat": 40.33,
+  "lon": 26.64
+ },
+ {
+  "id": "w_atlanta",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "US"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which airport has most often been the world's busiest by total passengers?",
+   "sv": "Vilken flygplats har oftast varit världens mest trafikerade räknat i passagerare?"
+  },
+  "a": {
+   "en": [
+    "Atlanta Hartsfield–Jackson",
+    "London Heathrow",
+    "Dubai International",
+    "Tokyo Haneda"
+   ],
+   "sv": [
+    "Atlanta Hartsfield–Jackson",
+    "London Heathrow",
+    "Dubai International",
+    "Tokyo Haneda"
+   ]
+  },
+  "fact": {
+   "en": "Atlanta has topped the list in most years this century, helped by being Delta Air Lines' giant hub.",
+   "sv": "Atlanta har toppat listan de flesta år detta sekel, mycket tack vare att flygbolaget Delta har sitt största nav där."
+  },
+  "lat": 33.64,
+  "lon": -84.43
+ },
+ {
+  "id": "w_dubai_airport",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "AE"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Middle East"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which airport handles the most international passengers in the world?",
+   "sv": "Vilken flygplats har flest internationella passagerare i världen?"
+  },
+  "a": {
+   "en": [
+    "Dubai International",
+    "Atlanta Hartsfield–Jackson",
+    "Chicago O'Hare",
+    "Beijing Capital"
+   ],
+   "sv": [
+    "Dubai International",
+    "Atlanta Hartsfield–Jackson",
+    "Chicago O'Hare",
+    "Beijing Capital"
+   ]
+  },
+  "fact": {
+   "en": "Dubai sits within an eight-hour flight of about two thirds of the world's population – a perfect transfer hub.",
+   "sv": "Dubai ligger inom åtta timmars flygresa från ungefär två tredjedelar av världens befolkning – ett perfekt nav för byten."
+  },
+  "lat": 25.25,
+  "lon": 55.36
+ },
+ {
+  "id": "w_time_zones",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "FR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which country uses the most time zones (counting overseas territories)?",
+   "sv": "Vilket land har flest tidszoner (inklusive utomeuropeiska områden)?"
+  },
+  "a": {
+   "en": [
+    "France",
+    "Russia",
+    "USA",
+    "China"
+   ],
+   "sv": [
+    "Frankrike",
+    "Ryssland",
+    "USA",
+    "Kina"
+   ]
+  },
+  "fact": {
+   "en": "France has 12, thanks to territories from French Polynesia to Réunion. Russia has 11 on its own territory, while giant China uses just one!",
+   "sv": "Frankrike har 12 tack vare områden från Franska Polynesien till Réunion. Ryssland har 11 på sitt eget territorium, medan jättelandet Kina bara använder en!"
+  }
+ },
+ {
+  "id": "w_china_one_tz",
+  "cat": "oddities",
+  "strict": true,
+  "countries": [
+   "CN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "How many official time zones does China use, despite being about {km:5000} wide?",
+   "sv": "Hur många officiella tidszoner använder Kina, trots att landet är cirka {km:5000} brett?"
+  },
+  "a": {
+   "en": [
+    "1",
+    "5",
+    "3",
+    "7"
+   ],
+   "sv": [
+    "1",
+    "5",
+    "3",
+    "7"
+   ]
+  },
+  "fact": {
+   "en": "All of China runs on Beijing time – so in the far west the sun can rise around 10 a.m.",
+   "sv": "Hela Kina följer Pekingtid – så längst i väster kan solen gå upp runt klockan tio på förmiddagen."
+  },
+  "num": {
+   "value": 1,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "w_neighbours",
+  "cat": "borders",
+  "strict": true,
+  "countries": [
+   "CN",
+   "RU"
+  ],
+  "continents": [
+   "Asia",
+   "Europe"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which two countries border the most other countries (14 each)?",
+   "sv": "Vilka två länder gränsar till flest andra länder (14 vardera)?"
+  },
+  "a": {
+   "en": [
+    "China and Russia",
+    "Brazil and Germany",
+    "India and Iran",
+    "USA and Canada"
+   ],
+   "sv": [
+    "Kina och Ryssland",
+    "Brasilien och Tyskland",
+    "Indien och Iran",
+    "USA och Kanada"
+   ]
+  },
+  "fact": {
+   "en": "China and Russia each have 14 land neighbours. Brazil has 10 and Germany 9.",
+   "sv": "Kina och Ryssland har vardera 14 grannländer. Brasilien har 10 och Tyskland 9."
+  }
+ },
+ {
+  "id": "w_coastline",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "CA"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Arctic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which country has the longest coastline in the world?",
+   "sv": "Vilket land har världens längsta kustlinje?"
+  },
+  "a": {
+   "en": [
+    "Canada",
+    "Norway",
+    "Indonesia",
+    "Australia"
+   ],
+   "sv": [
+    "Kanada",
+    "Norge",
+    "Indonesien",
+    "Australien"
+   ]
+  },
+  "fact": {
+   "en": "Canada's coastline, counting all its Arctic islands, is over {km:200000}. Walking it at {km:20} a day would take more than 27 years!",
+   "sv": "Kanadas kust är, med alla arktiska öar, över {km:200000}. Att gå den i {km:20} om dagen skulle ta mer än 27 år!"
+  }
+ },
+ {
+  "id": "w_border",
+  "cat": "borders",
+  "strict": true,
+  "countries": [
+   "US",
+   "CA"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which is the longest international border in the world?",
+   "sv": "Vilken är världens längsta gräns mellan två länder?"
+  },
+  "a": {
+   "en": [
+    "Canada–USA",
+    "Russia–Kazakhstan",
+    "Chile–Argentina",
+    "China–Mongolia"
+   ],
+   "sv": [
+    "Kanada–USA",
+    "Ryssland–Kazakstan",
+    "Chile–Argentina",
+    "Kina–Mongoliet"
+   ]
+  },
+  "fact": {
+   "en": "About {km:8890} including the Alaska section. A {m:6} wide strip is kept clear of trees along much of it.",
+   "sv": "Cirka {km:8890} inklusive avsnittet mot Alaska. En cirka {m:6} bred gata hålls fri från träd längs stora delar."
+  },
+  "num": {
+   "value": 8891,
+   "unit": "km"
+  }
+ },
+ {
+  "id": "w_tokyo",
+  "cat": "cities",
+  "strict": true,
+  "countries": [
+   "JP"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which metropolitan area has the largest population in the world?",
+   "sv": "Vilket storstadsområde har världens största befolkning?"
+  },
+  "a": {
+   "en": [
+    "Tokyo",
+    "New York",
+    "London",
+    "Mexico City"
+   ],
+   "sv": [
+    "Tokyo",
+    "New York",
+    "London",
+    "Mexico City"
+   ]
+  },
+  "fact": {
+   "en": "Greater Tokyo has around 37 million people by common definitions – yet its trains famously run on time. (Some new UN counts put Jakarta or Dhaka on top – it depends how you draw the city borders!)",
+   "sv": "Storstadsområdet Tokyo har runt 37 miljoner invånare med vanliga definitioner – och tågen går ändå i tid. (Vissa nya FN-beräkningar sätter Jakarta eller Dhaka först – det beror på hur man drar stadsgränsen!)"
+  },
+  "lat": 35.68,
+  "lon": 139.69
+ },
+ {
+  "id": "w_kz_landlocked",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "KZ"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Central Asia"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which is the largest landlocked country in the world?",
+   "sv": "Vilket är världens största land utan kust mot världshaven?"
+  },
+  "a": {
+   "en": [
+    "Kazakhstan",
+    "Mongolia",
+    "Bolivia",
+    "Chad"
+   ],
+   "sv": [
+    "Kazakstan",
+    "Mongoliet",
+    "Bolivia",
+    "Tchad"
+   ]
+  },
+  "fact": {
+   "en": "Kazakhstan (about {km2:2700000}) has a shore on the Caspian Sea – but that's a lake, so it still counts as landlocked.",
+   "sv": "Kazakstan (cirka {km2:2700000}) har strand mot Kaspiska havet – men det är en sjö, så landet räknas ändå som kustlöst."
+  }
+ },
+ {
+  "id": "w_mauna_kea",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "US"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "regions": [
+   "Pacific"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Measured from its base on the ocean floor, which is the tallest mountain on Earth?",
+   "sv": "Mätt från foten på havsbotten, vilket är jordens högsta berg?"
+  },
+  "a": {
+   "en": [
+    "Mauna Kea (Hawaii)",
+    "Mount Everest",
+    "Denali",
+    "K2"
+   ],
+   "sv": [
+    "Mauna Kea (Hawaii)",
+    "Mount Everest",
+    "Denali",
+    "K2"
+   ]
+  },
+  "fact": {
+   "en": "Mauna Kea rises about {m:10200} from the seabed, though only about {m:4207} is above sea level.",
+   "sv": "Mauna Kea reser sig cirka {m:10200} från havsbotten, fast bara cirka {m:4207} ligger över havsytan."
+  },
+  "lat": 19.82,
+  "lon": -155.47
+ },
+ {
+  "id": "w_mid_ocean_ridge",
+  "cat": "physical",
+  "strict": true,
+  "countries": [],
+  "continents": [],
+  "difficulty": 6,
+  "q": {
+   "en": "The longest mountain range on Earth is mostly hidden. Where is it?",
+   "sv": "Jordens längsta bergskedja är mest dold. Var finns den?"
+  },
+  "a": {
+   "en": [
+    "Under the oceans (the mid-ocean ridge)",
+    "Inside Antarctica's ice",
+    "Under the Sahara sand",
+    "In the Earth's core"
+   ],
+   "sv": [
+    "Under haven (mittoceanryggen)",
+    "Inne i Antarktis is",
+    "Under Saharas sand",
+    "I jordens kärna"
+   ]
+  },
+  "fact": {
+   "en": "The mid-ocean ridge system winds about {km:65000} around the globe. Iceland is one of the few places where it rises above the sea.",
+   "sv": "Mittoceanryggarna slingrar sig cirka {km:65000} runt jorden. Island är en av få platser där systemet når över havsytan."
+  }
+ },
+ {
+  "id": "w_visited",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "FR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which country receives the most international tourists in the world?",
+   "sv": "Vilket land tar emot flest internationella turister i världen?"
+  },
+  "a": {
+   "en": [
+    "France",
+    "USA",
+    "China",
+    "Italy"
+   ],
+   "sv": [
+    "Frankrike",
+    "USA",
+    "Kina",
+    "Italien"
+   ]
+  },
+  "fact": {
+   "en": "France welcomes around 100 million international visitors a year – more than its own population.",
+   "sv": "Frankrike tar emot runt 100 miljoner internationella besökare om året – fler än landets egen befolkning."
+  }
+ },
+ {
+  "id": "w_ojos",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "CL",
+   "AR"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the highest volcano on Earth?",
+   "sv": "Vilken är jordens högsta vulkan?"
+  },
+  "a": {
+   "en": [
+    "Ojos del Salado",
+    "Kilimanjaro",
+    "Mauna Loa",
+    "Cotopaxi"
+   ],
+   "sv": [
+    "Ojos del Salado",
+    "Kilimanjaro",
+    "Mauna Loa",
+    "Cotopaxi"
+   ]
+  },
+  "fact": {
+   "en": "Ojos del Salado on the Chile–Argentina border reaches about {m:6893}. It also has one of the highest lakes in the world.",
+   "sv": "Ojos del Salado på gränsen mellan Chile och Argentina når cirka {m:6893}. Där finns också en av världens högst belägna sjöar."
+  },
+  "lat": -27.11,
+  "lon": -68.54
+ },
+ {
+  "id": "w_missouri",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "US"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which is the longest river in the USA on its own?",
+   "sv": "Vilken är USA:s längsta enskilda flod?"
+  },
+  "a": {
+   "en": [
+    "The Missouri",
+    "The Mississippi",
+    "The Colorado",
+    "The Rio Grande"
+   ],
+   "sv": [
+    "The Missouri",
+    "The Mississippi",
+    "The Colorado",
+    "The Rio Grande"
+   ]
+  },
+  "fact": {
+   "en": "The Missouri is slightly longer than the Mississippi, about {km:3770}, before joining it near St. Louis.",
+   "sv": "Missouri är något längre än Mississippi, cirka {km:3770}, innan den förenas med den nära St. Louis."
+  },
+  "lat": 38.81,
+  "lon": -90.12
+ },
+ {
+  "id": "w_indonesia_area",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "ID"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which is the world's largest country made up entirely of islands?",
+   "sv": "Vilket är världens största land som helt består av öar?"
+  },
+  "a": {
+   "en": [
+    "Indonesia",
+    "Japan",
+    "Philippines",
+    "United Kingdom"
+   ],
+   "sv": [
+    "Indonesien",
+    "Japan",
+    "Filippinerna",
+    "Storbritannien"
+   ]
+  },
+  "fact": {
+   "en": "Indonesia is about {km2:1900000} of land spread over more than 17,000 islands.",
+   "sv": "Indonesien har cirka {km2:1900000} land utspridda på över 17 000 öar."
+  }
+ },
+ {
+  "id": "w_mongolia_density",
+  "cat": "population",
+  "strict": true,
+  "countries": [
+   "MN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which independent country is the most sparsely populated in the world?",
+   "sv": "Vilket självständigt land är det glesast befolkade i världen?"
+  },
+  "a": {
+   "en": [
+    "Mongolia",
+    "Canada",
+    "Australia",
+    "Iceland"
+   ],
+   "sv": [
+    "Mongoliet",
+    "Kanada",
+    "Australien",
+    "Island"
+   ]
+  },
+  "fact": {
+   "en": "Mongolia has only about 2 people per square kilometre – and nearly half of them live in Ulaanbaatar.",
+   "sv": "Mongoliet har bara cirka 2 invånare per kvadratkilometer – och nästan hälften bor i Ulaanbaatar."
+  }
+ },
+ {
+  "id": "w_monaco_density",
+  "cat": "population",
+  "strict": true,
+  "countries": [
+   "MC"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which country is the most densely populated in the world?",
+   "sv": "Vilket land är världens mest tätbefolkade?"
+  },
+  "a": {
+   "en": [
+    "Monaco",
+    "Singapore",
+    "Bangladesh",
+    "Netherlands"
+   ],
+   "sv": [
+    "Monaco",
+    "Singapore",
+    "Bangladesh",
+    "Nederländerna"
+   ]
+  },
+  "fact": {
+   "en": "Monaco squeezes almost 40,000 people into about {km2:2}. Singapore is a strong second.",
+   "sv": "Monaco klämmer in nästan 40 000 invånare på cirka {km2:2}. Singapore är en stark tvåa."
+  },
+  "lat": 43.74,
+  "lon": 7.42
+ },
+ {
+  "id": "w_son_doong",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "VN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "The world's largest known cave passage, Hang Sơn Đoòng, is in which country?",
+   "sv": "Världens största kända grottgång, Hang Sơn Đoòng, ligger i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Vietnam",
+    "China",
+    "Mexico",
+    "Slovenia"
+   ],
+   "sv": [
+    "Vietnam",
+    "Kina",
+    "Mexiko",
+    "Slovenien"
+   ]
+  },
+  "fact": {
+   "en": "Son Doong has its own jungle and clouds inside. A 40-storey building could fit in parts of it.",
+   "sv": "Son Doong har en egen djungel och egna moln därinne. En 40-våningsbyggnad skulle få plats på vissa ställen."
+  },
+  "lat": 17.46,
+  "lon": 106.29
+ },
+ {
+  "id": "w_arabian_peninsula",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "SA"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Middle East"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which is the largest peninsula in the world?",
+   "sv": "Vilken är världens största halvö?"
+  },
+  "a": {
+   "en": [
+    "The Arabian Peninsula",
+    "Scandinavia",
+    "The Iberian Peninsula",
+    "The Indian subcontinent"
+   ],
+   "sv": [
+    "Arabiska halvön",
+    "Skandinaviska halvön",
+    "Iberiska halvön",
+    "Indiska halvön"
+   ]
+  },
+  "fact": {
+   "en": "The Arabian Peninsula covers about {km2:3200000} and includes Saudi Arabia, Yemen, Oman, the UAE, Qatar, Kuwait and Bahrain.",
+   "sv": "Arabiska halvön täcker cirka {km2:3200000} och omfattar Saudiarabien, Jemen, Oman, Förenade Arabemiraten, Qatar, Kuwait och Bahrain."
+  },
+  "lat": 23.0,
+  "lon": 46.0
+ },
+ {
+  "id": "w_maldives",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "MV"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which is the lowest-lying country in the world?",
+   "sv": "Vilket är världens lägst belägna land?"
+  },
+  "a": {
+   "en": [
+    "The Maldives",
+    "The Netherlands",
+    "Bangladesh",
+    "Denmark"
+   ],
+   "sv": [
+    "Maldiverna",
+    "Nederländerna",
+    "Bangladesh",
+    "Danmark"
+   ]
+  },
+  "fact": {
+   "en": "The Maldives' highest natural point is only about {m:2.4}. In 2009 its government held a cabinet meeting underwater to warn about rising seas.",
+   "sv": "Maldivernas högsta naturliga punkt är bara cirka {m:2.4}. 2009 höll regeringen ett regeringssammanträde under vattnet för att varna för stigande hav."
+  },
+  "lat": 3.2,
+  "lon": 73.22
+ },
+ {
+  "id": "w_oymyakon",
+  "cat": "climate",
+  "strict": true,
+  "countries": [
+   "RU"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Oymyakon in Siberia is often called what?",
+   "sv": "Ojmjakon i Sibirien kallas ofta vad?"
+  },
+  "a": {
+   "en": [
+    "The coldest permanently inhabited place",
+    "The windiest city",
+    "The darkest capital",
+    "The snowiest ski resort"
+   ],
+   "sv": [
+    "Den kallaste permanent bebodda platsen",
+    "Den blåsigaste staden",
+    "Den mörkaste huvudstaden",
+    "Den snörikaste skidorten"
+   ]
+  },
+  "fact": {
+   "en": "Temperatures of about {c:-67.7} have been recorded there. Cars are often left running all day so they don't freeze.",
+   "sv": "Temperaturer på cirka {c:-67.7} har uppmätts där. Bilar lämnas ofta igång hela dagen så att de inte fryser."
+  },
+  "lat": 63.46,
+  "lon": 142.79
+ },
+ {
+  "id": "w_un_members",
+  "cat": "history",
+  "strict": false,
+  "countries": [],
+  "continents": [],
+  "difficulty": 3,
+  "q": {
+   "en": "How many member states does the United Nations have?",
+   "sv": "Hur många medlemsländer har FN?"
+  },
+  "a": {
+   "en": [
+    "193",
+    "150",
+    "207",
+    "100"
+   ],
+   "sv": [
+    "193",
+    "150",
+    "207",
+    "100"
+   ]
+  },
+  "fact": {
+   "en": "193 members – South Sudan (2011) was the latest. Vatican City and Palestine are observer states.",
+   "sv": "193 medlemmar – Sydsudan (2011) var den senaste. Vatikanstaten och Palestina är observatörsstater."
+  },
+  "num": {
+   "value": 193,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "w_continents",
+  "cat": "maps",
+  "strict": true,
+  "countries": [],
+  "continents": [],
+  "difficulty": 1,
+  "q": {
+   "en": "Which is the largest continent?",
+   "sv": "Vilken är den största kontinenten?"
+  },
+  "a": {
+   "en": [
+    "Asia",
+    "Africa",
+    "North America",
+    "Europe"
+   ],
+   "sv": [
+    "Asien",
+    "Afrika",
+    "Nordamerika",
+    "Europa"
+   ]
+  },
+  "fact": {
+   "en": "Asia covers about 30 % of Earth's land and holds about 60 % of its people.",
+   "sv": "Asien täcker cirka 30 % av jordens landyta och rymmer cirka 60 % av människorna."
+  }
+ },
+ {
+  "id": "w_smallest_continent",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "AU"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which is the smallest continent?",
+   "sv": "Vilken är den minsta kontinenten?"
+  },
+  "a": {
+   "en": [
+    "Australia",
+    "Europe",
+    "Antarctica",
+    "South America"
+   ],
+   "sv": [
+    "Australien",
+    "Europa",
+    "Antarktis",
+    "Sydamerika"
+   ]
+  },
+  "fact": {
+   "en": "Australia (as a continent) is the smallest. Europe is second smallest.",
+   "sv": "Australien (som kontinent) är den minsta. Europa är näst minst."
+  }
+ },
+ {
+  "id": "w_equator_len",
+  "cat": "maps",
+  "strict": true,
+  "countries": [],
+  "continents": [],
+  "difficulty": 5,
+  "q": {
+   "en": "Roughly how long is the equator?",
+   "sv": "Ungefär hur lång är ekvatorn?"
+  },
+  "a": {
+   "en": [
+    "About {km:40000}",
+    "About {km:4000}",
+    "About {km:12700}",
+    "About {km:100000}"
+   ],
+   "sv": [
+    "Cirka {km:40000}",
+    "Cirka {km:4000}",
+    "Cirka {km:12700}",
+    "Cirka {km:100000}"
+   ]
+  },
+  "fact": {
+   "en": "About {km:40075}. The metre was originally defined so that the distance from the equator to the North Pole would be {km:10000}!",
+   "sv": "Cirka {km:40075}. Metern definierades ursprungligen så att avståndet från ekvatorn till nordpolen skulle bli {km:10000}!"
+  },
+  "num": {
+   "value": 40075,
+   "unit": "km"
+  }
+ },
+ {
+  "id": "w_equator_countries",
+  "cat": "maps",
+  "strict": true,
+  "countries": [],
+  "continents": [],
+  "difficulty": 6,
+  "q": {
+   "en": "Through how many countries does the equator pass?",
+   "sv": "Genom hur många länder går ekvatorn?"
+  },
+  "a": {
+   "en": [
+    "13",
+    "7",
+    "21",
+    "4"
+   ],
+   "sv": [
+    "13",
+    "7",
+    "21",
+    "4"
+   ]
+  },
+  "fact": {
+   "en": "Ecuador, Colombia, Brazil, São Tomé and Príncipe, Gabon, Congo, DR Congo, Uganda, Kenya, Somalia, the Maldives, Indonesia and Kiribati.",
+   "sv": "Ecuador, Colombia, Brasilien, São Tomé och Príncipe, Gabon, Kongo-Brazzaville, Kongo-Kinshasa, Uganda, Kenya, Somalia, Maldiverna, Indonesien och Kiribati."
+  },
+  "num": {
+   "value": 13,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "w_greenwich",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "GB"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "British Isles"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "The Prime Meridian (0° longitude) passes through which part of London?",
+   "sv": "Nollmeridianen (0° longitud) går genom vilken del av London?"
+  },
+  "a": {
+   "en": [
+    "Greenwich",
+    "Westminster",
+    "Camden",
+    "Wimbledon"
+   ],
+   "sv": [
+    "Greenwich",
+    "Westminster",
+    "Camden",
+    "Wimbledon"
+   ]
+  },
+  "fact": {
+   "en": "Chosen in 1884. Funny twist: GPS puts true 0° about {m:100} east of the famous brass line at the observatory.",
+   "sv": "Den valdes 1884. Rolig detalj: enligt GPS ligger den verkliga 0°-linjen cirka {m:100} öster om den berömda mässingslinjen vid observatoriet."
+  },
+  "lat": 51.48,
+  "lon": 0.0
+ },
+ {
+  "id": "w_panamerican",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [],
+  "continents": [
+   "North America",
+   "South America"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which road network runs (almost) from Alaska to the southern tip of South America?",
+   "sv": "Vilket vägnät går (nästan) från Alaska till Sydamerikas sydspets?"
+  },
+  "a": {
+   "en": [
+    "The Pan-American Highway",
+    "Route 66",
+    "The Silk Road",
+    "The Trans-Canada Highway"
+   ],
+   "sv": [
+    "Panamerikanska landsvägen",
+    "Route 66",
+    "Sidenvägen",
+    "Trans-Canada Highway"
+   ]
+  },
+  "fact": {
+   "en": "It's about {km:30000} long – but there's a {km:100} gap of jungle and swamp, the Darién Gap, between Panama and Colombia.",
+   "sv": "Den är cirka {km:30000} lång – men det finns ett glapp på cirka {km:100} djungel och träsk, Daríengapet, mellan Panama och Colombia."
+  }
+ },
+ {
+  "id": "w_java",
+  "cat": "population",
+  "strict": true,
+  "countries": [
+   "ID"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which is the most populous island in the world?",
+   "sv": "Vilken är världens folkrikaste ö?"
+  },
+  "a": {
+   "en": [
+    "Java",
+    "Honshu",
+    "Great Britain",
+    "Sri Lanka"
+   ],
+   "sv": [
+    "Java",
+    "Honshu",
+    "Storbritannien",
+    "Sri Lanka"
+   ]
+  },
+  "fact": {
+   "en": "Java has over 150 million people – more than Russia – on an island about a quarter the size of Sweden.",
+   "sv": "Java har över 150 miljoner invånare – fler än Ryssland – på en ö ungefär en fjärdedel så stor som Sverige."
+  },
+  "lat": -7.5,
+  "lon": 110.0
+ },
+ {
+  "id": "w_rinconada",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "PE"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "La Rinconada, a gold-mining town in Peru, is famous as what?",
+   "sv": "La Rinconada, en guldgruvestad i Peru, är känd som vad?"
+  },
+  "a": {
+   "en": [
+    "The highest permanent settlement in the world",
+    "The lowest town on Earth",
+    "The wettest city",
+    "The world's oldest city"
+   ],
+   "sv": [
+    "Världens högst belägna permanenta bosättning",
+    "Jordens lägst belägna stad",
+    "Världens blötaste stad",
+    "Världens äldsta stad"
+   ]
+  },
+  "fact": {
+   "en": "La Rinconada sits at about {m:5100}, below a glacier. The air holds only about half the oxygen of sea level.",
+   "sv": "La Rinconada ligger på cirka {m:5100}, nedanför en glaciär. Luften innehåller bara ungefär hälften så mycket syre som vid havsytan."
+  },
+  "lat": -14.63,
+  "lon": -69.45
+ },
+ {
+  "id": "w_tallest_tree",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "US"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "The world's tallest known living tree, a coast redwood nicknamed 'Hyperion', grows in which US state?",
+   "sv": "Världens högsta kända levande träd, en kustsequoia kallad 'Hyperion', växer i vilken amerikansk delstat?"
+  },
+  "a": {
+   "en": [
+    "California",
+    "Oregon",
+    "Washington",
+    "Alaska"
+   ],
+   "sv": [
+    "Kalifornien",
+    "Oregon",
+    "Washington",
+    "Alaska"
+   ]
+  },
+  "fact": {
+   "en": "Hyperion is about {m:116} tall. Its exact location is kept secret to protect it from trampling visitors.",
+   "sv": "Hyperion är cirka {m:116} högt. Den exakta platsen hålls hemlig för att skydda trädet från trampande besökare."
+  },
+  "lat": 41.2,
+  "lon": -124.0
+ },
+ {
+  "id": "w_statue_unity",
+  "cat": "records",
+  "strict": false,
+  "countries": [
+   "IN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "The world's tallest statue, the Statue of Unity (about {m:182}), is in which country?",
+   "sv": "Världens högsta staty, Statue of Unity (cirka {m:182}), står i vilket land?"
+  },
+  "a": {
+   "en": [
+    "India",
+    "China",
+    "USA",
+    "Brazil"
+   ],
+   "sv": [
+    "Indien",
+    "Kina",
+    "USA",
+    "Brasilien"
+   ]
+  },
+  "fact": {
+   "en": "It depicts independence leader Sardar Vallabhbhai Patel – roughly twice as tall as the Statue of Liberty including its pedestal.",
+   "sv": "Den föreställer frihetsledaren Sardar Vallabhbhai Patel – ungefär dubbelt så hög som Frihetsgudinnan med sockel."
+  },
+  "lat": 21.84,
+  "lon": 73.72
+ },
+ {
+  "id": "w_qinghai",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "CN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "The Qinghai–Tibet Railway holds which record?",
+   "sv": "Vilket rekord har Qinghai–Tibet-järnvägen?"
+  },
+  "a": {
+   "en": [
+    "Highest railway in the world",
+    "Longest railway tunnel",
+    "Fastest train",
+    "Oldest railway"
+   ],
+   "sv": [
+    "Världens högst belägna järnväg",
+    "Världens längsta järnvägstunnel",
+    "Världens snabbaste tåg",
+    "Världens äldsta järnväg"
+   ]
+  },
+  "fact": {
+   "en": "At Tanggula Pass it reaches about {m:5072}. Carriages have oxygen supplies for passengers.",
+   "sv": "Vid Tanggulapasset når den cirka {m:5072}. Vagnarna har syrgas till passagerarna."
+  },
+  "lat": 32.9,
+  "lon": 91.9
+ },
+ {
+  "id": "w_shanghai_port",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "CN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Which is the world's busiest container port?",
+   "sv": "Vilken är världens största containerhamn?"
+  },
+  "a": {
+   "en": [
+    "Shanghai",
+    "Rotterdam",
+    "Los Angeles",
+    "Singapore"
+   ],
+   "sv": [
+    "Shanghai",
+    "Rotterdam",
+    "Los Angeles",
+    "Singapore"
+   ]
+  },
+  "fact": {
+   "en": "Shanghai handles over 40 million containers a year. Rotterdam is Europe's biggest port.",
+   "sv": "Shanghai hanterar över 40 miljoner containrar per år. Rotterdam är Europas största hamn."
+  },
+  "lat": 30.63,
+  "lon": 122.07
+ },
+ {
+  "id": "w_ganges_delta",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "BD",
+   "IN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Which is the largest river delta in the world?",
+   "sv": "Vilket är världens största floddelta?"
+  },
+  "a": {
+   "en": [
+    "The Ganges–Brahmaputra Delta",
+    "The Nile Delta",
+    "The Mississippi Delta",
+    "The Danube Delta"
+   ],
+   "sv": [
+    "Ganges–Brahmaputra-deltat",
+    "Nildeltat",
+    "Mississippideltat",
+    "Donaudeltat"
+   ]
+  },
+  "fact": {
+   "en": "It covers about {km2:100000} in Bangladesh and India – home to well over 100 million people and the Sundarbans tigers.",
+   "sv": "Det täcker cirka {km2:100000} i Bangladesh och Indien – hem för långt över 100 miljoner människor och Sundarbans tigrar."
+  },
+  "lat": 22.5,
+  "lon": 90.0
+ },
+ {
+  "id": "w_mauna_loa",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "US"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "regions": [
+   "Pacific"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which Hawaiian volcano is the largest active volcano on Earth by volume?",
+   "sv": "Vilken vulkan på Hawaii är jordens största aktiva vulkan till volym?"
+  },
+  "a": {
+   "en": [
+    "Mauna Loa",
+    "Kīlauea",
+    "Mauna Kea",
+    "Haleakalā"
+   ],
+   "sv": [
+    "Mauna Loa",
+    "Kīlauea",
+    "Mauna Kea",
+    "Haleakalā"
+   ]
+  },
+  "fact": {
+   "en": "Mauna Loa's name means 'long mountain'. Its gentle 'shield' slopes hide its enormous size.",
+   "sv": "Mauna Loa betyder 'långa berget'. De svaga sköldsluttningarna döljer den enorma storleken."
+  },
+  "lat": 19.48,
+  "lon": -155.6
+ },
+ {
+  "id": "w_russia_tz",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "RU"
+  ],
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "How many time zones does Russia span?",
+   "sv": "Hur många tidszoner spänner Ryssland över?"
+  },
+  "a": {
+   "en": [
+    "11",
+    "3",
+    "6",
+    "24"
+   ],
+   "sv": [
+    "11",
+    "3",
+    "6",
+    "24"
+   ]
+  },
+  "fact": {
+   "en": "When it's breakfast time in Kaliningrad it's already evening on Kamchatka.",
+   "sv": "När det är frukostdags i Kaliningrad är det redan kväll på Kamtjatka."
+  },
+  "num": {
+   "value": 11,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "w_vatican_pop",
+  "cat": "population",
+  "strict": true,
+  "countries": [
+   "VA"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "About how many people live in Vatican City?",
+   "sv": "Ungefär hur många människor bor i Vatikanstaten?"
+  },
+  "a": {
+   "en": [
+    "Under 1,000",
+    "About 10,000",
+    "About 100,000",
+    "About 1 million"
+   ],
+   "sv": [
+    "Under 1 000",
+    "Cirka 10 000",
+    "Cirka 100 000",
+    "Cirka 1 miljon"
+   ]
+  },
+  "fact": {
+   "en": "Only a few hundred residents – the world's least populous country. Hardly anyone is born there.",
+   "sv": "Bara några hundra invånare – världens befolkningsmässigt minsta land. Nästan ingen föds där."
+  },
+  "lat": 41.9,
+  "lon": 12.45
+ },
+ {
+  "id": "w_puerto_rico_trench",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "PR"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Caribbean"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Where is the deepest point of the Atlantic Ocean?",
+   "sv": "Var ligger Atlantens djupaste punkt?"
+  },
+  "a": {
+   "en": [
+    "The Puerto Rico Trench",
+    "The Bay of Biscay",
+    "The Mid-Atlantic Ridge",
+    "The Sargasso Sea"
+   ],
+   "sv": [
+    "Puerto Rico-graven",
+    "Biscayabukten",
+    "Mittatlantiska ryggen",
+    "Sargassohavet"
+   ]
+  },
+  "fact": {
+   "en": "The Milwaukee Deep in the Puerto Rico Trench is about {m:8400} deep.",
+   "sv": "Milwaukeedjupet i Puerto Rico-graven är cirka {m:8400} djupt."
+  },
+  "lat": 19.8,
+  "lon": -66.5
+ },
+ {
+  "id": "w_africa_size",
+  "cat": "maps",
+  "strict": true,
+  "countries": [],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which continent is the second largest by area?",
+   "sv": "Vilken kontinent är den näst största till ytan?"
+  },
+  "a": {
+   "en": [
+    "Africa",
+    "North America",
+    "South America",
+    "Antarctica"
+   ],
+   "sv": [
+    "Afrika",
+    "Nordamerika",
+    "Sydamerika",
+    "Antarktis"
+   ]
+  },
+  "fact": {
+   "en": "Africa is about {km2:30000000} – you could fit the USA, China, India and most of Europe inside it.",
+   "sv": "Afrika är cirka {km2:30000000} – man skulle kunna få plats med USA, Kina, Indien och större delen av Europa i det."
+  }
+ },
+ {
+  "id": "w_sahara_vs",
+  "cat": "maps",
+  "strict": true,
+  "countries": [],
+  "continents": [
+   "Africa",
+   "Oceania"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which is bigger: the Sahara Desert or Australia?",
+   "sv": "Vad är störst: Saharaöknen eller Australien?"
+  },
+  "a": {
+   "en": [
+    "The Sahara",
+    "Australia",
+    "Exactly the same",
+    "Impossible to compare"
+   ],
+   "sv": [
+    "Sahara",
+    "Australien",
+    "Exakt lika stora",
+    "Omöjligt att jämföra"
+   ]
+  },
+  "fact": {
+   "en": "The Sahara is about {km2:9200000}, Australia about {km2:7700000}. The desert wins!",
+   "sv": "Sahara är cirka {km2:9200000}, Australien cirka {km2:7700000}. Öknen vinner!"
+  }
+ },
+ {
+  "id": "w_dead_sea_float",
+  "cat": "oddities",
+  "strict": true,
+  "countries": [
+   "IL",
+   "JO"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Middle East"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Why do people float so easily in the Dead Sea?",
+   "sv": "Varför flyter man så lätt i Döda havet?"
+  },
+  "a": {
+   "en": [
+    "The water is extremely salty",
+    "The water is very warm",
+    "There's a hidden platform",
+    "The waves push you up"
+   ],
+   "sv": [
+    "Vattnet är extremt salt",
+    "Vattnet är väldigt varmt",
+    "Det finns en dold plattform",
+    "Vågorna trycker upp en"
+   ]
+  },
+  "fact": {
+   "en": "The Dead Sea is roughly ten times saltier than the ocean. No fish can live there – hence the name.",
+   "sv": "Döda havet är ungefär tio gånger saltare än världshaven. Inga fiskar kan leva där – därav namnet."
+  },
+  "lat": 31.5,
+  "lon": 35.5
+ },
+ {
+  "id": "w_lake_count_continents",
+  "cat": "maps",
+  "strict": true,
+  "countries": [],
+  "continents": [],
+  "difficulty": 1,
+  "q": {
+   "en": "How many continents are usually counted in English- and Swedish-speaking schools?",
+   "sv": "Hur många kontinenter brukar man räkna i engelsk- och svenskspråkiga skolor?"
+  },
+  "a": {
+   "en": [
+    "7",
+    "5",
+    "6",
+    "9"
+   ],
+   "sv": [
+    "7",
+    "5",
+    "6",
+    "9"
+   ]
+  },
+  "fact": {
+   "en": "Seven: Africa, Antarctica, Asia, Australia/Oceania, Europe, North America and South America. Some countries count 5 or 6!",
+   "sv": "Sju: Afrika, Antarktis, Asien, Australien/Oceanien, Europa, Nordamerika och Sydamerika. I vissa länder räknar man 5 eller 6!"
+  },
+  "num": {
+   "value": 7,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "se_ales_stenar",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "The ship-shaped stone setting Ales stenar stands on a cliff near which village in Skåne?",
+   "sv": "Skeppssättningen Ales stenar står på en klint nära vilket fiskeläge i Skåne?"
+  },
+  "a": {
+   "en": [
+    "Kåseberga",
+    "Mölle",
+    "Skanör",
+    "Torekov"
+   ],
+   "sv": [
+    "Kåseberga",
+    "Mölle",
+    "Skanör",
+    "Torekov"
+   ]
+  },
+  "fact": {
+   "en": "Its 59 boulders form a ship about {m:67} long. Some claim it works as a solar calendar – archaeologists still argue about it.",
+   "sv": "De 59 stenarna bildar ett skepp på cirka {m:67}. Vissa menar att det fungerar som en solkalender – arkeologerna är fortfarande oense."
+  },
+  "lat": 55.38,
+  "lon": 14.05
+ },
+ {
+  "id": "se_visingso",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the largest island in Lake Vättern, famous for its oak forest planted for the navy?",
+   "sv": "Vilken är Vätterns största ö, känd för sin ekskog som planterades åt flottan?"
+  },
+  "a": {
+   "en": [
+    "Visingsö",
+    "Ven",
+    "Fårö",
+    "Torsö"
+   ],
+   "sv": [
+    "Visingsö",
+    "Ven",
+    "Fårö",
+    "Torsö"
+   ]
+  },
+  "fact": {
+   "en": "The oaks were planted in the 1830s for warship timber. By the time they were ready, ships were made of steel!",
+   "sv": "Ekarna planterades på 1830-talet för att bli virke till örlogsfartyg. När de var färdiga byggdes fartygen av stål!"
+  },
+  "lat": 58.05,
+  "lon": 14.33
+ },
+ {
+  "id": "se_torne",
+  "cat": "borders",
+  "strict": true,
+  "countries": [
+   "SE",
+   "FI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which river forms much of the border between Sweden and Finland?",
+   "sv": "Vilken älv utgör en stor del av gränsen mellan Sverige och Finland?"
+  },
+  "a": {
+   "en": [
+    "Torne älv",
+    "Kalix älv",
+    "Lule älv",
+    "Dalälven"
+   ],
+   "sv": [
+    "Torne älv",
+    "Kalix älv",
+    "Lule älv",
+    "Dalälven"
+   ]
+  },
+  "fact": {
+   "en": "The Torne and its tributary Muonio mark the border for about {km:500} – one of the longest river borders in Europe.",
+   "sv": "Torne älv och bifloden Muonio markerar gränsen i cirka {km:500} – en av Europas längsta flodgränser."
+  },
+  "lat": 66.0,
+  "lon": 23.8
+ },
+ {
+  "id": "se_storsjon",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "In which Swedish lake is the legendary monster 'Storsjöodjuret' said to live?",
+   "sv": "I vilken svensk sjö sägs det legendariska Storsjöodjuret bo?"
+  },
+  "a": {
+   "en": [
+    "Storsjön",
+    "Vättern",
+    "Siljan",
+    "Mälaren"
+   ],
+   "sv": [
+    "Storsjön",
+    "Vättern",
+    "Siljan",
+    "Mälaren"
+   ]
+  },
+  "fact": {
+   "en": "Storsjön in Jämtland, next to Östersund. In 1986 the monster was even legally protected by the county board – just in case.",
+   "sv": "Storsjön i Jämtland, vid Östersund. 1986 fridlystes odjuret till och med av länsstyrelsen – för säkerhets skull."
+  },
+  "lat": 63.17,
+  "lon": 14.5
+ },
+ {
+  "id": "no_beerenberg",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "NO",
+   "SJ"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic",
+   "Arctic"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Beerenberg, the world's northernmost active volcano above sea level, is on which Norwegian island?",
+   "sv": "Beerenberg, världens nordligaste aktiva vulkan över havsytan, ligger på vilken norsk ö?"
+  },
+  "a": {
+   "en": [
+    "Jan Mayen",
+    "Spitsbergen",
+    "Lofoten",
+    "Bear Island"
+   ],
+   "sv": [
+    "Jan Mayen",
+    "Spetsbergen",
+    "Lofoten",
+    "Björnön"
+   ]
+  },
+  "fact": {
+   "en": "Beerenberg is about {m:2277} high and covered in glaciers. Jan Mayen has no permanent residents – only a small station crew.",
+   "sv": "Beerenberg är cirka {m:2277} högt och täckt av glaciärer. Jan Mayen har inga fasta invånare – bara en liten stationsbesättning."
+  },
+  "lat": 71.08,
+  "lon": -8.16
+ },
+ {
+  "id": "dk_drogden",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "DK"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the name of the tunnel that forms the Danish part of the Öresund link?",
+   "sv": "Vad heter tunneln som utgör den danska delen av Öresundsförbindelsen?"
+  },
+  "a": {
+   "en": [
+    "Drogden Tunnel",
+    "Great Belt Tunnel",
+    "Femern Tunnel",
+    "Limfjord Tunnel"
+   ],
+   "sv": [
+    "Drogdentunneln",
+    "Storebæltstunneln",
+    "Femerntunneln",
+    "Limfjordstunneln"
+   ]
+  },
+  "fact": {
+   "en": "The roughly {km:4} immersed tunnel lets ships pass and keeps the structure away from Copenhagen Airport's flight paths.",
+   "sv": "Den cirka {km:4} långa sänktunneln låter fartyg passera och håller förbindelsen borta från Kastrups inflygningar."
+  },
+  "lat": 55.6,
+  "lon": 12.68
+ },
+ {
+  "id": "fi_savonlinna",
+  "cat": "landmarks",
+  "strict": false,
+  "countries": [
+   "FI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Which Finnish town hosts a famous opera festival inside the medieval castle Olavinlinna?",
+   "sv": "Vilken finsk stad har en berömd operafestival i den medeltida borgen Olofsborg?"
+  },
+  "a": {
+   "en": [
+    "Savonlinna",
+    "Turku",
+    "Tampere",
+    "Oulu"
+   ],
+   "sv": [
+    "Nyslott",
+    "Åbo",
+    "Tammerfors",
+    "Uleåborg"
+   ]
+  },
+  "fact": {
+   "en": "Olavinlinna was founded in 1475 on an island between lakes – the opera audience sits inside the castle courtyard.",
+   "sv": "Olofsborg grundades 1475 på en ö mellan sjöar – operapubliken sitter inne på borggården."
+  },
+  "lat": 61.86,
+  "lon": 28.9
+ },
+ {
+  "id": "is_surtsey",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "IS"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "The Icelandic island of Surtsey rose out of the sea during a volcanic eruption in which decade?",
+   "sv": "Den isländska ön Surtsey reste sig ur havet vid ett vulkanutbrott under vilket årtionde?"
+  },
+  "a": {
+   "en": [
+    "The 1960s",
+    "The 1860s",
+    "The 1760s",
+    "The 1990s"
+   ],
+   "sv": [
+    "1960-talet",
+    "1860-talet",
+    "1760-talet",
+    "1990-talet"
+   ]
+  },
+  "fact": {
+   "en": "Surtsey appeared in 1963. Only scientists may visit, to study how life colonises brand-new land.",
+   "sv": "Surtsey dök upp 1963. Bara forskare får besöka ön, för att studera hur liv tar sig till helt nytt land."
+  },
+  "lat": 63.3,
+  "lon": -20.6
+ },
+ {
+  "id": "eu_map_flags",
+  "cat": "flags",
+  "strict": false,
+  "countries": [
+   "CY",
+   "XK"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Balkans"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Which two countries show a map of their own territory on their national flag?",
+   "sv": "Vilka två länder har en karta över sitt eget territorium på flaggan?"
+  },
+  "a": {
+   "en": [
+    "Cyprus and Kosovo",
+    "Malta and Iceland",
+    "Albania and Cyprus",
+    "Kosovo and Montenegro"
+   ],
+   "sv": [
+    "Cypern och Kosovo",
+    "Malta och Island",
+    "Albanien och Cypern",
+    "Kosovo och Montenegro"
+   ]
+  },
+  "fact": {
+   "en": "Cyprus shows a copper-coloured island (copper may be named after Cyprus!); Kosovo a gold map under six stars.",
+   "sv": "Cypern visar en kopparfärgad ö (koppar kan vara uppkallat efter Cypern!); Kosovo en guldkarta under sex stjärnor."
+  }
+ },
+ {
+  "id": "lv_daugava",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "LV"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Baltics"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Which river flows through Riga to the Baltic Sea?",
+   "sv": "Vilken flod rinner genom Riga ut i Östersjön?"
+  },
+  "a": {
+   "en": [
+    "The Daugava",
+    "The Neman",
+    "The Narva",
+    "The Vistula"
+   ],
+   "sv": [
+    "Daugava (Düna)",
+    "Njemen",
+    "Narva",
+    "Wisła"
+   ]
+  },
+  "fact": {
+   "en": "The Daugava starts in Russia, crosses Belarus and empties into the Gulf of Riga – in Swedish it was called Düna.",
+   "sv": "Daugava börjar i Ryssland, korsar Belarus och mynnar i Rigabukten – på svenska har den kallats Düna."
+  },
+  "lat": 56.95,
+  "lon": 24.1
+ },
+ {
+  "id": "si_triglav",
+  "cat": "flags",
+  "strict": true,
+  "countries": [
+   "SI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Balkans"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Mount Triglav, Slovenia's highest peak, appears where?",
+   "sv": "Berget Triglav, Sloveniens högsta topp, finns avbildat var?"
+  },
+  "a": {
+   "en": [
+    "On Slovenia's flag and coat of arms",
+    "On the euro banknotes",
+    "On Austria's flag",
+    "On the EU flag"
+   ],
+   "sv": [
+    "På Sloveniens flagga och statsvapen",
+    "På eurosedlarna",
+    "På Österrikes flagga",
+    "På EU-flaggan"
+   ]
+  },
+  "fact": {
+   "en": "Triglav ('three heads') is about {m:2864}. Tradition says a true Slovene should climb it at least once.",
+   "sv": "Triglav ('tre huvuden') är cirka {m:2864}. Enligt traditionen bör en riktig slovenare bestiga det minst en gång."
+  },
+  "lat": 46.38,
+  "lon": 13.84
+ },
+ {
+  "id": "ee_peipus",
+  "cat": "borders",
+  "strict": true,
+  "countries": [
+   "EE",
+   "RU"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Baltics"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Lake Peipus forms much of the border between Estonia and which country?",
+   "sv": "Peipussjön utgör en stor del av gränsen mellan Estland och vilket land?"
+  },
+  "a": {
+   "en": [
+    "Russia",
+    "Latvia",
+    "Finland",
+    "Belarus"
+   ],
+   "sv": [
+    "Ryssland",
+    "Lettland",
+    "Finland",
+    "Belarus"
+   ]
+  },
+  "fact": {
+   "en": "In 1242 the 'Battle on the Ice' was fought on the frozen lake. Today it's famous for smoked fish and onion-growing Old Believer villages.",
+   "sv": "1242 utkämpades 'slaget på isen' på den frusna sjön. Idag är den känd för rökt fisk och de gammaltroendes lökodlande byar."
+  },
+  "lat": 58.7,
+  "lon": 27.5
+ },
+ {
+  "id": "ru_urals",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "RU"
+  ],
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which mountain range is traditionally seen as the border between Europe and Asia in Russia?",
+   "sv": "Vilken bergskedja ses traditionellt som gränsen mellan Europa och Asien i Ryssland?"
+  },
+  "a": {
+   "en": [
+    "The Ural Mountains",
+    "The Caucasus",
+    "The Altai",
+    "The Carpathians"
+   ],
+   "sv": [
+    "Uralbergen",
+    "Kaukasus",
+    "Altaj",
+    "Karpaterna"
+   ]
+  },
+  "fact": {
+   "en": "The Urals are very old and worn down – their highest point is only about {m:1895}. Monuments mark the 'continental border' along the roads.",
+   "sv": "Uralbergen är mycket gamla och nedslitna – högsta toppen är bara cirka {m:1895}. Monument markerar 'kontinentgränsen' längs vägarna."
+  },
+  "lat": 60.0,
+  "lon": 59.0
+ },
+ {
+  "id": "cn_yarlung",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "CN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Which is often considered the deepest canyon on Earth?",
+   "sv": "Vilken räknas ofta som jordens djupaste kanjon?"
+  },
+  "a": {
+   "en": [
+    "Yarlung Tsangpo Grand Canyon",
+    "Grand Canyon",
+    "Colca Canyon",
+    "Fish River Canyon"
+   ],
+   "sv": [
+    "Yarlung Tsangpos stora kanjon",
+    "Grand Canyon",
+    "Colcakanjonen",
+    "Fish River Canyon"
+   ]
+  },
+  "fact": {
+   "en": "In Tibet, the river carves around the Namcha Barwa massif; in places the canyon is over {m:5000} deep.",
+   "sv": "I Tibet skär floden runt massivet Namcha Barwa; på sina ställen är kanjonen över {m:5000} djup."
+  },
+  "lat": 29.75,
+  "lon": 95.0
+ },
+ {
+  "id": "kh_tonle_sap",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "KH"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is unusual about the Tonlé Sap river in Cambodia?",
+   "sv": "Vad är ovanligt med floden Tonlé Sap i Kambodja?"
+  },
+  "a": {
+   "en": [
+    "It reverses its direction of flow each year",
+    "It flows uphill",
+    "It is made of salt water",
+    "It is frozen all year"
+   ],
+   "sv": [
+    "Den byter flödesriktning varje år",
+    "Den rinner uppför",
+    "Den består av saltvatten",
+    "Den är frusen året runt"
+   ]
+  },
+  "fact": {
+   "en": "In the monsoon, the swollen Mekong pushes water back up the Tonlé Sap, making the lake swell to several times its dry-season size.",
+   "sv": "Under monsunen trycker den svullna Mekong tillbaka vatten uppför Tonlé Sap, så att sjön blir flera gånger större än under torrperioden."
+  },
+  "lat": 12.9,
+  "lon": 104.1
+ },
+ {
+  "id": "kg_issyk_kul",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "KG"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Central Asia"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Kyrgyzstan's large mountain lake Issyk-Kul is famous for what, despite lying high up?",
+   "sv": "Kirgizistans stora bergssjö Issyk-Kul är känd för vad, trots att den ligger högt?"
+  },
+  "a": {
+   "en": [
+    "It never freezes",
+    "It is boiling hot",
+    "It is pink",
+    "It disappears every summer"
+   ],
+   "sv": [
+    "Den fryser aldrig",
+    "Den är kokhet",
+    "Den är rosa",
+    "Den försvinner varje sommar"
+   ]
+  },
+  "fact": {
+   "en": "Issyk-Kul lies about {m:1600} up, but its slightly salty, deep water never freezes – its name means 'warm lake'.",
+   "sv": "Issyk-Kul ligger cirka {m:1600} över havet, men det lätt salta och djupa vattnet fryser aldrig – namnet betyder 'varma sjön'."
+  },
+  "lat": 42.45,
+  "lon": 77.2
+ },
+ {
+  "id": "ye_socotra",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "YE"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Middle East"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "The island of Socotra, famous for umbrella-shaped dragon's blood trees, belongs to which country?",
+   "sv": "Ön Sokotra, känd för sina paraplyformade drakblodsträd, tillhör vilket land?"
+  },
+  "a": {
+   "en": [
+    "Yemen",
+    "Oman",
+    "Somalia",
+    "Madagascar"
+   ],
+   "sv": [
+    "Jemen",
+    "Oman",
+    "Somalia",
+    "Madagaskar"
+   ]
+  },
+  "fact": {
+   "en": "About a third of Socotra's plants are found nowhere else on Earth – it's sometimes called the most alien-looking place on the planet.",
+   "sv": "Ungefär en tredjedel av Sokotras växter finns ingen annanstans på jorden – ön kallas ibland den mest utomjordiska platsen på planeten."
+  },
+  "lat": 12.5,
+  "lon": 53.9
+ },
+ {
+  "id": "tl_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "TL"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Timor-Leste?",
+   "sv": "Vilken är huvudstaden i Östtimor?"
+  },
+  "a": {
+   "en": [
+    "Dili",
+    "Kupang",
+    "Suai",
+    "Port Moresby"
+   ],
+   "sv": [
+    "Dili",
+    "Kupang",
+    "Suai",
+    "Port Moresby"
+   ]
+  },
+  "fact": {
+   "en": "Timor-Leste became independent in 2002 – one of the newest countries in Asia. It shares its island with Indonesia.",
+   "sv": "Östtimor blev självständigt 2002 – ett av Asiens nyaste länder. Ön delas med Indonesien."
+  },
+  "lat": -8.56,
+  "lon": 125.57
+ },
+ {
+  "id": "kg_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "KG"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Central Asia"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Kyrgyzstan?",
+   "sv": "Vilken är huvudstaden i Kirgizistan?"
+  },
+  "a": {
+   "en": [
+    "Bishkek",
+    "Osh",
+    "Almaty",
+    "Dushanbe"
+   ],
+   "sv": [
+    "Bisjkek",
+    "Osj",
+    "Almaty",
+    "Dusjanbe"
+   ]
+  },
+  "fact": {
+   "en": "Over 90 % of Kyrgyzstan is mountains. Bishkek was called Frunze in Soviet times.",
+   "sv": "Över 90 % av Kirgizistan är berg. Bisjkek hette Frunze under sovjettiden."
+  },
+  "lat": 42.87,
+  "lon": 74.59
+ },
+ {
+  "id": "tj_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "TJ"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Central Asia"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Tajikistan?",
+   "sv": "Vilken är huvudstaden i Tadzjikistan?"
+  },
+  "a": {
+   "en": [
+    "Dushanbe",
+    "Khujand",
+    "Tashkent",
+    "Bishkek"
+   ],
+   "sv": [
+    "Dusjanbe",
+    "Chudzjand",
+    "Tasjkent",
+    "Bisjkek"
+   ]
+  },
+  "fact": {
+   "en": "Dushanbe means 'Monday' – the town grew from a village with a Monday market.",
+   "sv": "Dusjanbe betyder 'måndag' – staden växte fram ur en by med marknad på måndagar."
+  },
+  "lat": 38.56,
+  "lon": 68.79
+ },
+ {
+  "id": "er_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "ER"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "regions": [
+   "Horn of Africa"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Eritrea?",
+   "sv": "Vilken är huvudstaden i Eritrea?"
+  },
+  "a": {
+   "en": [
+    "Asmara",
+    "Massawa",
+    "Addis Ababa",
+    "Djibouti"
+   ],
+   "sv": [
+    "Asmara",
+    "Massawa",
+    "Addis Abeba",
+    "Djibouti"
+   ]
+  },
+  "fact": {
+   "en": "Asmara is a UNESCO site for its Italian modernist and Art Deco buildings – including a petrol station shaped like an aeroplane.",
+   "sv": "Asmara är världsarv för sina italienska modernistiska och art déco-byggnader – bland annat en bensinstation formad som ett flygplan."
+  },
+  "lat": 15.32,
+  "lon": 38.93
+ },
+ {
+  "id": "mw_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "MW"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Malawi?",
+   "sv": "Vilken är huvudstaden i Malawi?"
+  },
+  "a": {
+   "en": [
+    "Lilongwe",
+    "Blantyre",
+    "Lusaka",
+    "Harare"
+   ],
+   "sv": [
+    "Lilongwe",
+    "Blantyre",
+    "Lusaka",
+    "Harare"
+   ]
+  },
+  "fact": {
+   "en": "Lilongwe replaced Blantyre as capital in 1975. Malawi is nicknamed 'the Warm Heart of Africa'.",
+   "sv": "Lilongwe ersatte Blantyre som huvudstad 1975. Malawi kallas 'Afrikas varma hjärta'."
+  },
+  "lat": -13.96,
+  "lon": 33.79
+ },
+ {
+  "id": "vu_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "VU"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "regions": [
+   "Pacific"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Vanuatu?",
+   "sv": "Vilken är huvudstaden i Vanuatu?"
+  },
+  "a": {
+   "en": [
+    "Port Vila",
+    "Honiara",
+    "Suva",
+    "Nouméa"
+   ],
+   "sv": [
+    "Port Vila",
+    "Honiara",
+    "Suva",
+    "Nouméa"
+   ]
+  },
+  "fact": {
+   "en": "Vanuatu has an underwater post office where you can mail waterproof postcards.",
+   "sv": "Vanuatu har ett postkontor under vattnet där man kan posta vattentäta vykort."
+  },
+  "lat": -17.73,
+  "lon": 168.32
+ },
+ {
+  "id": "sb_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "SB"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "regions": [
+   "Pacific"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of the Solomon Islands?",
+   "sv": "Vilken är huvudstaden i Salomonöarna?"
+  },
+  "a": {
+   "en": [
+    "Honiara",
+    "Port Moresby",
+    "Port Vila",
+    "Apia"
+   ],
+   "sv": [
+    "Honiara",
+    "Port Moresby",
+    "Port Vila",
+    "Apia"
+   ]
+  },
+  "fact": {
+   "en": "Honiara on Guadalcanal was the scene of fierce World War II battles; wrecks lie in 'Iron Bottom Sound' nearby.",
+   "sv": "Honiara på Guadalcanal var platsen för hårda strider under andra världskriget; vrak ligger i 'Iron Bottom Sound' i närheten."
+  },
+  "lat": -9.43,
+  "lon": 159.95
+ },
+ {
+  "id": "bir_tawil",
+  "cat": "oddities",
+  "strict": true,
+  "countries": [
+   "EG",
+   "SD"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "regions": [
+   "Middle East"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Bir Tawil, a patch of desert that no country claims, lies between Egypt and which country?",
+   "sv": "Bir Tawil, en bit öken som inget land gör anspråk på, ligger mellan Egypten och vilket land?"
+  },
+  "a": {
+   "en": [
+    "Sudan",
+    "Libya",
+    "Chad",
+    "Eritrea"
+   ],
+   "sv": [
+    "Sudan",
+    "Libyen",
+    "Tchad",
+    "Eritrea"
+   ]
+  },
+  "fact": {
+   "en": "Because of two different border lines, both Egypt and Sudan claim the neighbouring Halaib Triangle – and neither claims Bir Tawil.",
+   "sv": "På grund av två olika gränsdragningar gör både Egypten och Sudan anspråk på den närliggande Halaibtriangeln – och ingen på Bir Tawil."
+  },
+  "lat": 21.87,
+  "lon": 33.75
+ },
+ {
+  "id": "td_lake_chad",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "TD",
+   "NE",
+   "NG",
+   "CM"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "regions": [
+   "Sahel"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Lake Chad has shrunk dramatically since the 1960s. By roughly how much?",
+   "sv": "Tchadsjön har krympt dramatiskt sedan 1960-talet. Med ungefär hur mycket?"
+  },
+  "a": {
+   "en": [
+    "About 90 %",
+    "About 10 %",
+    "About 30 %",
+    "It has grown"
+   ],
+   "sv": [
+    "Cirka 90 %",
+    "Cirka 10 %",
+    "Cirka 30 %",
+    "Den har vuxit"
+   ]
+  },
+  "fact": {
+   "en": "Droughts and irrigation reduced it from about {km2:25000} to a fraction of that. Millions of people depend on it.",
+   "sv": "Torka och bevattning har minskat den från cirka {km2:25000} till en bråkdel. Miljontals människor är beroende av den."
+  },
+  "lat": 13.0,
+  "lon": 14.5
+ },
+ {
+  "id": "tristan",
+  "cat": "oddities",
+  "strict": true,
+  "countries": [
+   "GB"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "regions": [
+   "British Isles"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Tristan da Cunha, the most remote inhabited archipelago on Earth, lies in which ocean?",
+   "sv": "Tristan da Cunha, jordens mest avlägsna bebodda ögrupp, ligger i vilket hav?"
+  },
+  "a": {
+   "en": [
+    "The South Atlantic",
+    "The Indian Ocean",
+    "The South Pacific",
+    "The Southern Ocean"
+   ],
+   "sv": [
+    "Sydatlanten",
+    "Indiska oceanen",
+    "Södra Stilla havet",
+    "Södra ishavet"
+   ]
+  },
+  "fact": {
+   "en": "About 250 people live there, some {km:2400} from the nearest mainland. There's no airport – it takes about a week by boat from Cape Town.",
+   "sv": "Omkring 250 personer bor där, cirka {km:2400} från närmaste fastland. Det finns ingen flygplats – båtresan från Kapstaden tar ungefär en vecka."
+  },
+  "lat": -37.11,
+  "lon": -12.28
+ },
+ {
+  "id": "af_rwenzori",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "UG",
+   "CD"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "The glacier-capped Rwenzori Mountains, called 'the Mountains of the Moon', lie on the border of Uganda and which country?",
+   "sv": "De glaciärklädda Rwenzoribergen, kallade 'Månbergen', ligger på gränsen mellan Uganda och vilket land?"
+  },
+  "a": {
+   "en": [
+    "DR Congo",
+    "Kenya",
+    "Tanzania",
+    "Rwanda"
+   ],
+   "sv": [
+    "Kongo-Kinshasa",
+    "Kenya",
+    "Tanzania",
+    "Rwanda"
+   ]
+  },
+  "fact": {
+   "en": "Margherita Peak reaches about {m:5109}, Africa's third highest summit. Ancient Greeks believed the Nile began here.",
+   "sv": "Margheritatoppen når cirka {m:5109}, Afrikas tredje högsta topp. De gamla grekerna trodde att Nilen började här."
+  },
+  "lat": 0.39,
+  "lon": 29.87
+ },
+ {
+  "id": "sa_roraima",
+  "cat": "borders",
+  "strict": true,
+  "countries": [
+   "VE",
+   "BR",
+   "GY"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Mount Roraima, a giant flat-topped 'tepui', is where Venezuela, Brazil and which country meet?",
+   "sv": "Vid berget Roraima, en jättelik platåformad 'tepui', möts Venezuela, Brasilien och vilket land?"
+  },
+  "a": {
+   "en": [
+    "Guyana",
+    "Colombia",
+    "Suriname",
+    "Peru"
+   ],
+   "sv": [
+    "Guyana",
+    "Colombia",
+    "Surinam",
+    "Peru"
+   ]
+  },
+  "fact": {
+   "en": "Roraima's cliffs rise about {m:400} straight up. It inspired Arthur Conan Doyle's novel 'The Lost World' with dinosaurs on a plateau.",
+   "sv": "Roraimas klippor reser sig cirka {m:400} rakt upp. Berget inspirerade Arthur Conan Doyles roman 'Den försvunna världen' med dinosaurier på en platå."
+  },
+  "lat": 5.14,
+  "lon": -60.76
+ },
+ {
+  "id": "bo_isla_sol",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "BO"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Isla del Sol, said in Inca legend to be the birthplace of the Sun, lies in which lake?",
+   "sv": "Isla del Sol, enligt inkalegenden solens födelseplats, ligger i vilken sjö?"
+  },
+  "a": {
+   "en": [
+    "Lake Titicaca",
+    "Lake Poopó",
+    "Lake Maracaibo",
+    "Lake Nicaragua"
+   ],
+   "sv": [
+    "Titicacasjön",
+    "Poopósjön",
+    "Maracaibosjön",
+    "Nicaraguasjön"
+   ]
+  },
+  "fact": {
+   "en": "The island belongs to Bolivia and has no cars – only footpaths, Inca ruins and donkeys.",
+   "sv": "Ön tillhör Bolivia och har inga bilar – bara gångstigar, inkaruiner och åsnor."
+  },
+  "lat": -16.02,
+  "lon": -69.17
+ },
+ {
+  "id": "ca_iqaluit",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "CA"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Arctic"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Iqaluit is the capital of which Canadian territory?",
+   "sv": "Iqaluit är huvudort i vilket kanadensiskt territorium?"
+  },
+  "a": {
+   "en": [
+    "Nunavut",
+    "Yukon",
+    "Northwest Territories",
+    "Labrador"
+   ],
+   "sv": [
+    "Nunavut",
+    "Yukon",
+    "Northwestterritorierna",
+    "Labrador"
+   ]
+  },
+  "fact": {
+   "en": "Nunavut ('our land' in Inuktitut) was created in 1999. Iqaluit can only be reached by plane or, in summer, by ship.",
+   "sv": "Nunavut ('vårt land' på inuktitut) bildades 1999. Iqaluit kan bara nås med flyg eller, på sommaren, med fartyg."
+  },
+  "lat": 63.75,
+  "lon": -68.52
+ },
+ {
+  "id": "mx_orizaba",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "MX"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is Mexico's highest mountain?",
+   "sv": "Vilket är Mexikos högsta berg?"
+  },
+  "a": {
+   "en": [
+    "Pico de Orizaba (Citlaltépetl)",
+    "Popocatépetl",
+    "Iztaccíhuatl",
+    "Nevado de Toluca"
+   ],
+   "sv": [
+    "Pico de Orizaba (Citlaltépetl)",
+    "Popocatépetl",
+    "Iztaccíhuatl",
+    "Nevado de Toluca"
+   ]
+  },
+  "fact": {
+   "en": "This dormant volcano is about {m:5636} – the third highest peak in North America. Its Nahuatl name means 'Star Mountain'.",
+   "sv": "Den vilande vulkanen är cirka {m:5636} – Nordamerikas tredje högsta topp. Namnet på nahuatl betyder 'stjärnberget'."
+  },
+  "lat": 19.03,
+  "lon": -97.27
+ },
+ {
+  "id": "w_antipode",
+  "cat": "oddities",
+  "strict": true,
+  "countries": [
+   "ES",
+   "NZ"
+  ],
+  "continents": [
+   "Europe",
+   "Oceania"
+  ],
+  "regions": [
+   "EU",
+   "Iberia"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "If you dug straight through the Earth from Spain, roughly where would you come out?",
+   "sv": "Om man grävde rakt genom jorden från Spanien, ungefär var skulle man komma ut?"
+  },
+  "a": {
+   "en": [
+    "New Zealand",
+    "Australia",
+    "China",
+    "Argentina"
+   ],
+   "sv": [
+    "Nya Zeeland",
+    "Australien",
+    "Kina",
+    "Argentina"
+   ]
+  },
+  "fact": {
+   "en": "Spain and New Zealand are almost exact antipodes. From most of Europe, though, you'd just splash into the Pacific Ocean.",
+   "sv": "Spanien och Nya Zeeland är nästan exakta antipoder. Från större delen av Europa skulle man däremot plaska ner i Stilla havet."
+  }
+ },
+ {
+  "id": "w_point_nemo",
+  "cat": "oddities",
+  "strict": true,
+  "countries": [],
+  "continents": [],
+  "regions": [
+   "Pacific"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "'Point Nemo', the place in the ocean farthest from any land, is used as what?",
+   "sv": "'Point Nemo', platsen i havet längst bort från allt land, används som vad?"
+  },
+  "a": {
+   "en": [
+    "A graveyard for old spacecraft",
+    "A secret submarine base",
+    "A giant fish farm",
+    "An international time reference"
+   ],
+   "sv": [
+    "En kyrkogård för uttjänta rymdfarkoster",
+    "En hemlig ubåtsbas",
+    "En jättelik fiskodling",
+    "En internationell tidsreferens"
+   ]
+  },
+  "fact": {
+   "en": "It lies in the South Pacific about {km:2700} from the nearest land. Often the closest humans are astronauts passing overhead!",
+   "sv": "Den ligger i södra Stilla havet cirka {km:2700} från närmaste land. Ofta är de närmaste människorna astronauter som passerar ovanför!"
+  },
+  "lat": -48.88,
+  "lon": -123.39
+ },
+ {
+  "id": "gf_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "FR"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the main town of French Guiana?",
+   "sv": "Vilken är huvudorten i Franska Guyana?"
+  },
+  "a": {
+   "en": [
+    "Cayenne",
+    "Paramaribo",
+    "Georgetown",
+    "Kourou"
+   ],
+   "sv": [
+    "Cayenne",
+    "Paramaribo",
+    "Georgetown",
+    "Kourou"
+   ]
+  },
+  "fact": {
+   "en": "Yes, cayenne pepper is named after it. Kourou nearby is the home of Europe's spaceport.",
+   "sv": "Ja, cayennepeppar är uppkallad efter staden. Närbelägna Kourou är Europas rymdbas."
+  },
+  "lat": 4.92,
+  "lon": -52.31
+ }
+]

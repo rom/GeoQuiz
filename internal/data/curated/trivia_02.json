@@ -1,0 +1,5533 @@
+[
+ {
+  "id": "dk_smorrebrod",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "DK"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is Danish 'smørrebrød'?",
+   "sv": "Vad är danskt smørrebrød?"
+  },
+  "a": {
+   "en": [
+    "Open sandwiches on rye bread",
+    "A sweet pastry",
+    "A fish soup",
+    "A type of beer"
+   ],
+   "sv": [
+    "Smörgåsar på rågbröd",
+    "Ett sött bakverk",
+    "En fisksoppa",
+    "En sorts öl"
+   ]
+  },
+  "fact": {
+   "en": "Danes pile herring, liver pâté or shrimp on dark rye bread – eaten with knife and fork, never folded!",
+   "sv": "Danskarna lägger sill, leverpastej eller räkor på mörkt rågbröd – och äter med kniv och gaffel, aldrig hopvikt!"
+  }
+ },
+ {
+  "id": "dk_greenland",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "DK",
+   "GL"
+  ],
+  "continents": [
+   "North America",
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic",
+   "Arctic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "The world's largest island, Greenland, is part of which kingdom?",
+   "sv": "Världens största ö, Grönland, är en del av vilket kungarike?"
+  },
+  "a": {
+   "en": [
+    "Denmark",
+    "Norway",
+    "United Kingdom",
+    "Sweden"
+   ],
+   "sv": [
+    "Danmark",
+    "Norge",
+    "Storbritannien",
+    "Sverige"
+   ]
+  },
+  "fact": {
+   "en": "Greenland is self-governing within the Kingdom of Denmark, but it is about 50 times larger than Denmark itself.",
+   "sv": "Grönland är självstyrande inom det danska riket men är ungefär 50 gånger större än själva Danmark."
+  },
+  "lat": 72.0,
+  "lon": -40.0
+ },
+ {
+  "id": "gl_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "GL"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Nordic",
+   "Arctic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "What is the capital of Greenland?",
+   "sv": "Vilken är Grönlands huvudstad?"
+  },
+  "a": {
+   "en": [
+    "Nuuk",
+    "Ilulissat",
+    "Tórshavn",
+    "Reykjavík"
+   ],
+   "sv": [
+    "Nuuk",
+    "Ilulissat",
+    "Torshamn",
+    "Reykjavik"
+   ]
+  },
+  "fact": {
+   "en": "Nuuk has about 20,000 inhabitants – roughly a third of all Greenlanders. No roads connect it to other towns!",
+   "sv": "Nuuk har cirka 20 000 invånare – ungefär en tredjedel av alla grönländare. Inga vägar leder till andra städer!"
+  },
+  "lat": 64.18,
+  "lon": -51.72
+ },
+ {
+  "id": "gl_population",
+  "cat": "population",
+  "strict": true,
+  "countries": [
+   "GL"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Nordic",
+   "Arctic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "About how many people live in Greenland?",
+   "sv": "Ungefär hur många människor bor på Grönland?"
+  },
+  "a": {
+   "en": [
+    "About 56,000",
+    "About 560,000",
+    "About 5.6 million",
+    "About 5,600"
+   ],
+   "sv": [
+    "Cirka 56 000",
+    "Cirka 560 000",
+    "Cirka 5,6 miljoner",
+    "Cirka 5 600"
+   ]
+  },
+  "fact": {
+   "en": "About 56,000 people on {km2:2166000} – one of the emptiest places on Earth. Most live along the southwest coast.",
+   "sv": "Cirka 56 000 människor på {km2:2166000} – en av de glesast befolkade platserna på jorden. De flesta bor längs sydvästkusten."
+  },
+  "lat": 64.18,
+  "lon": -51.72,
+  "num": {
+   "value": 56000,
+   "unit": "people"
+  }
+ },
+ {
+  "id": "gl_ice",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "GL"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Nordic",
+   "Arctic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Roughly how much of Greenland is covered by its ice sheet?",
+   "sv": "Ungefär hur stor del av Grönland täcks av inlandsisen?"
+  },
+  "a": {
+   "en": [
+    "About 80 %",
+    "About 20 %",
+    "About 50 %",
+    "100 %"
+   ],
+   "sv": [
+    "Cirka 80 %",
+    "Cirka 20 %",
+    "Cirka 50 %",
+    "100 %"
+   ]
+  },
+  "fact": {
+   "en": "The ice sheet is up to about {m:3000} thick. If it all melted, global sea levels would rise by roughly {m:7}.",
+   "sv": "Inlandsisen är upp till cirka {m:3000} tjock. Om allt smälte skulle havsnivån stiga med ungefär {m:7}."
+  },
+  "lat": 72.0,
+  "lon": -40.0
+ },
+ {
+  "id": "gl_highest",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "GL"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Nordic",
+   "Arctic"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is Greenland's highest mountain?",
+   "sv": "Vilket är Grönlands högsta berg?"
+  },
+  "a": {
+   "en": [
+    "Gunnbjørn Fjeld",
+    "Mount Forel",
+    "Hvannadalshnúkur",
+    "Petermann Peak"
+   ],
+   "sv": [
+    "Gunnbjørn Fjeld",
+    "Mont Forel",
+    "Hvannadalshnúkur",
+    "Petermann Bjerg"
+   ]
+  },
+  "fact": {
+   "en": "Gunnbjørn Fjeld reaches about {m:3694} – the highest point north of the Arctic Circle.",
+   "sv": "Gunnbjørn Fjeld når cirka {m:3694} – den högsta punkten norr om polcirkeln."
+  },
+  "lat": 68.92,
+  "lon": -29.9
+ },
+ {
+  "id": "fo_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "FO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the capital of the Faroe Islands?",
+   "sv": "Vilken är Färöarnas huvudstad?"
+  },
+  "a": {
+   "en": [
+    "Tórshavn",
+    "Nuuk",
+    "Mariehamn",
+    "Lerwick"
+   ],
+   "sv": [
+    "Torshamn",
+    "Nuuk",
+    "Mariehamn",
+    "Lerwick"
+   ]
+  },
+  "fact": {
+   "en": "Tórshavn – 'Thor's harbour' – is one of the world's smallest capitals. Its parliament site has been used since Viking times.",
+   "sv": "Torshamn – 'Tors hamn' – är en av världens minsta huvudstäder. Platsen för tinget har använts sedan vikingatiden."
+  },
+  "lat": 62.01,
+  "lon": -6.77
+ },
+ {
+  "id": "fo_sheep",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "FO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "The Faroe Islands' name is often translated as 'islands of...' which animal?",
+   "sv": "Namnet Färöarna översätts ofta som 'öarna med...' vilket djur?"
+  },
+  "a": {
+   "en": [
+    "Sheep",
+    "Seals",
+    "Puffins",
+    "Horses"
+   ],
+   "sv": [
+    "Får",
+    "Sälar",
+    "Lunnefåglar",
+    "Hästar"
+   ]
+  },
+  "fact": {
+   "en": "The islands have roughly as many sheep as people – about 50,000–70,000 each. A local even put cameras on sheep to make 'Sheep View'.",
+   "sv": "Öarna har ungefär lika många får som människor – runt 50 000–70 000 av vardera. En invånare satte till och med kameror på får och skapade 'Sheep View'."
+  },
+  "lat": 62.0,
+  "lon": -6.8
+ },
+ {
+  "id": "fo_islands",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "FO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "How many main islands make up the Faroe Islands?",
+   "sv": "Hur många huvudöar består Färöarna av?"
+  },
+  "a": {
+   "en": [
+    "18",
+    "5",
+    "40",
+    "100"
+   ],
+   "sv": [
+    "18",
+    "5",
+    "40",
+    "100"
+   ]
+  },
+  "fact": {
+   "en": "18 islands, connected by tunnels (some under the sea, one with an underwater roundabout!), bridges and ferries.",
+   "sv": "18 öar, förbundna med tunnlar (en del under havet, en med en rondell under vattnet!), broar och färjor."
+  },
+  "num": {
+   "value": 18,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "fi_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "FI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the capital of Finland?",
+   "sv": "Vilken är Finlands huvudstad?"
+  },
+  "a": {
+   "en": [
+    "Helsinki",
+    "Turku",
+    "Tampere",
+    "Oulu"
+   ],
+   "sv": [
+    "Helsingfors",
+    "Åbo",
+    "Tammerfors",
+    "Uleåborg"
+   ]
+  },
+  "fact": {
+   "en": "Helsinki became the capital in 1812 under Russian rule – before that it was Turku (Åbo).",
+   "sv": "Helsingfors blev huvudstad 1812 under ryskt styre – innan dess var det Åbo."
+  },
+  "lat": 60.17,
+  "lon": 24.94
+ },
+ {
+  "id": "fi_lakes",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "FI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Finland is called 'the land of a thousand lakes'. Roughly how many lakes does it really have?",
+   "sv": "Finland kallas 'de tusen sjöarnas land'. Ungefär hur många sjöar finns det egentligen?"
+  },
+  "a": {
+   "en": [
+    "About 188,000",
+    "About 1,000",
+    "About 10,000",
+    "About 2 million"
+   ],
+   "sv": [
+    "Cirka 188 000",
+    "Cirka 1 000",
+    "Cirka 10 000",
+    "Cirka 2 miljoner"
+   ]
+  },
+  "fact": {
+   "en": "Counting lakes larger than 5 ares, Finland has about 188,000 – the nickname is a huge understatement!",
+   "sv": "Räknar man sjöar större än 5 ar har Finland cirka 188 000 – smeknamnet är en kraftig underdrift!"
+  },
+  "num": {
+   "value": 188000,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "fi_saimaa",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "FI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "What is the largest lake in Finland?",
+   "sv": "Vilken är Finlands största sjö?"
+  },
+  "a": {
+   "en": [
+    "Saimaa",
+    "Päijänne",
+    "Inari",
+    "Ladoga"
+   ],
+   "sv": [
+    "Saimen",
+    "Päijänne",
+    "Enare träsk",
+    "Ladoga"
+   ]
+  },
+  "fact": {
+   "en": "Saimaa is home to one of the world's rarest seals, the Saimaa ringed seal, which lives only in freshwater here.",
+   "sv": "Saimen är hem för en av världens mest sällsynta sälar, saimenvikaren, som bara lever i sötvatten här."
+  },
+  "lat": 61.2,
+  "lon": 28.5
+ },
+ {
+  "id": "fi_saimaa_seal",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "FI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which rare animal lives ONLY in Finland's Lake Saimaa?",
+   "sv": "Vilket sällsynt djur lever ENBART i Finlands sjö Saimen?"
+  },
+  "a": {
+   "en": [
+    "A freshwater ringed seal",
+    "A freshwater shark",
+    "A lake dolphin",
+    "A giant salamander"
+   ],
+   "sv": [
+    "En sötvattensvikare (säl)",
+    "En sötvattenshaj",
+    "En sjödelfin",
+    "En jättesalamander"
+   ]
+  },
+  "fact": {
+   "en": "The Saimaa ringed seal was trapped in the lake when the land rose after the Ice Age. Only a few hundred exist.",
+   "sv": "Saimenvikaren blev instängd i sjön när landet höjde sig efter istiden. Det finns bara några hundra kvar."
+  },
+  "lat": 61.2,
+  "lon": 28.5
+ },
+ {
+  "id": "fi_sauna",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "FI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Finland has about 5.6 million people. Roughly how many saunas does it have?",
+   "sv": "Finland har cirka 5,6 miljoner invånare. Ungefär hur många bastur finns det?"
+  },
+  "a": {
+   "en": [
+    "About 3 million",
+    "About 30,000",
+    "About 300,000",
+    "About 30 million"
+   ],
+   "sv": [
+    "Cirka 3 miljoner",
+    "Cirka 30 000",
+    "Cirka 300 000",
+    "Cirka 30 miljoner"
+   ]
+  },
+  "fact": {
+   "en": "Around 3 million – roughly one for every two people. There's even a sauna in a Burger King and inside the Finnish parliament.",
+   "sv": "Runt 3 miljoner – ungefär en per två invånare. Det finns till och med bastu på en Burger King och i finska riksdagen."
+  }
+ },
+ {
+  "id": "fi_rovaniemi",
+  "cat": "cities",
+  "strict": false,
+  "countries": [
+   "FI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which Finnish town on the Arctic Circle is the 'official hometown of Santa Claus'?",
+   "sv": "Vilken finsk stad på polcirkeln är 'jultomtens officiella hemstad'?"
+  },
+  "a": {
+   "en": [
+    "Rovaniemi",
+    "Helsinki",
+    "Turku",
+    "Kuopio"
+   ],
+   "sv": [
+    "Rovaniemi",
+    "Helsingfors",
+    "Åbo",
+    "Kuopio"
+   ]
+  },
+  "fact": {
+   "en": "At Santa Claus Village you can cross a white line marking the Arctic Circle – and post letters that get a Christmas postmark.",
+   "sv": "I Santa Claus Village kan man kliva över en vit linje som markerar polcirkeln – och skicka brev med julstämpel."
+  },
+  "lat": 66.5,
+  "lon": 25.73
+ },
+ {
+  "id": "fi_nokia",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "FI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Before making phones, the Finnish company Nokia started in 1865 as what?",
+   "sv": "Innan Nokia gjorde telefoner startade det finska företaget 1865 som vad?"
+  },
+  "a": {
+   "en": [
+    "A paper mill",
+    "A shipyard",
+    "A chocolate factory",
+    "A fishing company"
+   ],
+   "sv": [
+    "Ett pappersbruk",
+    "Ett varv",
+    "En chokladfabrik",
+    "Ett fiskeföretag"
+   ]
+  },
+  "fact": {
+   "en": "Nokia began as a pulp mill by the Nokianvirta river; later it made rubber boots and cables before mobile phones.",
+   "sv": "Nokia började som ett pappersmassabruk vid Nokianvirta; senare gjorde företaget gummistövlar och kablar innan mobiltelefonerna."
+  },
+  "lat": 61.48,
+  "lon": 23.5
+ },
+ {
+  "id": "fi_halti",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "FI",
+   "NO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Finland's highest point is on the slope of a fell whose summit is in Norway. What is it called?",
+   "sv": "Finlands högsta punkt ligger på sluttningen av ett fjäll vars topp ligger i Norge. Vad heter det?"
+  },
+  "a": {
+   "en": [
+    "Halti",
+    "Saana",
+    "Kebnekaise",
+    "Pallas"
+   ],
+   "sv": [
+    "Halti",
+    "Saana",
+    "Kebnekaise",
+    "Pallas"
+   ]
+  },
+  "fact": {
+   "en": "Finland's highest point is about {m:1324} on Halti. Norway once considered 'gifting' the summit to Finland for its 100th birthday.",
+   "sv": "Finlands högsta punkt är cirka {m:1324} på Halti. Norge funderade en gång på att ge bort toppen till Finland på 100-årsdagen."
+  },
+  "lat": 69.31,
+  "lon": 21.27
+ },
+ {
+  "id": "fi_euro",
+  "cat": "currency",
+  "strict": false,
+  "countries": [
+   "FI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which is the only Nordic country that uses the euro?",
+   "sv": "Vilket är det enda nordiska landet som har euro?"
+  },
+  "a": {
+   "en": [
+    "Finland",
+    "Sweden",
+    "Denmark",
+    "Norway"
+   ],
+   "sv": [
+    "Finland",
+    "Sverige",
+    "Danmark",
+    "Norge"
+   ]
+  },
+  "fact": {
+   "en": "Finland swapped the markka for the euro in 2002. Sweden and Denmark kept their kronor, Norway and Iceland aren't in the EU.",
+   "sv": "Finland bytte marken mot euro 2002. Sverige och Danmark behöll kronan, och Norge och Island är inte med i EU."
+  }
+ },
+ {
+  "id": "fi_independence",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "FI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "In which year did Finland declare independence?",
+   "sv": "Vilket år förklarade sig Finland självständigt?"
+  },
+  "a": {
+   "en": [
+    "1917",
+    "1809",
+    "1945",
+    "1905"
+   ],
+   "sv": [
+    "1917",
+    "1809",
+    "1945",
+    "1905"
+   ]
+  },
+  "fact": {
+   "en": "On 6 December 1917, after over a century under Russia (and centuries before that as part of Sweden).",
+   "sv": "Den 6 december 1917, efter över hundra år under Ryssland (och flera sekler dessförinnan som en del av Sverige)."
+  },
+  "num": {
+   "value": 1917,
+   "unit": "year"
+  }
+ },
+ {
+  "id": "fi_moomin",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "FI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Who created the Moomins?",
+   "sv": "Vem skapade Mumintrollen?"
+  },
+  "a": {
+   "en": [
+    "Tove Jansson",
+    "Astrid Lindgren",
+    "Hans Christian Andersen",
+    "Elsa Beskow"
+   ],
+   "sv": [
+    "Tove Jansson",
+    "Astrid Lindgren",
+    "Hans Christian Andersen",
+    "Elsa Beskow"
+   ]
+  },
+  "fact": {
+   "en": "Tove Jansson was a Finland-Swede and wrote the Moomin books in Swedish.",
+   "sv": "Tove Jansson var finlandssvensk och skrev muminböckerna på svenska."
+  }
+ },
+ {
+  "id": "fi_language",
+  "cat": "language",
+  "strict": false,
+  "countries": [
+   "FI",
+   "EE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic",
+   "Baltics"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Finnish is closely related to which other European language?",
+   "sv": "Finska är nära besläktat med vilket annat europeiskt språk?"
+  },
+  "a": {
+   "en": [
+    "Estonian",
+    "Swedish",
+    "Russian",
+    "Lithuanian"
+   ],
+   "sv": [
+    "Estniska",
+    "Svenska",
+    "Ryska",
+    "Litauiska"
+   ]
+  },
+  "fact": {
+   "en": "Finnish and Estonian are Finno-Ugric languages – not Indo-European. Hungarian is a distant cousin.",
+   "sv": "Finska och estniska är finsk-ugriska språk – inte indoeuropeiska. Ungerska är en avlägsen kusin."
+  }
+ },
+ {
+  "id": "fi_forest",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "FI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which is the most forested country in Europe, by share of land?",
+   "sv": "Vilket är Europas mest skogbevuxna land räknat i andel av ytan?"
+  },
+  "a": {
+   "en": [
+    "Finland",
+    "Germany",
+    "Spain",
+    "Ireland"
+   ],
+   "sv": [
+    "Finland",
+    "Tyskland",
+    "Spanien",
+    "Irland"
+   ]
+  },
+  "fact": {
+   "en": "About three quarters of Finland is forest. Sweden is close behind.",
+   "sv": "Ungefär tre fjärdedelar av Finland är skog. Sverige ligger tätt efter."
+  }
+ },
+ {
+  "id": "fi_wife_carrying",
+  "cat": "oddities",
+  "strict": false,
+  "countries": [
+   "FI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which odd world championship is held every summer in Sonkajärvi, Finland?",
+   "sv": "Vilket udda VM hålls varje sommar i Sonkajärvi i Finland?"
+  },
+  "a": {
+   "en": [
+    "Wife carrying",
+    "Underwater ice hockey",
+    "Moose racing",
+    "Sauna sitting"
+   ],
+   "sv": [
+    "Fruböring",
+    "Undervattenshockey",
+    "Älgrace",
+    "Bastusittande"
+   ]
+  },
+  "fact": {
+   "en": "Competitors carry a partner through an obstacle course with a water pit. The traditional prize: the wife's weight in beer!",
+   "sv": "Deltagarna bär en partner genom en hinderbana med en vattengrop. Det traditionella priset: hustruns vikt i öl!"
+  },
+  "lat": 63.67,
+  "lon": 27.52
+ },
+ {
+  "id": "fi_suomenlinna",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "FI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which island sea fortress outside Helsinki is a UNESCO World Heritage Site?",
+   "sv": "Vilken sjöfästning på öar utanför Helsingfors är världsarv?"
+  },
+  "a": {
+   "en": [
+    "Suomenlinna",
+    "Olavinlinna",
+    "Kronstadt",
+    "Vaxholm"
+   ],
+   "sv": [
+    "Sveaborg",
+    "Olofsborg",
+    "Kronstadt",
+    "Vaxholm"
+   ]
+  },
+  "fact": {
+   "en": "It was built by Sweden in the 1700s to defend against Russia – the Swedish name Sveaborg means 'Swedish castle'.",
+   "sv": "Den byggdes av Sverige på 1700-talet som skydd mot Ryssland – därav namnet Sveaborg."
+  },
+  "lat": 60.15,
+  "lon": 24.99
+ },
+ {
+  "id": "fi_linux",
+  "cat": "science",
+  "strict": false,
+  "countries": [
+   "FI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "The Linux operating system was created by a student from which country?",
+   "sv": "Operativsystemet Linux skapades av en student från vilket land?"
+  },
+  "a": {
+   "en": [
+    "Finland",
+    "USA",
+    "Germany",
+    "India"
+   ],
+   "sv": [
+    "Finland",
+    "USA",
+    "Tyskland",
+    "Indien"
+   ]
+  },
+  "fact": {
+   "en": "Linus Torvalds, a Finland-Swede, started Linux in Helsinki in 1991. Today it runs most of the world's servers and Android phones.",
+   "sv": "Linus Torvalds, finlandssvensk, startade Linux i Helsingfors 1991. Idag driver det de flesta av världens servrar och Androidtelefoner."
+  }
+ },
+ {
+  "id": "fi_borders",
+  "cat": "borders",
+  "strict": true,
+  "countries": [
+   "FI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which countries share a land border with Finland?",
+   "sv": "Vilka länder har landgräns mot Finland?"
+  },
+  "a": {
+   "en": [
+    "Sweden, Norway and Russia",
+    "Sweden and Estonia",
+    "Norway and Denmark",
+    "Russia and Latvia"
+   ],
+   "sv": [
+    "Sverige, Norge och Ryssland",
+    "Sverige och Estland",
+    "Norge och Danmark",
+    "Ryssland och Lettland"
+   ]
+  },
+  "fact": {
+   "en": "Finland's eastern border with Russia is about {km:1340} long – the EU's longest border with Russia.",
+   "sv": "Finlands östgräns mot Ryssland är cirka {km:1340} lång – EU:s längsta gräns mot Ryssland."
+  }
+ },
+ {
+  "id": "is_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "IS"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the capital of Iceland?",
+   "sv": "Vilken är Islands huvudstad?"
+  },
+  "a": {
+   "en": [
+    "Reykjavík",
+    "Akureyri",
+    "Nuuk",
+    "Tórshavn"
+   ],
+   "sv": [
+    "Reykjavik",
+    "Akureyri",
+    "Nuuk",
+    "Torshamn"
+   ]
+  },
+  "fact": {
+   "en": "Reykjavík ('smoky bay') is the world's northernmost capital of a sovereign state – the 'smoke' was steam from hot springs.",
+   "sv": "Reykjavik ('rökviken') är världens nordligaste huvudstad i en självständig stat – 'röken' var ånga från varma källor."
+  },
+  "lat": 64.15,
+  "lon": -21.94
+ },
+ {
+  "id": "is_althing",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "IS"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Iceland's parliament, the Althing, was founded in which year, making it one of the oldest in the world?",
+   "sv": "Islands parlament, Alltinget, grundades vilket år och är därmed ett av världens äldsta?"
+  },
+  "a": {
+   "en": [
+    "930",
+    "1215",
+    "1523",
+    "1789"
+   ],
+   "sv": [
+    "930",
+    "1215",
+    "1523",
+    "1789"
+   ]
+  },
+  "fact": {
+   "en": "Chieftains first met in 930 at Þingvellir, a rift valley where the North American and Eurasian plates pull apart.",
+   "sv": "Hövdingarna möttes första gången 930 på Tingvellir, en sprickdal där den nordamerikanska och den eurasiska plattan glider isär."
+  },
+  "lat": 64.26,
+  "lon": -21.13,
+  "num": {
+   "value": 930,
+   "unit": "year"
+  }
+ },
+ {
+  "id": "is_geysir",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "IS"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "The English word 'geyser' comes from a hot spring in which country?",
+   "sv": "Ordet 'gejser' kommer från en varm källa i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Iceland",
+    "New Zealand",
+    "USA",
+    "Japan"
+   ],
+   "sv": [
+    "Island",
+    "Nya Zeeland",
+    "USA",
+    "Japan"
+   ]
+  },
+  "fact": {
+   "en": "Geysir in Iceland gave its name to all geysers. Today its neighbour Strokkur is the reliable performer, erupting every few minutes.",
+   "sv": "Geysir på Island har gett namn åt alla gejsrar. I dag är grannen Strokkur den pålitliga, som får utbrott med några minuters mellanrum."
+  },
+  "lat": 64.31,
+  "lon": -20.3
+ },
+ {
+  "id": "is_eyjafjalla",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "IS"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "In 2010, the eruption of which Icelandic volcano grounded flights across Europe?",
+   "sv": "Utbrottet i vilken isländsk vulkan stoppade flygtrafiken i Europa 2010?"
+  },
+  "a": {
+   "en": [
+    "Eyjafjallajökull",
+    "Hekla",
+    "Etna",
+    "Katla"
+   ],
+   "sv": [
+    "Eyjafjallajökull",
+    "Hekla",
+    "Etna",
+    "Katla"
+   ]
+  },
+  "fact": {
+   "en": "Its ash cloud closed much of European airspace for about a week. News anchors worldwide struggled to pronounce its name.",
+   "sv": "Askmolnet stängde stora delar av Europas luftrum i ungefär en vecka. Nyhetsuppläsare världen över kämpade med att uttala namnet."
+  },
+  "lat": 63.63,
+  "lon": -19.62
+ },
+ {
+  "id": "is_silfra",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "IS"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "At Silfra in Þingvellir, divers can swim between what?",
+   "sv": "I Silfra vid Tingvellir kan dykare simma mellan vad?"
+  },
+  "a": {
+   "en": [
+    "Two continental plates",
+    "Two oceans",
+    "Two countries",
+    "Two glaciers"
+   ],
+   "sv": [
+    "Två kontinentalplattor",
+    "Två oceaner",
+    "Två länder",
+    "Två glaciärer"
+   ]
+  },
+  "fact": {
+   "en": "Iceland sits on the Mid-Atlantic Ridge, and the plates drift apart about {m:0.02} a year. The water is glacier-filtered and crystal clear.",
+   "sv": "Island ligger på den mittatlantiska ryggen och plattorna glider isär ungefär {m:0.02} per år. Vattnet är glaciärfiltrerat och kristallklart."
+  },
+  "lat": 64.26,
+  "lon": -21.12
+ },
+ {
+  "id": "is_vatnajokull",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "IS"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the largest glacier in Iceland?",
+   "sv": "Vilken är Islands största glaciär?"
+  },
+  "a": {
+   "en": [
+    "Vatnajökull",
+    "Langjökull",
+    "Mýrdalsjökull",
+    "Snæfellsjökull"
+   ],
+   "sv": [
+    "Vatnajökull",
+    "Langjökull",
+    "Mýrdalsjökull",
+    "Snæfellsjökull"
+   ]
+  },
+  "fact": {
+   "en": "Vatnajökull covers roughly 8 % of Iceland and hides active volcanoes beneath its ice.",
+   "sv": "Vatnajökull täcker ungefär 8 % av Island och döljer aktiva vulkaner under isen."
+  },
+  "lat": 64.42,
+  "lon": -16.8
+ },
+ {
+  "id": "is_population",
+  "cat": "population",
+  "strict": true,
+  "countries": [
+   "IS"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "About how many people live in Iceland?",
+   "sv": "Ungefär hur många människor bor på Island?"
+  },
+  "a": {
+   "en": [
+    "About 400,000",
+    "About 40,000",
+    "About 4 million",
+    "About 14 million"
+   ],
+   "sv": [
+    "Cirka 400 000",
+    "Cirka 40 000",
+    "Cirka 4 miljoner",
+    "Cirka 14 miljoner"
+   ]
+  },
+  "fact": {
+   "en": "Around 400,000 – about the same as a mid-sized European city. Over half live in the Reykjavík area.",
+   "sv": "Omkring 400 000 – ungefär som en mellanstor europeisk stad. Över hälften bor i Reykjavikområdet."
+  }
+ },
+ {
+  "id": "is_names",
+  "cat": "language",
+  "strict": false,
+  "countries": [
+   "IS"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Most Icelanders don't have family surnames. What do their last names usually show instead?",
+   "sv": "De flesta islänningar har inga släktnamn. Vad visar deras efternamn i stället?"
+  },
+  "a": {
+   "en": [
+    "The father's (or mother's) first name",
+    "Their home town",
+    "Their job",
+    "Their birth month"
+   ],
+   "sv": [
+    "Faderns (eller moderns) förnamn",
+    "Deras hemort",
+    "Deras yrke",
+    "Deras födelsemånad"
+   ]
+  },
+  "fact": {
+   "en": "Jón's son is Jónsson, his daughter Jónsdóttir. The phone book is sorted by first name!",
+   "sv": "Jóns son heter Jónsson och hans dotter Jónsdóttir. Telefonkatalogen sorteras efter förnamn!"
+  }
+ },
+ {
+  "id": "is_army",
+  "cat": "oddities",
+  "strict": false,
+  "countries": [
+   "IS"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "What makes Iceland unusual among NATO members?",
+   "sv": "Vad gör Island ovanligt bland Natos medlemmar?"
+  },
+  "a": {
+   "en": [
+    "It has no standing army",
+    "It has the largest navy",
+    "It has never had a coast guard",
+    "It joined last"
+   ],
+   "sv": [
+    "Det har ingen stående armé",
+    "Det har den största flottan",
+    "Det har aldrig haft kustbevakning",
+    "Det gick med sist"
+   ]
+  },
+  "fact": {
+   "en": "Iceland was a founding member of NATO in 1949 but has no army – only a coast guard and police.",
+   "sv": "Island var med och grundade Nato 1949 men har ingen armé – bara kustbevakning och polis."
+  }
+ },
+ {
+  "id": "is_hakarl",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "IS"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the Icelandic delicacy 'hákarl'?",
+   "sv": "Vad är den isländska delikatessen 'hákarl'?"
+  },
+  "a": {
+   "en": [
+    "Fermented shark",
+    "Smoked puffin",
+    "Sweet rye cake",
+    "Horse sausage"
+   ],
+   "sv": [
+    "Fermenterad haj",
+    "Rökt lunnefågel",
+    "Söt rågkaka",
+    "Hästkorv"
+   ]
+  },
+  "fact": {
+   "en": "Greenland shark is fermented and hung to dry for months. Chef Anthony Bourdain called it one of the worst things he ever ate.",
+   "sv": "Grönlandshaj fermenteras och hängs på tork i månader. Kocken Anthony Bourdain kallade den en av det värsta han ätit."
+  }
+ },
+ {
+  "id": "is_mcdonalds",
+  "cat": "oddities",
+  "strict": false,
+  "countries": [
+   "IS"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which global fast-food chain left Iceland in 2009 and has not returned?",
+   "sv": "Vilken global snabbmatskedja lämnade Island 2009 och har inte kommit tillbaka?"
+  },
+  "a": {
+   "en": [
+    "McDonald's",
+    "Burger King",
+    "KFC",
+    "Subway"
+   ],
+   "sv": [
+    "McDonald's",
+    "Burger King",
+    "KFC",
+    "Subway"
+   ]
+  },
+  "fact": {
+   "en": "After the 2009 financial crisis McDonald's closed. Someone bought the 'last burger', which is still on display, barely decomposed.",
+   "sv": "Efter finanskrisen stängde McDonald's 2009. Någon köpte den 'sista hamburgaren', som fortfarande visas upp – nästan oförmultnad."
+  }
+ },
+ {
+  "id": "fr_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "FR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the capital of France?",
+   "sv": "Vilken är huvudstaden i Frankrike?"
+  },
+  "a": {
+   "en": [
+    "Paris",
+    "Lyon",
+    "Marseille",
+    "Nice"
+   ],
+   "sv": [
+    "Paris",
+    "Lyon",
+    "Marseille",
+    "Nice"
+   ]
+  },
+  "fact": {
+   "en": "Paris grew from a small island in the Seine, Île de la Cité, where Notre-Dame stands today.",
+   "sv": "Paris växte fram från en liten ö i Seine, Île de la Cité, där Notre-Dame står i dag."
+  },
+  "lat": 48.86,
+  "lon": 2.35
+ },
+ {
+  "id": "de_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "DE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the capital of Germany?",
+   "sv": "Vilken är huvudstaden i Tyskland?"
+  },
+  "a": {
+   "en": [
+    "Berlin",
+    "Munich",
+    "Hamburg",
+    "Frankfurt"
+   ],
+   "sv": [
+    "Berlin",
+    "München",
+    "Hamburg",
+    "Frankfurt"
+   ]
+  },
+  "fact": {
+   "en": "Berlin was divided by a wall from 1961 to 1989. Bonn was West Germany's capital until reunification.",
+   "sv": "Berlin var delat av en mur 1961–1989. Bonn var Västtysklands huvudstad fram till återföreningen."
+  },
+  "lat": 52.52,
+  "lon": 13.4
+ },
+ {
+  "id": "it_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "IT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the capital of Italy?",
+   "sv": "Vilken är huvudstaden i Italien?"
+  },
+  "a": {
+   "en": [
+    "Rome",
+    "Milan",
+    "Naples",
+    "Venice"
+   ],
+   "sv": [
+    "Rom",
+    "Milano",
+    "Neapel",
+    "Venedig"
+   ]
+  },
+  "fact": {
+   "en": "Rome is called the Eternal City – and it contains a whole other country, the Vatican.",
+   "sv": "Rom kallas den eviga staden – och inne i den ligger ett helt annat land, Vatikanstaten."
+  },
+  "lat": 41.9,
+  "lon": 12.5
+ },
+ {
+  "id": "es_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "ES"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Iberia"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the capital of Spain?",
+   "sv": "Vilken är huvudstaden i Spanien?"
+  },
+  "a": {
+   "en": [
+    "Madrid",
+    "Barcelona",
+    "Seville",
+    "Valencia"
+   ],
+   "sv": [
+    "Madrid",
+    "Barcelona",
+    "Sevilla",
+    "Valencia"
+   ]
+  },
+  "fact": {
+   "en": "Madrid lies almost exactly in the centre of Spain; its Puerta del Sol has the 'kilometre zero' marker for Spanish roads.",
+   "sv": "Madrid ligger nästan mitt i Spanien; på Puerta del Sol finns 'kilometer noll' för de spanska vägarna."
+  },
+  "lat": 40.42,
+  "lon": -3.7
+ },
+ {
+  "id": "pt_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "PT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Iberia"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the capital of Portugal?",
+   "sv": "Vilken är huvudstaden i Portugal?"
+  },
+  "a": {
+   "en": [
+    "Lisbon",
+    "Porto",
+    "Faro",
+    "Coimbra"
+   ],
+   "sv": [
+    "Lissabon",
+    "Porto",
+    "Faro",
+    "Coimbra"
+   ]
+  },
+  "fact": {
+   "en": "Lisbon is the westernmost capital of mainland Europe and one of the oldest cities in Western Europe.",
+   "sv": "Lissabon är fastlandseuropas västligaste huvudstad och en av Västeuropas äldsta städer."
+  },
+  "lat": 38.72,
+  "lon": -9.14
+ },
+ {
+  "id": "ch_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "CH"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Alps"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "What is the capital of Switzerland?",
+   "sv": "Vilken är huvudstaden i Schweiz?"
+  },
+  "a": {
+   "en": [
+    "Bern",
+    "Zürich",
+    "Geneva",
+    "Basel"
+   ],
+   "sv": [
+    "Bern",
+    "Zürich",
+    "Genève",
+    "Basel"
+   ]
+  },
+  "fact": {
+   "en": "Trick question favourite! Zürich is the biggest city, but the federal government sits in Bern – officially the 'federal city'.",
+   "sv": "En klassisk fälla! Zürich är störst, men förbundsregeringen sitter i Bern – officiellt 'förbundsstaden'."
+  },
+  "lat": 46.95,
+  "lon": 7.45
+ },
+ {
+  "id": "at_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "AT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Alps"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the capital of Austria?",
+   "sv": "Vilken är huvudstaden i Österrike?"
+  },
+  "a": {
+   "en": [
+    "Vienna",
+    "Salzburg",
+    "Innsbruck",
+    "Graz"
+   ],
+   "sv": [
+    "Wien",
+    "Salzburg",
+    "Innsbruck",
+    "Graz"
+   ]
+  },
+  "fact": {
+   "en": "Vienna regularly tops 'world's most liveable city' rankings and is famous for coffee houses where you can sit for hours.",
+   "sv": "Wien toppar ofta listorna över världens mest beboeliga städer och är känt för kaféer där man kan sitta i timmar."
+  },
+  "lat": 48.21,
+  "lon": 16.37
+ },
+ {
+  "id": "hu_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "HU"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the capital of Hungary?",
+   "sv": "Vilken är huvudstaden i Ungern?"
+  },
+  "a": {
+   "en": [
+    "Budapest",
+    "Debrecen",
+    "Szeged",
+    "Bucharest"
+   ],
+   "sv": [
+    "Budapest",
+    "Debrecen",
+    "Szeged",
+    "Bukarest"
+   ]
+  },
+  "fact": {
+   "en": "Budapest was formed in 1873 by joining Buda and Óbuda on one side of the Danube with Pest on the other.",
+   "sv": "Budapest bildades 1873 genom att Buda och Óbuda på ena sidan Donau slogs ihop med Pest på den andra."
+  },
+  "lat": 47.5,
+  "lon": 19.04
+ },
+ {
+  "id": "cz_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "CZ"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the capital of Czechia?",
+   "sv": "Vilken är huvudstaden i Tjeckien?"
+  },
+  "a": {
+   "en": [
+    "Prague",
+    "Brno",
+    "Vienna",
+    "Ostrava"
+   ],
+   "sv": [
+    "Prag",
+    "Brno",
+    "Wien",
+    "Ostrava"
+   ]
+  },
+  "fact": {
+   "en": "Prague's astronomical clock has been ticking since 1410 – one of the oldest still working.",
+   "sv": "Prags astronomiska ur har tickat sedan 1410 – ett av de äldsta som fortfarande fungerar."
+  },
+  "lat": 50.08,
+  "lon": 14.44
+ },
+ {
+  "id": "gr_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "GR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Balkans"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the capital of Greece?",
+   "sv": "Vilken är huvudstaden i Grekland?"
+  },
+  "a": {
+   "en": [
+    "Athens",
+    "Thessaloniki",
+    "Sparta",
+    "Corinth"
+   ],
+   "sv": [
+    "Aten",
+    "Thessaloniki",
+    "Sparta",
+    "Korinth"
+   ]
+  },
+  "fact": {
+   "en": "Athens is named after the goddess Athena, who according to myth won the city by giving it an olive tree.",
+   "sv": "Aten är uppkallat efter gudinnan Athena, som enligt myten vann staden genom att ge den ett olivträd."
+  },
+  "lat": 37.98,
+  "lon": 23.73
+ },
+ {
+  "id": "ie_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "IE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "British Isles"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the capital of Ireland?",
+   "sv": "Vilken är huvudstaden i Irland?"
+  },
+  "a": {
+   "en": [
+    "Dublin",
+    "Cork",
+    "Belfast",
+    "Galway"
+   ],
+   "sv": [
+    "Dublin",
+    "Cork",
+    "Belfast",
+    "Galway"
+   ]
+  },
+  "fact": {
+   "en": "Dublin comes from Irish 'Dubh Linn', meaning 'black pool'. Belfast is in Northern Ireland, part of the UK.",
+   "sv": "Dublin kommer från iriskans 'Dubh Linn', 'svarta dammen'. Belfast ligger i Nordirland, som tillhör Storbritannien."
+  },
+  "lat": 53.35,
+  "lon": -6.26
+ },
+ {
+  "id": "nl_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "NL"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Benelux"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the capital of the Netherlands?",
+   "sv": "Vilken är huvudstaden i Nederländerna?"
+  },
+  "a": {
+   "en": [
+    "Amsterdam",
+    "The Hague",
+    "Rotterdam",
+    "Utrecht"
+   ],
+   "sv": [
+    "Amsterdam",
+    "Haag",
+    "Rotterdam",
+    "Utrecht"
+   ]
+  },
+  "fact": {
+   "en": "Amsterdam is the capital, but the government, parliament and king's working palace are in The Hague. Confusing? Very Dutch.",
+   "sv": "Amsterdam är huvudstad, men regering, parlament och kungens arbetsslott finns i Haag. Förvirrande? Mycket holländskt."
+  },
+  "lat": 52.37,
+  "lon": 4.9
+ },
+ {
+  "id": "be_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "BE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Benelux"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the capital of Belgium?",
+   "sv": "Vilken är huvudstaden i Belgien?"
+  },
+  "a": {
+   "en": [
+    "Brussels",
+    "Antwerp",
+    "Bruges",
+    "Ghent"
+   ],
+   "sv": [
+    "Bryssel",
+    "Antwerpen",
+    "Brygge",
+    "Gent"
+   ]
+  },
+  "fact": {
+   "en": "Brussels is also the main seat of the EU and NATO – and home of the tiny peeing statue Manneken Pis.",
+   "sv": "Bryssel är också EU:s och Natos huvudsäte – och hem för den lilla kissande statyn Manneken Pis."
+  },
+  "lat": 50.85,
+  "lon": 4.35
+ },
+ {
+  "id": "ro_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "RO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the capital of Romania?",
+   "sv": "Vilken är huvudstaden i Rumänien?"
+  },
+  "a": {
+   "en": [
+    "Bucharest",
+    "Budapest",
+    "Cluj-Napoca",
+    "Constanța"
+   ],
+   "sv": [
+    "Bukarest",
+    "Budapest",
+    "Cluj-Napoca",
+    "Constanța"
+   ]
+  },
+  "fact": {
+   "en": "Don't mix up Bucharest (Romania) with Budapest (Hungary) – a classic quiz trap!",
+   "sv": "Blanda inte ihop Bukarest (Rumänien) med Budapest (Ungern) – en klassisk frågesportsfälla!"
+  },
+  "lat": 44.43,
+  "lon": 26.1
+ },
+ {
+  "id": "bg_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "BG"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Balkans"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "What is the capital of Bulgaria?",
+   "sv": "Vilken är huvudstaden i Bulgarien?"
+  },
+  "a": {
+   "en": [
+    "Sofia",
+    "Varna",
+    "Plovdiv",
+    "Skopje"
+   ],
+   "sv": [
+    "Sofia",
+    "Varna",
+    "Plovdiv",
+    "Skopje"
+   ]
+  },
+  "fact": {
+   "en": "Sofia sits at the foot of Mount Vitosha – you can take a bus from the city to the ski slopes.",
+   "sv": "Sofia ligger vid foten av berget Vitosja – man kan ta bussen från stan till skidbacken."
+  },
+  "lat": 42.7,
+  "lon": 23.32
+ },
+ {
+  "id": "hr_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "HR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Balkans"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the capital of Croatia?",
+   "sv": "Vilken är huvudstaden i Kroatien?"
+  },
+  "a": {
+   "en": [
+    "Zagreb",
+    "Split",
+    "Dubrovnik",
+    "Zadar"
+   ],
+   "sv": [
+    "Zagreb",
+    "Split",
+    "Dubrovnik",
+    "Zadar"
+   ]
+  },
+  "fact": {
+   "en": "Zagreb is inland; the famous coastal cities Split and Dubrovnik are on the Adriatic.",
+   "sv": "Zagreb ligger inåt landet; de kända kuststäderna Split och Dubrovnik ligger vid Adriatiska havet."
+  },
+  "lat": 45.81,
+  "lon": 15.98
+ },
+ {
+  "id": "si_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "SI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Balkans"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the capital of Slovenia?",
+   "sv": "Vilken är huvudstaden i Slovenien?"
+  },
+  "a": {
+   "en": [
+    "Ljubljana",
+    "Maribor",
+    "Bratislava",
+    "Zagreb"
+   ],
+   "sv": [
+    "Ljubljana",
+    "Maribor",
+    "Bratislava",
+    "Zagreb"
+   ]
+  },
+  "fact": {
+   "en": "Ljubljana's symbol is a dragon – you'll find four of them on the Dragon Bridge.",
+   "sv": "Ljubljanas symbol är en drake – fyra av dem sitter på Drakbron."
+  },
+  "lat": 46.06,
+  "lon": 14.51
+ },
+ {
+  "id": "sk_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "SK"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the capital of Slovakia?",
+   "sv": "Vilken är huvudstaden i Slovakien?"
+  },
+  "a": {
+   "en": [
+    "Bratislava",
+    "Košice",
+    "Ljubljana",
+    "Brno"
+   ],
+   "sv": [
+    "Bratislava",
+    "Košice",
+    "Ljubljana",
+    "Brno"
+   ]
+  },
+  "fact": {
+   "en": "Bratislava is the only capital that borders two other countries – Austria and Hungary.",
+   "sv": "Bratislava är den enda huvudstaden som gränsar till två andra länder – Österrike och Ungern."
+  },
+  "lat": 48.15,
+  "lon": 17.11
+ },
+ {
+  "id": "rs_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "RS"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Balkans"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "What is the capital of Serbia?",
+   "sv": "Vilken är huvudstaden i Serbien?"
+  },
+  "a": {
+   "en": [
+    "Belgrade",
+    "Novi Sad",
+    "Niš",
+    "Sarajevo"
+   ],
+   "sv": [
+    "Belgrad",
+    "Novi Sad",
+    "Niš",
+    "Sarajevo"
+   ]
+  },
+  "fact": {
+   "en": "Belgrade ('white city') sits where the Sava flows into the Danube and has been destroyed and rebuilt dozens of times.",
+   "sv": "Belgrad ('vita staden') ligger där Sava rinner ut i Donau och har förstörts och byggts upp tiotals gånger."
+  },
+  "lat": 44.82,
+  "lon": 20.46
+ },
+ {
+  "id": "ba_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "BA"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Balkans"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the capital of Bosnia and Herzegovina?",
+   "sv": "Vilken är huvudstaden i Bosnien och Hercegovina?"
+  },
+  "a": {
+   "en": [
+    "Sarajevo",
+    "Mostar",
+    "Banja Luka",
+    "Tuzla"
+   ],
+   "sv": [
+    "Sarajevo",
+    "Mostar",
+    "Banja Luka",
+    "Tuzla"
+   ]
+  },
+  "fact": {
+   "en": "Sarajevo hosted the 1984 Winter Olympics; in 1914 the shot that started World War I was fired there.",
+   "sv": "Sarajevo arrangerade vinter-OS 1984; 1914 avlossades där skottet som utlöste första världskriget."
+  },
+  "lat": 43.86,
+  "lon": 18.41
+ },
+ {
+  "id": "me_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "ME"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Balkans"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Montenegro?",
+   "sv": "Vilken är huvudstaden i Montenegro?"
+  },
+  "a": {
+   "en": [
+    "Podgorica",
+    "Kotor",
+    "Budva",
+    "Cetinje"
+   ],
+   "sv": [
+    "Podgorica",
+    "Kotor",
+    "Budva",
+    "Cetinje"
+   ]
+  },
+  "fact": {
+   "en": "Podgorica is the capital, while the old royal capital Cetinje still has the official presidential residence.",
+   "sv": "Podgorica är huvudstad, medan den gamla kungliga huvudstaden Cetinje fortfarande har presidentens officiella residens."
+  },
+  "lat": 42.44,
+  "lon": 19.26
+ },
+ {
+  "id": "mk_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "MK"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Balkans"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of North Macedonia?",
+   "sv": "Vilken är huvudstaden i Nordmakedonien?"
+  },
+  "a": {
+   "en": [
+    "Skopje",
+    "Ohrid",
+    "Bitola",
+    "Sofia"
+   ],
+   "sv": [
+    "Skopje",
+    "Ohrid",
+    "Bitola",
+    "Sofia"
+   ]
+  },
+  "fact": {
+   "en": "Skopje was the birthplace of Mother Teresa and is famous for its many (many!) statues.",
+   "sv": "Skopje är Moder Teresas födelsestad och känt för sina många (väldigt många!) statyer."
+  },
+  "lat": 42.0,
+  "lon": 21.43
+ },
+ {
+  "id": "al_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "AL"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Balkans"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the capital of Albania?",
+   "sv": "Vilken är huvudstaden i Albanien?"
+  },
+  "a": {
+   "en": [
+    "Tirana",
+    "Durrës",
+    "Shkodër",
+    "Pristina"
+   ],
+   "sv": [
+    "Tirana",
+    "Durrës",
+    "Shkodër",
+    "Pristina"
+   ]
+  },
+  "fact": {
+   "en": "Tirana is famous for its colourful buildings – a former artist-mayor had grey communist blocks painted in bright colours.",
+   "sv": "Tirana är känt för sina färgglada hus – en före detta konstnär och borgmästare lät måla grå kommunistiska hus i starka färger."
+  },
+  "lat": 41.33,
+  "lon": 19.82
+ },
+ {
+  "id": "md_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "MD"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Moldova?",
+   "sv": "Vilken är huvudstaden i Moldavien?"
+  },
+  "a": {
+   "en": [
+    "Chișinău",
+    "Tiraspol",
+    "Iași",
+    "Odesa"
+   ],
+   "sv": [
+    "Chișinău",
+    "Tiraspol",
+    "Iași",
+    "Odessa"
+   ]
+  },
+  "fact": {
+   "en": "Chișinău is one of Europe's greenest capitals, full of parks.",
+   "sv": "Chișinău är en av Europas grönaste huvudstäder, full av parker."
+  },
+  "lat": 47.01,
+  "lon": 28.86
+ },
+ {
+  "id": "by_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "BY"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the capital of Belarus?",
+   "sv": "Vilken är huvudstaden i Belarus?"
+  },
+  "a": {
+   "en": [
+    "Minsk",
+    "Vilnius",
+    "Brest",
+    "Hrodna"
+   ],
+   "sv": [
+    "Minsk",
+    "Vilnius",
+    "Brest",
+    "Hrodna"
+   ]
+  },
+  "fact": {
+   "en": "Minsk was almost completely destroyed in World War II and rebuilt with wide Soviet-style boulevards.",
+   "sv": "Minsk förstördes nästan helt under andra världskriget och byggdes upp med breda boulevarder i sovjetisk stil."
+  },
+  "lat": 53.9,
+  "lon": 27.56
+ },
+ {
+  "id": "ua_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "UA"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the capital of Ukraine?",
+   "sv": "Vilken är huvudstaden i Ukraina?"
+  },
+  "a": {
+   "en": [
+    "Kyiv",
+    "Lviv",
+    "Odesa",
+    "Kharkiv"
+   ],
+   "sv": [
+    "Kyiv",
+    "Lviv",
+    "Odessa",
+    "Charkiv"
+   ]
+  },
+  "fact": {
+   "en": "Kyiv on the Dnipro river is one of the oldest cities in Eastern Europe, founded over 1,400 years ago.",
+   "sv": "Kyiv vid floden Dnepr är en av Östeuropas äldsta städer, grundad för över 1 400 år sedan."
+  },
+  "lat": 50.45,
+  "lon": 30.52
+ },
+ {
+  "id": "lt_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "LT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Baltics"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the capital of Lithuania?",
+   "sv": "Vilken är huvudstaden i Litauen?"
+  },
+  "a": {
+   "en": [
+    "Vilnius",
+    "Kaunas",
+    "Riga",
+    "Klaipėda"
+   ],
+   "sv": [
+    "Vilnius",
+    "Kaunas",
+    "Riga",
+    "Klaipėda"
+   ]
+  },
+  "fact": {
+   "en": "Vilnius's old town is one of the largest surviving medieval old towns in Northern Europe.",
+   "sv": "Vilnius gamla stad är en av de största bevarade medeltida stadskärnorna i Nordeuropa."
+  },
+  "lat": 54.69,
+  "lon": 25.28
+ },
+ {
+  "id": "lv_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "LV"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Baltics"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "What is the capital of Latvia?",
+   "sv": "Vilken är huvudstaden i Lettland?"
+  },
+  "a": {
+   "en": [
+    "Riga",
+    "Tallinn",
+    "Daugavpils",
+    "Liepāja"
+   ],
+   "sv": [
+    "Riga",
+    "Tallinn",
+    "Daugavpils",
+    "Liepāja"
+   ]
+  },
+  "fact": {
+   "en": "Riga is the largest city in the Baltic states and has one of the world's finest collections of Art Nouveau buildings.",
+   "sv": "Riga är den största staden i Baltikum och har en av världens finaste samlingar av jugendhus."
+  },
+  "lat": 56.95,
+  "lon": 24.11
+ },
+ {
+  "id": "ee_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "EE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Baltics"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "What is the capital of Estonia?",
+   "sv": "Vilken är huvudstaden i Estland?"
+  },
+  "a": {
+   "en": [
+    "Tallinn",
+    "Tartu",
+    "Riga",
+    "Pärnu"
+   ],
+   "sv": [
+    "Tallinn",
+    "Tartu",
+    "Riga",
+    "Pärnu"
+   ]
+  },
+  "fact": {
+   "en": "Tallinn's medieval old town is a UNESCO site, and the Swedish name used to be Reval.",
+   "sv": "Tallinns medeltida gamla stad är världsarv, och på svenska hette staden förr Reval."
+  },
+  "lat": 59.44,
+  "lon": 24.75
+ },
+ {
+  "id": "mt_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "MT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "What is the capital of Malta?",
+   "sv": "Vilken är huvudstaden i Malta?"
+  },
+  "a": {
+   "en": [
+    "Valletta",
+    "Mdina",
+    "Sliema",
+    "Gozo"
+   ],
+   "sv": [
+    "Valletta",
+    "Mdina",
+    "Sliema",
+    "Gozo"
+   ]
+  },
+  "fact": {
+   "en": "Valletta is the EU's smallest capital – you can walk across it in about 15 minutes.",
+   "sv": "Valletta är EU:s minsta huvudstad – man kan gå tvärs över den på en kvart."
+  },
+  "lat": 35.9,
+  "lon": 14.51
+ },
+ {
+  "id": "cy_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "CY"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the capital of Cyprus?",
+   "sv": "Vilken är huvudstaden i Cypern?"
+  },
+  "a": {
+   "en": [
+    "Nicosia",
+    "Limassol",
+    "Larnaca",
+    "Paphos"
+   ],
+   "sv": [
+    "Nicosia",
+    "Limassol",
+    "Larnaca",
+    "Paphos"
+   ]
+  },
+  "fact": {
+   "en": "Nicosia is divided by a UN buffer zone between the Republic of Cyprus and the Turkish-controlled north.",
+   "sv": "Nicosia delas av en FN-buffertzon mellan Republiken Cypern och den turkkontrollerade norra delen."
+  },
+  "lat": 35.17,
+  "lon": 33.36
+ },
+ {
+  "id": "li_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "LI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Alps"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Liechtenstein?",
+   "sv": "Vilken är huvudstaden i Liechtenstein?"
+  },
+  "a": {
+   "en": [
+    "Vaduz",
+    "Schaan",
+    "Bern",
+    "Feldkirch"
+   ],
+   "sv": [
+    "Vaduz",
+    "Schaan",
+    "Bern",
+    "Feldkirch"
+   ]
+  },
+  "fact": {
+   "en": "Vaduz has only about 6,000 inhabitants. The prince's castle overlooks the town from the mountain.",
+   "sv": "Vaduz har bara cirka 6 000 invånare. Furstens slott blickar ner över staden från berget."
+  },
+  "lat": 47.14,
+  "lon": 9.52
+ },
+ {
+  "id": "ad_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "AD"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Iberia"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Andorra?",
+   "sv": "Vilken är huvudstaden i Andorra?"
+  },
+  "a": {
+   "en": [
+    "Andorra la Vella",
+    "Escaldes",
+    "Perpignan",
+    "Canillo"
+   ],
+   "sv": [
+    "Andorra la Vella",
+    "Escaldes",
+    "Perpignan",
+    "Canillo"
+   ]
+  },
+  "fact": {
+   "en": "At about {m:1023} above sea level, Andorra la Vella is the highest capital city in Europe.",
+   "sv": "På cirka {m:1023} över havet är Andorra la Vella Europas högst belägna huvudstad."
+  },
+  "lat": 42.51,
+  "lon": 1.52
+ },
+ {
+  "id": "xk_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "XK"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Balkans"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Kosovo?",
+   "sv": "Vilken är huvudstaden i Kosovo?"
+  },
+  "a": {
+   "en": [
+    "Pristina",
+    "Prizren",
+    "Tirana",
+    "Peja"
+   ],
+   "sv": [
+    "Pristina",
+    "Prizren",
+    "Tirana",
+    "Peja"
+   ]
+  },
+  "fact": {
+   "en": "Pristina has a statue of Bill Clinton and a 'Newborn' monument that is repainted every year on Independence Day.",
+   "sv": "Pristina har en staty av Bill Clinton och ett 'Newborn'-monument som målas om varje år på självständighetsdagen."
+  },
+  "lat": 42.66,
+  "lon": 21.17
+ },
+ {
+  "id": "ru_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "RU"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the capital of Russia?",
+   "sv": "Vilken är Rysslands huvudstad?"
+  },
+  "a": {
+   "en": [
+    "Moscow",
+    "Saint Petersburg",
+    "Kazan",
+    "Novosibirsk"
+   ],
+   "sv": [
+    "Moskva",
+    "Sankt Petersburg",
+    "Kazan",
+    "Novosibirsk"
+   ]
+  },
+  "fact": {
+   "en": "Moscow is one of Europe's most populous cities. Saint Petersburg was the capital from 1712 to 1918.",
+   "sv": "Moskva är en av Europas folkrikaste städer. Sankt Petersburg var huvudstad 1712–1918."
+  },
+  "lat": 55.75,
+  "lon": 37.62
+ },
+ {
+  "id": "eu_mont_blanc",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "FR",
+   "IT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Alps"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the highest mountain in the Alps?",
+   "sv": "Vilket är Alpernas högsta berg?"
+  },
+  "a": {
+   "en": [
+    "Mont Blanc",
+    "Matterhorn",
+    "Zugspitze",
+    "Eiger"
+   ],
+   "sv": [
+    "Mont Blanc",
+    "Matterhorn",
+    "Zugspitze",
+    "Eiger"
+   ]
+  },
+  "fact": {
+   "en": "Mont Blanc ('white mountain') is about {m:4806} high – its exact height changes as the snow cap grows and shrinks.",
+   "sv": "Mont Blanc ('vita berget') är cirka {m:4806} högt – den exakta höjden varierar när snötäcket växer och krymper."
+  },
+  "lat": 45.83,
+  "lon": 6.86
+ },
+ {
+  "id": "eu_elbrus",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "RU"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which mountain in the Caucasus is usually considered the highest in Europe?",
+   "sv": "Vilket berg i Kaukasus brukar räknas som Europas högsta?"
+  },
+  "a": {
+   "en": [
+    "Elbrus",
+    "Mont Blanc",
+    "Ararat",
+    "Kazbek"
+   ],
+   "sv": [
+    "Elbrus",
+    "Mont Blanc",
+    "Ararat",
+    "Kazbek"
+   ]
+  },
+  "fact": {
+   "en": "Elbrus is a dormant volcano about {m:5642} high. If the Caucasus counts as Europe, it beats Mont Blanc by over {m:800}.",
+   "sv": "Elbrus är en vilande vulkan på cirka {m:5642}. Räknas Kaukasus till Europa slår den Mont Blanc med över {m:800}."
+  },
+  "lat": 43.35,
+  "lon": 42.44,
+  "num": {
+   "value": 5642,
+   "unit": "m"
+  }
+ },
+ {
+  "id": "eu_volga",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "RU"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the longest river in Europe?",
+   "sv": "Vilken är Europas längsta flod?"
+  },
+  "a": {
+   "en": [
+    "Volga",
+    "Danube",
+    "Rhine",
+    "Dnipro"
+   ],
+   "sv": [
+    "Volga",
+    "Donau",
+    "Rhen",
+    "Dnepr"
+   ]
+  },
+  "fact": {
+   "en": "The Volga runs about {km:3530} through Russia and ends in the Caspian Sea – a lake, not an ocean!",
+   "sv": "Volga rinner cirka {km:3530} genom Ryssland och mynnar i Kaspiska havet – en sjö, inte ett hav!"
+  },
+  "lat": 48.7,
+  "lon": 44.5,
+  "num": {
+   "value": 3530,
+   "unit": "km"
+  }
+ },
+ {
+  "id": "eu_danube_countries",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "DE",
+   "AT",
+   "SK",
+   "HU",
+   "HR",
+   "RS",
+   "RO",
+   "BG",
+   "MD",
+   "UA"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Alps",
+   "Balkans"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "The Danube flows through (or along) more countries than any other river. How many?",
+   "sv": "Donau rinner genom (eller längs) fler länder än någon annan flod. Hur många?"
+  },
+  "a": {
+   "en": [
+    "10",
+    "4",
+    "6",
+    "15"
+   ],
+   "sv": [
+    "10",
+    "4",
+    "6",
+    "15"
+   ]
+  },
+  "fact": {
+   "en": "Ten countries: Germany, Austria, Slovakia, Hungary, Croatia, Serbia, Romania, Bulgaria, Moldova and Ukraine.",
+   "sv": "Tio länder: Tyskland, Österrike, Slovakien, Ungern, Kroatien, Serbien, Rumänien, Bulgarien, Moldavien och Ukraina."
+  },
+  "lat": 45.2,
+  "lon": 29.6,
+  "num": {
+   "value": 10,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "eu_danube_capitals",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "AT",
+   "SK",
+   "HU",
+   "RS"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Alps",
+   "Balkans"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which of these capitals does the Danube NOT flow through?",
+   "sv": "Vilken av dessa huvudstäder rinner Donau INTE genom?"
+  },
+  "a": {
+   "en": [
+    "Prague",
+    "Vienna",
+    "Budapest",
+    "Belgrade"
+   ],
+   "sv": [
+    "Prag",
+    "Wien",
+    "Budapest",
+    "Belgrad"
+   ]
+  },
+  "fact": {
+   "en": "The Danube passes four capitals: Vienna, Bratislava, Budapest and Belgrade. Prague lies on the Vltava.",
+   "sv": "Donau passerar fyra huvudstäder: Wien, Bratislava, Budapest och Belgrad. Prag ligger vid Moldau."
+  }
+ },
+ {
+  "id": "eu_matterhorn",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "CH",
+   "IT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Alps",
+   "EU"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "The pyramid-shaped Matterhorn lies on the border between Switzerland and which country?",
+   "sv": "Det pyramidformade Matterhorn ligger på gränsen mellan Schweiz och vilket land?"
+  },
+  "a": {
+   "en": [
+    "Italy",
+    "France",
+    "Austria",
+    "Germany"
+   ],
+   "sv": [
+    "Italien",
+    "Frankrike",
+    "Österrike",
+    "Tyskland"
+   ]
+  },
+  "fact": {
+   "en": "The Matterhorn, about {m:4478}, is said to have inspired the Toblerone logo. First climbed in 1865 – four of the seven climbers died on the way down.",
+   "sv": "Matterhorn, cirka {m:4478}, sägs ha inspirerat Toblerones logga. Det besteg första gången 1865 – fyra av de sju klättrarna omkom på vägen ner."
+  },
+  "lat": 45.98,
+  "lon": 7.66
+ },
+ {
+  "id": "it_etna",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "IT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Mediterranean"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Europe's tallest active volcano, Etna, is on which island?",
+   "sv": "Europas högsta aktiva vulkan, Etna, ligger på vilken ö?"
+  },
+  "a": {
+   "en": [
+    "Sicily",
+    "Sardinia",
+    "Corsica",
+    "Crete"
+   ],
+   "sv": [
+    "Sicilien",
+    "Sardinien",
+    "Korsika",
+    "Kreta"
+   ]
+  },
+  "fact": {
+   "en": "Etna erupts very frequently. Its fertile slopes are covered in vineyards and orchards – farmers live happily on a volcano.",
+   "sv": "Etna har utbrott mycket ofta. De bördiga sluttningarna är täckta av vingårdar och fruktodlingar – bönderna bor glatt på en vulkan."
+  },
+  "lat": 37.75,
+  "lon": 14.99
+ },
+ {
+  "id": "it_pompeii",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "IT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which Roman town was buried by Mount Vesuvius in AD 79?",
+   "sv": "Vilken romersk stad begravdes av Vesuvius år 79 e.Kr.?"
+  },
+  "a": {
+   "en": [
+    "Pompeii",
+    "Florence",
+    "Verona",
+    "Ostia"
+   ],
+   "sv": [
+    "Pompeji",
+    "Florens",
+    "Verona",
+    "Ostia"
+   ]
+  },
+  "fact": {
+   "en": "Ash preserved Pompeii like a snapshot – even graffiti and bread loaves survive. Vesuvius near Naples is still active.",
+   "sv": "Askan bevarade Pompeji som en ögonblicksbild – till och med klotter och brödlimpor finns kvar. Vesuvius vid Neapel är fortfarande aktiv."
+  },
+  "lat": 40.75,
+  "lon": 14.49
+ },
+ {
+  "id": "eu_ladoga",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "RU"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the largest lake entirely in Europe?",
+   "sv": "Vilken är den största sjön helt i Europa?"
+  },
+  "a": {
+   "en": [
+    "Ladoga",
+    "Vänern",
+    "Lake Geneva",
+    "Balaton"
+   ],
+   "sv": [
+    "Ladoga",
+    "Vänern",
+    "Genèvesjön",
+    "Balaton"
+   ]
+  },
+  "fact": {
+   "en": "Lake Ladoga near Saint Petersburg covers about {km2:17700} – three times bigger than Vänern.",
+   "sv": "Ladoga nära Sankt Petersburg täcker cirka {km2:17700} – tre gånger större än Vänern."
+  },
+  "lat": 60.85,
+  "lon": 31.5
+ },
+ {
+  "id": "eu_geneva_lake",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "CH",
+   "FR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Alps",
+   "EU"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Lake Geneva is shared by Switzerland and which country?",
+   "sv": "Genèvesjön delas mellan Schweiz och vilket land?"
+  },
+  "a": {
+   "en": [
+    "France",
+    "Italy",
+    "Germany",
+    "Austria"
+   ],
+   "sv": [
+    "Frankrike",
+    "Italien",
+    "Tyskland",
+    "Österrike"
+   ]
+  },
+  "fact": {
+   "en": "The lake's famous Jet d'Eau fountain in Geneva shoots water about {m:140} into the air.",
+   "sv": "Fontänen Jet d'Eau i Genève sprutar vatten cirka {m:140} upp i luften."
+  },
+  "lat": 46.45,
+  "lon": 6.55
+ },
+ {
+  "id": "hu_balaton",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "HU"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Lake Balaton, the largest lake in Central Europe, is in which country?",
+   "sv": "Balaton, Centraleuropas största sjö, ligger i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Hungary",
+    "Austria",
+    "Czechia",
+    "Slovakia"
+   ],
+   "sv": [
+    "Ungern",
+    "Österrike",
+    "Tjeckien",
+    "Slovakien"
+   ]
+  },
+  "fact": {
+   "en": "Balaton is called 'the Hungarian Sea'. It's so shallow that the water gets lovely and warm in summer.",
+   "sv": "Balaton kallas 'det ungerska havet'. Den är så grund att vattnet blir skönt varmt på sommaren."
+  },
+  "lat": 46.83,
+  "lon": 17.73
+ },
+ {
+  "id": "eu_gibraltar_strait",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "ES",
+   "MA"
+  ],
+  "continents": [
+   "Europe",
+   "Africa"
+  ],
+  "regions": [
+   "EU",
+   "Iberia",
+   "Mediterranean"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "The Strait of Gibraltar separates Europe from which continent?",
+   "sv": "Gibraltar sund skiljer Europa från vilken kontinent?"
+  },
+  "a": {
+   "en": [
+    "Africa",
+    "Asia",
+    "North America",
+    "Antarctica"
+   ],
+   "sv": [
+    "Afrika",
+    "Asien",
+    "Nordamerika",
+    "Antarktis"
+   ]
+  },
+  "fact": {
+   "en": "At its narrowest the strait is only about {km:14} wide – on clear days you can see Morocco from Spain.",
+   "sv": "På det smalaste stället är sundet bara cirka {km:14} brett – en klar dag ser man Marocko från Spanien."
+  },
+  "lat": 35.97,
+  "lon": -5.6
+ },
+ {
+  "id": "tr_bosporus",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "TR"
+  ],
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "regions": [
+   "Middle East"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "The Bosporus strait splits which city between Europe and Asia?",
+   "sv": "Bosporen delar vilken stad mellan Europa och Asien?"
+  },
+  "a": {
+   "en": [
+    "Istanbul",
+    "Athens",
+    "Ankara",
+    "Cairo"
+   ],
+   "sv": [
+    "Istanbul",
+    "Aten",
+    "Ankara",
+    "Kairo"
+   ]
+  },
+  "fact": {
+   "en": "You can have breakfast in Europe and lunch in Asia in Istanbul – just take a ferry across the Bosporus.",
+   "sv": "I Istanbul kan man äta frukost i Europa och lunch i Asien – det är bara att ta färjan över Bosporen."
+  },
+  "lat": 41.1,
+  "lon": 29.05
+ },
+ {
+  "id": "eu_pyrenees",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "ES",
+   "FR",
+   "AD"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Iberia"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which mountain range separates Spain from France?",
+   "sv": "Vilken bergskedja skiljer Spanien från Frankrike?"
+  },
+  "a": {
+   "en": [
+    "The Pyrenees",
+    "The Alps",
+    "The Apennines",
+    "The Carpathians"
+   ],
+   "sv": [
+    "Pyrenéerna",
+    "Alperna",
+    "Apenninerna",
+    "Karpaterna"
+   ]
+  },
+  "fact": {
+   "en": "The tiny country of Andorra is tucked into the Pyrenees between the two.",
+   "sv": "Det lilla landet Andorra ligger inklämt i Pyrenéerna mellan de två."
+  },
+  "lat": 42.6,
+  "lon": 1.0
+ },
+ {
+  "id": "ro_carpathians",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "RO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "The Carpathian Mountains curve through which country, home of Transylvania?",
+   "sv": "Karpaterna böjer sig genom vilket land, där Transsylvanien ligger?"
+  },
+  "a": {
+   "en": [
+    "Romania",
+    "Spain",
+    "Greece",
+    "Ireland"
+   ],
+   "sv": [
+    "Rumänien",
+    "Spanien",
+    "Grekland",
+    "Irland"
+   ]
+  },
+  "fact": {
+   "en": "The Romanian Carpathians shelter Europe's largest populations of brown bears outside Russia – and, legend says, vampires.",
+   "sv": "De rumänska Karpaterna hyser Europas största bestånd av brunbjörn utanför Ryssland – och enligt legenden vampyrer."
+  },
+  "lat": 45.6,
+  "lon": 24.6
+ },
+ {
+  "id": "ro_bran",
+  "cat": "landmarks",
+  "strict": false,
+  "countries": [
+   "RO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Bran Castle in Romania is popularly linked to which fictional character?",
+   "sv": "Slottet Bran i Rumänien förknippas med vilken fiktiv figur?"
+  },
+  "a": {
+   "en": [
+    "Dracula",
+    "Frankenstein",
+    "Robin Hood",
+    "Cinderella"
+   ],
+   "sv": [
+    "Dracula",
+    "Frankenstein",
+    "Robin Hood",
+    "Askungen"
+   ]
+  },
+  "fact": {
+   "en": "Bram Stoker never visited Romania, but tourists flock to 'Dracula's Castle' anyway.",
+   "sv": "Bram Stoker besökte aldrig Rumänien, men turisterna strömmar ändå till 'Draculas slott'."
+  },
+  "lat": 45.52,
+  "lon": 25.37
+ },
+ {
+  "id": "ie_moher",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "IE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "British Isles"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "The Cliffs of Moher, rising over {m:200} from the Atlantic, are in which country?",
+   "sv": "Klipporna Cliffs of Moher, som reser sig över {m:200} ur Atlanten, ligger i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Ireland",
+    "Scotland",
+    "Norway",
+    "Portugal"
+   ],
+   "sv": [
+    "Irland",
+    "Skottland",
+    "Norge",
+    "Portugal"
+   ]
+  },
+  "fact": {
+   "en": "On a clear day you can see the Aran Islands from the cliffs. Thousands of puffins nest there in spring.",
+   "sv": "En klar dag ser man Aranöarna från klipporna. Tusentals lunnefåglar häckar där på våren."
+  },
+  "lat": 52.97,
+  "lon": -9.43
+ },
+ {
+  "id": "gb_giants_causeway",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "GB"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "British Isles"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "The Giant's Causeway, made of about 40,000 basalt columns, is in which part of the UK?",
+   "sv": "Giant's Causeway, med cirka 40 000 basaltpelare, ligger i vilken del av Storbritannien?"
+  },
+  "a": {
+   "en": [
+    "Northern Ireland",
+    "Wales",
+    "Cornwall",
+    "Scotland's Highlands"
+   ],
+   "sv": [
+    "Nordirland",
+    "Wales",
+    "Cornwall",
+    "Skotska högländerna"
+   ]
+  },
+  "fact": {
+   "en": "Legend says the giant Finn McCool built it to reach Scotland. Geologists say cooling lava – less fun but true.",
+   "sv": "Enligt sägnen byggde jätten Finn McCool den för att nå Skottland. Geologerna säger avsvalnande lava – mindre roligt men sant."
+  },
+  "lat": 55.24,
+  "lon": -6.51
+ },
+ {
+  "id": "gb_ben_nevis",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "GB"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "British Isles"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the highest mountain in the United Kingdom?",
+   "sv": "Vilket är Storbritanniens högsta berg?"
+  },
+  "a": {
+   "en": [
+    "Ben Nevis",
+    "Snowdon",
+    "Scafell Pike",
+    "Ben Lomond"
+   ],
+   "sv": [
+    "Ben Nevis",
+    "Snowdon",
+    "Scafell Pike",
+    "Ben Lomond"
+   ]
+  },
+  "fact": {
+   "en": "Ben Nevis in the Scottish Highlands is about {m:1345}. Its summit is in cloud most of the year.",
+   "sv": "Ben Nevis i skotska högländerna är cirka {m:1345}. Toppen ligger i moln större delen av året."
+  },
+  "lat": 56.8,
+  "lon": -5.0
+ },
+ {
+  "id": "gb_thames",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "GB"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "British Isles"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which river flows through London?",
+   "sv": "Vilken flod rinner genom London?"
+  },
+  "a": {
+   "en": [
+    "The Thames",
+    "The Seine",
+    "The Danube",
+    "The Rhine"
+   ],
+   "sv": [
+    "Themsen",
+    "Seine",
+    "Donau",
+    "Rhen"
+   ]
+  },
+  "fact": {
+   "en": "The Thames is tidal in London – the water level can change by about {m:7} between low and high tide.",
+   "sv": "Themsen påverkas av tidvattnet i London – vattennivån kan skilja cirka {m:7} mellan ebb och flod."
+  },
+  "lat": 51.5,
+  "lon": -0.12
+ },
+ {
+  "id": "fr_seine",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "FR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which river flows through Paris?",
+   "sv": "Vilken flod rinner genom Paris?"
+  },
+  "a": {
+   "en": [
+    "The Seine",
+    "The Loire",
+    "The Rhône",
+    "The Thames"
+   ],
+   "sv": [
+    "Seine",
+    "Loire",
+    "Rhône",
+    "Themsen"
+   ]
+  },
+  "fact": {
+   "en": "Booksellers called 'bouquinistes' have sold books from green boxes along the Seine for centuries.",
+   "sv": "Bokhandlare, 'bouquinistes', har sålt böcker från gröna lådor längs Seine i århundraden."
+  },
+  "lat": 48.86,
+  "lon": 2.35
+ },
+ {
+  "id": "it_tiber",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "IT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which river flows through Rome?",
+   "sv": "Vilken flod rinner genom Rom?"
+  },
+  "a": {
+   "en": [
+    "The Tiber",
+    "The Po",
+    "The Arno",
+    "The Danube"
+   ],
+   "sv": [
+    "Tibern",
+    "Po",
+    "Arno",
+    "Donau"
+   ]
+  },
+  "fact": {
+   "en": "According to legend, the twins Romulus and Remus were set adrift on the Tiber before a she-wolf found them.",
+   "sv": "Enligt legenden sattes tvillingarna Romulus och Remus ut på Tibern innan en varginna hittade dem."
+  },
+  "lat": 41.9,
+  "lon": 12.47
+ },
+ {
+  "id": "cz_vltava",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "CZ"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which river flows through Prague?",
+   "sv": "Vilken flod rinner genom Prag?"
+  },
+  "a": {
+   "en": [
+    "The Vltava",
+    "The Danube",
+    "The Elbe",
+    "The Oder"
+   ],
+   "sv": [
+    "Moldau",
+    "Donau",
+    "Elbe",
+    "Oder"
+   ]
+  },
+  "fact": {
+   "en": "The Vltava (German: Moldau) inspired Smetana's famous symphonic poem. It later joins the Elbe.",
+   "sv": "Moldau inspirerade Smetanas berömda tondikt. Floden rinner sedan ut i Elbe."
+  },
+  "lat": 50.09,
+  "lon": 14.41
+ },
+ {
+  "id": "nl_below_sea",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "NL"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Benelux"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Roughly how much of the Netherlands lies below sea level?",
+   "sv": "Ungefär hur stor del av Nederländerna ligger under havsytan?"
+  },
+  "a": {
+   "en": [
+    "About a quarter",
+    "None of it",
+    "About 90 %",
+    "Exactly half"
+   ],
+   "sv": [
+    "Ungefär en fjärdedel",
+    "Ingenting",
+    "Cirka 90 %",
+    "Exakt hälften"
+   ]
+  },
+  "fact": {
+   "en": "About a quarter of the country is below sea level, protected by dikes, dunes and pumps (once windmills). The lowest point is about {m:-6.7}.",
+   "sv": "Ungefär en fjärdedel ligger under havsytan, skyddad av vallar, dyner och pumpar (förr väderkvarnar). Lägsta punkten är cirka {m:-6.7}."
+  },
+  "lat": 52.0,
+  "lon": 4.6
+ },
+ {
+  "id": "nl_holland",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "NL"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Benelux"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Is 'Holland' the same as the Netherlands?",
+   "sv": "Är 'Holland' samma sak som Nederländerna?"
+  },
+  "a": {
+   "en": [
+    "No – it's only two of its twelve provinces",
+    "Yes, exactly the same",
+    "No – it's a part of Belgium",
+    "No – it's a Danish island"
+   ],
+   "sv": [
+    "Nej – det är bara två av tolv provinser",
+    "Ja, exakt samma",
+    "Nej – det är en del av Belgien",
+    "Nej – det är en dansk ö"
+   ]
+  },
+  "fact": {
+   "en": "North and South Holland contain Amsterdam, Rotterdam and The Hague, so the name stuck – but the country is the Netherlands.",
+   "sv": "Nord- och Sydholland rymmer Amsterdam, Rotterdam och Haag, så namnet fastnade – men landet heter Nederländerna."
+  }
+ },
+ {
+  "id": "be_languages",
+  "cat": "language",
+  "strict": false,
+  "countries": [
+   "BE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Benelux"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which three languages are official in Belgium?",
+   "sv": "Vilka tre språk är officiella i Belgien?"
+  },
+  "a": {
+   "en": [
+    "Dutch, French and German",
+    "French, English and Spanish",
+    "Dutch, English and French",
+    "German, Italian and French"
+   ],
+   "sv": [
+    "Nederländska, franska och tyska",
+    "Franska, engelska och spanska",
+    "Nederländska, engelska och franska",
+    "Tyska, italienska och franska"
+   ]
+  },
+  "fact": {
+   "en": "Flanders speaks Dutch, Wallonia French, and a small eastern area German. Brussels is officially bilingual.",
+   "sv": "Flandern talar nederländska, Vallonien franska och ett litet område i öster tyska. Bryssel är officiellt tvåspråkigt."
+  }
+ },
+ {
+  "id": "lu_grand_duchy",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "LU"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Benelux"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Luxembourg is the world's only remaining what?",
+   "sv": "Luxemburg är världens enda kvarvarande vad?"
+  },
+  "a": {
+   "en": [
+    "Grand Duchy",
+    "Empire",
+    "Sultanate",
+    "Free Imperial City"
+   ],
+   "sv": [
+    "Storhertigdöme",
+    "Kejsardöme",
+    "Sultanat",
+    "Fri riksstad"
+   ]
+  },
+  "fact": {
+   "en": "Luxembourg is ruled by a Grand Duke and is one of the richest countries in the world per person.",
+   "sv": "Luxemburg styrs av en storhertig och är ett av världens rikaste länder per invånare."
+  },
+  "lat": 49.61,
+  "lon": 6.13
+ },
+ {
+  "id": "va_where",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "VA",
+   "IT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "The Vatican City, the world's smallest country, lies inside which city?",
+   "sv": "Vatikanstaten, världens minsta land, ligger inne i vilken stad?"
+  },
+  "a": {
+   "en": [
+    "Rome",
+    "Milan",
+    "Venice",
+    "Paris"
+   ],
+   "sv": [
+    "Rom",
+    "Milano",
+    "Venedig",
+    "Paris"
+   ]
+  },
+  "fact": {
+   "en": "The Vatican is about {km2:0.44} – smaller than many city parks. It is guarded by the Swiss Guard in colourful uniforms.",
+   "sv": "Vatikanstaten är cirka {km2:0.44} – mindre än många stadsparker. Den vaktas av Schweizergardet i färgglada uniformer."
+  },
+  "lat": 41.9,
+  "lon": 12.45
+ },
+ {
+  "id": "mc_famous",
+  "cat": "landmarks",
+  "strict": false,
+  "countries": [
+   "MC"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which tiny country on the French Riviera is famous for its casino and a Formula 1 street race?",
+   "sv": "Vilket litet land vid Franska rivieran är känt för sitt kasino och en Formel 1-gatutävling?"
+  },
+  "a": {
+   "en": [
+    "Monaco",
+    "Andorra",
+    "San Marino",
+    "Malta"
+   ],
+   "sv": [
+    "Monaco",
+    "Andorra",
+    "San Marino",
+    "Malta"
+   ]
+  },
+  "fact": {
+   "en": "Monaco is about {km2:2} and the most densely populated country in the world.",
+   "sv": "Monaco är cirka {km2:2} och världens mest tätbefolkade land."
+  },
+  "lat": 43.74,
+  "lon": 7.42
+ },
+ {
+  "id": "sm_oldest_republic",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "SM"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which microstate surrounded by Italy claims to be the world's oldest republic, founded in 301?",
+   "sv": "Vilken mikrostat omgiven av Italien hävdar att den är världens äldsta republik, grundad 301?"
+  },
+  "a": {
+   "en": [
+    "San Marino",
+    "Monaco",
+    "Liechtenstein",
+    "Andorra"
+   ],
+   "sv": [
+    "San Marino",
+    "Monaco",
+    "Liechtenstein",
+    "Andorra"
+   ]
+  },
+  "fact": {
+   "en": "San Marino sits on Monte Titano and has two heads of state, the Captains Regent, who change every six months.",
+   "sv": "San Marino ligger på berget Titano och har två statschefer, kaptenregenterna, som byts var sjätte månad."
+  },
+  "lat": 43.94,
+  "lon": 12.46
+ },
+ {
+  "id": "li_doubly",
+  "cat": "oddities",
+  "strict": true,
+  "countries": [
+   "LI"
+  ],
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "regions": [
+   "Alps"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Liechtenstein is one of only two 'doubly landlocked' countries. Which is the other?",
+   "sv": "Liechtenstein är ett av bara två 'dubbelt landomslutna' länder. Vilket är det andra?"
+  },
+  "a": {
+   "en": [
+    "Uzbekistan",
+    "Switzerland",
+    "Mongolia",
+    "Bolivia"
+   ],
+   "sv": [
+    "Uzbekistan",
+    "Schweiz",
+    "Mongoliet",
+    "Bolivia"
+   ]
+  },
+  "fact": {
+   "en": "Doubly landlocked means surrounded only by landlocked countries – Liechtenstein by Switzerland and Austria.",
+   "sv": "Dubbelt landomsluten betyder omgiven bara av andra landomslutna länder – Liechtenstein av Schweiz och Österrike."
+  }
+ },
+ {
+  "id": "mt_language",
+  "cat": "language",
+  "strict": false,
+  "countries": [
+   "MT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "The Maltese language is unique in the EU because it is what?",
+   "sv": "Maltesiska är unikt inom EU eftersom det är vad?"
+  },
+  "a": {
+   "en": [
+    "A Semitic language written in the Latin alphabet",
+    "A Celtic language",
+    "A Slavic language",
+    "A sign language"
+   ],
+   "sv": [
+    "Ett semitiskt språk med latinska bokstäver",
+    "Ett keltiskt språk",
+    "Ett slaviskt språk",
+    "Ett teckenspråk"
+   ]
+  },
+  "fact": {
+   "en": "Maltese descends from Arabic but borrowed lots of Italian and English words. 'Grazzi' means thank you.",
+   "sv": "Maltesiska härstammar från arabiska men har lånat massor av italienska och engelska ord. 'Grazzi' betyder tack."
+  },
+  "lat": 35.9,
+  "lon": 14.51
+ },
+ {
+  "id": "gr_islands",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "GR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Balkans",
+   "Mediterranean"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Greece has thousands of islands. Which is the largest?",
+   "sv": "Grekland har tusentals öar. Vilken är störst?"
+  },
+  "a": {
+   "en": [
+    "Crete",
+    "Rhodes",
+    "Corfu",
+    "Santorini"
+   ],
+   "sv": [
+    "Kreta",
+    "Rhodos",
+    "Korfu",
+    "Santorini"
+   ]
+  },
+  "fact": {
+   "en": "Crete, about {km2:8300}, was home to the Minoan civilisation and the legendary labyrinth of the Minotaur at Knossos.",
+   "sv": "Kreta, cirka {km2:8300}, var hem för den minoiska kulturen och den legendariska labyrinten med Minotauros i Knossos."
+  },
+  "lat": 35.24,
+  "lon": 24.8
+ },
+ {
+  "id": "gr_olympus",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "GR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Balkans"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which Greek mountain was believed to be the home of the gods?",
+   "sv": "Vilket grekiskt berg trodde man var gudarnas hem?"
+  },
+  "a": {
+   "en": [
+    "Mount Olympus",
+    "Mount Etna",
+    "Mount Ararat",
+    "Mount Sinai"
+   ],
+   "sv": [
+    "Olympen",
+    "Etna",
+    "Ararat",
+    "Sinai"
+   ]
+  },
+  "fact": {
+   "en": "Mount Olympus is about {m:2918} – the highest in Greece. Zeus supposedly had the best view.",
+   "sv": "Olympen är cirka {m:2918} – Greklands högsta berg. Zeus hade förmodligen bäst utsikt."
+  },
+  "lat": 40.09,
+  "lon": 22.36
+ },
+ {
+  "id": "gr_santorini",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "GR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Balkans",
+   "Mediterranean"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "The crescent-shaped Greek island of Santorini is the rim of what?",
+   "sv": "Den månskäreformade grekiska ön Santorini är kanten av vad?"
+  },
+  "a": {
+   "en": [
+    "A volcanic caldera",
+    "A meteorite crater",
+    "A coral atoll",
+    "An ancient dam"
+   ],
+   "sv": [
+    "En vulkanisk kaldera",
+    "En meteoritkrater",
+    "En korallatoll",
+    "En gammal damm"
+   ]
+  },
+  "fact": {
+   "en": "A huge eruption around 3,600 years ago blew the middle of the island away – white villages now perch on the cliff edge.",
+   "sv": "Ett enormt utbrott för cirka 3 600 år sedan sprängde bort mitten av ön – vita byar klänger nu på klippkanten."
+  },
+  "lat": 36.4,
+  "lon": 25.43
+ },
+ {
+  "id": "gr_acropolis",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "GR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Balkans"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "In which city is the Acropolis with the Parthenon temple?",
+   "sv": "I vilken stad finns Akropolis med Parthenontemplet?"
+  },
+  "a": {
+   "en": [
+    "Athens",
+    "Rome",
+    "Istanbul",
+    "Sparta"
+   ],
+   "sv": [
+    "Aten",
+    "Rom",
+    "Istanbul",
+    "Sparta"
+   ]
+  },
+  "fact": {
+   "en": "The Parthenon was built about 2,500 years ago for the goddess Athena. Its columns actually lean slightly inward to look straight!",
+   "sv": "Parthenon byggdes för cirka 2 500 år sedan åt gudinnan Athena. Kolonnerna lutar faktiskt lite inåt för att se raka ut!"
+  },
+  "lat": 37.97,
+  "lon": 23.73
+ },
+ {
+  "id": "gr_olympia",
+  "cat": "sport",
+  "strict": false,
+  "countries": [
+   "GR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Balkans"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "The ancient Olympic Games were held at Olympia in which country?",
+   "sv": "De antika olympiska spelen hölls i Olympia i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Greece",
+    "Italy",
+    "Turkey",
+    "Egypt"
+   ],
+   "sv": [
+    "Grekland",
+    "Italien",
+    "Turkiet",
+    "Egypten"
+   ]
+  },
+  "fact": {
+   "en": "The Olympic flame for every modern Games is still lit at Olympia using a curved mirror and the sun's rays.",
+   "sv": "Den olympiska elden till varje modernt OS tänds fortfarande i Olympia med en böjd spegel och solstrålar."
+  },
+  "lat": 37.64,
+  "lon": 21.63
+ },
+ {
+  "id": "it_venice",
+  "cat": "cities",
+  "strict": true,
+  "countries": [
+   "IT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which Italian city is built on more than 100 small islands in a lagoon, with canals instead of streets?",
+   "sv": "Vilken italiensk stad är byggd på över 100 små öar i en lagun, med kanaler i stället för gator?"
+  },
+  "a": {
+   "en": [
+    "Venice",
+    "Florence",
+    "Naples",
+    "Genoa"
+   ],
+   "sv": [
+    "Venedig",
+    "Florens",
+    "Neapel",
+    "Genua"
+   ]
+  },
+  "fact": {
+   "en": "Venice stands on millions of wooden piles driven into the mud. Even the ambulances and fire engines are boats.",
+   "sv": "Venedig står på miljontals trästolpar nedslagna i leran. Även ambulanser och brandbilar är båtar."
+  },
+  "lat": 45.44,
+  "lon": 12.33
+ },
+ {
+  "id": "it_pisa",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "IT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "In which Italian city is the famous leaning tower?",
+   "sv": "I vilken italiensk stad står det berömda lutande tornet?"
+  },
+  "a": {
+   "en": [
+    "Pisa",
+    "Rome",
+    "Venice",
+    "Turin"
+   ],
+   "sv": [
+    "Pisa",
+    "Rom",
+    "Venedig",
+    "Turin"
+   ]
+  },
+  "fact": {
+   "en": "The tower began leaning during construction in the 1100s because of soft ground. Engineers have since reduced the tilt so it won't fall.",
+   "sv": "Tornet började luta redan under byggandet på 1100-talet på grund av mjuk mark. Ingenjörer har minskat lutningen så att det inte ska rasa."
+  },
+  "lat": 43.72,
+  "lon": 10.4
+ },
+ {
+  "id": "it_colosseum",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "IT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "The Colosseum, where gladiators fought, is in which city?",
+   "sv": "Colosseum, där gladiatorer stred, ligger i vilken stad?"
+  },
+  "a": {
+   "en": [
+    "Rome",
+    "Athens",
+    "Paris",
+    "Madrid"
+   ],
+   "sv": [
+    "Rom",
+    "Aten",
+    "Paris",
+    "Madrid"
+   ]
+  },
+  "fact": {
+   "en": "Opened in AD 80, it could hold around 50,000 spectators – and could reportedly even be flooded for mock sea battles.",
+   "sv": "Det invigdes år 80 e.Kr. och rymde omkring 50 000 åskådare – och kunde enligt uppgift till och med fyllas med vatten för skensjöslag."
+  },
+  "lat": 41.89,
+  "lon": 12.49
+ },
+ {
+  "id": "med_largest_island",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "IT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Mediterranean"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the largest island in the Mediterranean Sea?",
+   "sv": "Vilken är Medelhavets största ö?"
+  },
+  "a": {
+   "en": [
+    "Sicily",
+    "Sardinia",
+    "Cyprus",
+    "Crete"
+   ],
+   "sv": [
+    "Sicilien",
+    "Sardinien",
+    "Cypern",
+    "Kreta"
+   ]
+  },
+  "fact": {
+   "en": "Sicily is about {km2:25700}. Sardinia is second, then Cyprus, Corsica and Crete.",
+   "sv": "Sicilien är cirka {km2:25700}. Sardinien är tvåa, sedan Cypern, Korsika och Kreta."
+  },
+  "lat": 37.5,
+  "lon": 14.0
+ },
+ {
+  "id": "it_enclaves",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "IT",
+   "VA",
+   "SM"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which two countries are completely surrounded by Italy?",
+   "sv": "Vilka två länder är helt omgivna av Italien?"
+  },
+  "a": {
+   "en": [
+    "Vatican City and San Marino",
+    "Monaco and Andorra",
+    "Malta and Monaco",
+    "Liechtenstein and San Marino"
+   ],
+   "sv": [
+    "Vatikanstaten och San Marino",
+    "Monaco och Andorra",
+    "Malta och Monaco",
+    "Liechtenstein och San Marino"
+   ]
+  },
+  "fact": {
+   "en": "Italy is like a nesting doll: two whole countries fit inside it.",
+   "sv": "Italien är som en babusjka: två hela länder ryms inuti det."
+  }
+ },
+ {
+  "id": "es_sagrada",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "ES"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Iberia"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "The Sagrada Família, a basilica still being completed after more than 140 years, is in which city?",
+   "sv": "Sagrada Família, en basilika som fortfarande färdigställs efter mer än 140 år, ligger i vilken stad?"
+  },
+  "a": {
+   "en": [
+    "Barcelona",
+    "Madrid",
+    "Seville",
+    "Lisbon"
+   ],
+   "sv": [
+    "Barcelona",
+    "Madrid",
+    "Sevilla",
+    "Lissabon"
+   ]
+  },
+  "fact": {
+   "en": "Antoni Gaudí worked on it until his death in 1926. When asked about the slow progress he said: 'My client is not in a hurry.'",
+   "sv": "Antoni Gaudí arbetade på den till sin död 1926. På frågan om det långsamma bygget svarade han: 'Min uppdragsgivare har ingen brådska.'"
+  },
+  "lat": 41.4,
+  "lon": 2.17
+ },
+ {
+  "id": "es_alhambra",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "ES"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Iberia"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "The Alhambra, a Moorish palace and fortress, is in which Spanish city?",
+   "sv": "Alhambra, ett moriskt palats och fästning, ligger i vilken spansk stad?"
+  },
+  "a": {
+   "en": [
+    "Granada",
+    "Madrid",
+    "Bilbao",
+    "Valencia"
+   ],
+   "sv": [
+    "Granada",
+    "Madrid",
+    "Bilbao",
+    "Valencia"
+   ]
+  },
+  "fact": {
+   "en": "Built mainly in the 1300s by the Nasrid dynasty, with the Sierra Nevada mountains as a backdrop.",
+   "sv": "Det byggdes främst på 1300-talet av nasriddynastin, med Sierra Nevada som fond."
+  },
+  "lat": 37.18,
+  "lon": -3.59
+ },
+ {
+  "id": "es_teide",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "ES"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Iberia"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Spain's highest mountain, Teide, is on which island?",
+   "sv": "Spaniens högsta berg, Teide, ligger på vilken ö?"
+  },
+  "a": {
+   "en": [
+    "Tenerife",
+    "Mallorca",
+    "Gran Canaria",
+    "Ibiza"
+   ],
+   "sv": [
+    "Tenerife",
+    "Mallorca",
+    "Gran Canaria",
+    "Ibiza"
+   ]
+  },
+  "fact": {
+   "en": "Teide is a volcano about {m:3715} high – so the highest point in Spain is actually closer to Africa than to Madrid.",
+   "sv": "Teide är en vulkan på cirka {m:3715} – Spaniens högsta punkt ligger alltså närmare Afrika än Madrid."
+  },
+  "lat": 28.27,
+  "lon": -16.64
+ },
+ {
+  "id": "es_tomatina",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "ES"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Iberia"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "In which Spanish town do thousands of people throw tomatoes at each other every August?",
+   "sv": "I vilken spansk stad kastar tusentals människor tomater på varandra varje augusti?"
+  },
+  "a": {
+   "en": [
+    "Buñol",
+    "Pamplona",
+    "Seville",
+    "Toledo"
+   ],
+   "sv": [
+    "Buñol",
+    "Pamplona",
+    "Sevilla",
+    "Toledo"
+   ]
+  },
+  "fact": {
+   "en": "La Tomatina in Buñol near Valencia uses over 100 tonnes of tomatoes – fire trucks hose down the streets afterwards.",
+   "sv": "La Tomatina i Buñol nära Valencia använder över 100 ton tomater – brandbilar spolar gatorna efteråt."
+  },
+  "lat": 39.42,
+  "lon": -0.79
+ },
+ {
+  "id": "es_paella",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "ES"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Iberia"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Paella comes from which Spanish region?",
+   "sv": "Paella kommer från vilken spansk region?"
+  },
+  "a": {
+   "en": [
+    "Valencia",
+    "Catalonia",
+    "Galicia",
+    "Basque Country"
+   ],
+   "sv": [
+    "Valencia",
+    "Katalonien",
+    "Galicien",
+    "Baskien"
+   ]
+  },
+  "fact": {
+   "en": "Original Valencian paella uses rabbit, chicken and beans – seafood came later. The name refers to the wide pan.",
+   "sv": "Den ursprungliga valencianska paellan innehåller kanin, kyckling och bönor – skaldjuren kom senare. Namnet syftar på den breda pannan."
+  },
+  "lat": 39.47,
+  "lon": -0.38
+ },
+ {
+  "id": "es_ceuta",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "ES",
+   "MA"
+  ],
+  "continents": [
+   "Europe",
+   "Africa"
+  ],
+  "regions": [
+   "EU",
+   "Iberia"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Ceuta and Melilla are Spanish cities located on which continent?",
+   "sv": "Ceuta och Melilla är spanska städer belägna på vilken kontinent?"
+  },
+  "a": {
+   "en": [
+    "Africa",
+    "South America",
+    "Asia",
+    "Oceania"
+   ],
+   "sv": [
+    "Afrika",
+    "Sydamerika",
+    "Asien",
+    "Oceanien"
+   ]
+  },
+  "fact": {
+   "en": "Both are on the north coast of Africa, bordering Morocco – the EU's only land borders on the African mainland.",
+   "sv": "Båda ligger på Afrikas nordkust och gränsar mot Marocko – EU:s enda landgränser på den afrikanska kontinenten."
+  },
+  "lat": 35.89,
+  "lon": -5.32
+ },
+ {
+  "id": "gi_gibraltar",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "GB",
+   "ES"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "British Isles",
+   "EU",
+   "Iberia"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Gibraltar, at the southern tip of Spain, is a territory of which country?",
+   "sv": "Gibraltar, på Spaniens sydspets, är ett territorium som tillhör vilket land?"
+  },
+  "a": {
+   "en": [
+    "United Kingdom",
+    "Spain",
+    "Morocco",
+    "Portugal"
+   ],
+   "sv": [
+    "Storbritannien",
+    "Spanien",
+    "Marocko",
+    "Portugal"
+   ]
+  },
+  "fact": {
+   "en": "Gibraltar has been British since 1713. For decades its main road crossed the airport runway – cars had to stop when planes landed!",
+   "sv": "Gibraltar har varit brittiskt sedan 1713. I årtionden korsade huvudvägen flygplatsens landningsbana – bilarna fick stanna när plan landade!"
+  },
+  "lat": 36.14,
+  "lon": -5.35
+ },
+ {
+  "id": "gi_monkeys",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "GB"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "British Isles"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Gibraltar is home to Europe's only wild population of which animal?",
+   "sv": "Gibraltar är hem för Europas enda vilda population av vilket djur?"
+  },
+  "a": {
+   "en": [
+    "Monkeys (Barbary macaques)",
+    "Kangaroos",
+    "Flamingos",
+    "Penguins"
+   ],
+   "sv": [
+    "Apor (berberapor)",
+    "Kängurur",
+    "Flamingor",
+    "Pingviner"
+   ]
+  },
+  "fact": {
+   "en": "Legend says Britain will hold Gibraltar as long as the apes remain – Winston Churchill even ordered their numbers topped up during WWII.",
+   "sv": "Enligt sägnen behåller Storbritannien Gibraltar så länge aporna finns kvar – Churchill lät till och med fylla på beståndet under andra världskriget."
+  },
+  "lat": 36.14,
+  "lon": -5.35
+ },
+ {
+  "id": "pt_cabo_roca",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "PT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Iberia"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Cabo da Roca is the westernmost point of mainland Europe. In which country is it?",
+   "sv": "Cabo da Roca är fastlandseuropas västligaste punkt. I vilket land ligger den?"
+  },
+  "a": {
+   "en": [
+    "Portugal",
+    "Spain",
+    "Ireland",
+    "France"
+   ],
+   "sv": [
+    "Portugal",
+    "Spanien",
+    "Irland",
+    "Frankrike"
+   ]
+  },
+  "fact": {
+   "en": "A monument there quotes poet Luís de Camões: 'Where the land ends and the sea begins.'",
+   "sv": "Ett monument där citerar poeten Luís de Camões: 'Där landet slutar och havet börjar.'"
+  },
+  "lat": 38.78,
+  "lon": -9.5
+ },
+ {
+  "id": "pt_azores",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "PT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Iberia"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "The Azores and Madeira islands in the Atlantic belong to which country?",
+   "sv": "Azorerna och Madeira i Atlanten tillhör vilket land?"
+  },
+  "a": {
+   "en": [
+    "Portugal",
+    "Spain",
+    "France",
+    "United Kingdom"
+   ],
+   "sv": [
+    "Portugal",
+    "Spanien",
+    "Frankrike",
+    "Storbritannien"
+   ]
+  },
+  "fact": {
+   "en": "The Azores sit on the Mid-Atlantic Ridge – Pico mountain there is Portugal's highest point.",
+   "sv": "Azorerna ligger på den mittatlantiska ryggen – berget Pico där är Portugals högsta punkt."
+  },
+  "lat": 38.5,
+  "lon": -28.0
+ },
+ {
+  "id": "pt_nata",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "PT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Iberia"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which custard tart is Portugal's most famous pastry?",
+   "sv": "Vilken vaniljkrämstårtlett är Portugals mest kända bakverk?"
+  },
+  "a": {
+   "en": [
+    "Pastel de nata",
+    "Croissant",
+    "Baklava",
+    "Strudel"
+   ],
+   "sv": [
+    "Pastel de nata",
+    "Croissant",
+    "Baklava",
+    "Strudel"
+   ]
+  },
+  "fact": {
+   "en": "The recipe was created by monks in Belém, Lisbon. The original bakery still guards the secret recipe.",
+   "sv": "Receptet skapades av munkar i Belém i Lissabon. Det ursprungliga bageriet vaktar fortfarande det hemliga receptet."
+  },
+  "lat": 38.7,
+  "lon": -9.2
+ },
+ {
+  "id": "pt_port",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "PT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Iberia"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Port wine is named after which Portuguese city?",
+   "sv": "Portvin har fått sitt namn efter vilken portugisisk stad?"
+  },
+  "a": {
+   "en": [
+    "Porto",
+    "Lisbon",
+    "Faro",
+    "Braga"
+   ],
+   "sv": [
+    "Porto",
+    "Lissabon",
+    "Faro",
+    "Braga"
+   ]
+  },
+  "fact": {
+   "en": "The grapes grow in the Douro valley; the wine was shipped from Porto and aged in cellars across the river in Vila Nova de Gaia.",
+   "sv": "Druvorna växer i Dourodalen; vinet skeppades från Porto och lagrades i källare på andra sidan floden i Vila Nova de Gaia."
+  },
+  "lat": 41.15,
+  "lon": -8.61
+ },
+ {
+  "id": "pt_vasco_bridge",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "PT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Iberia"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Lisbon's Vasco da Gama Bridge, one of Europe's longest, crosses which river?",
+   "sv": "Lissabons Vasco da Gama-bro, en av Europas längsta, korsar vilken flod?"
+  },
+  "a": {
+   "en": [
+    "The Tagus",
+    "The Douro",
+    "The Ebro",
+    "The Guadalquivir"
+   ],
+   "sv": [
+    "Tajo",
+    "Douro",
+    "Ebro",
+    "Guadalquivir"
+   ]
+  },
+  "fact": {
+   "en": "The bridge is about {km:12} long and was built to survive an earthquake larger than the one that destroyed Lisbon in 1755.",
+   "sv": "Bron är cirka {km:12} lång och byggdes för att klara en jordbävning större än den som förstörde Lissabon 1755."
+  },
+  "lat": 38.76,
+  "lon": -9.04
+ },
+ {
+  "id": "fr_eiffel",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "FR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "In which city is the Eiffel Tower?",
+   "sv": "I vilken stad står Eiffeltornet?"
+  },
+  "a": {
+   "en": [
+    "Paris",
+    "Lyon",
+    "Brussels",
+    "London"
+   ],
+   "sv": [
+    "Paris",
+    "Lyon",
+    "Bryssel",
+    "London"
+   ]
+  },
+  "fact": {
+   "en": "Built for the 1889 World's Fair, it was meant to be temporary. It grows about {m:0.15} in summer heat as the iron expands.",
+   "sv": "Det byggdes till världsutställningen 1889 och var tänkt att vara tillfälligt. I sommarvärmen växer det cirka {m:0.15} när järnet expanderar."
+  },
+  "lat": 48.858,
+  "lon": 2.294
+ },
+ {
+  "id": "fr_eiffel_year",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "FR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "In which year was the Eiffel Tower completed?",
+   "sv": "Vilket år stod Eiffeltornet klart?"
+  },
+  "a": {
+   "en": [
+    "1889",
+    "1789",
+    "1920",
+    "1850"
+   ],
+   "sv": [
+    "1889",
+    "1789",
+    "1920",
+    "1850"
+   ]
+  },
+  "fact": {
+   "en": "Completed for the 1889 World's Fair, exactly 100 years after the French Revolution began.",
+   "sv": "Det stod klart till världsutställningen 1889, exakt 100 år efter franska revolutionens början."
+  },
+  "lat": 48.858,
+  "lon": 2.294,
+  "num": {
+   "value": 1889,
+   "unit": "year"
+  }
+ },
+ {
+  "id": "fr_mont_st_michel",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "FR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Mont-Saint-Michel, an abbey on a tidal island, lies near the border between which two French regions?",
+   "sv": "Mont-Saint-Michel, ett kloster på en tidvattenö, ligger nära gränsen mellan vilka två franska regioner?"
+  },
+  "a": {
+   "en": [
+    "Normandy and Brittany",
+    "Provence and Corsica",
+    "Alsace and Lorraine",
+    "Burgundy and Champagne"
+   ],
+   "sv": [
+    "Normandie och Bretagne",
+    "Provence och Korsika",
+    "Alsace och Lorraine",
+    "Bourgogne och Champagne"
+   ]
+  },
+  "fact": {
+   "en": "The tides here are among Europe's strongest – at high tide the mount becomes an island.",
+   "sv": "Tidvattnet här hör till Europas kraftigaste – vid flod blir berget en ö."
+  },
+  "lat": 48.64,
+  "lon": -1.51
+ },
+ {
+  "id": "fr_mona_lisa",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "FR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "In which museum can you see the Mona Lisa?",
+   "sv": "På vilket museum kan man se Mona Lisa?"
+  },
+  "a": {
+   "en": [
+    "The Louvre",
+    "The Prado",
+    "The British Museum",
+    "The Uffizi"
+   ],
+   "sv": [
+    "Louvren",
+    "Prado",
+    "British Museum",
+    "Uffizierna"
+   ]
+  },
+  "fact": {
+   "en": "Leonardo da Vinci painted her in Italy, but she ended up in France. She's much smaller than most people expect – about {m:0.77} tall.",
+   "sv": "Leonardo da Vinci målade henne i Italien, men hon hamnade i Frankrike. Hon är mycket mindre än man tror – cirka {m:0.77} hög."
+  },
+  "lat": 48.86,
+  "lon": 2.34
+ },
+ {
+  "id": "fr_brazil_border",
+  "cat": "borders",
+  "strict": true,
+  "countries": [
+   "FR",
+   "BR"
+  ],
+  "continents": [
+   "Europe",
+   "South America"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "France's longest land border is with which country?",
+   "sv": "Mot vilket land har Frankrike sin längsta landgräns?"
+  },
+  "a": {
+   "en": [
+    "Brazil",
+    "Spain",
+    "Germany",
+    "Belgium"
+   ],
+   "sv": [
+    "Brasilien",
+    "Spanien",
+    "Tyskland",
+    "Belgien"
+   ]
+  },
+  "fact": {
+   "en": "Thanks to French Guiana in South America, France's border with Brazil (about {km:730}) is longer than any of its European borders.",
+   "sv": "Tack vare Franska Guyana i Sydamerika är Frankrikes gräns mot Brasilien (cirka {km:730}) längre än någon av dess europeiska gränser."
+  }
+ },
+ {
+  "id": "fr_corsica",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "FR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Napoleon Bonaparte was born on which island?",
+   "sv": "På vilken ö föddes Napoleon Bonaparte?"
+  },
+  "a": {
+   "en": [
+    "Corsica",
+    "Sardinia",
+    "Elba",
+    "Sicily"
+   ],
+   "sv": [
+    "Korsika",
+    "Sardinien",
+    "Elba",
+    "Sicilien"
+   ]
+  },
+  "fact": {
+   "en": "Born in Ajaccio, Corsica in 1769 – a year after France acquired the island from Genoa. He was later exiled to Elba and Saint Helena.",
+   "sv": "Han föddes i Ajaccio på Korsika 1769 – ett år efter att Frankrike köpt ön av Genua. Senare förvisades han till Elba och Sankta Helena."
+  },
+  "lat": 41.92,
+  "lon": 8.74
+ },
+ {
+  "id": "fr_tour",
+  "cat": "sport",
+  "strict": false,
+  "countries": [
+   "FR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "The Tour de France is a famous race in which sport?",
+   "sv": "Tour de France är ett berömt lopp i vilken sport?"
+  },
+  "a": {
+   "en": [
+    "Cycling",
+    "Running",
+    "Sailing",
+    "Car racing"
+   ],
+   "sv": [
+    "Cykling",
+    "Löpning",
+    "Segling",
+    "Bilracing"
+   ]
+  },
+  "fact": {
+   "en": "The race is about three weeks long and traditionally ends on the Champs-Élysées in Paris. The leader wears the yellow jersey.",
+   "sv": "Loppet pågår i ungefär tre veckor och slutar traditionellt på Champs-Élysées i Paris. Ledaren bär den gula tröjan."
+  }
+ },
+ {
+  "id": "fr_camembert",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "FR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Camembert cheese originally comes from which French region?",
+   "sv": "Camembert kommer ursprungligen från vilken fransk region?"
+  },
+  "a": {
+   "en": [
+    "Normandy",
+    "Provence",
+    "Alsace",
+    "Burgundy"
+   ],
+   "sv": [
+    "Normandie",
+    "Provence",
+    "Alsace",
+    "Bourgogne"
+   ]
+  },
+  "fact": {
+   "en": "Legend credits farmer Marie Harel in 1791. French soldiers in WWI received camembert in their rations, making it a national symbol.",
+   "sv": "Enligt legenden skapades den av bondhustrun Marie Harel 1791. Franska soldater fick camembert i sina ransoner under första världskriget."
+  },
+  "lat": 48.89,
+  "lon": 0.18
+ },
+ {
+  "id": "de_population",
+  "cat": "population",
+  "strict": true,
+  "countries": [
+   "DE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which is the most populous country in the EU?",
+   "sv": "Vilket är EU:s folkrikaste land?"
+  },
+  "a": {
+   "en": [
+    "Germany",
+    "France",
+    "Italy",
+    "Poland"
+   ],
+   "sv": [
+    "Tyskland",
+    "Frankrike",
+    "Italien",
+    "Polen"
+   ]
+  },
+  "fact": {
+   "en": "Germany has about 84 million inhabitants – roughly one in five EU citizens.",
+   "sv": "Tyskland har cirka 84 miljoner invånare – ungefär var femte EU-medborgare."
+  }
+ },
+ {
+  "id": "de_neighbours",
+  "cat": "borders",
+  "strict": true,
+  "countries": [
+   "DE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "How many countries border Germany?",
+   "sv": "Hur många länder gränsar till Tyskland?"
+  },
+  "a": {
+   "en": [
+    "9",
+    "5",
+    "7",
+    "12"
+   ],
+   "sv": [
+    "9",
+    "5",
+    "7",
+    "12"
+   ]
+  },
+  "fact": {
+   "en": "Nine: Denmark, Poland, Czechia, Austria, Switzerland, France, Luxembourg, Belgium and the Netherlands.",
+   "sv": "Nio: Danmark, Polen, Tjeckien, Österrike, Schweiz, Frankrike, Luxemburg, Belgien och Nederländerna."
+  },
+  "num": {
+   "value": 9,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "de_brandenburg",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "DE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which famous gate is a symbol of Berlin and German reunification?",
+   "sv": "Vilken berömd port är en symbol för Berlin och Tysklands återförening?"
+  },
+  "a": {
+   "en": [
+    "Brandenburg Gate",
+    "Arc de Triomphe",
+    "Holstentor",
+    "Gateway of India"
+   ],
+   "sv": [
+    "Brandenburger Tor",
+    "Triumfbågen",
+    "Holstentor",
+    "Gateway of India"
+   ]
+  },
+  "fact": {
+   "en": "For decades it stood right next to the Berlin Wall, in no-man's land. When the Wall fell in 1989, crowds celebrated there.",
+   "sv": "I decennier stod den alldeles vid Berlinmuren, i ingenmansland. När muren föll 1989 firade folkmassorna där."
+  },
+  "lat": 52.516,
+  "lon": 13.378
+ },
+ {
+  "id": "de_neuschwanstein",
+  "cat": "landmarks",
+  "strict": false,
+  "countries": [
+   "DE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which fairy-tale castle in Bavaria inspired Disney's Sleeping Beauty castle?",
+   "sv": "Vilket sagoslott i Bayern inspirerade Disneys Törnrosaslott?"
+  },
+  "a": {
+   "en": [
+    "Neuschwanstein",
+    "Heidelberg Castle",
+    "Sanssouci",
+    "Hohenzollern"
+   ],
+   "sv": [
+    "Neuschwanstein",
+    "Heidelbergs slott",
+    "Sanssouci",
+    "Hohenzollern"
+   ]
+  },
+  "fact": {
+   "en": "Built by 'Mad King' Ludwig II, who lived there only a few months before his mysterious death in 1886.",
+   "sv": "Det byggdes av den 'galne kungen' Ludwig II, som bara bodde där några månader före sin mystiska död 1886."
+  },
+  "lat": 47.56,
+  "lon": 10.75
+ },
+ {
+  "id": "de_oktoberfest",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "DE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "In which city is the Oktoberfest held?",
+   "sv": "I vilken stad hålls Oktoberfest?"
+  },
+  "a": {
+   "en": [
+    "Munich",
+    "Berlin",
+    "Hamburg",
+    "Vienna"
+   ],
+   "sv": [
+    "München",
+    "Berlin",
+    "Hamburg",
+    "Wien"
+   ]
+  },
+  "fact": {
+   "en": "It began in 1810 as a royal wedding party. Confusingly, most of Oktoberfest happens in September.",
+   "sv": "Den började 1810 som ett kungligt bröllopskalas. Förvirrande nog pågår det mesta av Oktoberfest i september."
+  },
+  "lat": 48.13,
+  "lon": 11.55
+ }
+]

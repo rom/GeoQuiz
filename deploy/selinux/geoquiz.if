@@ -1,0 +1,28 @@
+## <summary>GeoQuiz - quirky geography quiz game server.</summary>
+## <desc>
+##	<p>
+##	GeoQuiz is a self-contained Go web server. Other domains do not need to
+##	interact with it, so this interface file only offers read access to its
+##	configuration for administrative tooling.
+##	</p>
+## </desc>
+
+########################################
+## <summary>
+##	Read GeoQuiz configuration files.
+## </summary>
+## <param name="domain">
+##	<summary>
+##	Domain allowed access.
+##	</summary>
+## </param>
+#
+interface(`geoquiz_read_config',`
+	gen_require(`
+		type geoquiz_etc_t;
+	')
+
+	files_search_etc($1)
+	list_dirs_pattern($1, geoquiz_etc_t, geoquiz_etc_t)
+	read_files_pattern($1, geoquiz_etc_t, geoquiz_etc_t)
+')

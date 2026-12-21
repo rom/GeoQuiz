@@ -1,0 +1,5305 @@
+[
+ {
+  "id": "de_autobahn",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "DE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is special about many stretches of the German Autobahn?",
+   "sv": "Vad är speciellt med många sträckor på den tyska motorvägen Autobahn?"
+  },
+  "a": {
+   "en": [
+    "There is no general speed limit",
+    "They are all made of glass",
+    "They are toll-free only at night",
+    "They are heated in winter"
+   ],
+   "sv": [
+    "Det finns ingen generell hastighetsgräns",
+    "De är gjorda av glas",
+    "De är avgiftsfria bara på natten",
+    "De är uppvärmda på vintern"
+   ]
+  },
+  "fact": {
+   "en": "Only an 'advisory' speed of {kmh:130} applies on unrestricted sections – but many stretches do have limits.",
+   "sv": "Bara en rekommenderad hastighet på {kmh:130} gäller på obegränsade sträckor – men många sträckor har faktiskt hastighetsgräns."
+  }
+ },
+ {
+  "id": "de_zugspitze",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "DE",
+   "AT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Alps"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "What is Germany's highest mountain?",
+   "sv": "Vilket är Tysklands högsta berg?"
+  },
+  "a": {
+   "en": [
+    "Zugspitze",
+    "Brocken",
+    "Feldberg",
+    "Watzmann"
+   ],
+   "sv": [
+    "Zugspitze",
+    "Brocken",
+    "Feldberg",
+    "Watzmann"
+   ]
+  },
+  "fact": {
+   "en": "The Zugspitze, about {m:2962}, sits on the border with Austria. A cable car whisks you up from the Eibsee lake.",
+   "sv": "Zugspitze, cirka {m:2962}, ligger på gränsen mot Österrike. En linbana tar dig upp från sjön Eibsee."
+  },
+  "lat": 47.42,
+  "lon": 10.99
+ },
+ {
+  "id": "de_wall",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "DE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "In which year did the Berlin Wall fall?",
+   "sv": "Vilket år föll Berlinmuren?"
+  },
+  "a": {
+   "en": [
+    "1989",
+    "1961",
+    "1975",
+    "1991"
+   ],
+   "sv": [
+    "1989",
+    "1961",
+    "1975",
+    "1991"
+   ]
+  },
+  "fact": {
+   "en": "On 9 November 1989 the border opened unexpectedly after a confused press conference – Berliners started chipping away at the Wall that night.",
+   "sv": "Den 9 november 1989 öppnades gränsen oväntat efter en förvirrad presskonferens – berlinarna började hacka i muren samma natt."
+  },
+  "lat": 52.51,
+  "lon": 13.38,
+  "num": {
+   "value": 1989,
+   "unit": "year"
+  }
+ },
+ {
+  "id": "de_cologne",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "DE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which German city's twin-spired Gothic cathedral took over 600 years to finish?",
+   "sv": "Vilken tysk stads gotiska katedral med två tornspiror tog över 600 år att bygga klart?"
+  },
+  "a": {
+   "en": [
+    "Cologne",
+    "Munich",
+    "Dresden",
+    "Hamburg"
+   ],
+   "sv": [
+    "Köln",
+    "München",
+    "Dresden",
+    "Hamburg"
+   ]
+  },
+  "fact": {
+   "en": "Started in 1248 and completed in 1880. It survived heavy bombing in World War II, standing out among the ruins.",
+   "sv": "Bygget startade 1248 och blev klart 1880. Den överlevde de svåra bombningarna under andra världskriget."
+  },
+  "lat": 50.94,
+  "lon": 6.96
+ },
+ {
+  "id": "de_gutenberg",
+  "cat": "science",
+  "strict": false,
+  "countries": [
+   "DE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Johannes Gutenberg's printing press was developed in which German city?",
+   "sv": "I vilken tysk stad utvecklades Johannes Gutenbergs tryckpress?"
+  },
+  "a": {
+   "en": [
+    "Mainz",
+    "Berlin",
+    "Hamburg",
+    "Leipzig"
+   ],
+   "sv": [
+    "Mainz",
+    "Berlin",
+    "Hamburg",
+    "Leipzig"
+   ]
+  },
+  "fact": {
+   "en": "Around 1450 in Mainz – the Gutenberg Bible was among the first major books printed with movable metal type in Europe.",
+   "sv": "Omkring 1450 i Mainz – Gutenbergbibeln var en av de första stora böckerna som trycktes med lösa metalltyper i Europa."
+  },
+  "lat": 50.0,
+  "lon": 8.27
+ },
+ {
+  "id": "de_kiel_canal",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "DE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Which canal in northern Germany is one of the world's busiest artificial waterways?",
+   "sv": "Vilken kanal i norra Tyskland är en av världens mest trafikerade konstgjorda vattenvägar?"
+  },
+  "a": {
+   "en": [
+    "The Kiel Canal",
+    "The Göta Canal",
+    "The Rhine–Main Canal",
+    "The Corinth Canal"
+   ],
+   "sv": [
+    "Kielkanalen",
+    "Göta kanal",
+    "Rhen–Main-kanalen",
+    "Korintkanalen"
+   ]
+  },
+  "fact": {
+   "en": "The Kiel Canal, about {km:98} long, links the North Sea and the Baltic and saves ships a long trip around Denmark.",
+   "sv": "Kielkanalen, cirka {km:98} lång, förbinder Nordsjön med Östersjön och sparar fartygen en lång omväg runt Danmark."
+  },
+  "lat": 54.2,
+  "lon": 9.6
+ },
+ {
+  "id": "gb_big_ben",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "GB"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "British Isles"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "In London, what does the name 'Big Ben' officially refer to?",
+   "sv": "Vad syftar namnet 'Big Ben' i London officiellt på?"
+  },
+  "a": {
+   "en": [
+    "The great bell",
+    "The clock tower",
+    "The whole parliament",
+    "A famous guard"
+   ],
+   "sv": [
+    "Den stora klockan (bjällran)",
+    "Klocktornet",
+    "Hela parlamentet",
+    "En berömd vakt"
+   ]
+  },
+  "fact": {
+   "en": "Big Ben is the bell. The tower was renamed Elizabeth Tower in 2012 for Queen Elizabeth II's Diamond Jubilee.",
+   "sv": "Big Ben är klockan (bjällran). Tornet döptes om till Elizabeth Tower 2012 inför drottning Elizabeth II:s diamantjubileum."
+  },
+  "lat": 51.5,
+  "lon": -0.124
+ },
+ {
+  "id": "gb_stonehenge",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "GB"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "British Isles"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "The prehistoric stone circle Stonehenge is in which country?",
+   "sv": "Den förhistoriska stencirkeln Stonehenge ligger i vilket land?"
+  },
+  "a": {
+   "en": [
+    "England",
+    "Ireland",
+    "France",
+    "Denmark"
+   ],
+   "sv": [
+    "England",
+    "Irland",
+    "Frankrike",
+    "Danmark"
+   ]
+  },
+  "fact": {
+   "en": "Some of its stones were dragged over {km:200} from Wales about 5,000 years ago – without wheels or trucks!",
+   "sv": "Några av stenarna släpades över {km:200} från Wales för cirka 5 000 år sedan – utan hjul eller lastbilar!"
+  },
+  "lat": 51.18,
+  "lon": -1.83
+ },
+ {
+  "id": "gb_nations",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "GB"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "British Isles"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which of these is NOT one of the four nations of the United Kingdom?",
+   "sv": "Vilken av dessa är INTE en av Storbritanniens fyra nationer?"
+  },
+  "a": {
+   "en": [
+    "Ireland (the Republic)",
+    "Scotland",
+    "Wales",
+    "Northern Ireland"
+   ],
+   "sv": [
+    "Irland (republiken)",
+    "Skottland",
+    "Wales",
+    "Nordirland"
+   ]
+  },
+  "fact": {
+   "en": "The UK = England, Scotland, Wales and Northern Ireland. The Republic of Ireland is an independent country.",
+   "sv": "Storbritannien = England, Skottland, Wales och Nordirland. Republiken Irland är ett självständigt land."
+  }
+ },
+ {
+  "id": "gb_edinburgh",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "GB"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "British Isles"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the capital of Scotland?",
+   "sv": "Vilken är Skottlands huvudstad?"
+  },
+  "a": {
+   "en": [
+    "Edinburgh",
+    "Glasgow",
+    "Aberdeen",
+    "Inverness"
+   ],
+   "sv": [
+    "Edinburgh",
+    "Glasgow",
+    "Aberdeen",
+    "Inverness"
+   ]
+  },
+  "fact": {
+   "en": "Edinburgh Castle sits on an extinct volcano. Glasgow is bigger, but Edinburgh is the capital.",
+   "sv": "Edinburghs slott står på en slocknad vulkan. Glasgow är större, men Edinburgh är huvudstaden."
+  },
+  "lat": 55.95,
+  "lon": -3.19
+ },
+ {
+  "id": "gb_cardiff",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "GB"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "British Isles"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the capital of Wales?",
+   "sv": "Vilken är Wales huvudstad?"
+  },
+  "a": {
+   "en": [
+    "Cardiff",
+    "Swansea",
+    "Bristol",
+    "Liverpool"
+   ],
+   "sv": [
+    "Cardiff",
+    "Swansea",
+    "Bristol",
+    "Liverpool"
+   ]
+  },
+  "fact": {
+   "en": "Cardiff became Wales' capital only in 1955. The Welsh flag has a red dragon on it.",
+   "sv": "Cardiff blev Wales huvudstad först 1955. Den walesiska flaggan har en röd drake."
+  },
+  "lat": 51.48,
+  "lon": -3.18
+ },
+ {
+  "id": "gb_loch_ness",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "GB"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "British Isles"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Loch Ness, home of a legendary monster, is in which country?",
+   "sv": "Loch Ness, där ett sägenomspunnet monster sägs bo, ligger i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Scotland",
+    "Ireland",
+    "Wales",
+    "Norway"
+   ],
+   "sv": [
+    "Skottland",
+    "Irland",
+    "Wales",
+    "Norge"
+   ]
+  },
+  "fact": {
+   "en": "Loch Ness holds more fresh water than all lakes in England and Wales combined – plenty of room for 'Nessie' to hide.",
+   "sv": "Loch Ness rymmer mer sötvatten än alla sjöar i England och Wales tillsammans – gott om plats för 'Nessie' att gömma sig."
+  },
+  "lat": 57.3,
+  "lon": -4.45
+ },
+ {
+  "id": "gb_tube",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "GB"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "British Isles"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which city has the world's oldest underground railway, opened in 1863?",
+   "sv": "Vilken stad har världens äldsta tunnelbana, öppnad 1863?"
+  },
+  "a": {
+   "en": [
+    "London",
+    "Paris",
+    "New York",
+    "Budapest"
+   ],
+   "sv": [
+    "London",
+    "Paris",
+    "New York",
+    "Budapest"
+   ]
+  },
+  "fact": {
+   "en": "The first London Underground trains were pulled by steam locomotives – passengers emerged rather sooty.",
+   "sv": "De första tågen i Londons tunnelbana drogs av ånglok – passagerarna kom upp ganska sotiga."
+  },
+  "lat": 51.52,
+  "lon": -0.16
+ },
+ {
+  "id": "eu_channel_tunnel",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "GB",
+   "FR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "British Isles",
+   "EU"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "The Channel Tunnel links England with which country?",
+   "sv": "Kanaltunneln förbinder England med vilket land?"
+  },
+  "a": {
+   "en": [
+    "France",
+    "Belgium",
+    "Netherlands",
+    "Ireland"
+   ],
+   "sv": [
+    "Frankrike",
+    "Belgien",
+    "Nederländerna",
+    "Irland"
+   ]
+  },
+  "fact": {
+   "en": "Opened in 1994, it's about {km:50} long, with about {km:38} under the sea – the longest undersea section of any tunnel.",
+   "sv": "Den öppnade 1994 och är cirka {km:50} lång, varav cirka {km:38} under havet – den längsta undervattensdelen i någon tunnel."
+  },
+  "lat": 51.01,
+  "lon": 1.5
+ },
+ {
+  "id": "gb_llanfair",
+  "cat": "oddities",
+  "strict": true,
+  "countries": [
+   "GB"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "British Isles"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "The village with Europe's longest place name, Llanfairpwllgwyngyll... (58 letters), is in which country?",
+   "sv": "Byn med Europas längsta ortnamn, Llanfairpwllgwyngyll... (58 bokstäver), ligger i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Wales",
+    "Scotland",
+    "Ireland",
+    "Iceland"
+   ],
+   "sv": [
+    "Wales",
+    "Skottland",
+    "Irland",
+    "Island"
+   ]
+  },
+  "fact": {
+   "en": "The full name means roughly 'St Mary's church in the hollow of the white hazel near a rapid whirlpool...' – it was lengthened in the 1800s to attract tourists.",
+   "sv": "Det fullständiga namnet betyder ungefär 'Sankta Marias kyrka i hålan med vit hassel nära en strid virvel...' – det förlängdes på 1800-talet för att locka turister."
+  },
+  "lat": 53.22,
+  "lon": -4.21
+ },
+ {
+  "id": "gb_left",
+  "cat": "infrastructure",
+  "strict": false,
+  "countries": [
+   "GB",
+   "IE",
+   "MT",
+   "CY"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "British Isles",
+   "EU"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "On which side of the road do people drive in the UK, Ireland, Malta and Cyprus?",
+   "sv": "På vilken sida av vägen kör man i Storbritannien, Irland, Malta och Cypern?"
+  },
+  "a": {
+   "en": [
+    "The left",
+    "The right",
+    "The middle",
+    "It varies by day"
+   ],
+   "sv": [
+    "Vänster",
+    "Höger",
+    "I mitten",
+    "Det varierar från dag till dag"
+   ]
+  },
+  "fact": {
+   "en": "They are the only countries in Europe that drive on the left.",
+   "sv": "De är de enda länderna i Europa med vänstertrafik."
+  }
+ },
+ {
+  "id": "ie_shannon",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "IE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "British Isles"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "What is the longest river in Ireland – and in the whole British Isles?",
+   "sv": "Vilken är den längsta floden på Irland – och på hela Brittiska öarna?"
+  },
+  "a": {
+   "en": [
+    "The Shannon",
+    "The Thames",
+    "The Severn",
+    "The Liffey"
+   ],
+   "sv": [
+    "Shannon",
+    "Themsen",
+    "Severn",
+    "Liffey"
+   ]
+  },
+  "fact": {
+   "en": "The Shannon is about {km:360} long, beating the Thames (about {km:346}) and the Severn.",
+   "sv": "Shannon är cirka {km:360} lång och slår Themsen (cirka {km:346}) och Severn."
+  },
+  "lat": 53.0,
+  "lon": -8.0
+ },
+ {
+  "id": "ie_emerald",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "IE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "British Isles"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which country is nicknamed 'the Emerald Isle' because of its green landscapes?",
+   "sv": "Vilket land kallas 'Smaragdön' på grund av sina gröna landskap?"
+  },
+  "a": {
+   "en": [
+    "Ireland",
+    "Iceland",
+    "New Zealand",
+    "Sri Lanka"
+   ],
+   "sv": [
+    "Irland",
+    "Island",
+    "Nya Zeeland",
+    "Sri Lanka"
+   ]
+  },
+  "fact": {
+   "en": "Mild, rainy Atlantic weather keeps the grass green all year. St Patrick's Day on 17 March turns half the world green too.",
+   "sv": "Milt och regnigt atlantväder håller gräset grönt året runt. På S:t Patricks dag den 17 mars blir halva världen grön."
+  }
+ },
+ {
+  "id": "ch_languages",
+  "cat": "language",
+  "strict": false,
+  "countries": [
+   "CH"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Alps"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "How many national languages does Switzerland have?",
+   "sv": "Hur många nationalspråk har Schweiz?"
+  },
+  "a": {
+   "en": [
+    "4",
+    "1",
+    "2",
+    "7"
+   ],
+   "sv": [
+    "4",
+    "1",
+    "2",
+    "7"
+   ]
+  },
+  "fact": {
+   "en": "German, French, Italian and Romansh. That's why its official abbreviation CH uses Latin: Confoederatio Helvetica.",
+   "sv": "Tyska, franska, italienska och rätoromanska. Därför använder landet latin i förkortningen CH: Confoederatio Helvetica."
+  },
+  "num": {
+   "value": 4,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "ch_not_eu",
+  "cat": "borders",
+  "strict": true,
+  "countries": [
+   "CH"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Alps"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which of these countries is NOT a member of the European Union?",
+   "sv": "Vilket av dessa länder är INTE medlem i EU?"
+  },
+  "a": {
+   "en": [
+    "Switzerland",
+    "Austria",
+    "Ireland",
+    "Portugal"
+   ],
+   "sv": [
+    "Schweiz",
+    "Österrike",
+    "Irland",
+    "Portugal"
+   ]
+  },
+  "fact": {
+   "en": "Switzerland is surrounded by EU countries but has stayed outside, linked by many bilateral agreements.",
+   "sv": "Schweiz är omgivet av EU-länder men har stannat utanför, kopplat till EU via många bilaterala avtal."
+  }
+ },
+ {
+  "id": "ch_cern",
+  "cat": "science",
+  "strict": false,
+  "countries": [
+   "CH",
+   "FR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Alps",
+   "EU"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Near which city is CERN, home of the world's largest particle accelerator?",
+   "sv": "Nära vilken stad ligger CERN, med världens största partikelaccelerator?"
+  },
+  "a": {
+   "en": [
+    "Geneva",
+    "Zürich",
+    "Munich",
+    "Milan"
+   ],
+   "sv": [
+    "Genève",
+    "Zürich",
+    "München",
+    "Milano"
+   ]
+  },
+  "fact": {
+   "en": "The Large Hadron Collider is a ring about {km:27} around, crossing the Swiss–French border underground. The World Wide Web was also invented at CERN.",
+   "sv": "Large Hadron Collider är en ring på cirka {km:27} som korsar gränsen mellan Schweiz och Frankrike under jorden. Webben uppfanns också på CERN."
+  },
+  "lat": 46.23,
+  "lon": 6.05
+ },
+ {
+  "id": "ch_jungfraujoch",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "CH"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Alps"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Jungfraujoch in Switzerland is known as 'the Top of Europe' because it has Europe's highest what?",
+   "sv": "Jungfraujoch i Schweiz kallas 'Top of Europe' eftersom den har Europas högst belägna vad?"
+  },
+  "a": {
+   "en": [
+    "Railway station",
+    "Lake",
+    "Capital",
+    "Vineyard"
+   ],
+   "sv": [
+    "Järnvägsstation",
+    "Sjö",
+    "Huvudstad",
+    "Vingård"
+   ]
+  },
+  "fact": {
+   "en": "The station sits about {m:3454} above sea level, reached by a cog railway tunneling through the Eiger and Mönch mountains.",
+   "sv": "Stationen ligger cirka {m:3454} över havet och nås med en kuggstångsbana som går i tunnel genom Eiger och Mönch."
+  },
+  "lat": 46.55,
+  "lon": 7.98
+ },
+ {
+  "id": "at_mozart",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "AT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Alps"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Wolfgang Amadeus Mozart was born in which Austrian city?",
+   "sv": "I vilken österrikisk stad föddes Wolfgang Amadeus Mozart?"
+  },
+  "a": {
+   "en": [
+    "Salzburg",
+    "Vienna",
+    "Graz",
+    "Innsbruck"
+   ],
+   "sv": [
+    "Salzburg",
+    "Wien",
+    "Graz",
+    "Innsbruck"
+   ]
+  },
+  "fact": {
+   "en": "Mozart was born in Salzburg in 1756 and wrote his first pieces at age five. Today the city sells chocolate 'Mozartkugeln' everywhere.",
+   "sv": "Mozart föddes i Salzburg 1756 och skrev sina första stycken som femåring. I dag säljer staden chokladkulor, 'Mozartkugeln', överallt."
+  },
+  "lat": 47.8,
+  "lon": 13.04
+ },
+ {
+  "id": "at_grossglockner",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "AT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Alps"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is Austria's highest mountain?",
+   "sv": "Vilket är Österrikes högsta berg?"
+  },
+  "a": {
+   "en": [
+    "Grossglockner",
+    "Zugspitze",
+    "Dachstein",
+    "Matterhorn"
+   ],
+   "sv": [
+    "Grossglockner",
+    "Zugspitze",
+    "Dachstein",
+    "Matterhorn"
+   ]
+  },
+  "fact": {
+   "en": "The Grossglockner is about {m:3798}. A famous high alpine road winds up towards it with 36 hairpin bends.",
+   "sv": "Grossglockner är cirka {m:3798}. En berömd högalpin väg slingrar sig upp mot den med 36 hårnålskurvor."
+  },
+  "lat": 47.07,
+  "lon": 12.69
+ },
+ {
+  "id": "at_sacher",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "AT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Alps"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Sachertorte, a famous chocolate cake, comes from which city?",
+   "sv": "Sachertårtan, en berömd chokladtårta, kommer från vilken stad?"
+  },
+  "a": {
+   "en": [
+    "Vienna",
+    "Brussels",
+    "Zürich",
+    "Paris"
+   ],
+   "sv": [
+    "Wien",
+    "Bryssel",
+    "Zürich",
+    "Paris"
+   ]
+  },
+  "fact": {
+   "en": "Invented by 16-year-old Franz Sacher in 1832. Two Viennese cafés fought a years-long court battle over the 'original' recipe.",
+   "sv": "Uppfunnen av 16-årige Franz Sacher 1832. Två wienska kaféer förde en årslång rättstvist om 'originalreceptet'."
+  },
+  "lat": 48.2,
+  "lon": 16.37
+ },
+ {
+  "id": "pl_krakow",
+  "cat": "cities",
+  "strict": true,
+  "countries": [
+   "PL"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which city was Poland's royal capital before Warsaw?",
+   "sv": "Vilken stad var Polens kungliga huvudstad före Warszawa?"
+  },
+  "a": {
+   "en": [
+    "Kraków",
+    "Gdańsk",
+    "Wrocław",
+    "Poznań"
+   ],
+   "sv": [
+    "Kraków",
+    "Gdańsk",
+    "Wrocław",
+    "Poznań"
+   ]
+  },
+  "fact": {
+   "en": "Kraków's Wawel Castle and huge medieval market square survived WWII. Legend says a dragon lived under Wawel hill.",
+   "sv": "Krakóws Wawelslott och det enorma medeltida torget överlevde andra världskriget. Enligt sägnen bodde en drake under Wawelkullen."
+  },
+  "lat": 50.06,
+  "lon": 19.94
+ },
+ {
+  "id": "pl_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "PL"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the capital of Poland?",
+   "sv": "Vilken är Polens huvudstad?"
+  },
+  "a": {
+   "en": [
+    "Warsaw",
+    "Kraków",
+    "Gdańsk",
+    "Łódź"
+   ],
+   "sv": [
+    "Warszawa",
+    "Kraków",
+    "Gdańsk",
+    "Łódź"
+   ]
+  },
+  "fact": {
+   "en": "Warsaw's old town was almost totally destroyed in 1944 and rebuilt brick by brick using old paintings as a guide.",
+   "sv": "Warszawas gamla stad förstördes nästan helt 1944 och byggdes upp sten för sten med gamla målningar som förlaga."
+  },
+  "lat": 52.23,
+  "lon": 21.01
+ },
+ {
+  "id": "pl_wieliczka",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "PL"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "The Wieliczka mine near Kraków, with underground chapels carved from the walls, was a mine for what?",
+   "sv": "Wieliczkagruvan nära Kraków, med underjordiska kapell uthuggna ur väggarna, var en gruva för vad?"
+  },
+  "a": {
+   "en": [
+    "Salt",
+    "Gold",
+    "Coal",
+    "Silver"
+   ],
+   "sv": [
+    "Salt",
+    "Guld",
+    "Kol",
+    "Silver"
+   ]
+  },
+  "fact": {
+   "en": "Miners carved chandeliers, statues and a whole cathedral out of rock salt. You could, in theory, lick the walls.",
+   "sv": "Gruvarbetarna högg ut ljuskronor, statyer och en hel katedral i stensalt. I teorin kan man slicka på väggarna."
+  },
+  "lat": 49.98,
+  "lon": 20.05
+ },
+ {
+  "id": "pl_bison",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "PL",
+   "BY"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which large animal was saved from extinction in the Białowieża Forest on the Poland–Belarus border?",
+   "sv": "Vilket stort djur räddades från utrotning i Białowieżaskogen på gränsen mellan Polen och Belarus?"
+  },
+  "a": {
+   "en": [
+    "The European bison",
+    "The brown bear",
+    "The elk",
+    "The wild boar"
+   ],
+   "sv": [
+    "Visenten (europeisk bison)",
+    "Brunbjörnen",
+    "Älgen",
+    "Vildsvinet"
+   ]
+  },
+  "fact": {
+   "en": "The last wild bison was shot in the early 1920s; animals from zoos were released here in the 1950s. Europe's heaviest land animal now roams free again.",
+   "sv": "Den sista vilda visenten sköts i början av 1920-talet; djur från djurparker släpptes ut här på 1950-talet. Europas tyngsta landdjur strövar nu fritt igen."
+  },
+  "lat": 52.73,
+  "lon": 23.85
+ },
+ {
+  "id": "pl_curie",
+  "cat": "science",
+  "strict": false,
+  "countries": [
+   "PL"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Marie Curie, the first person to win two Nobel Prizes, was born in which city?",
+   "sv": "Marie Curie, den första som fick två Nobelpris, föddes i vilken stad?"
+  },
+  "a": {
+   "en": [
+    "Warsaw",
+    "Paris",
+    "Vienna",
+    "Kraków"
+   ],
+   "sv": [
+    "Warszawa",
+    "Paris",
+    "Wien",
+    "Kraków"
+   ]
+  },
+  "fact": {
+   "en": "Born Maria Skłodowska in Warsaw, she named the element polonium after her homeland Poland.",
+   "sv": "Hon föddes som Maria Skłodowska i Warszawa och döpte grundämnet polonium efter sitt hemland Polen."
+  },
+  "lat": 52.25,
+  "lon": 21.0
+ },
+ {
+  "id": "pl_vistula",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "PL"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the longest river in Poland?",
+   "sv": "Vilken är Polens längsta flod?"
+  },
+  "a": {
+   "en": [
+    "The Vistula",
+    "The Oder",
+    "The Elbe",
+    "The Danube"
+   ],
+   "sv": [
+    "Wisła",
+    "Oder",
+    "Elbe",
+    "Donau"
+   ]
+  },
+  "fact": {
+   "en": "The Vistula flows about {km:1050} from the Carpathians through Kraków and Warsaw into the Baltic near Gdańsk.",
+   "sv": "Wisła rinner cirka {km:1050} från Karpaterna genom Kraków och Warszawa till Östersjön nära Gdańsk."
+  },
+  "lat": 52.25,
+  "lon": 21.03
+ },
+ {
+  "id": "cz_beer",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "CZ"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which country drinks the most beer per person in the world?",
+   "sv": "Vilket land dricker mest öl per person i världen?"
+  },
+  "a": {
+   "en": [
+    "Czechia",
+    "Germany",
+    "Ireland",
+    "Belgium"
+   ],
+   "sv": [
+    "Tjeckien",
+    "Tyskland",
+    "Irland",
+    "Belgien"
+   ]
+  },
+  "fact": {
+   "en": "Czechs have topped this ranking for decades. Pilsner lager was invented in the Czech city of Plzeň in 1842.",
+   "sv": "Tjeckerna har toppat listan i årtionden. Pilsnern uppfanns i den tjeckiska staden Plzeň 1842."
+  }
+ },
+ {
+  "id": "hu_rubik",
+  "cat": "science",
+  "strict": false,
+  "countries": [
+   "HU"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "The Rubik's Cube was invented in which country?",
+   "sv": "I vilket land uppfanns Rubiks kub?"
+  },
+  "a": {
+   "en": [
+    "Hungary",
+    "Japan",
+    "Germany",
+    "USA"
+   ],
+   "sv": [
+    "Ungern",
+    "Japan",
+    "Tyskland",
+    "USA"
+   ]
+  },
+  "fact": {
+   "en": "Ernő Rubik, a Budapest architecture teacher, made it in 1974 – it took him a month to solve his own puzzle.",
+   "sv": "Ernő Rubik, arkitekturlärare i Budapest, skapade den 1974 – det tog honom en månad att lösa sitt eget pussel."
+  },
+  "lat": 47.5,
+  "lon": 19.04
+ },
+ {
+  "id": "hu_goulash",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "HU"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Goulash, a paprika-spiced stew, is the national dish of which country?",
+   "sv": "Gulasch, en gryta kryddad med paprika, är nationalrätt i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Hungary",
+    "Italy",
+    "Greece",
+    "Ireland"
+   ],
+   "sv": [
+    "Ungern",
+    "Italien",
+    "Grekland",
+    "Irland"
+   ]
+  },
+  "fact": {
+   "en": "Gulyás originally means 'herdsman' – cattle herders cooked it in kettles on the Great Hungarian Plain.",
+   "sv": "Gulyás betyder ursprungligen 'boskapsherde' – herdarna lagade den i kittlar på den stora ungerska slätten."
+  }
+ },
+ {
+  "id": "hu_language",
+  "cat": "language",
+  "strict": false,
+  "countries": [
+   "HU",
+   "FI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Hungarian is distantly related to which language?",
+   "sv": "Ungerska är avlägset släkt med vilket språk?"
+  },
+  "a": {
+   "en": [
+    "Finnish",
+    "German",
+    "Romanian",
+    "Turkish"
+   ],
+   "sv": [
+    "Finska",
+    "Tyska",
+    "Rumänska",
+    "Turkiska"
+   ]
+  },
+  "fact": {
+   "en": "Both are Uralic languages – unlike almost all their neighbours. Hungarian has around 18 grammatical cases!",
+   "sv": "Båda är uraliska språk – till skillnad från nästan alla grannspråk. Ungerskan har runt 18 kasus!"
+  }
+ },
+ {
+  "id": "si_bled",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "SI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Balkans"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Lake Bled with its tiny island church is in which country?",
+   "sv": "Bledsjön med sin lilla kyrka på en ö ligger i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Slovenia",
+    "Austria",
+    "Switzerland",
+    "Croatia"
+   ],
+   "sv": [
+    "Slovenien",
+    "Österrike",
+    "Schweiz",
+    "Kroatien"
+   ]
+  },
+  "fact": {
+   "en": "Visitors row traditional 'pletna' boats to the island and climb 99 steps. Tradition says grooms should carry their brides up!",
+   "sv": "Besökarna ror traditionella 'pletna'-båtar till ön och klättrar 99 trappsteg. Traditionen säger att brudgummen ska bära bruden upp!"
+  },
+  "lat": 46.36,
+  "lon": 14.09
+ },
+ {
+  "id": "si_olm",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "SI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Balkans"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which blind, pale amphibian, nicknamed the 'baby dragon', lives in the caves of Slovenia?",
+   "sv": "Vilket blint, blekt groddjur, kallat 'drakunge', lever i grottorna i Slovenien?"
+  },
+  "a": {
+   "en": [
+    "The olm",
+    "The axolotl",
+    "The fire salamander",
+    "The cave frog"
+   ],
+   "sv": [
+    "Grottolmen",
+    "Axolotln",
+    "Eldsalamandern",
+    "Grottgrodan"
+   ]
+  },
+  "fact": {
+   "en": "The olm can live over 100 years and go years without eating. Locals once thought they were baby dragons washed out of caves.",
+   "sv": "Grottolmen kan bli över 100 år och klara sig i åratal utan mat. Förr trodde folk att de var drakungar som spolats ut ur grottorna."
+  },
+  "lat": 45.78,
+  "lon": 14.2
+ },
+ {
+  "id": "si_coast",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "SI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Balkans"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Slovenia has one of the world's shortest coastlines. Roughly how long is it?",
+   "sv": "Slovenien har en av världens kortaste kuster. Ungefär hur lång är den?"
+  },
+  "a": {
+   "en": [
+    "About {km:47}",
+    "About {km:470}",
+    "About {km:4700}",
+    "About {km:4.7}"
+   ],
+   "sv": [
+    "Cirka {km:47}",
+    "Cirka {km:470}",
+    "Cirka {km:4700}",
+    "Cirka {km:4.7}"
+   ]
+  },
+  "fact": {
+   "en": "Only about {km:47} of Adriatic coast – but it squeezes in the charming Venetian-style town of Piran.",
+   "sv": "Bara cirka {km:47} kust mot Adriatiska havet – men där ryms den charmiga venetianska staden Piran."
+  },
+  "lat": 45.53,
+  "lon": 13.57,
+  "num": {
+   "value": 47,
+   "unit": "km"
+  }
+ },
+ {
+  "id": "hr_dubrovnik",
+  "cat": "landmarks",
+  "strict": false,
+  "countries": [
+   "HR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Balkans"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which Croatian walled city served as 'King's Landing' in the TV series Game of Thrones?",
+   "sv": "Vilken kroatisk stad med stadsmur var 'King's Landing' i tv-serien Game of Thrones?"
+  },
+  "a": {
+   "en": [
+    "Dubrovnik",
+    "Zagreb",
+    "Rijeka",
+    "Osijek"
+   ],
+   "sv": [
+    "Dubrovnik",
+    "Zagreb",
+    "Rijeka",
+    "Osijek"
+   ]
+  },
+  "fact": {
+   "en": "Dubrovnik's walls run about {km:2} around the old town. The tourist boom from the show forced the city to limit cruise visitors.",
+   "sv": "Dubrovniks murar löper cirka {km:2} runt gamla stan. Turistboomen efter serien tvingade staden att begränsa kryssningsbesökarna."
+  },
+  "lat": 42.64,
+  "lon": 18.11
+ },
+ {
+  "id": "hr_plitvice",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "HR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Balkans"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Croatia's Plitvice National Park is famous for what?",
+   "sv": "Kroatiens nationalpark Plitvice är känd för vad?"
+  },
+  "a": {
+   "en": [
+    "Turquoise lakes linked by waterfalls",
+    "Active volcanoes",
+    "Desert dunes",
+    "Glaciers"
+   ],
+   "sv": [
+    "Turkosa sjöar förbundna av vattenfall",
+    "Aktiva vulkaner",
+    "Sanddyner",
+    "Glaciärer"
+   ]
+  },
+  "fact": {
+   "en": "Sixteen terraced lakes are connected by waterfalls built up from limestone deposits – the landscape is still growing.",
+   "sv": "Sexton terrasserade sjöar förbinds av vattenfall uppbyggda av kalkavlagringar – landskapet växer fortfarande."
+  },
+  "lat": 44.88,
+  "lon": 15.62
+ },
+ {
+  "id": "hr_dalmatian",
+  "cat": "animals",
+  "strict": false,
+  "countries": [
+   "HR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Balkans"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "The spotted Dalmatian dog breed is named after a region in which country?",
+   "sv": "Hundrasen dalmatiner är uppkallad efter en region i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Croatia",
+    "Italy",
+    "Greece",
+    "Albania"
+   ],
+   "sv": [
+    "Kroatien",
+    "Italien",
+    "Grekland",
+    "Albanien"
+   ]
+  },
+  "fact": {
+   "en": "Dalmatia is Croatia's sunny coastal region. Dalmatian puppies are born completely white – the spots appear later.",
+   "sv": "Dalmatien är Kroatiens soliga kustregion. Dalmatinervalpar föds helt vita – prickarna kommer senare."
+  },
+  "lat": 43.5,
+  "lon": 16.44
+ },
+ {
+  "id": "hr_euro",
+  "cat": "currency",
+  "strict": false,
+  "countries": [
+   "HR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Balkans"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which country most recently adopted the euro, in 2023?",
+   "sv": "Vilket land införde senast euron, år 2023?"
+  },
+  "a": {
+   "en": [
+    "Croatia",
+    "Poland",
+    "Sweden",
+    "Romania"
+   ],
+   "sv": [
+    "Kroatien",
+    "Polen",
+    "Sverige",
+    "Rumänien"
+   ]
+  },
+  "fact": {
+   "en": "Croatia swapped the kuna (named after the marten, whose fur was once used as money) for the euro on 1 January 2023.",
+   "sv": "Kroatien bytte kunan (uppkallad efter mården, vars päls en gång användes som betalmedel) mot euron den 1 januari 2023."
+  }
+ },
+ {
+  "id": "hr_neum",
+  "cat": "borders",
+  "strict": true,
+  "countries": [
+   "HR",
+   "BA"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Balkans"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Bosnia and Herzegovina's short coastline at Neum splits Croatia in two. What did Croatia build in 2022 to bypass it?",
+   "sv": "Bosnien och Hercegovinas korta kust vid Neum delar Kroatien i två. Vad byggde Kroatien 2022 för att ta sig förbi?"
+  },
+  "a": {
+   "en": [
+    "The Pelješac Bridge",
+    "A tunnel under the mountains",
+    "A canal",
+    "A cable car"
+   ],
+   "sv": [
+    "Pelješacbron",
+    "En tunnel under bergen",
+    "En kanal",
+    "En linbana"
+   ]
+  },
+  "fact": {
+   "en": "The Pelješac Bridge, about {km:2.4} long, connects mainland Croatia to the Pelješac peninsula so drivers to Dubrovnik avoid two border checks.",
+   "sv": "Pelješacbron, cirka {km:2.4} lång, förbinder kroatiska fastlandet med halvön Pelješac så att bilister till Dubrovnik slipper två gränskontroller."
+  },
+  "lat": 42.92,
+  "lon": 17.5
+ },
+ {
+  "id": "ba_mostar",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "BA"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Balkans"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "The famous Old Bridge (Stari Most), from which divers leap into the river, is in which city?",
+   "sv": "Den berömda Gamla bron (Stari Most), där dykare hoppar ner i floden, ligger i vilken stad?"
+  },
+  "a": {
+   "en": [
+    "Mostar",
+    "Sarajevo",
+    "Split",
+    "Belgrade"
+   ],
+   "sv": [
+    "Mostar",
+    "Sarajevo",
+    "Split",
+    "Belgrad"
+   ]
+  },
+  "fact": {
+   "en": "The 16th-century Ottoman bridge was destroyed in 1993 and rebuilt in 2004 using original techniques. Divers jump about {m:20}.",
+   "sv": "Den osmanska bron från 1500-talet förstördes 1993 och byggdes upp igen 2004 med ursprungliga tekniker. Dykarna hoppar cirka {m:20}."
+  },
+  "lat": 43.34,
+  "lon": 17.81
+ },
+ {
+  "id": "me_euro",
+  "cat": "currency",
+  "strict": false,
+  "countries": [
+   "ME",
+   "XK"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Balkans"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Montenegro and Kosovo use which currency, even though they are not EU members?",
+   "sv": "Montenegro och Kosovo använder vilken valuta, trots att de inte är med i EU?"
+  },
+  "a": {
+   "en": [
+    "The euro",
+    "The dinar",
+    "The lek",
+    "The US dollar"
+   ],
+   "sv": [
+    "Euron",
+    "Dinaren",
+    "Leken",
+    "US-dollarn"
+   ]
+  },
+  "fact": {
+   "en": "They adopted the German mark after the Yugoslav breakup – and simply switched to the euro when the mark disappeared.",
+   "sv": "De började använda tyska mark efter Jugoslaviens upplösning – och bytte helt enkelt till euro när marken försvann."
+  }
+ },
+ {
+  "id": "me_kotor",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "ME"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Balkans"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "The fjord-like Bay of Kotor is in which country?",
+   "sv": "Den fjordliknande Kotorbukten ligger i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Montenegro",
+    "Norway",
+    "Croatia",
+    "Albania"
+   ],
+   "sv": [
+    "Montenegro",
+    "Norge",
+    "Kroatien",
+    "Albanien"
+   ]
+  },
+  "fact": {
+   "en": "It looks like a fjord but is actually a flooded river canyon. The medieval town of Kotor sits at its innermost corner.",
+   "sv": "Den ser ut som en fjord men är egentligen en översvämmad floddal. Den medeltida staden Kotor ligger längst in."
+  },
+  "lat": 42.42,
+  "lon": 18.77
+ },
+ {
+  "id": "al_bunkers",
+  "cat": "oddities",
+  "strict": false,
+  "countries": [
+   "AL"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Balkans"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which country has hundreds of thousands of small concrete bunkers built by a communist dictator?",
+   "sv": "Vilket land har hundratusentals små betongbunkrar byggda av en kommunistisk diktator?"
+  },
+  "a": {
+   "en": [
+    "Albania",
+    "Switzerland",
+    "Finland",
+    "Portugal"
+   ],
+   "sv": [
+    "Albanien",
+    "Schweiz",
+    "Finland",
+    "Portugal"
+   ]
+  },
+  "fact": {
+   "en": "Enver Hoxha feared invasion and had around 170,000 bunkers built. Some are now cafés, hostels and even tattoo parlours.",
+   "sv": "Enver Hoxha fruktade invasion och lät bygga omkring 170 000 bunkrar. En del är nu kaféer, vandrarhem och till och med tatueringsstudior."
+  }
+ },
+ {
+  "id": "bg_headshake",
+  "cat": "oddities",
+  "strict": false,
+  "countries": [
+   "BG"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Balkans"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "In Bulgaria, what does shaking your head from side to side traditionally mean?",
+   "sv": "Vad betyder det traditionellt att skaka på huvudet i Bulgarien?"
+  },
+  "a": {
+   "en": [
+    "Yes",
+    "No",
+    "Hello",
+    "Goodbye"
+   ],
+   "sv": [
+    "Ja",
+    "Nej",
+    "Hej",
+    "Hej då"
+   ]
+  },
+  "fact": {
+   "en": "In Bulgaria a head shake means 'yes' and a nod means 'no' – ordering food can get interesting!",
+   "sv": "I Bulgarien betyder huvudskakning 'ja' och nickning 'nej' – att beställa mat kan bli spännande!"
+  }
+ },
+ {
+  "id": "bg_yogurt",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "BG"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Balkans"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "A bacterium used to make yogurt is named after which country?",
+   "sv": "En bakterie som används för att göra yoghurt är uppkallad efter vilket land?"
+  },
+  "a": {
+   "en": [
+    "Bulgaria",
+    "Greece",
+    "Turkey",
+    "Switzerland"
+   ],
+   "sv": [
+    "Bulgarien",
+    "Grekland",
+    "Turkiet",
+    "Schweiz"
+   ]
+  },
+  "fact": {
+   "en": "Lactobacillus bulgaricus was identified by Bulgarian scientist Stamen Grigorov in 1905.",
+   "sv": "Lactobacillus bulgaricus identifierades av den bulgariske forskaren Stamen Grigorov 1905."
+  }
+ },
+ {
+  "id": "bg_roses",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "BG"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Balkans"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Bulgaria's 'Rose Valley' produces a large share of the world's oil from which flower?",
+   "sv": "Bulgariens 'Rosendal' producerar en stor del av världens olja från vilken blomma?"
+  },
+  "a": {
+   "en": [
+    "Rose",
+    "Lavender",
+    "Tulip",
+    "Sunflower"
+   ],
+   "sv": [
+    "Ros",
+    "Lavendel",
+    "Tulpan",
+    "Solros"
+   ]
+  },
+  "fact": {
+   "en": "It takes several tonnes of rose petals to make just one {kg:1} of rose oil – precious stuff for perfume makers.",
+   "sv": "Det krävs flera ton rosenblad för att göra bara {kg:1} rosenolja – dyrbar vara för parfymtillverkare."
+  },
+  "lat": 42.62,
+  "lon": 25.4
+ },
+ {
+  "id": "ro_parliament",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "RO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Bucharest's Palace of the Parliament is famous for being what?",
+   "sv": "Parlamentspalatset i Bukarest är känt för att vara vad?"
+  },
+  "a": {
+   "en": [
+    "One of the largest and heaviest buildings in the world",
+    "The oldest building in Europe",
+    "A floating palace",
+    "Made entirely of glass"
+   ],
+   "sv": [
+    "En av världens största och tyngsta byggnader",
+    "Europas äldsta byggnad",
+    "Ett flytande palats",
+    "Helt gjort av glas"
+   ]
+  },
+  "fact": {
+   "en": "Ordered by dictator Ceaușescu, it has over 1,000 rooms. A large part of it is still unused.",
+   "sv": "Det beställdes av diktatorn Ceaușescu och har över 1 000 rum. En stor del står fortfarande oanvänd."
+  },
+  "lat": 44.43,
+  "lon": 26.09
+ },
+ {
+  "id": "ro_danube_delta",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "RO",
+   "UA"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Where does the Danube reach the sea?",
+   "sv": "Var når Donau havet?"
+  },
+  "a": {
+   "en": [
+    "The Black Sea",
+    "The Adriatic Sea",
+    "The North Sea",
+    "The Aegean Sea"
+   ],
+   "sv": [
+    "Svarta havet",
+    "Adriatiska havet",
+    "Nordsjön",
+    "Egeiska havet"
+   ]
+  },
+  "fact": {
+   "en": "The Danube Delta in Romania and Ukraine is one of Europe's largest wetlands, full of pelicans.",
+   "sv": "Donaudeltat i Rumänien och Ukraina är ett av Europas största våtmarksområden, fullt av pelikaner."
+  },
+  "lat": 45.2,
+  "lon": 29.5
+ },
+ {
+  "id": "ro_language",
+  "cat": "language",
+  "strict": false,
+  "countries": [
+   "RO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Romanian is closest to which language family member?",
+   "sv": "Rumänska ligger närmast vilket av dessa språk?"
+  },
+  "a": {
+   "en": [
+    "Italian",
+    "Russian",
+    "Hungarian",
+    "Greek"
+   ],
+   "sv": [
+    "Italienska",
+    "Ryska",
+    "Ungerska",
+    "Grekiska"
+   ]
+  },
+  "fact": {
+   "en": "Romanian is a Romance language descended from Latin – the name 'Romania' itself recalls Rome.",
+   "sv": "Rumänska är ett romanskt språk som härstammar från latin – själva namnet 'Rumänien' påminner om Rom."
+  }
+ },
+ {
+  "id": "md_wine",
+  "cat": "records",
+  "strict": false,
+  "countries": [
+   "MD"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Moldova's Mileștii Mici holds a Guinness record for what?",
+   "sv": "Moldaviens Mileștii Mici har ett Guinnessrekord för vad?"
+  },
+  "a": {
+   "en": [
+    "The largest wine collection",
+    "The longest bridge",
+    "The deepest cave",
+    "The tallest windmill"
+   ],
+   "sv": [
+    "Världens största vinsamling",
+    "Den längsta bron",
+    "Den djupaste grottan",
+    "Den högsta väderkvarnen"
+   ]
+  },
+  "fact": {
+   "en": "Its underground galleries stretch for about {km:200}, and visitors tour them by car! About 2 million bottles are stored there.",
+   "sv": "De underjordiska gångarna sträcker sig cirka {km:200} och besökarna åker runt med bil! Omkring 2 miljoner flaskor förvaras där."
+  },
+  "lat": 46.9,
+  "lon": 28.84
+ },
+ {
+  "id": "ua_largest",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "UA"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which is the largest country lying entirely in Europe?",
+   "sv": "Vilket är det största landet som ligger helt i Europa?"
+  },
+  "a": {
+   "en": [
+    "Ukraine",
+    "France",
+    "Spain",
+    "Germany"
+   ],
+   "sv": [
+    "Ukraina",
+    "Frankrike",
+    "Spanien",
+    "Tyskland"
+   ]
+  },
+  "fact": {
+   "en": "Russia is bigger but stretches into Asia. Ukraine is about {km2:600000}.",
+   "sv": "Ryssland är större men sträcker sig in i Asien. Ukraina är cirka {km2:600000}."
+  }
+ },
+ {
+  "id": "ua_chernobyl",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "UA"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "The Chernobyl nuclear disaster of 1986 happened in which present-day country?",
+   "sv": "Kärnkraftsolyckan i Tjernobyl 1986 inträffade i vilket nuvarande land?"
+  },
+  "a": {
+   "en": [
+    "Ukraine",
+    "Russia",
+    "Belarus",
+    "Lithuania"
+   ],
+   "sv": [
+    "Ukraina",
+    "Ryssland",
+    "Belarus",
+    "Litauen"
+   ]
+  },
+  "fact": {
+   "en": "The first warnings in the West came from Forsmark in Sweden, where workers detected radiation on their shoes.",
+   "sv": "De första varningarna i väst kom från Forsmark i Sverige, där personalen upptäckte strålning på sina skor."
+  },
+  "lat": 51.39,
+  "lon": 30.1
+ },
+ {
+  "id": "ua_sunflower",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "UA"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Ukraine is one of the world's largest exporters of oil from which plant?",
+   "sv": "Ukraina är en av världens största exportörer av olja från vilken växt?"
+  },
+  "a": {
+   "en": [
+    "Sunflower",
+    "Olive",
+    "Palm",
+    "Coconut"
+   ],
+   "sv": [
+    "Solros",
+    "Oliv",
+    "Palm",
+    "Kokos"
+   ]
+  },
+  "fact": {
+   "en": "Ukraine's rich black soil ('chernozem') makes it a breadbasket of Europe. The sunflower is a beloved national symbol.",
+   "sv": "Ukrainas bördiga svartjord ('tjernozem') gör landet till Europas kornbod. Solrosen är en älskad nationalsymbol."
+  }
+ },
+ {
+  "id": "ee_skype",
+  "cat": "science",
+  "strict": false,
+  "countries": [
+   "EE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Baltics"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "The video-call software Skype was largely developed by engineers in which country?",
+   "sv": "Videosamtalsprogrammet Skype utvecklades till stor del av ingenjörer i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Estonia",
+    "Ireland",
+    "India",
+    "Latvia"
+   ],
+   "sv": [
+    "Estland",
+    "Irland",
+    "Indien",
+    "Lettland"
+   ]
+  },
+  "fact": {
+   "en": "Skype was founded by a Swede and a Dane, but coded by Estonians in Tallinn. Estonia also lets citizens vote online.",
+   "sv": "Skype grundades av en svensk och en dansk men programmerades av ester i Tallinn. Estland låter också medborgarna rösta via nätet."
+  },
+  "lat": 59.44,
+  "lon": 24.75
+ },
+ {
+  "id": "lt_hill_crosses",
+  "cat": "landmarks",
+  "strict": false,
+  "countries": [
+   "LT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Baltics"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Lithuania's 'Hill of Crosses' is covered by roughly how many crosses?",
+   "sv": "Litauens 'Korsens kulle' täcks av ungefär hur många kors?"
+  },
+  "a": {
+   "en": [
+    "Over 100,000",
+    "About 100",
+    "About 1,000",
+    "Exactly 12"
+   ],
+   "sv": [
+    "Över 100 000",
+    "Cirka 100",
+    "Cirka 1 000",
+    "Exakt 12"
+   ]
+  },
+  "fact": {
+   "en": "Soviet authorities bulldozed the hill several times, but people kept bringing crosses back. Now there are far over 100,000.",
+   "sv": "Sovjetmyndigheterna jämnade kullen med marken flera gånger, men folk fortsatte att sätta upp kors. Nu finns långt över 100 000."
+  },
+  "lat": 56.02,
+  "lon": 23.42
+ },
+ {
+  "id": "lt_curonian",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "LT",
+   "RU"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Baltics"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "The Curonian Spit, a {km:98}-long sand dune peninsula, is shared by Lithuania and which country?",
+   "sv": "Kuriska näset, en {km:98} lång halvö av sanddyner, delas av Litauen och vilket land?"
+  },
+  "a": {
+   "en": [
+    "Russia (Kaliningrad)",
+    "Latvia",
+    "Poland",
+    "Belarus"
+   ],
+   "sv": [
+    "Ryssland (Kaliningrad)",
+    "Lettland",
+    "Polen",
+    "Belarus"
+   ]
+  },
+  "fact": {
+   "en": "Its dunes are among Europe's highest, and they drifted so much that they buried several villages in past centuries.",
+   "sv": "Dynerna hör till Europas högsta och har vandrat så mycket att de begravt flera byar under tidigare århundraden."
+  },
+  "lat": 55.3,
+  "lon": 21.0
+ },
+ {
+  "id": "ru_kaliningrad",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "RU",
+   "PL",
+   "LT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Baltics"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Russia's Kaliningrad region is an exclave lying between which two countries?",
+   "sv": "Rysslands Kaliningradområde är en exklav mellan vilka två länder?"
+  },
+  "a": {
+   "en": [
+    "Poland and Lithuania",
+    "Latvia and Estonia",
+    "Finland and Norway",
+    "Belarus and Ukraine"
+   ],
+   "sv": [
+    "Polen och Litauen",
+    "Lettland och Estland",
+    "Finland och Norge",
+    "Belarus och Ukraina"
+   ]
+  },
+  "fact": {
+   "en": "Kaliningrad was the German city of Königsberg until 1945 – home of philosopher Immanuel Kant.",
+   "sv": "Kaliningrad var den tyska staden Königsberg fram till 1945 – filosofen Immanuel Kants hemstad."
+  },
+  "lat": 54.71,
+  "lon": 20.51
+ },
+ {
+  "id": "ru_st_basil",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "RU"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "The colourful onion-domed St Basil's Cathedral stands on which famous square?",
+   "sv": "Den färgglada Vasilijkatedralen med lökkupoler står på vilket berömt torg?"
+  },
+  "a": {
+   "en": [
+    "Red Square in Moscow",
+    "Palace Square in St Petersburg",
+    "Tiananmen Square",
+    "Trafalgar Square"
+   ],
+   "sv": [
+    "Röda torget i Moskva",
+    "Slottstorget i Sankt Petersburg",
+    "Himmelska fridens torg",
+    "Trafalgar Square"
+   ]
+  },
+  "fact": {
+   "en": "'Red' in old Russian also meant 'beautiful' – so it's really 'Beautiful Square'.",
+   "sv": "'Röd' betydde också 'vacker' på gammalryska – så det är egentligen 'Vackra torget'."
+  },
+  "lat": 55.75,
+  "lon": 37.62
+ },
+ {
+  "id": "ru_lakhta",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "RU"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Europe's tallest building, the Lakhta Center (about {m:462}), is in which city?",
+   "sv": "Europas högsta byggnad, Lakhta Center (cirka {m:462}), ligger i vilken stad?"
+  },
+  "a": {
+   "en": [
+    "Saint Petersburg",
+    "Moscow",
+    "London",
+    "Frankfurt"
+   ],
+   "sv": [
+    "Sankt Petersburg",
+    "Moskva",
+    "London",
+    "Frankfurt"
+   ]
+  },
+  "fact": {
+   "en": "The twisting glass tower on the Gulf of Finland overtook Moscow's skyscrapers when it was completed in 2018–2019.",
+   "sv": "Det vridna glastornet vid Finska viken gick om Moskvas skyskrapor när det blev klart 2018–2019."
+  },
+  "lat": 59.99,
+  "lon": 30.18
+ },
+ {
+  "id": "eu_members",
+  "cat": "history",
+  "strict": false,
+  "countries": [],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "How many member countries does the European Union have (since 2020)?",
+   "sv": "Hur många medlemsländer har EU (sedan 2020)?"
+  },
+  "a": {
+   "en": [
+    "27",
+    "15",
+    "28",
+    "32"
+   ],
+   "sv": [
+    "27",
+    "15",
+    "28",
+    "32"
+   ]
+  },
+  "fact": {
+   "en": "27 – the UK left on 31 January 2020, the first and so far only country to leave.",
+   "sv": "27 – Storbritannien lämnade den 31 januari 2020, det första och hittills enda landet som gått ur."
+  },
+  "num": {
+   "value": 27,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "eu_brexit",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "GB"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "British Isles",
+   "EU"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which country left the EU in 2020?",
+   "sv": "Vilket land lämnade EU 2020?"
+  },
+  "a": {
+   "en": [
+    "United Kingdom",
+    "Greece",
+    "Norway",
+    "Denmark"
+   ],
+   "sv": [
+    "Storbritannien",
+    "Grekland",
+    "Norge",
+    "Danmark"
+   ]
+  },
+  "fact": {
+   "en": "The UK voted to leave in a 2016 referendum. Norway was never a member.",
+   "sv": "Storbritannien röstade för utträde i en folkomröstning 2016. Norge har aldrig varit medlem."
+  }
+ },
+ {
+  "id": "eu_flag_stars",
+  "cat": "flags",
+  "strict": false,
+  "countries": [],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "How many stars are on the flag of the European Union?",
+   "sv": "Hur många stjärnor finns på EU-flaggan?"
+  },
+  "a": {
+   "en": [
+    "12",
+    "27",
+    "15",
+    "50"
+   ],
+   "sv": [
+    "12",
+    "27",
+    "15",
+    "50"
+   ]
+  },
+  "fact": {
+   "en": "Always 12, regardless of how many members – the number stands for perfection and unity, not for countries.",
+   "sv": "Alltid 12, oavsett antalet medlemmar – siffran står för fullkomlighet och enighet, inte för länderna."
+  },
+  "num": {
+   "value": 12,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "eu_not_member",
+  "cat": "borders",
+  "strict": true,
+  "countries": [],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which of these countries is NOT in the EU?",
+   "sv": "Vilket av dessa länder är INTE med i EU?"
+  },
+  "a": {
+   "en": [
+    "Norway",
+    "Estonia",
+    "Slovenia",
+    "Malta"
+   ],
+   "sv": [
+    "Norge",
+    "Estland",
+    "Slovenien",
+    "Malta"
+   ]
+  },
+  "fact": {
+   "en": "Norway is part of the European Economic Area and Schengen, but not the EU.",
+   "sv": "Norge är med i EES och Schengen, men inte i EU."
+  }
+ },
+ {
+  "id": "eu_not_member2",
+  "cat": "borders",
+  "strict": true,
+  "countries": [],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Balkans"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which of these countries is NOT in the EU?",
+   "sv": "Vilket av dessa länder är INTE med i EU?"
+  },
+  "a": {
+   "en": [
+    "Serbia",
+    "Croatia",
+    "Romania",
+    "Cyprus"
+   ],
+   "sv": [
+    "Serbien",
+    "Kroatien",
+    "Rumänien",
+    "Cypern"
+   ]
+  },
+  "fact": {
+   "en": "Serbia is a candidate country. Croatia joined in 2013, Romania in 2007 and Cyprus in 2004.",
+   "sv": "Serbien är kandidatland. Kroatien gick med 2013, Rumänien 2007 och Cypern 2004."
+  }
+ },
+ {
+  "id": "eu_not_euro",
+  "cat": "currency",
+  "strict": false,
+  "countries": [],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which EU country does NOT use the euro?",
+   "sv": "Vilket EU-land använder INTE euro?"
+  },
+  "a": {
+   "en": [
+    "Poland",
+    "Slovakia",
+    "Latvia",
+    "Ireland"
+   ],
+   "sv": [
+    "Polen",
+    "Slovakien",
+    "Lettland",
+    "Irland"
+   ]
+  },
+  "fact": {
+   "en": "Poland uses the złoty. Other EU countries without the euro include Sweden, Denmark, Czechia, Hungary and Romania.",
+   "sv": "Polen använder złoty. Andra EU-länder utan euro är bland andra Sverige, Danmark, Tjeckien, Ungern och Rumänien."
+  }
+ },
+ {
+  "id": "eu_schengen",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "LU"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Benelux"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "The Schengen Agreement on open borders is named after a village in which country?",
+   "sv": "Schengenavtalet om öppna gränser är uppkallat efter en by i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Luxembourg",
+    "Belgium",
+    "Germany",
+    "Switzerland"
+   ],
+   "sv": [
+    "Luxemburg",
+    "Belgien",
+    "Tyskland",
+    "Schweiz"
+   ]
+  },
+  "fact": {
+   "en": "The agreement was signed in 1985 on a riverboat on the Moselle, next to the spot where Luxembourg, Germany and France meet.",
+   "sv": "Avtalet undertecknades 1985 på en flodbåt på Mosel, intill platsen där Luxemburg, Tyskland och Frankrike möts."
+  },
+  "lat": 49.47,
+  "lon": 6.37
+ },
+ {
+  "id": "eu_largest_area",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "FR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which is the largest EU country by area?",
+   "sv": "Vilket är EU:s största land till ytan?"
+  },
+  "a": {
+   "en": [
+    "France",
+    "Germany",
+    "Sweden",
+    "Spain"
+   ],
+   "sv": [
+    "Frankrike",
+    "Tyskland",
+    "Sverige",
+    "Spanien"
+   ]
+  },
+  "fact": {
+   "en": "Metropolitan France alone is about {km2:550000} – and adding its overseas regions like French Guiana makes it even bigger.",
+   "sv": "Europeiska Frankrike är cirka {km2:550000} – och med utomeuropeiska regioner som Franska Guyana blir det ännu större."
+  }
+ },
+ {
+  "id": "eu_smallest",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "MT"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which is the smallest EU country, both by area and population?",
+   "sv": "Vilket är EU:s minsta land, både till yta och folkmängd?"
+  },
+  "a": {
+   "en": [
+    "Malta",
+    "Luxembourg",
+    "Cyprus",
+    "Slovenia"
+   ],
+   "sv": [
+    "Malta",
+    "Luxemburg",
+    "Cypern",
+    "Slovenien"
+   ]
+  },
+  "fact": {
+   "en": "Malta is about {km2:316} – smaller than many Swedish municipalities – but has over 500,000 inhabitants.",
+   "sv": "Malta är cirka {km2:316} – mindre än många svenska kommuner – men har över 500 000 invånare."
+  },
+  "lat": 35.9,
+  "lon": 14.45
+ },
+ {
+  "id": "eu_languages",
+  "cat": "language",
+  "strict": false,
+  "countries": [],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "How many official languages does the European Union have?",
+   "sv": "Hur många officiella språk har EU?"
+  },
+  "a": {
+   "en": [
+    "24",
+    "12",
+    "27",
+    "50"
+   ],
+   "sv": [
+    "24",
+    "12",
+    "27",
+    "50"
+   ]
+  },
+  "fact": {
+   "en": "24 languages – from Irish to Maltese. EU interpreters can translate between 552 possible language pairs.",
+   "sv": "24 språk – från iriska till maltesiska. EU:s tolkar kan översätta mellan 552 möjliga språkpar."
+  },
+  "num": {
+   "value": 24,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "eu_largest_city",
+  "cat": "cities",
+  "strict": true,
+  "countries": [
+   "DE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which is the largest city by population inside the EU?",
+   "sv": "Vilken är den största staden till invånarantal inom EU?"
+  },
+  "a": {
+   "en": [
+    "Berlin",
+    "Paris",
+    "Madrid",
+    "Rome"
+   ],
+   "sv": [
+    "Berlin",
+    "Paris",
+    "Madrid",
+    "Rom"
+   ]
+  },
+  "fact": {
+   "en": "Berlin city proper has about 3.7–3.9 million people. Paris city proper is surprisingly small (about 2.1 million), though its metro area is larger.",
+   "sv": "Berlin har cirka 3,7–3,9 miljoner invånare i själva staden. Paris stad är förvånansvärt liten (cirka 2,1 miljoner), även om storstadsområdet är större."
+  },
+  "lat": 52.52,
+  "lon": 13.4
+ },
+ {
+  "id": "eu_no_wild",
+  "cat": "animals",
+  "strict": true,
+  "countries": [],
+  "continents": [
+   "Europe"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which of these animals does NOT live wild in Europe?",
+   "sv": "Vilket av dessa djur lever INTE vilt i Europa?"
+  },
+  "a": {
+   "en": [
+    "Tiger",
+    "Wolf",
+    "Brown bear",
+    "Wild boar"
+   ],
+   "sv": [
+    "Tiger",
+    "Varg",
+    "Brunbjörn",
+    "Vildsvin"
+   ]
+  },
+  "fact": {
+   "en": "Wolves, bears and wild boar roam Europe's forests – but wild tigers live only in Asia.",
+   "sv": "Vargar, björnar och vildsvin strövar i Europas skogar – men vilda tigrar finns bara i Asien."
+  }
+ },
+ {
+  "id": "fr_camargue",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "FR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "In which French wetland can you see wild pink flamingos and white horses?",
+   "sv": "I vilket franskt våtmarksområde kan man se vilda rosa flamingor och vita hästar?"
+  },
+  "a": {
+   "en": [
+    "The Camargue",
+    "Normandy",
+    "The Alps",
+    "Brittany"
+   ],
+   "sv": [
+    "Camargue",
+    "Normandie",
+    "Alperna",
+    "Bretagne"
+   ]
+  },
+  "fact": {
+   "en": "The Camargue in the Rhône delta has thousands of flamingos, white horses and black bulls.",
+   "sv": "Camargue i Rhônedeltat har tusentals flamingor, vita hästar och svarta tjurar."
+  },
+  "lat": 43.53,
+  "lon": 4.5
+ },
+ {
+  "id": "alps_ibex",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "CH",
+   "AT",
+   "IT",
+   "FR"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Alps",
+   "EU"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which wild goat with huge curved horns lives high in the Alps?",
+   "sv": "Vilken vild get med enorma böjda horn lever högt upp i Alperna?"
+  },
+  "a": {
+   "en": [
+    "Alpine ibex",
+    "Mountain goat",
+    "Markhor",
+    "Bighorn sheep"
+   ],
+   "sv": [
+    "Alpstenbock",
+    "Snöget",
+    "Skruvhornsget",
+    "Tjockhornsfår"
+   ]
+  },
+  "fact": {
+   "en": "Alpine ibex can climb nearly vertical dam walls to lick salt. They were almost extinct around 1900.",
+   "sv": "Stenbockar kan klättra på nästan lodräta dammväggar för att slicka salt. De var nästan utrotade runt år 1900."
+  },
+  "lat": 46.5,
+  "lon": 7.5
+ },
+ {
+  "id": "eu_football_wc",
+  "cat": "sport",
+  "strict": false,
+  "countries": [
+   "IT",
+   "DE",
+   "FR",
+   "ES",
+   "GB"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Iberia",
+   "British Isles"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which two European countries have each won the FIFA World Cup four times?",
+   "sv": "Vilka två europeiska länder har vunnit fotbolls-VM fyra gånger var?"
+  },
+  "a": {
+   "en": [
+    "Italy and Germany",
+    "France and Spain",
+    "England and the Netherlands",
+    "Sweden and Portugal"
+   ],
+   "sv": [
+    "Italien och Tyskland",
+    "Frankrike och Spanien",
+    "England och Nederländerna",
+    "Sverige och Portugal"
+   ]
+  },
+  "fact": {
+   "en": "Only Brazil has more (five). Sweden reached the final in 1958 on home soil but lost to Brazil and a 17-year-old Pelé.",
+   "sv": "Bara Brasilien har fler (fem). Sverige gick till final på hemmaplan 1958 men förlorade mot Brasilien och en 17-årig Pelé."
+  }
+ },
+ {
+  "id": "gb_wimbledon",
+  "cat": "sport",
+  "strict": false,
+  "countries": [
+   "GB"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "British Isles"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "The Wimbledon tennis tournament takes place in which city?",
+   "sv": "Tennisturneringen Wimbledon spelas i vilken stad?"
+  },
+  "a": {
+   "en": [
+    "London",
+    "Paris",
+    "Melbourne",
+    "New York"
+   ],
+   "sv": [
+    "London",
+    "Paris",
+    "Melbourne",
+    "New York"
+   ]
+  },
+  "fact": {
+   "en": "It's the oldest tennis tournament in the world (1877) and still played on grass. Fans eat strawberries and cream by the tonne.",
+   "sv": "Det är världens äldsta tennisturnering (1877) och spelas fortfarande på gräs. Publiken äter jordgubbar med grädde i ton."
+  },
+  "lat": 51.43,
+  "lon": -0.21
+ },
+ {
+  "id": "mk_ohrid",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "MK",
+   "AL"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Balkans"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Lake Ohrid, one of Europe's oldest and deepest lakes, is shared by North Macedonia and which country?",
+   "sv": "Ohridsjön, en av Europas äldsta och djupaste sjöar, delas av Nordmakedonien och vilket land?"
+  },
+  "a": {
+   "en": [
+    "Albania",
+    "Greece",
+    "Bulgaria",
+    "Serbia"
+   ],
+   "sv": [
+    "Albanien",
+    "Grekland",
+    "Bulgarien",
+    "Serbien"
+   ]
+  },
+  "fact": {
+   "en": "Lake Ohrid is over a million years old – one of the oldest lakes in the world – and home to many species found nowhere else.",
+   "sv": "Ohridsjön är över en miljon år gammal – en av världens äldsta sjöar – och hem för många arter som inte finns någon annanstans."
+  },
+  "lat": 41.0,
+  "lon": 20.75
+ },
+ {
+  "id": "cn_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "CN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the capital of China?",
+   "sv": "Vilken är huvudstaden i Kina?"
+  },
+  "a": {
+   "en": [
+    "Beijing",
+    "Shanghai",
+    "Hong Kong",
+    "Guangzhou"
+   ],
+   "sv": [
+    "Peking",
+    "Shanghai",
+    "Hongkong",
+    "Guangzhou"
+   ]
+  },
+  "fact": {
+   "en": "Beijing means 'northern capital' (Tokyo, by the way, means 'eastern capital').",
+   "sv": "Peking betyder 'norra huvudstaden' (Tokyo betyder för övrigt 'östra huvudstaden')."
+  },
+  "lat": 39.9,
+  "lon": 116.4
+ },
+ {
+  "id": "jp_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "JP"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the capital of Japan?",
+   "sv": "Vilken är huvudstaden i Japan?"
+  },
+  "a": {
+   "en": [
+    "Tokyo",
+    "Kyoto",
+    "Osaka",
+    "Hiroshima"
+   ],
+   "sv": [
+    "Tokyo",
+    "Kyoto",
+    "Osaka",
+    "Hiroshima"
+   ]
+  },
+  "fact": {
+   "en": "Kyoto was the imperial capital for over 1,000 years before Tokyo (then called Edo) took over in 1868.",
+   "sv": "Kyoto var kejserlig huvudstad i över 1 000 år innan Tokyo (då Edo) tog över 1868."
+  },
+  "lat": 35.68,
+  "lon": 139.69
+ },
+ {
+  "id": "in_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "IN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the capital of India?",
+   "sv": "Vilken är huvudstaden i Indien?"
+  },
+  "a": {
+   "en": [
+    "New Delhi",
+    "Mumbai",
+    "Kolkata",
+    "Bangalore"
+   ],
+   "sv": [
+    "New Delhi",
+    "Mumbai",
+    "Kolkata",
+    "Bangalore"
+   ]
+  },
+  "fact": {
+   "en": "New Delhi was built by the British in the 1910s–1930s next to the ancient city of Delhi.",
+   "sv": "New Delhi byggdes av britterna på 1910–1930-talen bredvid den gamla staden Delhi."
+  },
+  "lat": 28.61,
+  "lon": 77.21
+ },
+ {
+  "id": "kr_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "KR"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the capital of South Korea?",
+   "sv": "Vilken är huvudstaden i Sydkorea?"
+  },
+  "a": {
+   "en": [
+    "Seoul",
+    "Busan",
+    "Pyongyang",
+    "Incheon"
+   ],
+   "sv": [
+    "Seoul",
+    "Busan",
+    "Pyongyang",
+    "Incheon"
+   ]
+  },
+  "fact": {
+   "en": "About half of all South Koreans live in the Seoul metropolitan area. Pyongyang is North Korea's capital.",
+   "sv": "Ungefär hälften av alla sydkoreaner bor i Seouls storstadsområde. Pyongyang är Nordkoreas huvudstad."
+  },
+  "lat": 37.57,
+  "lon": 126.98
+ },
+ {
+  "id": "th_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "TH"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the capital of Thailand?",
+   "sv": "Vilken är huvudstaden i Thailand?"
+  },
+  "a": {
+   "en": [
+    "Bangkok",
+    "Phuket",
+    "Chiang Mai",
+    "Pattaya"
+   ],
+   "sv": [
+    "Bangkok",
+    "Phuket",
+    "Chiang Mai",
+    "Pattaya"
+   ]
+  },
+  "fact": {
+   "en": "Bangkok's full ceremonial name is one of the longest place names in the world. Thais just call it Krung Thep, 'City of Angels'.",
+   "sv": "Bangkoks fullständiga ceremoniella namn är ett av världens längsta ortnamn. Thailändarna säger bara Krung Thep, 'Änglarnas stad'."
+  },
+  "lat": 13.76,
+  "lon": 100.5
+ },
+ {
+  "id": "vn_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "VN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the capital of Vietnam?",
+   "sv": "Vilken är huvudstaden i Vietnam?"
+  },
+  "a": {
+   "en": [
+    "Hanoi",
+    "Ho Chi Minh City",
+    "Da Nang",
+    "Hue"
+   ],
+   "sv": [
+    "Hanoi",
+    "Ho Chi Minh-staden",
+    "Da Nang",
+    "Hue"
+   ]
+  },
+  "fact": {
+   "en": "Hanoi is the capital; Ho Chi Minh City (formerly Saigon) in the south is bigger.",
+   "sv": "Hanoi är huvudstad; Ho Chi Minh-staden (tidigare Saigon) i söder är större."
+  },
+  "lat": 21.03,
+  "lon": 105.85
+ },
+ {
+  "id": "ph_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "PH"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the capital of the Philippines?",
+   "sv": "Vilken är huvudstaden i Filippinerna?"
+  },
+  "a": {
+   "en": [
+    "Manila",
+    "Cebu",
+    "Davao",
+    "Quezon City"
+   ],
+   "sv": [
+    "Manila",
+    "Cebu",
+    "Davao",
+    "Quezon City"
+   ]
+  },
+  "fact": {
+   "en": "Manila is one of the most densely populated cities in the world.",
+   "sv": "Manila är en av världens mest tätbefolkade städer."
+  },
+  "lat": 14.6,
+  "lon": 120.98
+ },
+ {
+  "id": "my_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "MY"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the capital of Malaysia?",
+   "sv": "Vilken är huvudstaden i Malaysia?"
+  },
+  "a": {
+   "en": [
+    "Kuala Lumpur",
+    "Singapore",
+    "George Town",
+    "Kota Kinabalu"
+   ],
+   "sv": [
+    "Kuala Lumpur",
+    "Singapore",
+    "George Town",
+    "Kota Kinabalu"
+   ]
+  },
+  "fact": {
+   "en": "Kuala Lumpur means 'muddy confluence'. The government has moved much of its work to nearby Putrajaya.",
+   "sv": "Kuala Lumpur betyder 'lerigt flodmöte'. Regeringen har flyttat mycket av sin verksamhet till närliggande Putrajaya."
+  },
+  "lat": 3.14,
+  "lon": 101.69
+ },
+ {
+  "id": "pk_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "PK"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the capital of Pakistan?",
+   "sv": "Vilken är huvudstaden i Pakistan?"
+  },
+  "a": {
+   "en": [
+    "Islamabad",
+    "Karachi",
+    "Lahore",
+    "Peshawar"
+   ],
+   "sv": [
+    "Islamabad",
+    "Karachi",
+    "Lahore",
+    "Peshawar"
+   ]
+  },
+  "fact": {
+   "en": "Islamabad was purpose-built in the 1960s. Karachi is by far the biggest city.",
+   "sv": "Islamabad byggdes som huvudstad på 1960-talet. Karachi är den överlägset största staden."
+  },
+  "lat": 33.69,
+  "lon": 73.05
+ },
+ {
+  "id": "bd_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "BD"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the capital of Bangladesh?",
+   "sv": "Vilken är huvudstaden i Bangladesh?"
+  },
+  "a": {
+   "en": [
+    "Dhaka",
+    "Chittagong",
+    "Kolkata",
+    "Khulna"
+   ],
+   "sv": [
+    "Dhaka",
+    "Chittagong",
+    "Kolkata",
+    "Khulna"
+   ]
+  },
+  "fact": {
+   "en": "Dhaka is famous for its traffic of colourful cycle rickshaws – hundreds of thousands of them.",
+   "sv": "Dhaka är känt för sin trafik av färgglada cykelrickshaws – hundratusentals."
+  },
+  "lat": 23.81,
+  "lon": 90.41
+ },
+ {
+  "id": "np_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "NP"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the capital of Nepal?",
+   "sv": "Vilken är huvudstaden i Nepal?"
+  },
+  "a": {
+   "en": [
+    "Kathmandu",
+    "Pokhara",
+    "Lhasa",
+    "Thimphu"
+   ],
+   "sv": [
+    "Kathmandu",
+    "Pokhara",
+    "Lhasa",
+    "Thimphu"
+   ]
+  },
+  "fact": {
+   "en": "Kathmandu valley has seven UNESCO monument zones – and on clear days you can see the Himalayas.",
+   "sv": "Katmandudalen har sju världsarvsområden – och en klar dag syns Himalaya."
+  },
+  "lat": 27.72,
+  "lon": 85.32
+ },
+ {
+  "id": "mn_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "MN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "What is the capital of Mongolia?",
+   "sv": "Vilken är huvudstaden i Mongoliet?"
+  },
+  "a": {
+   "en": [
+    "Ulaanbaatar",
+    "Astana",
+    "Hohhot",
+    "Bishkek"
+   ],
+   "sv": [
+    "Ulaanbaatar",
+    "Astana",
+    "Hohhot",
+    "Bisjkek"
+   ]
+  },
+  "fact": {
+   "en": "Ulaanbaatar is the coldest national capital in the world, with winter temperatures often below {c:-30}.",
+   "sv": "Ulaanbaatar är världens kallaste huvudstad, med vintertemperaturer som ofta går under {c:-30}."
+  },
+  "lat": 47.89,
+  "lon": 106.91
+ },
+ {
+  "id": "kz_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "KZ"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Central Asia"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the capital of Kazakhstan?",
+   "sv": "Vilken är huvudstaden i Kazakstan?"
+  },
+  "a": {
+   "en": [
+    "Astana",
+    "Almaty",
+    "Tashkent",
+    "Bishkek"
+   ],
+   "sv": [
+    "Astana",
+    "Almaty",
+    "Tasjkent",
+    "Bisjkek"
+   ]
+  },
+  "fact": {
+   "en": "Astana replaced Almaty as capital in 1997 and has been renamed several times – it was Nur-Sultan from 2019 to 2022.",
+   "sv": "Astana ersatte Almaty som huvudstad 1997 och har bytt namn flera gånger – den hette Nur-Sultan 2019–2022."
+  },
+  "lat": 51.17,
+  "lon": 71.45
+ },
+ {
+  "id": "mm_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "MM"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Myanmar?",
+   "sv": "Vilken är huvudstaden i Myanmar?"
+  },
+  "a": {
+   "en": [
+    "Naypyidaw",
+    "Yangon",
+    "Mandalay",
+    "Bagan"
+   ],
+   "sv": [
+    "Naypyidaw",
+    "Yangon",
+    "Mandalay",
+    "Bagan"
+   ]
+  },
+  "fact": {
+   "en": "Naypyidaw was built in secret and declared capital in 2005. Its highways have up to 20 lanes – and very few cars.",
+   "sv": "Naypyidaw byggdes i hemlighet och blev huvudstad 2005. Motorvägarna har upp till 20 körfält – och väldigt få bilar."
+  },
+  "lat": 19.76,
+  "lon": 96.08
+ },
+ {
+  "id": "sa_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "SA"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Middle East"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the capital of Saudi Arabia?",
+   "sv": "Vilken är huvudstaden i Saudiarabien?"
+  },
+  "a": {
+   "en": [
+    "Riyadh",
+    "Jeddah",
+    "Mecca",
+    "Dubai"
+   ],
+   "sv": [
+    "Riyadh",
+    "Jeddah",
+    "Mecka",
+    "Dubai"
+   ]
+  },
+  "fact": {
+   "en": "Riyadh sits in the middle of the desert of the Arabian Peninsula. Jeddah is the main port on the Red Sea.",
+   "sv": "Riyadh ligger mitt i öknen på Arabiska halvön. Jeddah är den viktigaste hamnen vid Röda havet."
+  },
+  "lat": 24.71,
+  "lon": 46.68
+ },
+ {
+  "id": "tr_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "TR"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Middle East"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the capital of Turkey?",
+   "sv": "Vilken är huvudstaden i Turkiet?"
+  },
+  "a": {
+   "en": [
+    "Ankara",
+    "Istanbul",
+    "Izmir",
+    "Antalya"
+   ],
+   "sv": [
+    "Ankara",
+    "Istanbul",
+    "Izmir",
+    "Antalya"
+   ]
+  },
+  "fact": {
+   "en": "Many guess Istanbul, but Atatürk made Ankara the capital in 1923.",
+   "sv": "Många gissar Istanbul, men Atatürk gjorde Ankara till huvudstad 1923."
+  },
+  "lat": 39.93,
+  "lon": 32.86
+ },
+ {
+  "id": "ae_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "AE"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Middle East"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "What is the capital of the United Arab Emirates?",
+   "sv": "Vilken är huvudstaden i Förenade Arabemiraten?"
+  },
+  "a": {
+   "en": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Doha"
+   ],
+   "sv": [
+    "Abu Dhabi",
+    "Dubai",
+    "Sharjah",
+    "Doha"
+   ]
+  },
+  "fact": {
+   "en": "Dubai is more famous, but Abu Dhabi is the capital and the richest of the seven emirates.",
+   "sv": "Dubai är mer känt, men Abu Dhabi är huvudstad och det rikaste av de sju emiraten."
+  },
+  "lat": 24.45,
+  "lon": 54.38
+ },
+ {
+  "id": "bt_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "BT"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the capital of Bhutan?",
+   "sv": "Vilken är huvudstaden i Bhutan?"
+  },
+  "a": {
+   "en": [
+    "Thimphu",
+    "Paro",
+    "Kathmandu",
+    "Gangtok"
+   ],
+   "sv": [
+    "Thimphu",
+    "Paro",
+    "Kathmandu",
+    "Gangtok"
+   ]
+  },
+  "fact": {
+   "en": "Thimphu is one of very few capitals without a single traffic light – police officers direct traffic by hand.",
+   "sv": "Thimphu är en av mycket få huvudstäder utan ett enda trafikljus – poliser dirigerar trafiken för hand."
+  },
+  "lat": 27.47,
+  "lon": 89.64
+ },
+ {
+  "id": "uz_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "UZ"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Central Asia"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Uzbekistan?",
+   "sv": "Vilken är huvudstaden i Uzbekistan?"
+  },
+  "a": {
+   "en": [
+    "Tashkent",
+    "Samarkand",
+    "Bukhara",
+    "Almaty"
+   ],
+   "sv": [
+    "Tasjkent",
+    "Samarkand",
+    "Buchara",
+    "Almaty"
+   ]
+  },
+  "fact": {
+   "en": "Tashkent's metro stations are decorated like palaces with chandeliers and mosaics.",
+   "sv": "Tasjkents tunnelbanestationer är dekorerade som palats med kristallkronor och mosaiker."
+  },
+  "lat": 41.3,
+  "lon": 69.24
+ },
+ {
+  "id": "la_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "LA"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Laos?",
+   "sv": "Vilken är huvudstaden i Laos?"
+  },
+  "a": {
+   "en": [
+    "Vientiane",
+    "Luang Prabang",
+    "Phnom Penh",
+    "Hanoi"
+   ],
+   "sv": [
+    "Vientiane",
+    "Luang Prabang",
+    "Phnom Penh",
+    "Hanoi"
+   ]
+  },
+  "fact": {
+   "en": "Vientiane lies on the Mekong, with Thailand just across the river.",
+   "sv": "Vientiane ligger vid Mekong, med Thailand på andra sidan floden."
+  },
+  "lat": 17.97,
+  "lon": 102.6
+ },
+ {
+  "id": "id_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "ID"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Indonesia is building a new capital. On which island is it?",
+   "sv": "Indonesien bygger en ny huvudstad. På vilken ö ligger den?"
+  },
+  "a": {
+   "en": [
+    "Borneo",
+    "Java",
+    "Sumatra",
+    "Bali"
+   ],
+   "sv": [
+    "Borneo",
+    "Java",
+    "Sumatra",
+    "Bali"
+   ]
+  },
+  "fact": {
+   "en": "Jakarta on Java is sinking and crowded, so the new capital Nusantara is being built in the Borneo jungle (Kalimantan).",
+   "sv": "Jakarta på Java sjunker och är överbefolkat, så den nya huvudstaden Nusantara byggs i Borneos djungel (Kalimantan)."
+  },
+  "lat": -0.97,
+  "lon": 116.7
+ },
+ {
+  "id": "cn_great_wall",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "CN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which famous structure winds for thousands of kilometres across northern China?",
+   "sv": "Vilket berömt byggnadsverk slingrar sig tusentals kilometer över norra Kina?"
+  },
+  "a": {
+   "en": [
+    "The Great Wall",
+    "The Silk Road Canal",
+    "The Forbidden City",
+    "The Terracotta Army"
+   ],
+   "sv": [
+    "Kinesiska muren",
+    "Sidenvägskanalen",
+    "Förbjudna staden",
+    "Terrakottaarmén"
+   ]
+  },
+  "fact": {
+   "en": "With all its branches it is about {km:21000} long. Myth-buster: it is NOT visible to the naked eye from the Moon.",
+   "sv": "Med alla förgreningar är den cirka {km:21000} lång. Myt avlivad: den syns INTE med blotta ögat från månen."
+  },
+  "lat": 40.43,
+  "lon": 116.57
+ },
+ {
+  "id": "cn_forbidden_city",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "CN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "The Forbidden City, the former imperial palace of China, is in which city?",
+   "sv": "Förbjudna staden, Kinas forna kejsarpalats, ligger i vilken stad?"
+  },
+  "a": {
+   "en": [
+    "Beijing",
+    "Shanghai",
+    "Xi'an",
+    "Nanjing"
+   ],
+   "sv": [
+    "Peking",
+    "Shanghai",
+    "Xi'an",
+    "Nanjing"
+   ]
+  },
+  "fact": {
+   "en": "It's said to have 9,999 rooms – one fewer than heaven, which the gods were believed to have 10,000 of.",
+   "sv": "Den sägs ha 9 999 rum – ett färre än himlen, som gudarna trodde hade 10 000."
+  },
+  "lat": 39.92,
+  "lon": 116.39
+ },
+ {
+  "id": "cn_terracotta",
+  "cat": "landmarks",
+  "strict": false,
+  "countries": [
+   "CN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "The Terracotta Army, buried with China's first emperor, was found near which city?",
+   "sv": "Terrakottaarmén, begravd med Kinas förste kejsare, hittades nära vilken stad?"
+  },
+  "a": {
+   "en": [
+    "Xi'an",
+    "Beijing",
+    "Hong Kong",
+    "Chengdu"
+   ],
+   "sv": [
+    "Xi'an",
+    "Beijing",
+    "Hong Kong",
+    "Chengdu"
+   ]
+  },
+  "fact": {
+   "en": "Farmers digging a well in 1974 found it. Over 8,000 soldiers have been estimated – and no two faces are identical.",
+   "sv": "Bönder som grävde en brunn 1974 hittade den. Man uppskattar över 8 000 soldater – och inga två ansikten är exakt lika."
+  },
+  "lat": 34.38,
+  "lon": 109.27
+ },
+ {
+  "id": "cn_yangtze",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "CN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the longest river in Asia?",
+   "sv": "Vilken är Asiens längsta flod?"
+  },
+  "a": {
+   "en": [
+    "The Yangtze",
+    "The Yellow River",
+    "The Mekong",
+    "The Ganges"
+   ],
+   "sv": [
+    "Yangtze",
+    "Gula floden",
+    "Mekong",
+    "Ganges"
+   ]
+  },
+  "fact": {
+   "en": "The Yangtze is about {km:6300} long – the third longest river in the world. The Three Gorges Dam on it is the world's largest power station.",
+   "sv": "Yangtze är cirka {km:6300} lång – världens tredje längsta flod. Tre ravinernas damm på floden är världens största kraftverk."
+  },
+  "lat": 30.82,
+  "lon": 111.0,
+  "num": {
+   "value": 6300,
+   "unit": "km"
+  }
+ },
+ {
+  "id": "cn_panda",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "CN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Giant pandas live wild only in which country?",
+   "sv": "Jättepandor lever vilt bara i vilket land?"
+  },
+  "a": {
+   "en": [
+    "China",
+    "Japan",
+    "India",
+    "Thailand"
+   ],
+   "sv": [
+    "Kina",
+    "Japan",
+    "Indien",
+    "Thailand"
+   ]
+  },
+  "fact": {
+   "en": "Pandas live in the mountain bamboo forests of Sichuan, Shaanxi and Gansu, eating bamboo for up to 14 hours a day.",
+   "sv": "Pandor lever i bergens bambuskogar i Sichuan, Shaanxi och Gansu och äter bambu upp till 14 timmar om dagen."
+  },
+  "lat": 30.8,
+  "lon": 103.0
+ },
+ {
+  "id": "cn_inventions",
+  "cat": "science",
+  "strict": false,
+  "countries": [
+   "CN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which of these was invented in ancient China?",
+   "sv": "Vilket av dessa uppfanns i det forntida Kina?"
+  },
+  "a": {
+   "en": [
+    "Paper",
+    "The steam engine",
+    "The telephone",
+    "The printing of newspapers by computer"
+   ],
+   "sv": [
+    "Papper",
+    "Ångmaskinen",
+    "Telefonen",
+    "Datortryckta tidningar"
+   ]
+  },
+  "fact": {
+   "en": "China gave the world paper, the compass, gunpowder and printing – the 'Four Great Inventions'.",
+   "sv": "Kina gav världen papper, kompassen, krutet och boktryckarkonsten – de 'fyra stora uppfinningarna'."
+  }
+ },
+ {
+  "id": "cn_currency",
+  "cat": "currency",
+  "strict": false,
+  "countries": [
+   "CN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the currency of China?",
+   "sv": "Vilken valuta har Kina?"
+  },
+  "a": {
+   "en": [
+    "Yuan (renminbi)",
+    "Yen",
+    "Won",
+    "Baht"
+   ],
+   "sv": [
+    "Yuan (renminbi)",
+    "Yen",
+    "Won",
+    "Baht"
+   ]
+  },
+  "fact": {
+   "en": "Renminbi means 'people's currency'; the yuan is its unit. Yen is Japanese, won Korean, baht Thai.",
+   "sv": "Renminbi betyder 'folkets valuta'; yuan är enheten. Yen är japansk, won koreansk och baht thailändsk."
+  }
+ },
+ {
+  "id": "cn_tibet",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "CN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which high plateau, averaging over {m:4500}, is called 'the Roof of the World'?",
+   "sv": "Vilken högplatå, i genomsnitt över {m:4500}, kallas 'världens tak'?"
+  },
+  "a": {
+   "en": [
+    "The Tibetan Plateau",
+    "The Deccan Plateau",
+    "The Altiplano",
+    "The Iranian Plateau"
+   ],
+   "sv": [
+    "Tibetanska platån",
+    "Deccanplatån",
+    "Altiplano",
+    "Iranska platån"
+   ]
+  },
+  "fact": {
+   "en": "The Tibetan Plateau feeds rivers like the Yangtze, Yellow River, Mekong, Indus and Brahmaputra.",
+   "sv": "Tibetanska platån ger vatten åt floder som Yangtze, Gula floden, Mekong, Indus och Brahmaputra."
+  },
+  "lat": 32.0,
+  "lon": 88.0
+ },
+ {
+  "id": "cn_potala",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "CN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "The Potala Palace, former home of the Dalai Lama, is in which city?",
+   "sv": "Potalapalatset, Dalai Lamas tidigare hem, ligger i vilken stad?"
+  },
+  "a": {
+   "en": [
+    "Lhasa",
+    "Kathmandu",
+    "Thimphu",
+    "Beijing"
+   ],
+   "sv": [
+    "Lhasa",
+    "Katmandu",
+    "Thimphu",
+    "Peking"
+   ]
+  },
+  "fact": {
+   "en": "Lhasa lies about {m:3650} above sea level – visitors often get altitude sickness on the stairs.",
+   "sv": "Lhasa ligger cirka {m:3650} över havet – besökare får ofta höjdsjuka i trapporna."
+  },
+  "lat": 29.66,
+  "lon": 91.12
+ },
+ {
+  "id": "cn_maglev",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "CN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Which city has the world's first commercial high-speed magnetic levitation (maglev) train line, opened in 2004?",
+   "sv": "Vilken stad har världens första kommersiella höghastighetståg med magnetsvävning (maglev), öppnad 2004?"
+  },
+  "a": {
+   "en": [
+    "Shanghai",
+    "Tokyo",
+    "Berlin",
+    "Dubai"
+   ],
+   "sv": [
+    "Shanghai",
+    "Tokyo",
+    "Berlin",
+    "Dubai"
+   ]
+  },
+  "fact": {
+   "en": "The Shanghai Maglev links the airport to the city; it once ran at up to {kmh:431} – the train floats without touching the track.",
+   "sv": "Shanghais maglev förbinder flygplatsen med staden och körde en gång i upp till {kmh:431} – tåget svävar utan att röra rälsen."
+  },
+  "lat": 31.2,
+  "lon": 121.6
+ },
+ {
+  "id": "jp_fuji",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "JP"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the name of Japan's highest mountain, a famous snow-capped volcano?",
+   "sv": "Vad heter Japans högsta berg, en berömd snöklädd vulkan?"
+  },
+  "a": {
+   "en": [
+    "Mount Fuji",
+    "Mount Everest",
+    "Mount Kilimanjaro",
+    "Mount Etna"
+   ],
+   "sv": [
+    "Fuji",
+    "Mount Everest",
+    "Kilimanjaro",
+    "Etna"
+   ]
+  },
+  "fact": {
+   "en": "Fuji is about {m:3776}. It last erupted in 1707 – and it's still classed as active.",
+   "sv": "Fuji är cirka {m:3776}. Senaste utbrottet var 1707 – och den räknas fortfarande som aktiv."
+  },
+  "lat": 35.36,
+  "lon": 138.73
+ },
+ {
+  "id": "jp_islands",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "JP"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Roughly how many islands does Japan have, according to a 2023 recount?",
+   "sv": "Ungefär hur många öar har Japan enligt en nyräkning 2023?"
+  },
+  "a": {
+   "en": [
+    "About 14,000",
+    "About 4",
+    "About 400",
+    "About 140,000"
+   ],
+   "sv": [
+    "Cirka 14 000",
+    "Cirka 4",
+    "Cirka 400",
+    "Cirka 140 000"
+   ]
+  },
+  "fact": {
+   "en": "Japan once counted 6,852 islands, but better digital maps in 2023 raised it to 14,125. Four main islands hold most people.",
+   "sv": "Japan räknade tidigare 6 852 öar, men bättre digitala kartor 2023 höjde siffran till 14 125. Fyra huvudöar rymmer de flesta invånarna."
+  },
+  "num": {
+   "value": 14125,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "jp_shinkansen",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "JP"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Japan's high-speed 'bullet train' line opened in 1964, between Tokyo and which city?",
+   "sv": "Japans höghastighetståg 'kultåget' öppnade 1964 mellan Tokyo och vilken stad?"
+  },
+  "a": {
+   "en": [
+    "Osaka",
+    "Kyoto",
+    "Sapporo",
+    "Hiroshima"
+   ],
+   "sv": [
+    "Osaka",
+    "Kyoto",
+    "Sapporo",
+    "Hiroshima"
+   ]
+  },
+  "fact": {
+   "en": "The Tōkaidō Shinkansen opened just before the 1964 Tokyo Olympics. Average delays are measured in seconds.",
+   "sv": "Tōkaidō Shinkansen öppnade strax före OS i Tokyo 1964. Genomsnittliga förseningar mäts i sekunder."
+  },
+  "lat": 34.69,
+  "lon": 135.5
+ },
+ {
+  "id": "jp_currency",
+  "cat": "currency",
+  "strict": false,
+  "countries": [
+   "JP"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the currency of Japan?",
+   "sv": "Vilken valuta har Japan?"
+  },
+  "a": {
+   "en": [
+    "Yen",
+    "Yuan",
+    "Won",
+    "Ringgit"
+   ],
+   "sv": [
+    "Yen",
+    "Yuan",
+    "Won",
+    "Ringgit"
+   ]
+  },
+  "fact": {
+   "en": "The yen symbol ¥ is shared with the Chinese yuan. The word yen means 'round object'.",
+   "sv": "Yensymbolen ¥ delas med den kinesiska yuanen. Ordet yen betyder 'rund sak'."
+  }
+ },
+ {
+  "id": "jp_sushi",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "JP"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Sushi comes from which country?",
+   "sv": "Sushi kommer från vilket land?"
+  },
+  "a": {
+   "en": [
+    "Japan",
+    "China",
+    "Thailand",
+    "Korea"
+   ],
+   "sv": [
+    "Japan",
+    "Kina",
+    "Thailand",
+    "Korea"
+   ]
+  },
+  "fact": {
+   "en": "Sushi began as a way to preserve fish in fermented rice. Today Japan has sushi restaurants where plates ride on conveyor belts.",
+   "sv": "Sushi började som ett sätt att konservera fisk i fermenterat ris. I dag finns restauranger där tallrikarna åker runt på band."
+  }
+ },
+ {
+  "id": "jp_sumo",
+  "cat": "sport",
+  "strict": false,
+  "countries": [
+   "JP"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Sumo wrestling is the traditional national sport of which country?",
+   "sv": "Sumobrottning är den traditionella nationalsporten i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Japan",
+    "Mongolia",
+    "China",
+    "Indonesia"
+   ],
+   "sv": [
+    "Japan",
+    "Mongoliet",
+    "Kina",
+    "Indonesien"
+   ]
+  },
+  "fact": {
+   "en": "Wrestlers throw salt into the ring to purify it. Fun twist: many recent top champions have come from Mongolia!",
+   "sv": "Brottarna kastar salt i ringen för att rena den. Kul detalj: många av de senaste stora mästarna har kommit från Mongoliet!"
+  }
+ },
+ {
+  "id": "jp_snow_monkeys",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "JP"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "In Japan, which animals famously warm up in hot springs in winter?",
+   "sv": "Vilka djur badar berömt i varma källor på vintern i Japan?"
+  },
+  "a": {
+   "en": [
+    "Japanese macaques (snow monkeys)",
+    "Pandas",
+    "Penguins",
+    "Red pandas"
+   ],
+   "sv": [
+    "Japanska makaker (snöapor)",
+    "Pandor",
+    "Pingviner",
+    "Röda pandor"
+   ]
+  },
+  "fact": {
+   "en": "The monkeys of Jigokudani live further north than any other non-human primate.",
+   "sv": "Aporna i Jigokudani lever längre norrut än någon annan primat förutom människan."
+  },
+  "lat": 36.73,
+  "lon": 138.46
+ },
+ {
+  "id": "jp_itsukushima",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "JP"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which Japanese shrine has a giant red torii gate that seems to float in the sea at high tide?",
+   "sv": "Vilken japansk helgedom har en jättelik röd toriiport som verkar flyta i havet vid högvatten?"
+  },
+  "a": {
+   "en": [
+    "Itsukushima (Miyajima)",
+    "Fushimi Inari",
+    "Meiji Shrine",
+    "Todai-ji"
+   ],
+   "sv": [
+    "Itsukushima (Miyajima)",
+    "Fushimi Inari",
+    "Meijihelgedomen",
+    "Todai-ji"
+   ]
+  },
+  "fact": {
+   "en": "At low tide you can walk right up to the gate. The island has tame deer that will happily eat your map.",
+   "sv": "Vid lågvatten kan man gå ända fram till porten. Ön har tama hjortar som gärna äter upp din karta."
+  },
+  "lat": 34.3,
+  "lon": 132.32
+ },
+ {
+  "id": "kr_kimchi",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "KR"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Kimchi, spicy fermented cabbage, is a staple of which country's cuisine?",
+   "sv": "Kimchi, kryddig fermenterad kål, är basföda i vilket lands kök?"
+  },
+  "a": {
+   "en": [
+    "Korea",
+    "Japan",
+    "Vietnam",
+    "Mongolia"
+   ],
+   "sv": [
+    "Korea",
+    "Japan",
+    "Vietnam",
+    "Mongoliet"
+   ]
+  },
+  "fact": {
+   "en": "Koreans even say 'kimchi' instead of 'cheese' when taking photos. Kimjang, the making of winter kimchi, is UNESCO heritage.",
+   "sv": "Koreaner säger 'kimchi' i stället för 'cheese' när de fotograferas. Kimjang, när vinterkimchin görs, är UNESCO-kulturarv."
+  }
+ },
+ {
+  "id": "kr_hangul",
+  "cat": "language",
+  "strict": false,
+  "countries": [
+   "KR"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Which Korean king created the Hangul alphabet in the 1440s?",
+   "sv": "Vilken koreansk kung skapade alfabetet hangul på 1440-talet?"
+  },
+  "a": {
+   "en": [
+    "Sejong the Great",
+    "Gwanggaeto",
+    "Taejo",
+    "Jumong"
+   ],
+   "sv": [
+    "Sejong den store",
+    "Gwanggaeto",
+    "Taejo",
+    "Jumong"
+   ]
+  },
+  "fact": {
+   "en": "King Sejong wanted ordinary people to read. Hangul is so logical it's said a wise person can learn it in a morning.",
+   "sv": "Kung Sejong ville att vanligt folk skulle kunna läsa. Hangul är så logiskt att det sägs att en klok person kan lära sig det på en förmiddag."
+  }
+ },
+ {
+  "id": "kr_taekwondo",
+  "cat": "sport",
+  "strict": false,
+  "countries": [
+   "KR"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "The martial art taekwondo comes from which country?",
+   "sv": "Kampsporten taekwondo kommer från vilket land?"
+  },
+  "a": {
+   "en": [
+    "South Korea",
+    "Japan",
+    "China",
+    "Thailand"
+   ],
+   "sv": [
+    "Sydkorea",
+    "Japan",
+    "Kina",
+    "Thailand"
+   ]
+  },
+  "fact": {
+   "en": "Taekwondo, famous for high kicks, became a full Olympic sport in 2000.",
+   "sv": "Taekwondo, känt för höga sparkar, blev olympisk gren fullt ut år 2000."
+  }
+ },
+ {
+  "id": "in_taj",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "IN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "In which country is the Taj Mahal?",
+   "sv": "I vilket land ligger Taj Mahal?"
+  },
+  "a": {
+   "en": [
+    "India",
+    "Pakistan",
+    "Iran",
+    "Turkey"
+   ],
+   "sv": [
+    "Indien",
+    "Pakistan",
+    "Iran",
+    "Turkiet"
+   ]
+  },
+  "fact": {
+   "en": "Emperor Shah Jahan built it in Agra as a tomb for his wife Mumtaz Mahal. The white marble changes colour with the light.",
+   "sv": "Kejsar Shah Jahan byggde det i Agra som grav åt sin hustru Mumtaz Mahal. Den vita marmorn skiftar färg med ljuset."
+  },
+  "lat": 27.18,
+  "lon": 78.04
+ },
+ {
+  "id": "in_ganges",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "IN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which river is sacred to Hindus in India?",
+   "sv": "Vilken flod är helig för hinduer i Indien?"
+  },
+  "a": {
+   "en": [
+    "The Ganges",
+    "The Nile",
+    "The Amazon",
+    "The Yangtze"
+   ],
+   "sv": [
+    "Ganges",
+    "Nilen",
+    "Amazonfloden",
+    "Yangtze"
+   ]
+  },
+  "fact": {
+   "en": "The Ganges flows from the Himalayas to the Bay of Bengal. Pilgrims bathe in it at Varanasi, one of the world's oldest inhabited cities.",
+   "sv": "Ganges rinner från Himalaya till Bengaliska viken. Pilgrimer badar i den i Varanasi, en av världens äldsta bebodda städer."
+  },
+  "lat": 25.32,
+  "lon": 83.01
+ },
+ {
+  "id": "in_bollywood",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "IN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "'Bollywood', one of the world's biggest film industries, is based in which city?",
+   "sv": "'Bollywood', en av världens största filmindustrier, har sin bas i vilken stad?"
+  },
+  "a": {
+   "en": [
+    "Mumbai",
+    "New Delhi",
+    "Kolkata",
+    "Chennai"
+   ],
+   "sv": [
+    "Mumbai",
+    "New Delhi",
+    "Kolkata",
+    "Chennai"
+   ]
+  },
+  "fact": {
+   "en": "The name blends Bombay (Mumbai's old name) and Hollywood. India produces more films per year than any other country.",
+   "sv": "Namnet kombinerar Bombay (Mumbais gamla namn) och Hollywood. Indien producerar fler filmer per år än något annat land."
+  },
+  "lat": 19.08,
+  "lon": 72.88
+ },
+ {
+  "id": "in_currency",
+  "cat": "currency",
+  "strict": false,
+  "countries": [
+   "IN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the currency of India?",
+   "sv": "Vilken valuta har Indien?"
+  },
+  "a": {
+   "en": [
+    "Rupee",
+    "Rand",
+    "Real",
+    "Riyal"
+   ],
+   "sv": [
+    "Rupie",
+    "Rand",
+    "Real",
+    "Rial"
+   ]
+  },
+  "fact": {
+   "en": "The rupee is also used (in different versions) in Pakistan, Nepal and Sri Lanka.",
+   "sv": "Rupien finns också (i olika varianter) i Pakistan, Nepal och Sri Lanka."
+  }
+ },
+ {
+  "id": "in_lions",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "IN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Apart from Africa, where do wild lions still live?",
+   "sv": "Var lever vilda lejon fortfarande, förutom i Afrika?"
+  },
+  "a": {
+   "en": [
+    "In India's Gir Forest",
+    "In Spain's mountains",
+    "In Australia's Outback",
+    "In Brazil's rainforest"
+   ],
+   "sv": [
+    "I Indiens Girskog",
+    "I Spaniens berg",
+    "I Australiens Outback",
+    "I Brasiliens regnskog"
+   ]
+  },
+  "fact": {
+   "en": "Asiatic lions survive only in and around Gir in Gujarat. Their numbers have grown from a few dozen to several hundred.",
+   "sv": "Asiatiska lejon finns bara kvar i och runt Gir i Gujarat. Antalet har ökat från några tiotal till flera hundra."
+  },
+  "lat": 21.12,
+  "lon": 70.82
+ },
+ {
+  "id": "in_holi",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "IN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "During which Indian festival do people throw coloured powder at each other?",
+   "sv": "Under vilken indisk högtid kastar folk färgpulver på varandra?"
+  },
+  "a": {
+   "en": [
+    "Holi",
+    "Diwali",
+    "Ramadan",
+    "Chinese New Year"
+   ],
+   "sv": [
+    "Holi",
+    "Diwali",
+    "Ramadan",
+    "Kinesiskt nyår"
+   ]
+  },
+  "fact": {
+   "en": "Holi celebrates spring and the victory of good over evil. Diwali is the festival of lights.",
+   "sv": "Holi firar våren och det godas seger över det onda. Diwali är ljusens högtid."
+  }
+ },
+ {
+  "id": "np_everest_border",
+  "cat": "borders",
+  "strict": true,
+  "countries": [
+   "NP",
+   "CN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Mount Everest sits on the border between Nepal and which other country?",
+   "sv": "Mount Everest ligger på gränsen mellan Nepal och vilket annat land?"
+  },
+  "a": {
+   "en": [
+    "China (Tibet)",
+    "India",
+    "Bhutan",
+    "Pakistan"
+   ],
+   "sv": [
+    "Kina (Tibet)",
+    "Indien",
+    "Bhutan",
+    "Pakistan"
+   ]
+  },
+  "fact": {
+   "en": "Climbers go up either from Nepal's south side or Tibet's north side. In Nepali it's called Sagarmatha.",
+   "sv": "Klättrare går upp antingen från Nepals sydsida eller från Tibets nordsida. På nepali heter berget Sagarmatha."
+  },
+  "lat": 27.99,
+  "lon": 86.93
+ },
+ {
+  "id": "pk_k2",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "PK",
+   "CN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "K2, the world's second highest mountain, is on the border of China and which country?",
+   "sv": "K2, världens näst högsta berg, ligger på gränsen mellan Kina och vilket land?"
+  },
+  "a": {
+   "en": [
+    "Pakistan",
+    "Nepal",
+    "India",
+    "Afghanistan"
+   ],
+   "sv": [
+    "Pakistan",
+    "Nepal",
+    "Indien",
+    "Afghanistan"
+   ]
+  },
+  "fact": {
+   "en": "K2 is about {m:8611}. Its name is just a surveyor's label – peak 2 in the Karakoram range – and it's known as 'the Savage Mountain'.",
+   "sv": "K2 är cirka {m:8611}. Namnet är bara en lantmätarbeteckning – topp 2 i Karakoram – och berget kallas 'det vilda berget'."
+  },
+  "lat": 35.88,
+  "lon": 76.51
+ },
+ {
+  "id": "np_flag",
+  "cat": "flags",
+  "strict": false,
+  "countries": [
+   "NP"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is unique about the flag of Nepal?",
+   "sv": "Vad är unikt med Nepals flagga?"
+  },
+  "a": {
+   "en": [
+    "It is not rectangular",
+    "It has no colours",
+    "It is round",
+    "It changes every year"
+   ],
+   "sv": [
+    "Den är inte rektangulär",
+    "Den saknar färger",
+    "Den är rund",
+    "Den byts varje år"
+   ]
+  },
+  "fact": {
+   "en": "Nepal's flag is two stacked triangles – the only non-rectangular national flag. Its constitution explains exactly how to draw it.",
+   "sv": "Nepals flagga består av två trianglar ovanpå varandra – den enda icke-rektangulära nationsflaggan. Grundlagen förklarar exakt hur den ska ritas."
+  }
+ },
+ {
+  "id": "bt_happiness",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "BT"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which country measures 'Gross National Happiness' instead of only economic growth?",
+   "sv": "Vilket land mäter 'bruttonationallycka' i stället för bara ekonomisk tillväxt?"
+  },
+  "a": {
+   "en": [
+    "Bhutan",
+    "Denmark",
+    "Costa Rica",
+    "New Zealand"
+   ],
+   "sv": [
+    "Bhutan",
+    "Danmark",
+    "Costa Rica",
+    "Nya Zeeland"
+   ]
+  },
+  "fact": {
+   "en": "The idea came from Bhutan's fourth king in the 1970s. Bhutan is also carbon negative – its forests absorb more CO₂ than it emits.",
+   "sv": "Idén kom från Bhutans fjärde kung på 1970-talet. Bhutan är också koldioxidnegativt – skogarna tar upp mer CO₂ än landet släpper ut."
+  },
+  "lat": 27.47,
+  "lon": 89.64
+ },
+ {
+  "id": "lk_tea",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "LK"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Ceylon tea comes from which island country?",
+   "sv": "Ceylonte kommer från vilket önation?"
+  },
+  "a": {
+   "en": [
+    "Sri Lanka",
+    "Taiwan",
+    "Japan",
+    "Madagascar"
+   ],
+   "sv": [
+    "Sri Lanka",
+    "Taiwan",
+    "Japan",
+    "Madagaskar"
+   ]
+  },
+  "fact": {
+   "en": "Sri Lanka was called Ceylon until 1972. Tea replaced coffee there after a disease wiped out the coffee plantations in the 1870s.",
+   "sv": "Sri Lanka hette Ceylon fram till 1972. Te ersatte kaffe där efter att en sjukdom utplånat kaffeplantagerna på 1870-talet."
+  }
+ },
+ {
+  "id": "mn_genghis",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "MN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Genghis Khan founded the largest contiguous land empire in history. Where was he from?",
+   "sv": "Djingis khan grundade historiens största sammanhängande landimperium. Varifrån kom han?"
+  },
+  "a": {
+   "en": [
+    "Mongolia",
+    "Turkey",
+    "Persia",
+    "China"
+   ],
+   "sv": [
+    "Mongoliet",
+    "Turkiet",
+    "Persien",
+    "Kina"
+   ]
+  },
+  "fact": {
+   "en": "The Mongol Empire stretched from Korea to Hungary. Mongolia has a {m:40} tall stainless-steel statue of him on horseback.",
+   "sv": "Mongolväldet sträckte sig från Korea till Ungern. I Mongoliet finns en {m:40} hög staty av honom till häst i rostfritt stål."
+  },
+  "lat": 47.81,
+  "lon": 107.53
+ },
+ {
+  "id": "mn_gobi",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "MN",
+   "CN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which large desert covers parts of Mongolia and northern China?",
+   "sv": "Vilken stor öken täcker delar av Mongoliet och norra Kina?"
+  },
+  "a": {
+   "en": [
+    "The Gobi",
+    "The Sahara",
+    "The Kalahari",
+    "The Atacama"
+   ],
+   "sv": [
+    "Gobi",
+    "Sahara",
+    "Kalahari",
+    "Atacama"
+   ]
+  },
+  "fact": {
+   "en": "The Gobi is a cold desert – winters can drop below {c:-40}. The first dinosaur eggs ever identified were found here in the 1920s.",
+   "sv": "Gobi är en kall öken – vintrarna kan gå under {c:-40}. De första dinosaurieägg man identifierade hittades här på 1920-talet."
+  },
+  "lat": 42.5,
+  "lon": 103.0
+ },
+ {
+  "id": "uz_samarkand",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "UZ"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Central Asia"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Samarkand, a great city on the ancient Silk Road, is in which country today?",
+   "sv": "Samarkand, en stor stad längs den forna Sidenvägen, ligger i vilket land i dag?"
+  },
+  "a": {
+   "en": [
+    "Uzbekistan",
+    "Iran",
+    "Turkey",
+    "Afghanistan"
+   ],
+   "sv": [
+    "Uzbekistan",
+    "Iran",
+    "Turkiet",
+    "Afghanistan"
+   ]
+  },
+  "fact": {
+   "en": "Its Registan square with blue-tiled madrasas is one of the most spectacular sights in Central Asia.",
+   "sv": "Registantorget med sina blåkaklade medresor är en av Centralasiens mest spektakulära platser."
+  },
+  "lat": 39.65,
+  "lon": 66.97
+ },
+ {
+  "id": "kz_baikonur",
+  "cat": "science",
+  "strict": false,
+  "countries": [
+   "KZ"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Central Asia"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "The Baikonur Cosmodrome, from where Yuri Gagarin flew into space, is in which country?",
+   "sv": "Kosmodromen Bajkonur, där Jurij Gagarin sköts upp i rymden, ligger i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Kazakhstan",
+    "Russia",
+    "Ukraine",
+    "Mongolia"
+   ],
+   "sv": [
+    "Kazakstan",
+    "Ryssland",
+    "Ukraina",
+    "Mongoliet"
+   ]
+  },
+  "fact": {
+   "en": "Gagarin launched from Baikonur in 1961. Russia still leases the site from Kazakhstan.",
+   "sv": "Gagarin sköts upp från Bajkonur 1961. Ryssland hyr fortfarande området av Kazakstan."
+  },
+  "lat": 45.96,
+  "lon": 63.31
+ },
+ {
+  "id": "tm_door_hell",
+  "cat": "oddities",
+  "strict": true,
+  "countries": [
+   "TM"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Central Asia"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "The burning gas crater nicknamed 'the Door to Hell' is in which country?",
+   "sv": "Den brinnande gaskratern som kallas 'Helvetets port' ligger i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Turkmenistan",
+    "Iran",
+    "Azerbaijan",
+    "Kazakhstan"
+   ],
+   "sv": [
+    "Turkmenistan",
+    "Iran",
+    "Azerbajdzjan",
+    "Kazakstan"
+   ]
+  },
+  "fact": {
+   "en": "The Darvaza crater is about {m:70} wide and has been burning for decades since gas was set alight, reportedly in 1971.",
+   "sv": "Darvazakratern är cirka {m:70} bred och har brunnit i årtionden sedan gasen antändes, enligt uppgift 1971."
+  },
+  "lat": 40.25,
+  "lon": 58.44
+ },
+ {
+  "id": "aral_sea",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "KZ",
+   "UZ"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Central Asia"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which once-huge Asian lake has mostly dried up because its rivers were diverted for cotton farming?",
+   "sv": "Vilken en gång enorm asiatisk sjö har till stor del torkat ut eftersom floderna leddes om till bomullsodling?"
+  },
+  "a": {
+   "en": [
+    "The Aral Sea",
+    "Lake Baikal",
+    "The Caspian Sea",
+    "Lake Balkhash"
+   ],
+   "sv": [
+    "Aralsjön",
+    "Bajkalsjön",
+    "Kaspiska havet",
+    "Balchasjsjön"
+   ]
+  },
+  "fact": {
+   "en": "Once the world's fourth-largest lake, the Aral Sea shrank dramatically from the 1960s – rusting ships now sit in the desert.",
+   "sv": "Aralsjön var en gång världens fjärde största sjö men krympte dramatiskt från 1960-talet – rostiga fartyg står nu i öknen."
+  },
+  "lat": 45.0,
+  "lon": 60.0
+ },
+ {
+  "id": "th_never_colonised",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "TH"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which Southeast Asian country was never colonised by a European power?",
+   "sv": "Vilket land i Sydostasien koloniserades aldrig av en europeisk makt?"
+  },
+  "a": {
+   "en": [
+    "Thailand",
+    "Vietnam",
+    "Malaysia",
+    "Indonesia"
+   ],
+   "sv": [
+    "Thailand",
+    "Vietnam",
+    "Malaysia",
+    "Indonesien"
+   ]
+  },
+  "fact": {
+   "en": "Thailand (then Siam) acted as a buffer between British Burma and French Indochina. 'Thai' means 'free'.",
+   "sv": "Thailand (då Siam) fungerade som buffert mellan brittiska Burma och franska Indokina. 'Thai' betyder 'fri'."
+  }
+ }
+]

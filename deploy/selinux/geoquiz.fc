@@ -1,0 +1,6 @@
+/usr/local/bin/geoquiz	--	gen_context(system_u:object_r:geoquiz_exec_t,s0)
+/usr/bin/geoquiz	--	gen_context(system_u:object_r:geoquiz_exec_t,s0)
+
+/etc/geoquiz(/.*)?		gen_context(system_u:object_r:geoquiz_etc_t,s0)
+
+/var/lib/geoquiz(/.*)?		gen_context(system_u:object_r:geoquiz_var_lib_t,s0)

@@ -1,0 +1,1066 @@
+[
+  {
+    "id": "kottbullar",
+    "name": {
+      "en": "Swedish meatballs",
+      "sv": "Köttbullar"
+    },
+    "wiki": "Swedish meatballs",
+    "country": "SE",
+    "fame": 1,
+    "fact": {
+      "en": "Served with lingonberries, mashed potatoes and cream sauce — and the recipe may have been brought home from Turkey by King Charles XII.",
+      "sv": "Serveras med lingon, potatismos och gräddsås – och receptet kan ha tagits hem från Turkiet av Karl XII."
+    }
+  },
+  {
+    "id": "surstromming",
+    "name": {
+      "en": "Surströmming",
+      "sv": "Surströmming"
+    },
+    "wiki": "Surströmming",
+    "country": "SE",
+    "fame": 2,
+    "fact": {
+      "en": "This fermented Baltic herring smells so powerful that some airlines ban the bulging cans.",
+      "sv": "Den jästa östersjöströmmingen luktar så starkt att vissa flygbolag förbjuder de bombade burkarna."
+    }
+  },
+  {
+    "id": "kanelbulle",
+    "name": {
+      "en": "Cinnamon bun",
+      "sv": "Kanelbulle"
+    },
+    "wiki": "Cinnamon roll",
+    "country": "SE",
+    "fame": 1,
+    "fact": {
+      "en": "It has its own celebration day every year on 4 October.",
+      "sv": "Den har en egen temadag varje år den 4 oktober."
+    }
+  },
+  {
+    "id": "prinsesstarta",
+    "name": {
+      "en": "Princess cake",
+      "sv": "Prinsesstårta"
+    },
+    "wiki": "Princess cake",
+    "country": "SE",
+    "fame": 2,
+    "fact": {
+      "en": "The green marzipan dome got its name because three young princesses loved it.",
+      "sv": "Den gröna marsipankupolen fick sitt namn för att tre unga prinsessor älskade den."
+    }
+  },
+  {
+    "id": "smorgastarta",
+    "name": {
+      "en": "Sandwich cake",
+      "sv": "Smörgåstårta"
+    },
+    "wiki": "Smörgåstårta",
+    "country": "SE",
+    "fame": 2,
+    "fact": {
+      "en": "It looks like a cream cake, but it is a savoury 'sandwich cake' layered with shrimp, egg and mayonnaise.",
+      "sv": "Den ser ut som en gräddtårta men är en salt tårta av bröd i lager med räkor, ägg och majonnäs."
+    }
+  },
+  {
+    "id": "janssons_frestelse",
+    "name": {
+      "en": "Jansson's temptation",
+      "sv": "Janssons frestelse"
+    },
+    "wiki": "Janssons frestelse",
+    "country": "SE",
+    "fame": 2,
+    "fact": {
+      "en": "It is made with sprats, even though English recipes often say 'anchovies' by mistake.",
+      "sv": "Den görs på skarpsill, även om engelska recept ofta felaktigt säger 'anchovies'."
+    }
+  },
+  {
+    "id": "semla",
+    "name": {
+      "en": "Semla",
+      "sv": "Semla"
+    },
+    "wiki": "Semla",
+    "country": "SE",
+    "fame": 2,
+    "fact": {
+      "en": "A king is said to have died in 1771 after a huge feast finished off with 14 of these cream buns.",
+      "sv": "En kung sägs ha dött 1771 efter en stor festmåltid som avslutades med 14 semlor."
+    }
+  },
+  {
+    "id": "gravlax",
+    "name": {
+      "en": "Gravlax",
+      "sv": "Gravlax"
+    },
+    "wiki": "Gravlax",
+    "country": "SE",
+    "fame": 2,
+    "fact": {
+      "en": "Its name means 'grave salmon', from the medieval habit of curing fish by burying it in sand.",
+      "sv": "Namnet kommer från den medeltida vanan att 'grava' ner fisken i sanden för att konservera den."
+    }
+  },
+  {
+    "id": "knackebrod",
+    "name": {
+      "en": "Crispbread",
+      "sv": "Knäckebröd"
+    },
+    "wiki": "Crispbread",
+    "country": "SE",
+    "fame": 2,
+    "fact": {
+      "en": "It was traditionally baked with a hole in the middle so it could be stored on a pole under the ceiling.",
+      "sv": "Det bakades traditionellt med ett hål i mitten så att det kunde förvaras på en stång under taket."
+    }
+  },
+  {
+    "id": "lutefisk",
+    "name": {
+      "en": "Lutefisk",
+      "sv": "Lutfisk"
+    },
+    "wiki": "Lutefisk",
+    "country": "NO",
+    "fame": 2,
+    "fact": {
+      "en": "Dried cod is soaked in lye until it becomes wobbly and jelly-like.",
+      "sv": "Torkad torsk läggs i lut tills den blir darrig och geléaktig."
+    }
+  },
+  {
+    "id": "brunost",
+    "name": {
+      "en": "Brown cheese",
+      "sv": "Brunost"
+    },
+    "wiki": "Brunost",
+    "country": "NO",
+    "fame": 2,
+    "fact": {
+      "en": "In 2013 a lorry carrying 27 tonnes of this caramel-coloured cheese caught fire and burned for days in a tunnel.",
+      "sv": "År 2013 fattade en lastbil med 27 ton av den karamellfärgade osten eld och brann i flera dagar i en tunnel."
+    }
+  },
+  {
+    "id": "smorrebrod",
+    "name": {
+      "en": "Smørrebrød",
+      "sv": "Smørrebrød"
+    },
+    "wiki": "Smørrebrød",
+    "country": "DK",
+    "fame": 2,
+    "fact": {
+      "en": "These open sandwiches on rye bread are eaten with a knife and fork.",
+      "sv": "De öppna smörgåsarna på rågbröd äts med kniv och gaffel."
+    }
+  },
+  {
+    "id": "karelian_pasty",
+    "name": {
+      "en": "Karelian pasty",
+      "sv": "Karelsk pirog"
+    },
+    "wiki": "Karelian pasty",
+    "country": "FI",
+    "fame": 3,
+    "fact": {
+      "en": "These rye pastries filled with rice porridge are traditionally topped with 'egg butter'.",
+      "sv": "De här rågpirogerna fyllda med risgrynsgröt toppas traditionellt med äggsmör."
+    }
+  },
+  {
+    "id": "hakarl",
+    "name": {
+      "en": "Hákarl",
+      "sv": "Hákarl"
+    },
+    "wiki": "Hákarl",
+    "country": "IS",
+    "fame": 3,
+    "fact": {
+      "en": "This fermented shark meat is hung to dry for months and smells strongly of ammonia.",
+      "sv": "Det jästa hajköttet hängs på tork i månader och luktar starkt av ammoniak."
+    }
+  },
+  {
+    "id": "sushi",
+    "name": {
+      "en": "Sushi",
+      "sv": "Sushi"
+    },
+    "wiki": "Sushi",
+    "country": "JP",
+    "fame": 1,
+    "fact": {
+      "en": "It began as a way of preserving fish in fermented rice — the rice used to be thrown away.",
+      "sv": "Det började som ett sätt att konservera fisk i jäst ris – och riset brukade kastas bort."
+    }
+  },
+  {
+    "id": "ramen",
+    "name": {
+      "en": "Ramen",
+      "sv": "Ramen"
+    },
+    "wiki": "Ramen",
+    "country": "JP",
+    "fame": 1,
+    "fact": {
+      "en": "The instant version was invented in 1958 by Momofuku Ando.",
+      "sv": "Snabbversionen uppfanns 1958 av Momofuku Ando."
+    }
+  },
+  {
+    "id": "paella",
+    "name": {
+      "en": "Paella",
+      "sv": "Paella"
+    },
+    "wiki": "Paella",
+    "country": "ES",
+    "fame": 1,
+    "fact": {
+      "en": "The original Valencian version uses rabbit, chicken and sometimes snails — not seafood.",
+      "sv": "Originalet från Valencia innehåller kanin, kyckling och ibland sniglar – inte skaldjur."
+    }
+  },
+  {
+    "id": "tortilla_espanola",
+    "name": {
+      "en": "Spanish omelette",
+      "sv": "Spansk tortilla"
+    },
+    "wiki": "Spanish omelette",
+    "country": "ES",
+    "fame": 2,
+    "fact": {
+      "en": "People argue passionately about whether it should contain onion.",
+      "sv": "Folk grälar passionerat om huruvida den ska innehålla lök."
+    }
+  },
+  {
+    "id": "gazpacho",
+    "name": {
+      "en": "Gazpacho",
+      "sv": "Gazpacho"
+    },
+    "wiki": "Gazpacho",
+    "country": "ES",
+    "fame": 2,
+    "fact": {
+      "en": "This tomato soup is served ice-cold — perfect for scorching Andalusian summers.",
+      "sv": "Tomatsoppan serveras iskall – perfekt för stekheta andalusiska somrar."
+    }
+  },
+  {
+    "id": "neapolitan_pizza",
+    "name": {
+      "en": "Pizza Margherita",
+      "sv": "Pizza Margherita"
+    },
+    "wiki": "Neapolitan pizza",
+    "country": "IT",
+    "fame": 1,
+    "fact": {
+      "en": "The Margherita is said to be named after a queen, with toppings in the colours of the flag.",
+      "sv": "Margherita sägs vara uppkallad efter en drottning, med fyllning i flaggans färger."
+    }
+  },
+  {
+    "id": "carbonara",
+    "name": {
+      "en": "Carbonara",
+      "sv": "Carbonara"
+    },
+    "wiki": "Carbonara",
+    "country": "IT",
+    "fame": 2,
+    "fact": {
+      "en": "Purists insist it contains no cream at all — just egg, cheese, cured pork and black pepper.",
+      "sv": "Purister hävdar att den inte ska innehålla någon grädde alls – bara ägg, ost, lufttorkat fläsk och svartpeppar."
+    }
+  },
+  {
+    "id": "gelato",
+    "name": {
+      "en": "Gelato",
+      "sv": "Gelato"
+    },
+    "wiki": "Gelato",
+    "country": "IT",
+    "fame": 1,
+    "fact": {
+      "en": "It contains less air than ordinary ice cream, which makes it denser and creamier.",
+      "sv": "Den innehåller mindre luft än vanlig glass, vilket gör den kompaktare och krämigare."
+    }
+  },
+  {
+    "id": "croissant",
+    "name": {
+      "en": "Croissant",
+      "sv": "Croissant"
+    },
+    "wiki": "Croissant",
+    "country": "FR",
+    "fame": 1,
+    "fact": {
+      "en": "This flaky icon descends from the Austrian kipferl.",
+      "sv": "Den flagniga ikonen härstammar från det österrikiska kipferl-bakverket."
+    }
+  },
+  {
+    "id": "escargot",
+    "name": {
+      "en": "Escargot",
+      "sv": "Vinbergssnäckor"
+    },
+    "wiki": "Escargot",
+    "country": "FR",
+    "fame": 2,
+    "fact": {
+      "en": "These snails are usually baked in their shells with garlic and parsley butter.",
+      "sv": "Snäckorna gräddas oftast i skalet med vitlöks- och persiljesmör."
+    }
+  },
+  {
+    "id": "poutine",
+    "name": {
+      "en": "Poutine",
+      "sv": "Poutine"
+    },
+    "wiki": "Poutine",
+    "country": "CA",
+    "fame": 2,
+    "fact": {
+      "en": "Fries, gravy and cheese curds — and the curds should squeak when you bite them.",
+      "sv": "Pommes frites, sås och ostbitar – och osten ska gnissla när man biter i den."
+    }
+  },
+  {
+    "id": "hamburger",
+    "name": {
+      "en": "Hamburger",
+      "sv": "Hamburgare"
+    },
+    "wiki": "Hamburger",
+    "country": "US",
+    "fame": 1,
+    "fact": {
+      "en": "Its name comes from a German port city, not from ham.",
+      "sv": "Namnet kommer från en tysk hamnstad, inte från skinka."
+    }
+  },
+  {
+    "id": "clam_chowder",
+    "name": {
+      "en": "Clam chowder",
+      "sv": "Musselsoppa (clam chowder)"
+    },
+    "wiki": "Clam chowder",
+    "country": "US",
+    "fame": 3,
+    "fact": {
+      "en": "In 1939 a bill was proposed in Maine to ban tomatoes from it.",
+      "sv": "År 1939 lades ett lagförslag fram i Maine om att förbjuda tomater i den."
+    }
+  },
+  {
+    "id": "tacos",
+    "name": {
+      "en": "Tacos",
+      "sv": "Tacos"
+    },
+    "wiki": "Taco",
+    "country": "MX",
+    "fame": 1,
+    "fact": {
+      "en": "Tacos al pastor were inspired by the shawarma brought by Lebanese immigrants.",
+      "sv": "Tacos al pastor inspirerades av den shawarma som libanesiska invandrare tog med sig."
+    }
+  },
+  {
+    "id": "guacamole",
+    "name": {
+      "en": "Guacamole",
+      "sv": "Guacamole"
+    },
+    "wiki": "Guacamole",
+    "country": "MX",
+    "fame": 2,
+    "fact": {
+      "en": "The Aztecs were already mashing avocados into it more than 500 years ago.",
+      "sv": "Aztekerna mosade avokado till den för över 500 år sedan."
+    }
+  },
+  {
+    "id": "tequila",
+    "name": {
+      "en": "Tequila",
+      "sv": "Tequila"
+    },
+    "wiki": "Tequila",
+    "country": "MX",
+    "fame": 1,
+    "fact": {
+      "en": "It must be made from blue agave, a plant that takes up to eight years to mature.",
+      "sv": "Den måste göras på blå agave, en växt som kan ta upp till åtta år att mogna."
+    }
+  },
+  {
+    "id": "pho",
+    "name": {
+      "en": "Phở",
+      "sv": "Pho"
+    },
+    "wiki": "Pho",
+    "country": "VN",
+    "fame": 1,
+    "fact": {
+      "en": "This fragrant noodle soup is a classic breakfast dish.",
+      "sv": "Den doftande nudelsoppan är en klassisk frukosträtt."
+    }
+  },
+  {
+    "id": "haggis",
+    "name": {
+      "en": "Haggis",
+      "sv": "Haggis"
+    },
+    "wiki": "Haggis",
+    "country": "GB",
+    "fame": 2,
+    "fact": {
+      "en": "A popular joke claims it is a small wild animal with shorter legs on one side for running around hills.",
+      "sv": "Ett populärt skämt påstår att det är ett litet vilt djur med kortare ben på ena sidan för att springa runt kullar."
+    }
+  },
+  {
+    "id": "fish_and_chips",
+    "name": {
+      "en": "Fish and chips",
+      "sv": "Fish and chips"
+    },
+    "wiki": "Fish and chips",
+    "country": "GB",
+    "fame": 1,
+    "fact": {
+      "en": "During World War II it was one of the few foods that was never rationed.",
+      "sv": "Under andra världskriget var det en av få maträtter som aldrig ransonerades."
+    }
+  },
+  {
+    "id": "pierogi",
+    "name": {
+      "en": "Pierogi",
+      "sv": "Pierogi"
+    },
+    "wiki": "Pierogi",
+    "country": "PL",
+    "fame": 2,
+    "fact": {
+      "en": "These dumplings are so loved that 'Saint Hyacinth and his pierogi!' is a common exclamation.",
+      "sv": "Dumplingarna är så älskade att 'Helige Hyacinth och hans pierogi!' är ett vanligt utrop."
+    }
+  },
+  {
+    "id": "feijoada",
+    "name": {
+      "en": "Feijoada",
+      "sv": "Feijoada"
+    },
+    "wiki": "Feijoada",
+    "country": "BR",
+    "fame": 2,
+    "fact": {
+      "en": "This black bean and pork stew is traditionally eaten on Wednesdays and Saturdays.",
+      "sv": "Grytan med svarta bönor och fläsk äts traditionellt på onsdagar och lördagar."
+    }
+  },
+  {
+    "id": "ceviche",
+    "name": {
+      "en": "Ceviche",
+      "sv": "Ceviche"
+    },
+    "wiki": "Ceviche",
+    "country": "PE",
+    "fame": 2,
+    "fact": {
+      "en": "The raw fish isn't cooked with heat — lime juice 'cooks' it.",
+      "sv": "Den råa fisken tillagas inte med värme – limejuicen 'kokar' den."
+    }
+  },
+  {
+    "id": "kimchi",
+    "name": {
+      "en": "Kimchi",
+      "sv": "Kimchi"
+    },
+    "wiki": "Kimchi",
+    "country": "KR",
+    "fame": 1,
+    "fact": {
+      "en": "A specially developed version was taken into space by the country's first astronaut.",
+      "sv": "En specialutvecklad version följde med landets första astronaut ut i rymden."
+    }
+  },
+  {
+    "id": "bibimbap",
+    "name": {
+      "en": "Bibimbap",
+      "sv": "Bibimbap"
+    },
+    "wiki": "Bibimbap",
+    "country": "KR",
+    "fame": 2,
+    "fact": {
+      "en": "Its name simply means 'mixed rice'.",
+      "sv": "Namnet betyder helt enkelt 'blandat ris'."
+    }
+  },
+  {
+    "id": "goulash",
+    "name": {
+      "en": "Goulash",
+      "sv": "Gulasch"
+    },
+    "wiki": "Goulash",
+    "country": "HU",
+    "fame": 2,
+    "fact": {
+      "en": "Its name comes from the word for cattle herdsmen, who cooked it in kettles over open fires.",
+      "sv": "Namnet kommer från ordet för boskapsherdar, som kokade den i kittlar över öppen eld."
+    }
+  },
+  {
+    "id": "wiener_schnitzel",
+    "name": {
+      "en": "Wiener schnitzel",
+      "sv": "Wienerschnitzel"
+    },
+    "wiki": "Wiener schnitzel",
+    "country": "AT",
+    "fame": 1,
+    "fact": {
+      "en": "By law, only a schnitzel made from veal may carry the name.",
+      "sv": "Enligt lag får bara en schnitzel gjord på kalv bära namnet."
+    }
+  },
+  {
+    "id": "sachertorte",
+    "name": {
+      "en": "Sachertorte",
+      "sv": "Sachertårta"
+    },
+    "wiki": "Sachertorte",
+    "country": "AT",
+    "fame": 2,
+    "fact": {
+      "en": "Two famous cafés fought in court for years over who could sell the 'original' version of this chocolate cake.",
+      "sv": "Två berömda kaféer stred i domstol i flera år om vem som fick sälja 'originalet' av chokladtårtan."
+    }
+  },
+  {
+    "id": "currywurst",
+    "name": {
+      "en": "Currywurst",
+      "sv": "Currywurst"
+    },
+    "wiki": "Currywurst",
+    "country": "DE",
+    "fame": 2,
+    "fact": {
+      "en": "This sausage with curry ketchup has its own museum, and around 800 million are eaten every year.",
+      "sv": "Korven med currykechup har haft ett eget museum, och omkring 800 miljoner äts varje år."
+    }
+  },
+  {
+    "id": "pretzel",
+    "name": {
+      "en": "Pretzel",
+      "sv": "Bretzel"
+    },
+    "wiki": "Pretzel",
+    "country": "DE",
+    "fame": 2,
+    "fact": {
+      "en": "Its twisted shape is said to imitate arms crossed in prayer.",
+      "sv": "Den vridna formen sägs föreställa armar korslagda i bön."
+    }
+  },
+  {
+    "id": "moussaka",
+    "name": {
+      "en": "Moussaka",
+      "sv": "Moussaka"
+    },
+    "wiki": "Moussaka",
+    "country": "GR",
+    "fame": 2,
+    "fact": {
+      "en": "The famous version with a thick béchamel topping was popularised by a chef in the 1920s.",
+      "sv": "Den kända versionen med tjockt béchamellock gjordes populär av en kock på 1920-talet."
+    }
+  },
+  {
+    "id": "baklava",
+    "name": {
+      "en": "Baklava",
+      "sv": "Baklava"
+    },
+    "wiki": "Baklava",
+    "country": "TR",
+    "fame": 2,
+    "fact": {
+      "en": "Some versions have more than 40 paper-thin layers of pastry.",
+      "sv": "Vissa varianter har över 40 papperstunna lager deg."
+    }
+  },
+  {
+    "id": "doner_kebab",
+    "name": {
+      "en": "Döner kebab",
+      "sv": "Döner kebab"
+    },
+    "wiki": "Doner kebab",
+    "country": "TR",
+    "fame": 1,
+    "fact": {
+      "en": "The meat roasts on a vertical spit — 'döner' means 'turning'.",
+      "sv": "Köttet grillas på ett lodrätt spett – 'döner' betyder 'som snurrar'."
+    }
+  },
+  {
+    "id": "couscous",
+    "name": {
+      "en": "Couscous",
+      "sv": "Couscous"
+    },
+    "wiki": "Couscous",
+    "country": "MA",
+    "fame": 2,
+    "fact": {
+      "en": "In 2020 it was added to UNESCO's list of intangible cultural heritage.",
+      "sv": "År 2020 hamnade den på Unescos lista över immateriellt kulturarv."
+    }
+  },
+  {
+    "id": "tajine",
+    "name": {
+      "en": "Tagine",
+      "sv": "Tagine"
+    },
+    "wiki": "Tajine",
+    "country": "MA",
+    "fame": 2,
+    "fact": {
+      "en": "The stew is named after the cone-shaped clay pot it is cooked in.",
+      "sv": "Grytan har fått sitt namn efter den kägelformade lerkruka den tillagas i."
+    }
+  },
+  {
+    "id": "jollof_rice",
+    "name": {
+      "en": "Jollof rice",
+      "sv": "Jollofris"
+    },
+    "wiki": "Jollof rice",
+    "country": "SN",
+    "fame": 2,
+    "fact": {
+      "en": "West African neighbours hold a famous friendly rivalry over who makes the best version.",
+      "sv": "Västafrikanska grannländer har en berömd vänskaplig rivalitet om vem som lagar den bästa varianten."
+    }
+  },
+  {
+    "id": "bobotie",
+    "name": {
+      "en": "Bobotie",
+      "sv": "Bobotie"
+    },
+    "wiki": "Bobotie",
+    "country": "ZA",
+    "fame": 3,
+    "fact": {
+      "en": "This curried minced-meat bake is topped with a golden egg custard.",
+      "sv": "Den currykryddade köttfärsgratängen toppas med en gyllene äggstanning."
+    }
+  },
+  {
+    "id": "injera",
+    "name": {
+      "en": "Injera",
+      "sv": "Injera"
+    },
+    "wiki": "Injera",
+    "country": "ET",
+    "fame": 2,
+    "fact": {
+      "en": "This spongy, sour flatbread is your plate and your cutlery at the same time.",
+      "sv": "Det svampiga, syrliga tunnbrödet är både tallrik och bestick på samma gång."
+    }
+  },
+  {
+    "id": "peking_duck",
+    "name": {
+      "en": "Peking duck",
+      "sv": "Pekinganka"
+    },
+    "wiki": "Peking duck",
+    "country": "CN",
+    "fame": 2,
+    "fact": {
+      "en": "The crispy skin is the star — some restaurants serve it first, dipped in sugar.",
+      "sv": "Det krispiga skinnet är stjärnan – vissa restauranger serverar det först, doppat i socker."
+    }
+  },
+  {
+    "id": "dim_sum",
+    "name": {
+      "en": "Dim sum",
+      "sv": "Dim sum"
+    },
+    "wiki": "Dim sum",
+    "country": "CN",
+    "fame": 2,
+    "fact": {
+      "en": "Its name roughly means 'touch the heart'.",
+      "sv": "Namnet betyder ungefär 'rör vid hjärtat'."
+    }
+  },
+  {
+    "id": "butter_chicken",
+    "name": {
+      "en": "Butter chicken",
+      "sv": "Butter chicken"
+    },
+    "wiki": "Butter chicken",
+    "country": "IN",
+    "fame": 1,
+    "fact": {
+      "en": "It was reportedly invented in the 1950s as a way to use up leftover tandoori chicken.",
+      "sv": "Den ska ha uppfunnits på 1950-talet för att ta vara på överbliven tandoorikyckling."
+    }
+  },
+  {
+    "id": "masala_chai",
+    "name": {
+      "en": "Masala chai",
+      "sv": "Masala chai"
+    },
+    "wiki": "Masala chai",
+    "country": "IN",
+    "fame": 2,
+    "fact": {
+      "en": "Street sellers called chai wallahs serve this spiced milky tea on almost every corner.",
+      "sv": "Gatuförsäljare kallade chai wallahs serverar det kryddade mjölkteet i nästan varje gathörn."
+    }
+  },
+  {
+    "id": "pad_thai",
+    "name": {
+      "en": "Pad thai",
+      "sv": "Pad thai"
+    },
+    "wiki": "Pad thai",
+    "country": "TH",
+    "fame": 1,
+    "fact": {
+      "en": "The government promoted it in the 1930s and 40s to build national identity.",
+      "sv": "Regeringen marknadsförde rätten på 1930- och 40-talen för att stärka den nationella identiteten."
+    }
+  },
+  {
+    "id": "tom_yum",
+    "name": {
+      "en": "Tom yum",
+      "sv": "Tom yum"
+    },
+    "wiki": "Tom yum",
+    "country": "TH",
+    "fame": 2,
+    "fact": {
+      "en": "This hot and sour soup gets its punch from lemongrass, lime leaves and chilli.",
+      "sv": "Den heta och syrliga soppan får sin kraft från citrongräs, limeblad och chili."
+    }
+  },
+  {
+    "id": "nasi_goreng",
+    "name": {
+      "en": "Nasi goreng",
+      "sv": "Nasi goreng"
+    },
+    "wiki": "Nasi goreng",
+    "country": "ID",
+    "fame": 2,
+    "fact": {
+      "en": "Its name simply means 'fried rice', and it is often topped with a fried egg.",
+      "sv": "Namnet betyder helt enkelt 'stekt ris', och den toppas ofta med ett stekt ägg."
+    }
+  },
+  {
+    "id": "nasi_lemak",
+    "name": {
+      "en": "Nasi lemak",
+      "sv": "Nasi lemak"
+    },
+    "wiki": "Nasi lemak",
+    "country": "MY",
+    "fame": 2,
+    "fact": {
+      "en": "Its name means 'rich rice', because the rice is cooked in coconut milk.",
+      "sv": "Namnet betyder 'fett ris', eftersom riset kokas i kokosmjölk."
+    }
+  },
+  {
+    "id": "empanada",
+    "name": {
+      "en": "Empanada",
+      "sv": "Empanada"
+    },
+    "wiki": "Empanada",
+    "country": "AR",
+    "fame": 2,
+    "fact": {
+      "en": "Each region has its own way of folding the edges, so you can tell what's inside by the pattern.",
+      "sv": "Varje region har sitt eget sätt att vika kanterna, så mönstret avslöjar fyllningen."
+    }
+  },
+  {
+    "id": "asado",
+    "name": {
+      "en": "Asado",
+      "sv": "Asado"
+    },
+    "wiki": "Asado",
+    "country": "AR",
+    "fame": 2,
+    "fact": {
+      "en": "This barbecue is a social ritual that can last for hours, run by the 'asador'.",
+      "sv": "Grillfesten är en social ritual som kan pågå i timmar under ledning av en 'asador'."
+    }
+  },
+  {
+    "id": "mate",
+    "name": {
+      "en": "Mate",
+      "sv": "Mate"
+    },
+    "wiki": "Mate (drink)",
+    "country": "AR",
+    "fame": 2,
+    "fact": {
+      "en": "This bitter herbal tea is sipped through a metal straw from a shared gourd.",
+      "sv": "Det bittra örtteet sörplas genom ett metallsugrör ur en gemensam kalebass."
+    }
+  },
+  {
+    "id": "arepa",
+    "name": {
+      "en": "Arepa",
+      "sv": "Arepa"
+    },
+    "wiki": "Arepa",
+    "country": "VE",
+    "fame": 2,
+    "fact": {
+      "en": "These corn cakes are split open and stuffed like a sandwich, any time of day.",
+      "sv": "Majskakorna skärs upp och fylls som en smörgås, vilken tid på dygnet som helst."
+    }
+  },
+  {
+    "id": "pastel_de_nata",
+    "name": {
+      "en": "Pastel de nata",
+      "sv": "Pastel de nata"
+    },
+    "wiki": "Pastel de nata",
+    "country": "PT",
+    "fame": 2,
+    "fact": {
+      "en": "Monks created the recipe, and the original bakery still keeps it secret.",
+      "sv": "Munkar skapade receptet, och originalbageriet håller det fortfarande hemligt."
+    }
+  },
+  {
+    "id": "bacalhau",
+    "name": {
+      "en": "Bacalhau",
+      "sv": "Bacalhau"
+    },
+    "wiki": "Bacalhau",
+    "country": "PT",
+    "fame": 2,
+    "fact": {
+      "en": "It is said there are 365 ways to cook this salt cod — one for every day of the year.",
+      "sv": "Det sägs finnas 365 sätt att laga den saltade torsken – ett för varje dag på året."
+    }
+  },
+  {
+    "id": "borscht",
+    "name": {
+      "en": "Borscht",
+      "sv": "Borsjtj"
+    },
+    "wiki": "Borscht",
+    "country": "UA",
+    "fame": 2,
+    "fact": {
+      "en": "In 2022 UNESCO listed the culture of cooking this beetroot soup as endangered heritage.",
+      "sv": "År 2022 listade Unesco kulturen kring den här rödbetssoppan som hotat kulturarv."
+    }
+  },
+  {
+    "id": "pelmeni",
+    "name": {
+      "en": "Pelmeni",
+      "sv": "Pelmeni"
+    },
+    "wiki": "Pelmeni",
+    "country": "RU",
+    "fame": 2,
+    "fact": {
+      "en": "In Siberia they were frozen outdoors in winter and carried on long journeys.",
+      "sv": "I Sibirien frystes de utomhus på vintern och togs med på långa resor."
+    }
+  },
+  {
+    "id": "khachapuri",
+    "name": {
+      "en": "Khachapuri",
+      "sv": "Chatjapuri"
+    },
+    "wiki": "Khachapuri",
+    "country": "GE",
+    "fame": 2,
+    "fact": {
+      "en": "The boat-shaped Adjarian version is topped with a raw egg and a knob of butter.",
+      "sv": "Den båtformade adzjariska varianten toppas med ett rått ägg och en klick smör."
+    }
+  },
+  {
+    "id": "cevapi",
+    "name": {
+      "en": "Ćevapi",
+      "sv": "Ćevapi"
+    },
+    "wiki": "Ćevapi",
+    "country": "BA",
+    "fame": 3,
+    "fact": {
+      "en": "These little grilled sausages are served in flatbread with raw onion.",
+      "sv": "De små grillade korvarna serveras i tunnbröd med rå lök."
+    }
+  },
+  {
+    "id": "vegemite",
+    "name": {
+      "en": "Vegemite",
+      "sv": "Vegemite"
+    },
+    "wiki": "Vegemite",
+    "country": "AU",
+    "fame": 2,
+    "fact": {
+      "en": "This salty dark spread was invented in 1922 from leftover brewer's yeast.",
+      "sv": "Det salta mörka pålägget uppfanns 1922 av överbliven öljäst."
+    }
+  },
+  {
+    "id": "hangi",
+    "name": {
+      "en": "Hāngī",
+      "sv": "Hangi"
+    },
+    "wiki": "Hāngī",
+    "country": "NZ",
+    "fame": 3,
+    "fact": {
+      "en": "Food is cooked for hours in a pit oven heated with hot stones.",
+      "sv": "Maten tillagas i flera timmar i en jordugn som värms med heta stenar."
+    }
+  },
+  {
+    "id": "fondue",
+    "name": {
+      "en": "Cheese fondue",
+      "sv": "Ostfondue"
+    },
+    "wiki": "Fondue",
+    "country": "CH",
+    "fame": 2,
+    "fact": {
+      "en": "Tradition says whoever drops their bread into the pot must pay a forfeit.",
+      "sv": "Enligt traditionen måste den som tappar brödet i grytan göra ett straff."
+    }
+  },
+  {
+    "id": "rosti",
+    "name": {
+      "en": "Rösti",
+      "sv": "Rösti"
+    },
+    "wiki": "Rösti",
+    "country": "CH",
+    "fame": 2,
+    "fact": {
+      "en": "This crispy potato cake gave its name to the cultural divide between the country's language regions.",
+      "sv": "Den krispiga potatiskakan har gett namn åt den kulturella gränsen mellan landets språkområden."
+    }
+  },
+  {
+    "id": "belgian_waffle",
+    "name": {
+      "en": "Belgian waffle",
+      "sv": "Belgisk våffla"
+    },
+    "wiki": "Belgian waffle",
+    "country": "BE",
+    "fame": 2,
+    "fact": {
+      "en": "It became world famous after appearing at a World's Fair in the 1960s.",
+      "sv": "Den blev världsberömd efter att ha visats upp på en världsutställning på 1960-talet."
+    }
+  },
+  {
+    "id": "stroopwafel",
+    "name": {
+      "en": "Stroopwafel",
+      "sv": "Stroopwafel"
+    },
+    "wiki": "Stroopwafel",
+    "country": "NL",
+    "fame": 2,
+    "fact": {
+      "en": "Locals rest it on top of a hot cup of coffee to soften the syrup.",
+      "sv": "Lokalbefolkningen lägger den ovanpå en kopp varmt kaffe så att sirapen mjuknar."
+    }
+  },
+  {
+    "id": "guinness",
+    "name": {
+      "en": "Guinness",
+      "sv": "Guinness"
+    },
+    "wiki": "Guinness",
+    "country": "IE",
+    "fame": 2,
+    "fact": {
+      "en": "It looks black, but it is officially a very dark ruby red.",
+      "sv": "Den ser svart ut men är officiellt mycket mörkt rubinröd."
+    }
+  }
+]

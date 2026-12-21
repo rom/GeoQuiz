@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" class="theme-explorer">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="GeoQuiz — the quirky geography quiz with maps, flags, landmarks and 100 levels.">
+<meta name="theme-color" content="#e8743b">
+<title>GeoQuiz</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/vendor/maplibre/maplibre-gl.css">
+<link rel="stylesheet" href="/css/main.css">
+<link rel="stylesheet" href="/css/characters.css">
+<link rel="stylesheet" href="/css/cutscenes.css">
+<script src="/vendor/maplibre/maplibre-gl-csp.js" defer></script>
+<script src="/js/main.js" type="module"></script>
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <button class="logo" id="logo" type="button" aria-label="GeoQuiz">
+      <img class="globe" src="/favicon.svg" alt="">
+      <span class="word">Geo<b>Quiz</b></span>
+    </button>
+    <div class="spacer"></div>
+    <div class="flags" id="flags" role="group" data-i18n-title="top.lang"></div>
+    <button class="iconbtn" id="btn-sound" type="button" data-i18n-title="top.sound">🔊</button>
+    <button class="iconbtn" id="btn-help" type="button" data-i18n-title="menu.help">?</button>
+    <button class="iconbtn" id="btn-settings" type="button" data-i18n-title="menu.settings">⚙</button>
+    <button class="iconbtn" id="btn-full" type="button" data-i18n-title="top.fullscreen">⛶</button>
+  </header>
+  <main id="screen"><div class="spinner" aria-label="Loading"></div></main>
+</div>
+<noscript>GeoQuiz needs JavaScript.</noscript>
+</body>
+</html>

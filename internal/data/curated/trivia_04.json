@@ -1,0 +1,5218 @@
+[
+ {
+  "id": "kh_angkor",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "KH"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Angkor Wat, the world's largest religious monument, is in which country?",
+   "sv": "Angkor Wat, världens största religiösa monument, ligger i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Cambodia",
+    "Thailand",
+    "Laos",
+    "Myanmar"
+   ],
+   "sv": [
+    "Kambodja",
+    "Thailand",
+    "Laos",
+    "Myanmar"
+   ]
+  },
+  "fact": {
+   "en": "Angkor Wat is so important that it appears on Cambodia's national flag.",
+   "sv": "Angkor Wat är så viktigt att det finns med på Kambodjas flagga."
+  },
+  "lat": 13.41,
+  "lon": 103.87
+ },
+ {
+  "id": "vn_halong",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "VN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Ha Long Bay, with thousands of limestone islands, is in which country?",
+   "sv": "Ha Long-bukten, med tusentals kalkstensöar, ligger i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Vietnam",
+    "Thailand",
+    "Philippines",
+    "China"
+   ],
+   "sv": [
+    "Vietnam",
+    "Thailand",
+    "Filippinerna",
+    "Kina"
+   ]
+  },
+  "fact": {
+   "en": "Ha Long means 'descending dragon' – legend says a dragon's tail carved out the islands.",
+   "sv": "Ha Long betyder 'nedstigande drake' – enligt legenden skar en drakes svans ut öarna."
+  },
+  "lat": 20.9,
+  "lon": 107.1
+ },
+ {
+  "id": "vn_pho",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "VN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Pho, a noodle soup, is the national dish of which country?",
+   "sv": "Pho, en nudelsoppa, är nationalrätt i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Vietnam",
+    "Japan",
+    "Korea",
+    "India"
+   ],
+   "sv": [
+    "Vietnam",
+    "Japan",
+    "Korea",
+    "Indien"
+   ]
+  },
+  "fact": {
+   "en": "Vietnamese eat pho for breakfast, lunch and dinner. It's usually pronounced closer to 'fuh' than 'foe'.",
+   "sv": "Vietnameser äter pho till frukost, lunch och middag. Det uttalas ungefär 'fö'."
+  }
+ },
+ {
+  "id": "id_komodo",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "ID"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "The Komodo dragon, the largest living lizard, lives in which country?",
+   "sv": "Komodovaranen, världens största nu levande ödla, lever i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Indonesia",
+    "Australia",
+    "Brazil",
+    "India"
+   ],
+   "sv": [
+    "Indonesien",
+    "Australien",
+    "Brasilien",
+    "Indien"
+   ]
+  },
+  "fact": {
+   "en": "Komodo dragons can grow to about {m:3} long and live only on a few Indonesian islands.",
+   "sv": "Komodovaraner kan bli cirka {m:3} långa och lever bara på några få indonesiska öar."
+  },
+  "lat": -8.55,
+  "lon": 119.49
+ },
+ {
+  "id": "id_islands",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "ID"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Indonesia is the world's largest archipelago country. Roughly how many islands does it have?",
+   "sv": "Indonesien är världens största önation. Ungefär hur många öar har landet?"
+  },
+  "a": {
+   "en": [
+    "About 17,000",
+    "About 170",
+    "About 1,700",
+    "About 170,000"
+   ],
+   "sv": [
+    "Cirka 17 000",
+    "Cirka 170",
+    "Cirka 1 700",
+    "Cirka 170 000"
+   ]
+  },
+  "fact": {
+   "en": "Over 17,000 islands stretch about {km:5000} from east to west – wider than the USA from coast to coast.",
+   "sv": "Över 17 000 öar sträcker sig cirka {km:5000} från öst till väst – bredare än USA från kust till kust."
+  },
+  "num": {
+   "value": 17000,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "id_krakatoa",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "ID"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which Indonesian volcano's 1883 eruption was heard thousands of kilometres away?",
+   "sv": "Vilken indonesisk vulkans utbrott 1883 hördes tusentals kilometer bort?"
+  },
+  "a": {
+   "en": [
+    "Krakatoa",
+    "Tambora",
+    "Merapi",
+    "Fuji"
+   ],
+   "sv": [
+    "Krakatau",
+    "Tambora",
+    "Merapi",
+    "Fuji"
+   ]
+  },
+  "fact": {
+   "en": "The bang was heard about {km:4800} away – likely the loudest sound in recorded history.",
+   "sv": "Smällen hördes cirka {km:4800} bort – troligen det högsta ljud som någonsin registrerats."
+  },
+  "lat": -6.1,
+  "lon": 105.42
+ },
+ {
+  "id": "id_borobudur",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "ID"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Borobudur, the world's largest Buddhist temple, is on which island?",
+   "sv": "Borobudur, världens största buddhistiska tempel, ligger på vilken ö?"
+  },
+  "a": {
+   "en": [
+    "Java",
+    "Bali",
+    "Sumatra",
+    "Sri Lanka"
+   ],
+   "sv": [
+    "Java",
+    "Bali",
+    "Sumatra",
+    "Sri Lanka"
+   ]
+  },
+  "fact": {
+   "en": "Built in the 800s, Borobudur was hidden under volcanic ash and jungle for centuries before being rediscovered in 1814.",
+   "sv": "Borobudur byggdes på 800-talet och var dolt under vulkanaska och djungel i århundraden tills det återupptäcktes 1814."
+  },
+  "lat": -7.61,
+  "lon": 110.2
+ },
+ {
+  "id": "my_petronas",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "MY"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "The Petronas Twin Towers are in which city?",
+   "sv": "Petronas Twin Towers ligger i vilken stad?"
+  },
+  "a": {
+   "en": [
+    "Kuala Lumpur",
+    "Singapore",
+    "Bangkok",
+    "Jakarta"
+   ],
+   "sv": [
+    "Kuala Lumpur",
+    "Singapore",
+    "Bangkok",
+    "Jakarta"
+   ]
+  },
+  "fact": {
+   "en": "They were the world's tallest buildings from 1998 to 2004 and are joined by a skybridge on the 41st and 42nd floors.",
+   "sv": "De var världens högsta byggnader 1998–2004 och förbinds av en gångbro på 41:a och 42:a våningen."
+  },
+  "lat": 3.16,
+  "lon": 101.71
+ },
+ {
+  "id": "borneo_three",
+  "cat": "borders",
+  "strict": true,
+  "countries": [
+   "ID",
+   "MY",
+   "BN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "The island of Borneo is shared by which three countries?",
+   "sv": "Ön Borneo delas mellan vilka tre länder?"
+  },
+  "a": {
+   "en": [
+    "Indonesia, Malaysia and Brunei",
+    "Indonesia, Philippines and Malaysia",
+    "Thailand, Malaysia and Singapore",
+    "Brunei, Vietnam and Indonesia"
+   ],
+   "sv": [
+    "Indonesien, Malaysia och Brunei",
+    "Indonesien, Filippinerna och Malaysia",
+    "Thailand, Malaysia och Singapore",
+    "Brunei, Vietnam och Indonesien"
+   ]
+  },
+  "fact": {
+   "en": "Borneo is the third largest island in the world and the only island shared by three countries.",
+   "sv": "Borneo är världens tredje största ö och den enda ön som delas av tre länder."
+  },
+  "lat": 0.5,
+  "lon": 114.0
+ },
+ {
+  "id": "my_orangutan",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "ID",
+   "MY"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Wild orangutans live only on which two islands?",
+   "sv": "Vilda orangutanger lever bara på vilka två öar?"
+  },
+  "a": {
+   "en": [
+    "Borneo and Sumatra",
+    "Java and Bali",
+    "Madagascar and Sri Lanka",
+    "Luzon and Mindanao"
+   ],
+   "sv": [
+    "Borneo och Sumatra",
+    "Java och Bali",
+    "Madagaskar och Sri Lanka",
+    "Luzon och Mindanao"
+   ]
+  },
+  "fact": {
+   "en": "Orang utan means 'person of the forest' in Malay. They share about 97 % of our DNA.",
+   "sv": "Orang utan betyder 'skogens människa' på malajiska. De delar cirka 97 % av vårt DNA."
+  },
+  "lat": 1.0,
+  "lon": 114.0
+ },
+ {
+  "id": "sg_gum",
+  "cat": "oddities",
+  "strict": false,
+  "countries": [
+   "SG"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which city-state banned the sale of chewing gum in 1992?",
+   "sv": "Vilken stadsstat förbjöd försäljning av tuggummi 1992?"
+  },
+  "a": {
+   "en": [
+    "Singapore",
+    "Monaco",
+    "Hong Kong",
+    "Dubai"
+   ],
+   "sv": [
+    "Singapore",
+    "Monaco",
+    "Hong Kong",
+    "Dubai"
+   ]
+  },
+  "fact": {
+   "en": "Gum was clogging the doors of the new metro. Today only certain medicinal gums are allowed.",
+   "sv": "Tuggummi satte igen dörrarna i den nya tunnelbanan. I dag är bara vissa medicinska tuggummin tillåtna."
+  },
+  "lat": 1.35,
+  "lon": 103.82
+ },
+ {
+  "id": "sg_durian",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "SG",
+   "MY",
+   "TH"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which fruit is so smelly that it is banned on Singapore's public transport?",
+   "sv": "Vilken frukt luktar så starkt att den är förbjuden i Singapores kollektivtrafik?"
+  },
+  "a": {
+   "en": [
+    "Durian",
+    "Mango",
+    "Papaya",
+    "Lychee"
+   ],
+   "sv": [
+    "Durian",
+    "Mango",
+    "Papaya",
+    "Litchi"
+   ]
+  },
+  "fact": {
+   "en": "Durian is called the 'king of fruits' – lovers say custard, critics say old socks.",
+   "sv": "Durian kallas 'fruktens kung' – älskare säger vaniljkräm, kritiker säger gamla strumpor."
+  }
+ },
+ {
+  "id": "ph_tarsier",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "PH"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which tiny primate with enormous eyes is a famous resident of the Philippine island of Bohol?",
+   "sv": "Vilken liten primat med enorma ögon är en berömd invånare på filippinska ön Bohol?"
+  },
+  "a": {
+   "en": [
+    "The tarsier",
+    "The lemur",
+    "The gibbon",
+    "The slow loris"
+   ],
+   "sv": [
+    "Spökdjuret (tarsier)",
+    "Lemuren",
+    "Gibbonen",
+    "Lorien"
+   ]
+  },
+  "fact": {
+   "en": "Each eye of a tarsier is about as big as its brain! It can't move its eyes, so it rotates its head almost 180 degrees.",
+   "sv": "Varje öga på ett spökdjur är ungefär lika stort som hjärnan! Det kan inte röra ögonen, så det vrider huvudet nästan 180 grader."
+  },
+  "lat": 9.85,
+  "lon": 124.15
+ },
+ {
+  "id": "ph_islands",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "PH"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Roughly how many islands make up the Philippines?",
+   "sv": "Ungefär hur många öar består Filippinerna av?"
+  },
+  "a": {
+   "en": [
+    "About 7,600",
+    "About 76",
+    "About 760",
+    "About 76,000"
+   ],
+   "sv": [
+    "Cirka 7 600",
+    "Cirka 76",
+    "Cirka 760",
+    "Cirka 76 000"
+   ]
+  },
+  "fact": {
+   "en": "About 7,641 islands – the two largest are Luzon in the north and Mindanao in the south.",
+   "sv": "Cirka 7 641 öar – de två största är Luzon i norr och Mindanao i söder."
+  },
+  "num": {
+   "value": 7641,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "jo_petra",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "JO"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Middle East"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "The ancient city of Petra, carved into pink rock, is in which country?",
+   "sv": "Den antika staden Petra, uthuggen i rosa klippa, ligger i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Jordan",
+    "Egypt",
+    "Iraq",
+    "Morocco"
+   ],
+   "sv": [
+    "Jordanien",
+    "Egypten",
+    "Irak",
+    "Marocko"
+   ]
+  },
+  "fact": {
+   "en": "Built by the Nabataeans over 2,000 years ago. Its Treasury building starred in 'Indiana Jones and the Last Crusade'.",
+   "sv": "Den byggdes av nabatéerna för över 2 000 år sedan. Skattkammaren syns i filmen 'Indiana Jones och det sista korståget'."
+  },
+  "lat": 30.33,
+  "lon": 35.44
+ },
+ {
+  "id": "tr_hagia_sophia",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "TR"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Middle East"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Hagia Sophia, a former church and now a mosque with a huge dome, is in which city?",
+   "sv": "Hagia Sofia, en före detta kyrka och nu en moské med en enorm kupol, ligger i vilken stad?"
+  },
+  "a": {
+   "en": [
+    "Istanbul",
+    "Athens",
+    "Rome",
+    "Cairo"
+   ],
+   "sv": [
+    "Istanbul",
+    "Aten",
+    "Rom",
+    "Kairo"
+   ]
+  },
+  "fact": {
+   "en": "Completed in AD 537, its dome was the largest in the world for nearly 1,000 years.",
+   "sv": "Den stod klar år 537 och kupolen var världens största i nästan 1 000 år."
+  },
+  "lat": 41.01,
+  "lon": 28.98
+ },
+ {
+  "id": "qa_world_cup",
+  "cat": "sport",
+  "strict": false,
+  "countries": [
+   "QA"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Middle East"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which country hosted the 2022 FIFA World Cup, the first in the Middle East?",
+   "sv": "Vilket land arrangerade fotbolls-VM 2022, det första i Mellanöstern?"
+  },
+  "a": {
+   "en": [
+    "Qatar",
+    "Saudi Arabia",
+    "UAE",
+    "Egypt"
+   ],
+   "sv": [
+    "Qatar",
+    "Saudiarabien",
+    "Förenade Arabemiraten",
+    "Egypten"
+   ]
+  },
+  "fact": {
+   "en": "Because of the desert heat, it was played in November–December instead of summer. Argentina won.",
+   "sv": "På grund av ökenhettan spelades det i november–december i stället för på sommaren. Argentina vann."
+  },
+  "lat": 25.29,
+  "lon": 51.53
+ },
+ {
+  "id": "sa_no_river",
+  "cat": "oddities",
+  "strict": true,
+  "countries": [
+   "SA"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Middle East"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Saudi Arabia is the largest country in the world without what?",
+   "sv": "Saudiarabien är det största landet i världen utan vad?"
+  },
+  "a": {
+   "en": [
+    "A permanent river",
+    "A coastline",
+    "Mountains",
+    "Sand dunes"
+   ],
+   "sv": [
+    "En permanent flod",
+    "En kustlinje",
+    "Berg",
+    "Sanddyner"
+   ]
+  },
+  "fact": {
+   "en": "It has only wadis – dry riverbeds that fill briefly after rain. Much of its drinking water comes from desalination.",
+   "sv": "Landet har bara wadier – torra flodbäddar som fylls kortvarigt efter regn. Mycket av dricksvattnet kommer från avsaltning."
+  }
+ },
+ {
+  "id": "sa_empty_quarter",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "SA",
+   "OM",
+   "AE",
+   "YE"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Middle East"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "The Rub' al Khali, the largest continuous sand desert in the world, has what nickname?",
+   "sv": "Rub al-Khali, världens största sammanhängande sandöken, har vilket smeknamn?"
+  },
+  "a": {
+   "en": [
+    "The Empty Quarter",
+    "The Golden Sea",
+    "The Red Heart",
+    "The Burning Plain"
+   ],
+   "sv": [
+    "Det tomma kvarteret",
+    "Det gyllene havet",
+    "Det röda hjärtat",
+    "Den brinnande slätten"
+   ]
+  },
+  "fact": {
+   "en": "It covers about {km2:650000} – bigger than France – with dunes taller than {m:250}.",
+   "sv": "Den täcker cirka {km2:650000} – större än Frankrike – med dyner högre än {m:250}."
+  },
+  "lat": 20.0,
+  "lon": 50.0
+ },
+ {
+  "id": "om_frankincense",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "OM",
+   "YE"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Middle East"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Which fragrant resin, a gift in the Christmas story, has been harvested in southern Oman for thousands of years?",
+   "sv": "Vilket doftande harts, en gåva i julberättelsen, har skördats i södra Oman i tusentals år?"
+  },
+  "a": {
+   "en": [
+    "Frankincense",
+    "Amber",
+    "Vanilla",
+    "Saffron"
+   ],
+   "sv": [
+    "Rökelse",
+    "Bärnsten",
+    "Vanilj",
+    "Saffran"
+   ]
+  },
+  "fact": {
+   "en": "The frankincense trade routes of Dhofar are a UNESCO site. The resin bleeds from cuts in the bark of Boswellia trees.",
+   "sv": "Rökelsevägarna i Dhofar är världsarv. Hartset sipprar ur snitt i barken på Boswelliaträd."
+  },
+  "lat": 17.02,
+  "lon": 54.09
+ },
+ {
+  "id": "asia_no_kangaroo",
+  "cat": "animals",
+  "strict": true,
+  "countries": [],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which of these animals does NOT live wild in Asia?",
+   "sv": "Vilket av dessa djur lever INTE vilt i Asien?"
+  },
+  "a": {
+   "en": [
+    "Kangaroo",
+    "Tiger",
+    "Elephant",
+    "Orangutan"
+   ],
+   "sv": [
+    "Känguru",
+    "Tiger",
+    "Elefant",
+    "Orangutang"
+   ]
+  },
+  "fact": {
+   "en": "Kangaroos live only in Australia and New Guinea. Asia has tigers, Asian elephants and orangutans.",
+   "sv": "Kängurur lever bara i Australien och på Nya Guinea. Asien har tigrar, asiatiska elefanter och orangutanger."
+  }
+ },
+ {
+  "id": "asia_snow_leopard",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "CN",
+   "MN",
+   "NP",
+   "IN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which elusive big cat lives in the high mountains of Central Asia and the Himalayas?",
+   "sv": "Vilket skyggt kattdjur lever i Centralasiens och Himalayas höga berg?"
+  },
+  "a": {
+   "en": [
+    "Snow leopard",
+    "Jaguar",
+    "Cheetah",
+    "Puma"
+   ],
+   "sv": [
+    "Snöleopard",
+    "Jaguar",
+    "Gepard",
+    "Puma"
+   ]
+  },
+  "fact": {
+   "en": "Snow leopards use their thick tails as scarves and balance poles. They can leap several times their own body length.",
+   "sv": "Snöleoparder använder den tjocka svansen som halsduk och balansstång. De kan hoppa flera gånger sin egen kroppslängd."
+  }
+ },
+ {
+  "id": "bd_tiger",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "BD",
+   "IN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "The Sundarbans, the world's largest mangrove forest and home of the Bengal tiger, is shared by India and which country?",
+   "sv": "Sundarbans, världens största mangroveskog och hem för bengalisk tiger, delas av Indien och vilket land?"
+  },
+  "a": {
+   "en": [
+    "Bangladesh",
+    "Myanmar",
+    "Sri Lanka",
+    "Nepal"
+   ],
+   "sv": [
+    "Bangladesh",
+    "Myanmar",
+    "Sri Lanka",
+    "Nepal"
+   ]
+  },
+  "fact": {
+   "en": "Sundarbans tigers are known to swim between islands in the delta of the Ganges and Brahmaputra.",
+   "sv": "Tigrarna i Sundarbans är kända för att simma mellan öarna i Ganges och Brahmaputras delta."
+  },
+  "lat": 21.95,
+  "lon": 89.18
+ },
+ {
+  "id": "asia_himalaya_name",
+  "cat": "language",
+  "strict": false,
+  "countries": [
+   "NP",
+   "IN",
+   "CN",
+   "BT"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What does the name 'Himalaya' mean in Sanskrit?",
+   "sv": "Vad betyder namnet 'Himalaya' på sanskrit?"
+  },
+  "a": {
+   "en": [
+    "Abode of snow",
+    "Roof of the gods",
+    "Stone giants",
+    "Sky river"
+   ],
+   "sv": [
+    "Snöns boning",
+    "Gudarnas tak",
+    "Stenjättar",
+    "Himmelsflod"
+   ]
+  },
+  "fact": {
+   "en": "From 'hima' (snow) and 'ālaya' (dwelling). The range is home to Mount Everest and most of the world's highest peaks.",
+   "sv": "Av 'hima' (snö) och 'ālaya' (boning). Bergskedjan rymmer Mount Everest och de flesta av världens högsta toppar."
+  }
+ },
+ {
+  "id": "mekong",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "CN",
+   "MM",
+   "LA",
+   "TH",
+   "KH",
+   "VN"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "regions": [
+   "Southeast Asia"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "The Mekong River flows through how many countries?",
+   "sv": "Genom hur många länder rinner Mekongfloden?"
+  },
+  "a": {
+   "en": [
+    "6",
+    "2",
+    "4",
+    "9"
+   ],
+   "sv": [
+    "6",
+    "2",
+    "4",
+    "9"
+   ]
+  },
+  "fact": {
+   "en": "China, Myanmar, Laos, Thailand, Cambodia and Vietnam. Its delta in Vietnam is called the 'Nine Dragons' river.",
+   "sv": "Kina, Myanmar, Laos, Thailand, Kambodja och Vietnam. I Vietnam kallas deltat 'De nio drakarnas flod'."
+  },
+  "lat": 10.0,
+  "lon": 106.0,
+  "num": {
+   "value": 6,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "jp_population",
+  "cat": "population",
+  "strict": true,
+  "countries": [
+   "JP"
+  ],
+  "continents": [
+   "Asia"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "About how many people live in Japan?",
+   "sv": "Ungefär hur många människor bor i Japan?"
+  },
+  "a": {
+   "en": [
+    "About 124 million",
+    "About 24 million",
+    "About 300 million",
+    "About 1 billion"
+   ],
+   "sv": [
+    "Cirka 124 miljoner",
+    "Cirka 24 miljoner",
+    "Cirka 300 miljoner",
+    "Cirka 1 miljard"
+   ]
+  },
+  "fact": {
+   "en": "About 124 million – and shrinking, as Japan has one of the oldest populations in the world.",
+   "sv": "Cirka 124 miljoner – och antalet minskar, eftersom Japan har en av världens äldsta befolkningar."
+  }
+ },
+ {
+  "id": "au_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "AU"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the capital of Australia?",
+   "sv": "Vilken är huvudstaden i Australien?"
+  },
+  "a": {
+   "en": [
+    "Canberra",
+    "Sydney",
+    "Melbourne",
+    "Perth"
+   ],
+   "sv": [
+    "Canberra",
+    "Sydney",
+    "Melbourne",
+    "Perth"
+   ]
+  },
+  "fact": {
+   "en": "Sydney and Melbourne both wanted to be capital, so Canberra was built in between as a compromise.",
+   "sv": "Både Sydney och Melbourne ville bli huvudstad, så Canberra byggdes mittemellan som en kompromiss."
+  },
+  "lat": -35.28,
+  "lon": 149.13
+ },
+ {
+  "id": "nz_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "NZ"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the capital of New Zealand?",
+   "sv": "Vilken är huvudstaden i Nya Zeeland?"
+  },
+  "a": {
+   "en": [
+    "Wellington",
+    "Auckland",
+    "Christchurch",
+    "Queenstown"
+   ],
+   "sv": [
+    "Wellington",
+    "Auckland",
+    "Christchurch",
+    "Queenstown"
+   ]
+  },
+  "fact": {
+   "en": "Wellington is the southernmost capital of a sovereign state – and one of the windiest cities in the world.",
+   "sv": "Wellington är den sydligaste huvudstaden i en självständig stat – och en av världens blåsigaste städer."
+  },
+  "lat": -41.29,
+  "lon": 174.78
+ },
+ {
+  "id": "pg_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "PG"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "regions": [
+   "Pacific"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Papua New Guinea?",
+   "sv": "Vilken är huvudstaden i Papua Nya Guinea?"
+  },
+  "a": {
+   "en": [
+    "Port Moresby",
+    "Lae",
+    "Jayapura",
+    "Honiara"
+   ],
+   "sv": [
+    "Port Moresby",
+    "Lae",
+    "Jayapura",
+    "Honiara"
+   ]
+  },
+  "fact": {
+   "en": "No roads link Port Moresby with the other big cities – mountains and jungle are in the way.",
+   "sv": "Inga vägar förbinder Port Moresby med de andra stora städerna – berg och djungel är i vägen."
+  },
+  "lat": -9.44,
+  "lon": 147.18
+ },
+ {
+  "id": "fj_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "FJ"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "regions": [
+   "Pacific"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Fiji?",
+   "sv": "Vilken är huvudstaden i Fiji?"
+  },
+  "a": {
+   "en": [
+    "Suva",
+    "Nadi",
+    "Apia",
+    "Nuku'alofa"
+   ],
+   "sv": [
+    "Suva",
+    "Nadi",
+    "Apia",
+    "Nuku'alofa"
+   ]
+  },
+  "fact": {
+   "en": "Suva is one of the biggest cities in the South Pacific islands. Most tourists land at Nadi instead.",
+   "sv": "Suva är en av de största städerna bland Söderhavsöarna. De flesta turister landar i stället i Nadi."
+  },
+  "lat": -18.14,
+  "lon": 178.44
+ },
+ {
+  "id": "ws_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "WS"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "regions": [
+   "Pacific"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Samoa?",
+   "sv": "Vilken är huvudstaden i Samoa?"
+  },
+  "a": {
+   "en": [
+    "Apia",
+    "Pago Pago",
+    "Suva",
+    "Port Vila"
+   ],
+   "sv": [
+    "Apia",
+    "Pago Pago",
+    "Suva",
+    "Port Vila"
+   ]
+  },
+  "fact": {
+   "en": "Pago Pago is the capital of neighbouring American Samoa – a separate territory.",
+   "sv": "Pago Pago är huvudort i grannen Amerikanska Samoa – ett separat territorium."
+  },
+  "lat": -13.83,
+  "lon": -171.76
+ },
+ {
+  "id": "to_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "TO"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "regions": [
+   "Pacific"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Tonga?",
+   "sv": "Vilken är huvudstaden i Tonga?"
+  },
+  "a": {
+   "en": [
+    "Nuku'alofa",
+    "Apia",
+    "Suva",
+    "Honiara"
+   ],
+   "sv": [
+    "Nuku'alofa",
+    "Apia",
+    "Suva",
+    "Honiara"
+   ]
+  },
+  "fact": {
+   "en": "Tonga is the only Pacific island nation never formally colonised and still a kingdom.",
+   "sv": "Tonga är den enda önationen i Stilla havet som aldrig formellt koloniserats och är fortfarande ett kungarike."
+  },
+  "lat": -21.14,
+  "lon": -175.2
+ },
+ {
+  "id": "au_uluru",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "AU"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Uluru, a giant red rock sacred to Aboriginal people, is in which country?",
+   "sv": "Uluru, en jättelik röd klippa som är helig för aboriginerna, ligger i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Australia",
+    "USA",
+    "Namibia",
+    "Chile"
+   ],
+   "sv": [
+    "Australien",
+    "USA",
+    "Namibia",
+    "Chile"
+   ]
+  },
+  "fact": {
+   "en": "Uluru rises about {m:348} above the desert and glows red at sunset. Climbing it has been banned since 2019 out of respect for the Anangu people.",
+   "sv": "Uluru reser sig cirka {m:348} över öknen och glöder rött i solnedgången. Det är förbjudet att klättra upp sedan 2019 av respekt för anangufolket."
+  },
+  "lat": -25.34,
+  "lon": 131.04
+ },
+ {
+  "id": "au_reef",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "AU"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "The Great Barrier Reef, the world's largest coral reef system, lies off the coast of which country?",
+   "sv": "Stora barriärrevet, världens största korallrevssystem, ligger utanför vilket lands kust?"
+  },
+  "a": {
+   "en": [
+    "Australia",
+    "Indonesia",
+    "Philippines",
+    "Mexico"
+   ],
+   "sv": [
+    "Australien",
+    "Indonesien",
+    "Filippinerna",
+    "Mexiko"
+   ]
+  },
+  "fact": {
+   "en": "It stretches about {km:2300} along Queensland and is the largest structure built by living creatures.",
+   "sv": "Det sträcker sig cirka {km:2300} längs Queensland och är den största struktur som byggts av levande varelser."
+  },
+  "lat": -18.29,
+  "lon": 147.7
+ },
+ {
+  "id": "au_continent",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "AU"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which country is also a whole continent on its own?",
+   "sv": "Vilket land är också en hel kontinent?"
+  },
+  "a": {
+   "en": [
+    "Australia",
+    "Greenland",
+    "Brazil",
+    "Russia"
+   ],
+   "sv": [
+    "Australien",
+    "Grönland",
+    "Brasilien",
+    "Ryssland"
+   ]
+  },
+  "fact": {
+   "en": "Australia is the smallest continent and sixth largest country. Greenland is an island, not a continent.",
+   "sv": "Australien är den minsta kontinenten och det sjätte största landet. Grönland är en ö, inte en kontinent."
+  }
+ },
+ {
+  "id": "au_kosciuszko",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "AU"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the highest mountain on the Australian mainland?",
+   "sv": "Vilket är det högsta berget på Australiens fastland?"
+  },
+  "a": {
+   "en": [
+    "Mount Kosciuszko",
+    "Mount Cook",
+    "Mount Wilhelm",
+    "Uluru"
+   ],
+   "sv": [
+    "Mount Kosciuszko",
+    "Mount Cook",
+    "Mount Wilhelm",
+    "Uluru"
+   ]
+  },
+  "fact": {
+   "en": "It's only about {m:2228} – so easy that there's a walking path to the top. It was named after a Polish national hero.",
+   "sv": "Det är bara cirka {m:2228} – så lätt att det finns en gångstig till toppen. Det är uppkallat efter en polsk nationalhjälte."
+  },
+  "lat": -36.46,
+  "lon": 148.26
+ },
+ {
+  "id": "au_population",
+  "cat": "population",
+  "strict": true,
+  "countries": [
+   "AU"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "About how many people live in Australia?",
+   "sv": "Ungefär hur många människor bor i Australien?"
+  },
+  "a": {
+   "en": [
+    "About 27 million",
+    "About 7 million",
+    "About 80 million",
+    "About 150 million"
+   ],
+   "sv": [
+    "Cirka 27 miljoner",
+    "Cirka 7 miljoner",
+    "Cirka 80 miljoner",
+    "Cirka 150 miljoner"
+   ]
+  },
+  "fact": {
+   "en": "About 27 million – most of them along the coasts. Australia is about as big as the contiguous USA.",
+   "sv": "Cirka 27 miljoner – de flesta längs kusterna. Australien är ungefär lika stort som USA utan Alaska och Hawaii."
+  }
+ },
+ {
+  "id": "au_largest_city",
+  "cat": "cities",
+  "strict": true,
+  "countries": [
+   "AU"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is Australia's largest city?",
+   "sv": "Vilken är Australiens största stad?"
+  },
+  "a": {
+   "en": [
+    "Sydney",
+    "Canberra",
+    "Perth",
+    "Darwin"
+   ],
+   "sv": [
+    "Sydney",
+    "Canberra",
+    "Perth",
+    "Darwin"
+   ]
+  },
+  "fact": {
+   "en": "Sydney and Melbourne each have over 5 million people and compete for the top spot.",
+   "sv": "Sydney och Melbourne har vardera över 5 miljoner invånare och tävlar om förstaplatsen."
+  },
+  "lat": -33.87,
+  "lon": 151.21
+ },
+ {
+  "id": "au_opera",
+  "cat": "landmarks",
+  "strict": false,
+  "countries": [
+   "AU",
+   "DK"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "The architect of the Sydney Opera House came from which country?",
+   "sv": "Arkitekten bakom Sydneyoperan kom från vilket land?"
+  },
+  "a": {
+   "en": [
+    "Denmark",
+    "Italy",
+    "Australia",
+    "USA"
+   ],
+   "sv": [
+    "Danmark",
+    "Italien",
+    "Australien",
+    "USA"
+   ]
+  },
+  "fact": {
+   "en": "Dane Jørn Utzon won the design contest in 1957. He left the project in 1966 and never saw it finished in person.",
+   "sv": "Dansken Jørn Utzon vann arkitekttävlingen 1957. Han lämnade projektet 1966 och såg den aldrig färdig på plats."
+  },
+  "lat": -33.86,
+  "lon": 151.21
+ },
+ {
+  "id": "au_platypus",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "AU"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which strange Australian mammal lays eggs and has a duck-like bill?",
+   "sv": "Vilket märkligt australiskt däggdjur lägger ägg och har en näbb som en anka?"
+  },
+  "a": {
+   "en": [
+    "Platypus",
+    "Koala",
+    "Wombat",
+    "Kangaroo"
+   ],
+   "sv": [
+    "Näbbdjur",
+    "Koala",
+    "Vombat",
+    "Känguru"
+   ]
+  },
+  "fact": {
+   "en": "When the first platypus reached British scientists, they thought it was a hoax – someone sewing a duck bill onto a beaver.",
+   "sv": "När det första näbbdjuret nådde brittiska forskare trodde de att det var ett skämt – en andnäbb fastsydd på en bäver."
+  }
+ },
+ {
+  "id": "au_camels",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "AU"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which country has the world's largest population of wild camels?",
+   "sv": "Vilket land har världens största bestånd av vilda kameler?"
+  },
+  "a": {
+   "en": [
+    "Australia",
+    "Egypt",
+    "Saudi Arabia",
+    "Mongolia"
+   ],
+   "sv": [
+    "Australien",
+    "Egypten",
+    "Saudiarabien",
+    "Mongoliet"
+   ]
+  },
+  "fact": {
+   "en": "Camels were brought to Australia in the 1800s to cross the desert; when trains and cars took over, they were set free.",
+   "sv": "Kameler fördes till Australien på 1800-talet för att korsa öknen; när tåg och bilar tog över släpptes de fria."
+  }
+ },
+ {
+  "id": "au_tas_devil",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "AU"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "On which Australian island does the Tasmanian devil live wild?",
+   "sv": "På vilken australisk ö lever tasmansk djävul vilt?"
+  },
+  "a": {
+   "en": [
+    "Tasmania",
+    "Kangaroo Island",
+    "Fraser Island",
+    "New Guinea"
+   ],
+   "sv": [
+    "Tasmanien",
+    "Kangaroo Island",
+    "Fraser Island",
+    "Nya Guinea"
+   ]
+  },
+  "fact": {
+   "en": "Tasmanian devils have one of the strongest bites for their size of any mammal – and a famously grumpy screech.",
+   "sv": "Tasmanska djävlar har ett av de starkaste betten i förhållande till storleken bland däggdjur – och ett känt butter skrik."
+  },
+  "lat": -42.0,
+  "lon": 146.5
+ },
+ {
+  "id": "au_quokka",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "AU"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "The 'world's happiest animal', the smiling quokka, lives mainly on which island near Perth?",
+   "sv": "'Världens gladaste djur', den leende quokkan, lever främst på vilken ö nära Perth?"
+  },
+  "a": {
+   "en": [
+    "Rottnest Island",
+    "Tasmania",
+    "Kangaroo Island",
+    "Phillip Island"
+   ],
+   "sv": [
+    "Rottnest Island",
+    "Tasmanien",
+    "Kangaroo Island",
+    "Phillip Island"
+   ]
+  },
+  "fact": {
+   "en": "Dutch explorer Willem de Vlamingh thought quokkas were giant rats and named the island 'Rattennest' (rat's nest)!",
+   "sv": "Den holländske upptäcktsresanden Willem de Vlamingh trodde att quokkorna var jätteråttor och döpte ön till 'Rattennest' (råttbo)!"
+  },
+  "lat": -32.0,
+  "lon": 115.52
+ },
+ {
+  "id": "au_emu_war",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "AU"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "In 1932, the Australian army fought a 'war' against which birds – and lost?",
+   "sv": "År 1932 utkämpade den australiska armén ett 'krig' mot vilka fåglar – och förlorade?"
+  },
+  "a": {
+   "en": [
+    "Emus",
+    "Cockatoos",
+    "Penguins",
+    "Seagulls"
+   ],
+   "sv": [
+    "Emuer",
+    "Kakaduor",
+    "Pingviner",
+    "Måsar"
+   ]
+  },
+  "fact": {
+   "en": "Soldiers with machine guns tried to stop emus eating wheat crops. The fast, scattering birds won.",
+   "sv": "Soldater med kulsprutor försökte stoppa emuer från att äta vetet. De snabba fåglarna som spred sig åt alla håll vann."
+  }
+ },
+ {
+  "id": "au_dingo_fence",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "AU"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Australia's Dingo Fence is one of the longest structures in the world. Roughly how long is it?",
+   "sv": "Australiens dingostängsel är ett av världens längsta byggnadsverk. Ungefär hur långt är det?"
+  },
+  "a": {
+   "en": [
+    "About {km:5600}",
+    "About {km:56}",
+    "About {km:560}",
+    "About {km:56000}"
+   ],
+   "sv": [
+    "Cirka {km:5600}",
+    "Cirka {km:56}",
+    "Cirka {km:560}",
+    "Cirka {km:56000}"
+   ]
+  },
+  "fact": {
+   "en": "Built to keep dingoes away from sheep in the southeast, it's longer than the distance from Stockholm to New York... almost.",
+   "sv": "Det byggdes för att hålla dingor borta från fåren i sydöst och är nästan lika långt som avståndet Stockholm–New York."
+  },
+  "num": {
+   "value": 5600,
+   "unit": "km"
+  }
+ },
+ {
+  "id": "au_nullarbor",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "AU"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "The world's longest perfectly straight stretch of railway crosses which Australian plain?",
+   "sv": "Världens längsta helt raka järnvägssträcka korsar vilken australisk slätt?"
+  },
+  "a": {
+   "en": [
+    "The Nullarbor Plain",
+    "The Great Dividing Range",
+    "The Kimberley",
+    "Arnhem Land"
+   ],
+   "sv": [
+    "Nullarborslätten",
+    "Great Dividing Range",
+    "Kimberley",
+    "Arnhem Land"
+   ]
+  },
+  "fact": {
+   "en": "About {km:478} without a single curve. 'Nullarbor' is Latin-ish for 'no tree' – and indeed there are none.",
+   "sv": "Cirka {km:478} utan en enda kurva. 'Nullarbor' betyder ungefär 'inget träd' på latin – och mycket riktigt finns inga."
+  },
+  "lat": -31.0,
+  "lon": 129.0
+ },
+ {
+  "id": "au_indian_pacific",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "AU"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "The Indian Pacific train crosses Australia between Sydney and which city?",
+   "sv": "Tåget Indian Pacific korsar Australien mellan Sydney och vilken stad?"
+  },
+  "a": {
+   "en": [
+    "Perth",
+    "Darwin",
+    "Brisbane",
+    "Cairns"
+   ],
+   "sv": [
+    "Perth",
+    "Darwin",
+    "Brisbane",
+    "Cairns"
+   ]
+  },
+  "fact": {
+   "en": "The journey of about {km:4350} links the Pacific and Indian Oceans and takes about four days.",
+   "sv": "Resan på cirka {km:4350} förbinder Stilla havet med Indiska oceanen och tar ungefär fyra dagar."
+  },
+  "lat": -31.95,
+  "lon": 115.86
+ },
+ {
+  "id": "au_perth",
+  "cat": "cities",
+  "strict": true,
+  "countries": [
+   "AU"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which Australian city is often called the most isolated major city in the world?",
+   "sv": "Vilken australisk stad kallas ofta världens mest isolerade storstad?"
+  },
+  "a": {
+   "en": [
+    "Perth",
+    "Darwin",
+    "Hobart",
+    "Adelaide"
+   ],
+   "sv": [
+    "Perth",
+    "Darwin",
+    "Hobart",
+    "Adelaide"
+   ]
+  },
+  "fact": {
+   "en": "Perth's nearest city of over a million people, Adelaide, is about {km:2100} away by air.",
+   "sv": "Perths närmaste miljonstad, Adelaide, ligger cirka {km:2100} bort fågelvägen."
+  },
+  "lat": -31.95,
+  "lon": 115.86
+ },
+ {
+  "id": "au_states",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "AU"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which is the largest state of Australia?",
+   "sv": "Vilken är Australiens största delstat?"
+  },
+  "a": {
+   "en": [
+    "Western Australia",
+    "Queensland",
+    "New South Wales",
+    "Victoria"
+   ],
+   "sv": [
+    "Western Australia",
+    "Queensland",
+    "New South Wales",
+    "Victoria"
+   ]
+  },
+  "fact": {
+   "en": "Western Australia covers about a third of the country – roughly six times the size of Sweden.",
+   "sv": "Western Australia täcker ungefär en tredjedel av landet – ungefär sex gånger så stort som Sverige."
+  },
+  "lat": -25.0,
+  "lon": 122.0
+ },
+ {
+  "id": "au_murray",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "AU"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is Australia's longest river?",
+   "sv": "Vilken är Australiens längsta flod?"
+  },
+  "a": {
+   "en": [
+    "The Murray",
+    "The Darling",
+    "The Yarra",
+    "The Swan"
+   ],
+   "sv": [
+    "The Murray",
+    "The Darling",
+    "The Yarra",
+    "The Swan"
+   ]
+  },
+  "fact": {
+   "en": "The Murray runs about {km:2500}, forming much of the border between New South Wales and Victoria.",
+   "sv": "Murray rinner cirka {km:2500} och utgör en stor del av gränsen mellan New South Wales och Victoria."
+  },
+  "lat": -35.5,
+  "lon": 144.0
+ },
+ {
+  "id": "au_eyre",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "AU"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Kati Thanda–Lake Eyre, Australia's lowest point, is usually what?",
+   "sv": "Kati Thanda–Lake Eyre, Australiens lägsta punkt, är oftast vad?"
+  },
+  "a": {
+   "en": [
+    "A dry salt pan",
+    "A deep freshwater lake",
+    "A glacier",
+    "A volcano crater"
+   ],
+   "sv": [
+    "En torr saltöken",
+    "En djup sötvattensjö",
+    "En glaciär",
+    "En vulkankrater"
+   ]
+  },
+  "fact": {
+   "en": "It lies about {m:-15} below sea level and fills with water only a few times a century – then millions of birds arrive.",
+   "sv": "Den ligger cirka {m:-15} under havsytan och fylls med vatten bara några gånger per sekel – då kommer miljontals fåglar."
+  },
+  "lat": -28.37,
+  "lon": 137.37
+ },
+ {
+  "id": "au_christmas",
+  "cat": "climate",
+  "strict": true,
+  "countries": [
+   "AU"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What season is it in Australia at Christmas?",
+   "sv": "Vilken årstid är det i Australien vid jul?"
+  },
+  "a": {
+   "en": [
+    "Summer",
+    "Winter",
+    "Autumn",
+    "Spring"
+   ],
+   "sv": [
+    "Sommar",
+    "Vinter",
+    "Höst",
+    "Vår"
+   ]
+  },
+  "fact": {
+   "en": "In the Southern Hemisphere, December is summer – many Australians have Christmas barbecues on the beach.",
+   "sv": "På södra halvklotet är december sommar – många australier grillar på stranden på julen."
+  }
+ },
+ {
+  "id": "au_open",
+  "cat": "sport",
+  "strict": false,
+  "countries": [
+   "AU"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "In which city is the Australian Open tennis tournament played?",
+   "sv": "I vilken stad spelas tennisturneringen Australian Open?"
+  },
+  "a": {
+   "en": [
+    "Melbourne",
+    "Sydney",
+    "Brisbane",
+    "Canberra"
+   ],
+   "sv": [
+    "Melbourne",
+    "Sydney",
+    "Brisbane",
+    "Canberra"
+   ]
+  },
+  "fact": {
+   "en": "Melbourne Park hosts it every January – often in heat over {c:40}, which has forced a special heat policy.",
+   "sv": "Melbourne Park arrangerar den varje januari – ofta i värme över {c:40}, vilket har tvingat fram särskilda värmeregler."
+  },
+  "lat": -37.82,
+  "lon": 144.98
+ },
+ {
+  "id": "au_vegemite",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "AU"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Vegemite, a salty dark spread made from yeast extract, is iconic in which country?",
+   "sv": "Vegemite, ett salt mörkt pålägg av jästextrakt, är ikoniskt i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Australia",
+    "Ireland",
+    "Canada",
+    "South Africa"
+   ],
+   "sv": [
+    "Australien",
+    "Irland",
+    "Kanada",
+    "Sydafrika"
+   ]
+  },
+  "fact": {
+   "en": "Australians spread it very thinly on buttered toast. Tourists who use it like jam usually regret it.",
+   "sv": "Australier breder det mycket tunt på smörad rostad macka. Turister som använder det som sylt brukar ångra sig."
+  }
+ },
+ {
+  "id": "au_canberra_design",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "AU"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Canberra was designed by which American architect couple after an international competition in 1912?",
+   "sv": "Canberra ritades av vilket amerikanskt arkitektpar efter en internationell tävling 1912?"
+  },
+  "a": {
+   "en": [
+    "Walter Burley Griffin and Marion Mahony Griffin",
+    "Frank Lloyd Wright and Catherine Tobin",
+    "Charles and Ray Eames",
+    "Robert Venturi and Denise Scott Brown"
+   ],
+   "sv": [
+    "Walter Burley Griffin and Marion Mahony Griffin",
+    "Frank Lloyd Wright and Catherine Tobin",
+    "Charles and Ray Eames",
+    "Robert Venturi and Denise Scott Brown"
+   ]
+  },
+  "fact": {
+   "en": "The city's central artificial lake is named Lake Burley Griffin after Walter.",
+   "sv": "Stadens konstgjorda sjö i centrum heter Lake Burley Griffin efter Walter."
+  },
+  "lat": -35.29,
+  "lon": 149.12
+ },
+ {
+  "id": "nz_islands",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "NZ"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What are New Zealand's two main islands called?",
+   "sv": "Vad heter Nya Zeelands två huvudöar?"
+  },
+  "a": {
+   "en": [
+    "North Island and South Island",
+    "East Island and West Island",
+    "Big Island and Small Island",
+    "Maui and Hawaii"
+   ],
+   "sv": [
+    "Nordön och Sydön",
+    "Östön och Västön",
+    "Storön och Lillön",
+    "Maui och Hawaii"
+   ]
+  },
+  "fact": {
+   "en": "Simple names! In Māori they are Te Ika-a-Māui ('the fish of Māui') and Te Waipounamu ('the waters of greenstone').",
+   "sv": "Enkla namn! På maori heter de Te Ika-a-Māui ('Mauis fisk') och Te Waipounamu ('grönstenens vatten')."
+  }
+ },
+ {
+  "id": "nz_aoraki",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "NZ"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "What is New Zealand's highest mountain?",
+   "sv": "Vilket är Nya Zeelands högsta berg?"
+  },
+  "a": {
+   "en": [
+    "Aoraki / Mount Cook",
+    "Mount Ruapehu",
+    "Mount Taranaki",
+    "Mount Kosciuszko"
+   ],
+   "sv": [
+    "Aoraki / Mount Cook",
+    "Mount Ruapehu",
+    "Mount Taranaki",
+    "Mount Kosciuszko"
+   ]
+  },
+  "fact": {
+   "en": "Aoraki is about {m:3724} high. Sir Edmund Hillary, the first to climb Everest, trained on its slopes.",
+   "sv": "Aoraki är cirka {m:3724} högt. Sir Edmund Hillary, den förste att bestiga Everest, tränade på dess sluttningar."
+  },
+  "lat": -43.6,
+  "lon": 170.14
+ },
+ {
+  "id": "nz_kiwi",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "NZ"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "The kiwi, a flightless bird, is the national symbol of which country?",
+   "sv": "Kivin, en fågel som inte kan flyga, är nationalsymbol för vilket land?"
+  },
+  "a": {
+   "en": [
+    "New Zealand",
+    "Australia",
+    "South Africa",
+    "Chile"
+   ],
+   "sv": [
+    "Nya Zeeland",
+    "Australien",
+    "Sydafrika",
+    "Chile"
+   ]
+  },
+  "fact": {
+   "en": "New Zealanders call themselves 'Kiwis'. A kiwi egg is huge – about 20 % of the mother's body weight.",
+   "sv": "Nyzeeländare kallar sig själva 'kiwis'. Ett kiviägg är enormt – cirka 20 % av honans kroppsvikt."
+  }
+ },
+ {
+  "id": "nz_no_snakes",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "NZ"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which kind of animal has no native land species in New Zealand?",
+   "sv": "Vilken sorts djur har inga inhemska landlevande arter på Nya Zeeland?"
+  },
+  "a": {
+   "en": [
+    "Snakes",
+    "Birds",
+    "Insects",
+    "Bats"
+   ],
+   "sv": [
+    "Ormar",
+    "Fåglar",
+    "Insekter",
+    "Fladdermöss"
+   ]
+  },
+  "fact": {
+   "en": "New Zealand has no native land snakes. Before humans arrived, bats were its only native land mammals – birds ruled.",
+   "sv": "Nya Zeeland har inga inhemska landormar. Innan människan kom var fladdermöss de enda inhemska landdäggdjuren – fåglarna styrde."
+  }
+ },
+ {
+  "id": "nz_sheep",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "NZ"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "New Zealand has about 5 million people. Roughly how many sheep?",
+   "sv": "Nya Zeeland har cirka 5 miljoner invånare. Ungefär hur många får?"
+  },
+  "a": {
+   "en": [
+    "About 24 million",
+    "About 500,000",
+    "About 5 million",
+    "About 240 million"
+   ],
+   "sv": [
+    "Cirka 24 miljoner",
+    "Cirka 500 000",
+    "Cirka 5 miljoner",
+    "Cirka 240 miljoner"
+   ]
+  },
+  "fact": {
+   "en": "Around 24 million – about five sheep per person. In the 1980s there were over 70 million!",
+   "sv": "Runt 24 miljoner – ungefär fem får per invånare. På 1980-talet fanns det över 70 miljoner!"
+  }
+ },
+ {
+  "id": "nz_haka",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "NZ"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "The haka, performed before rugby matches by the All Blacks, comes from which people?",
+   "sv": "Hakan, som framförs före rugbymatcher av All Blacks, kommer från vilket folk?"
+  },
+  "a": {
+   "en": [
+    "The Māori",
+    "The Aboriginal Australians",
+    "The Hawaiians",
+    "The Inuit"
+   ],
+   "sv": [
+    "Maorierna",
+    "Aboriginerna",
+    "Hawaiierna",
+    "Inuiterna"
+   ]
+  },
+  "fact": {
+   "en": "The haka is a ceremonial dance with chanting, stamping and fierce faces – performed at weddings and funerals too.",
+   "sv": "Hakan är en ceremoniell dans med sång, stampande och vilda miner – den framförs även på bröllop och begravningar."
+  }
+ },
+ {
+  "id": "nz_lotr",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "NZ"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "The 'Lord of the Rings' films were shot mainly in which country?",
+   "sv": "'Sagan om ringen'-filmerna spelades främst in i vilket land?"
+  },
+  "a": {
+   "en": [
+    "New Zealand",
+    "Ireland",
+    "Norway",
+    "Canada"
+   ],
+   "sv": [
+    "Nya Zeeland",
+    "Irland",
+    "Norge",
+    "Kanada"
+   ]
+  },
+  "fact": {
+   "en": "The Hobbiton set near Matamata is still there – you can visit the hobbit holes and have a drink at the Green Dragon.",
+   "sv": "Hobbitonkulissen vid Matamata finns kvar – man kan besöka hobbithålorna och ta en drink på Gröna draken."
+  },
+  "lat": -37.86,
+  "lon": 175.68
+ },
+ {
+  "id": "nz_women_vote",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "NZ"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "In 1893 New Zealand became the first self-governing country to give women what right?",
+   "sv": "År 1893 blev Nya Zeeland det första självstyrande landet att ge kvinnor vilken rättighet?"
+  },
+  "a": {
+   "en": [
+    "The right to vote",
+    "The right to drive",
+    "The right to own land",
+    "The right to study"
+   ],
+   "sv": [
+    "Rösträtt",
+    "Rätt att köra bil",
+    "Rätt att äga mark",
+    "Rätt att studera"
+   ]
+  },
+  "fact": {
+   "en": "Kate Sheppard led the campaign; she is on New Zealand's 10-dollar note. Sweden followed in 1919–1921.",
+   "sv": "Kate Sheppard ledde kampanjen; hon finns på Nya Zeelands 10-dollarssedel. Sverige följde efter 1919–1921."
+  }
+ },
+ {
+  "id": "nz_kiwifruit",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "NZ",
+   "CN"
+  ],
+  "continents": [
+   "Oceania",
+   "Asia"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "The kiwifruit was made famous by New Zealand, but where does it originally come from?",
+   "sv": "Kiwifrukten blev känd genom Nya Zeeland, men var kommer den ursprungligen ifrån?"
+  },
+  "a": {
+   "en": [
+    "China",
+    "Brazil",
+    "Australia",
+    "India"
+   ],
+   "sv": [
+    "Kina",
+    "Brasilien",
+    "Australien",
+    "Indien"
+   ]
+  },
+  "fact": {
+   "en": "It was called 'Chinese gooseberry' until New Zealand exporters renamed it after their bird in the 1950s–60s.",
+   "sv": "Den kallades 'kinesiskt krusbär' tills nyzeeländska exportörer döpte om den efter sin fågel på 1950–60-talen."
+  }
+ },
+ {
+  "id": "pg_languages",
+  "cat": "language",
+  "strict": false,
+  "countries": [
+   "PG"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "regions": [
+   "Pacific"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which country has more living languages than any other – over 800?",
+   "sv": "Vilket land har fler levande språk än något annat – över 800?"
+  },
+  "a": {
+   "en": [
+    "Papua New Guinea",
+    "India",
+    "Nigeria",
+    "Indonesia"
+   ],
+   "sv": [
+    "Papua Nya Guinea",
+    "Indien",
+    "Nigeria",
+    "Indonesien"
+   ]
+  },
+  "fact": {
+   "en": "Steep mountains kept valleys isolated for thousands of years. The common language Tok Pisin helps everyone talk.",
+   "sv": "Branta berg höll dalarna isolerade i tusentals år. Det gemensamma språket tok pisin hjälper alla att prata med varandra."
+  }
+ },
+ {
+  "id": "ki_new_year",
+  "cat": "oddities",
+  "strict": true,
+  "countries": [
+   "KI"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "regions": [
+   "Pacific"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which Pacific country is among the first in the world to celebrate New Year?",
+   "sv": "Vilket land i Stilla havet är bland de första i världen att fira nyår?"
+  },
+  "a": {
+   "en": [
+    "Kiribati",
+    "Samoa",
+    "Fiji",
+    "Hawaii (USA)"
+   ],
+   "sv": [
+    "Kiribati",
+    "Samoa",
+    "Fiji",
+    "Hawaii (USA)"
+   ]
+  },
+  "fact": {
+   "en": "Kiribati moved the International Date Line in 1995 so its Line Islands use UTC+14 – the earliest time zone on Earth.",
+   "sv": "Kiribati flyttade datumlinjen 1995 så att Line Islands har UTC+14 – den tidigaste tidszonen på jorden."
+  },
+  "lat": 1.87,
+  "lon": -157.4
+ },
+ {
+  "id": "ws_skipped_day",
+  "cat": "oddities",
+  "strict": false,
+  "countries": [
+   "WS"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "regions": [
+   "Pacific"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Which country skipped an entire day – 30 December 2011 – when it jumped across the Date Line?",
+   "sv": "Vilket land hoppade över en hel dag – den 30 december 2011 – när det flyttade över datumlinjen?"
+  },
+  "a": {
+   "en": [
+    "Samoa",
+    "Tonga",
+    "Fiji",
+    "Tuvalu"
+   ],
+   "sv": [
+    "Samoa",
+    "Tonga",
+    "Fiji",
+    "Tuvalu"
+   ]
+  },
+  "fact": {
+   "en": "Samoa switched sides to be closer in time to trading partners Australia and New Zealand. People born on 30 December had no birthday that year.",
+   "sv": "Samoa bytte sida för att ligga närmare handelspartnerna Australien och Nya Zeeland i tid. Den som fyllde år den 30 december fick ingen födelsedag det året."
+  },
+  "lat": -13.83,
+  "lon": -171.76
+ },
+ {
+  "id": "tv_domain",
+  "cat": "oddities",
+  "strict": false,
+  "countries": [
+   "TV"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "regions": [
+   "Pacific"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "The tiny Pacific nation of Tuvalu earns a lot of money from what?",
+   "sv": "Den lilla önationen Tuvalu tjänar mycket pengar på vad?"
+  },
+  "a": {
+   "en": [
+    "Its '.tv' internet domain",
+    "Gold mining",
+    "Oil wells",
+    "Car factories"
+   ],
+   "sv": [
+    "Sin internetdomän '.tv'",
+    "Guldgruvor",
+    "Oljekällor",
+    "Bilfabriker"
+   ]
+  },
+  "fact": {
+   "en": "TV stations and streamers pay to use '.tv'. Tuvalu's highest point is only about {m:5}, so rising seas are a real threat.",
+   "sv": "Tv-kanaler och streamare betalar för '.tv'. Tuvalus högsta punkt är bara cirka {m:5}, så stigande hav är ett verkligt hot."
+  },
+  "lat": -8.52,
+  "lon": 179.2
+ },
+ {
+  "id": "nr_smallest",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "NR"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "regions": [
+   "Pacific"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which is the smallest island nation in the world?",
+   "sv": "Vilken är världens minsta önation?"
+  },
+  "a": {
+   "en": [
+    "Nauru",
+    "Malta",
+    "Tuvalu",
+    "Maldives"
+   ],
+   "sv": [
+    "Nauru",
+    "Malta",
+    "Tuvalu",
+    "Maldiverna"
+   ]
+  },
+  "fact": {
+   "en": "Nauru is about {km2:21}. It has no official capital and its ring road is about {km:19} long – you can drive around the country in half an hour.",
+   "sv": "Nauru är cirka {km2:21}. Landet har ingen officiell huvudstad och ringvägen är cirka {km:19} – man kan köra runt landet på en halvtimme."
+  },
+  "lat": -0.53,
+  "lon": 166.93
+ },
+ {
+  "id": "mh_bikini",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "MH"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "regions": [
+   "Pacific"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Bikini Atoll, which gave its name to the swimsuit, belongs to which country?",
+   "sv": "Bikiniatollen, som gav namn åt baddräkten, tillhör vilket land?"
+  },
+  "a": {
+   "en": [
+    "Marshall Islands",
+    "Fiji",
+    "French Polynesia",
+    "Kiribati"
+   ],
+   "sv": [
+    "Marshallöarna",
+    "Fiji",
+    "Franska Polynesien",
+    "Kiribati"
+   ]
+  },
+  "fact": {
+   "en": "The USA tested nuclear bombs there from 1946. A French designer named his tiny swimsuit after it days later – for its 'explosive' effect.",
+   "sv": "USA provsprängde kärnvapen där från 1946. En fransk designer döpte sin lilla baddräkt efter atollen några dagar senare – för den 'explosiva' effekten."
+  },
+  "lat": 11.6,
+  "lon": 165.38
+ },
+ {
+  "id": "fj_islands",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "FJ"
+  ],
+  "continents": [
+   "Oceania"
+  ],
+  "regions": [
+   "Pacific"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Roughly how many islands make up Fiji?",
+   "sv": "Ungefär hur många öar består Fiji av?"
+  },
+  "a": {
+   "en": [
+    "About 330",
+    "About 3",
+    "About 33",
+    "About 3,300"
+   ],
+   "sv": [
+    "Cirka 330",
+    "Cirka 3",
+    "Cirka 33",
+    "Cirka 3 300"
+   ]
+  },
+  "fact": {
+   "en": "About 330 islands, of which around 110 are inhabited. The 180° meridian passes through Fiji.",
+   "sv": "Cirka 330 öar, varav omkring 110 är bebodda. 180:e meridianen går genom Fiji."
+  },
+  "num": {
+   "value": 330,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "pg_new_guinea",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "PG",
+   "ID"
+  ],
+  "continents": [
+   "Oceania",
+   "Asia"
+  ],
+  "regions": [
+   "Pacific",
+   "Southeast Asia"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "New Guinea, shared by Papua New Guinea and Indonesia, is the world's ... largest island?",
+   "sv": "Nya Guinea, som delas av Papua Nya Guinea och Indonesien, är världens ... största ö?"
+  },
+  "a": {
+   "en": [
+    "Second",
+    "First",
+    "Fifth",
+    "Tenth"
+   ],
+   "sv": [
+    "Näst",
+    "Största",
+    "Femte",
+    "Tionde"
+   ]
+  },
+  "fact": {
+   "en": "Only Greenland is bigger. New Guinea has glaciers near the equator and birds-of-paradise in its forests.",
+   "sv": "Bara Grönland är större. Nya Guinea har glaciärer nära ekvatorn och paradisfåglar i skogarna."
+  },
+  "lat": -5.0,
+  "lon": 141.0
+ },
+ {
+  "id": "aq_desert",
+  "cat": "climate",
+  "strict": true,
+  "countries": [
+   "AQ"
+  ],
+  "continents": [
+   "Antarctica"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which is the largest desert in the world?",
+   "sv": "Vilken är världens största öken?"
+  },
+  "a": {
+   "en": [
+    "Antarctica",
+    "The Sahara",
+    "The Gobi",
+    "The Arabian Desert"
+   ],
+   "sv": [
+    "Antarktis",
+    "Sahara",
+    "Gobi",
+    "Arabiska öknen"
+   ]
+  },
+  "fact": {
+   "en": "A desert is defined by low precipitation, not heat. Antarctica (about {km2:14000000}) gets very little snowfall in its interior.",
+   "sv": "En öken definieras av lite nederbörd, inte av värme. Antarktis (cirka {km2:14000000}) får mycket lite snö i det inre."
+  },
+  "lat": -82.0,
+  "lon": 0.0
+ },
+ {
+  "id": "aq_treaty",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "AQ"
+  ],
+  "continents": [
+   "Antarctica"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Who owns Antarctica according to the Antarctic Treaty of 1959?",
+   "sv": "Vem äger Antarktis enligt Antarktisfördraget från 1959?"
+  },
+  "a": {
+   "en": [
+    "Nobody – it's reserved for peace and science",
+    "The United Nations",
+    "Norway",
+    "The USA and Russia"
+   ],
+   "sv": [
+    "Ingen – den är reserverad för fred och forskning",
+    "FN",
+    "Norge",
+    "USA och Ryssland"
+   ]
+  },
+  "fact": {
+   "en": "Several countries have claims, but the treaty freezes them. Military activity and mining are banned.",
+   "sv": "Flera länder gör anspråk, men fördraget fryser dem. Militär verksamhet och gruvdrift är förbjudna."
+  },
+  "lat": -75.0,
+  "lon": 0.0
+ },
+ {
+  "id": "aq_penguin",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "AQ"
+  ],
+  "continents": [
+   "Antarctica"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which is the largest penguin species, breeding on Antarctic sea ice in winter?",
+   "sv": "Vilken är den största pingvinarten, som häckar på Antarktis havsis på vintern?"
+  },
+  "a": {
+   "en": [
+    "Emperor penguin",
+    "King penguin",
+    "Adélie penguin",
+    "Little penguin"
+   ],
+   "sv": [
+    "Kejsarpingvin",
+    "Kungspingvin",
+    "Adeliepingvin",
+    "Dvärgpingvin"
+   ]
+  },
+  "fact": {
+   "en": "Emperor penguin dads balance the egg on their feet for about two months in the dark winter, without eating.",
+   "sv": "Kejsarpingvinpappor balanserar ägget på fötterna i ungefär två månader under den mörka vintern – utan att äta."
+  },
+  "lat": -77.0,
+  "lon": 166.0
+ },
+ {
+  "id": "aq_polar_bears",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "AQ"
+  ],
+  "continents": [
+   "Antarctica",
+   "North America",
+   "Europe"
+  ],
+  "regions": [
+   "Arctic"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Do polar bears and penguins meet in the wild?",
+   "sv": "Möts isbjörnar och pingviner i det vilda?"
+  },
+  "a": {
+   "en": [
+    "No – polar bears live in the Arctic, penguins in the south",
+    "Yes, in Antarctica",
+    "Yes, at the North Pole",
+    "Yes, in Greenland"
+   ],
+   "sv": [
+    "Nej – isbjörnar lever i Arktis, pingviner i söder",
+    "Ja, i Antarktis",
+    "Ja, på nordpolen",
+    "Ja, på Grönland"
+   ]
+  },
+  "fact": {
+   "en": "They live at opposite ends of the Earth. Penguins are almost all in the Southern Hemisphere; polar bears only in the north.",
+   "sv": "De lever på var sin ände av jorden. Pingviner finns nästan bara på södra halvklotet; isbjörnar bara i norr."
+  }
+ },
+ {
+  "id": "aq_vinson",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "AQ"
+  ],
+  "continents": [
+   "Antarctica"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the highest mountain in Antarctica?",
+   "sv": "Vilket är Antarktis högsta berg?"
+  },
+  "a": {
+   "en": [
+    "Mount Vinson",
+    "Mount Erebus",
+    "Mount Kirkpatrick",
+    "Mount Kosciuszko"
+   ],
+   "sv": [
+    "Vinson Massif",
+    "Erebus",
+    "Kirkpatrick",
+    "Kosciuszko"
+   ]
+  },
+  "fact": {
+   "en": "Vinson Massif is about {m:4892} high. Mount Erebus is the southernmost active volcano, with a lava lake.",
+   "sv": "Vinson Massif är cirka {m:4892} högt. Erebus är jordens sydligaste aktiva vulkan, med en lavasjö."
+  },
+  "lat": -78.53,
+  "lon": -85.62
+ },
+ {
+  "id": "aq_fresh_water",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "AQ"
+  ],
+  "continents": [
+   "Antarctica"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Antarctica's ice sheet holds what share of the world's fresh water?",
+   "sv": "Hur stor del av världens sötvatten finns i Antarktis inlandsis?"
+  },
+  "a": {
+   "en": [
+    "About two thirds or more",
+    "About 1 %",
+    "About 10 %",
+    "About a quarter"
+   ],
+   "sv": [
+    "Ungefär två tredjedelar eller mer",
+    "Cirka 1 %",
+    "Cirka 10 %",
+    "Ungefär en fjärdedel"
+   ]
+  },
+  "fact": {
+   "en": "The ice is up to about {m:4800} thick in places. If it all melted, sea levels would rise by about {m:58}.",
+   "sv": "Isen är på sina ställen upp till cirka {m:4800} tjock. Om allt smälte skulle havsnivån stiga cirka {m:58}."
+  },
+  "lat": -80.0,
+  "lon": 0.0
+ },
+ {
+  "id": "aq_size",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "AQ"
+  ],
+  "continents": [
+   "Antarctica",
+   "Europe"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Is Antarctica bigger or smaller than Europe?",
+   "sv": "Är Antarktis större eller mindre än Europa?"
+  },
+  "a": {
+   "en": [
+    "Bigger",
+    "Smaller",
+    "Exactly the same",
+    "Half the size"
+   ],
+   "sv": [
+    "Större",
+    "Mindre",
+    "Exakt lika stor",
+    "Hälften så stor"
+   ]
+  },
+  "fact": {
+   "en": "Antarctica is about {km2:14000000}, Europe about {km2:10000000}. In winter the sea ice almost doubles Antarctica's size.",
+   "sv": "Antarktis är cirka {km2:14000000}, Europa cirka {km2:10000000}. På vintern nästan fördubblar havsisen Antarktis yta."
+  }
+ },
+ {
+  "id": "aq_ross",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "AQ"
+  ],
+  "continents": [
+   "Antarctica"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Which is the largest ice shelf in Antarctica, about the size of France?",
+   "sv": "Vilken är Antarktis största ishylla, ungefär lika stor som Frankrike?"
+  },
+  "a": {
+   "en": [
+    "The Ross Ice Shelf",
+    "The Larsen Ice Shelf",
+    "The Amery Ice Shelf",
+    "The Filchner Ice Shelf"
+   ],
+   "sv": [
+    "Rosshyllan",
+    "Larsenshyllan",
+    "Ameryshyllan",
+    "Filchnershyllan"
+   ]
+  },
+  "fact": {
+   "en": "The Ross Ice Shelf's front is a wall of ice up to about {m:50} above the sea. Early explorers called it 'The Barrier'.",
+   "sv": "Rosshyllans front är en ismur upp till cirka {m:50} över havet. Tidiga upptäcktsresande kallade den 'Barriären'."
+  },
+  "lat": -81.5,
+  "lon": -175.0
+ },
+ {
+  "id": "aq_vostok_lake",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "AQ"
+  ],
+  "continents": [
+   "Antarctica"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Lake Vostok in Antarctica is unusual because it lies where?",
+   "sv": "Vostoksjön i Antarktis är ovanlig eftersom den ligger var?"
+  },
+  "a": {
+   "en": [
+    "About {km:4} under the ice",
+    "On top of a volcano",
+    "Inside a cave",
+    "Above the clouds"
+   ],
+   "sv": [
+    "Cirka {km:4} under isen",
+    "På toppen av en vulkan",
+    "Inne i en grotta",
+    "Ovanför molnen"
+   ]
+  },
+  "fact": {
+   "en": "Lake Vostok has been sealed under the ice for millions of years – it's one of the largest of about 400 lakes found under Antarctica's ice.",
+   "sv": "Vostoksjön har varit försluten under isen i miljontals år – den är en av de största av omkring 400 sjöar som hittats under Antarktis is."
+  },
+  "lat": -77.5,
+  "lon": 106.0
+ },
+ {
+  "id": "aq_amundsen_scott",
+  "cat": "science",
+  "strict": false,
+  "countries": [
+   "AQ"
+  ],
+  "continents": [
+   "Antarctica"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "The research station at the geographic South Pole is named after which two explorers?",
+   "sv": "Forskningsstationen på den geografiska sydpolen är uppkallad efter vilka två upptäcktsresande?"
+  },
+  "a": {
+   "en": [
+    "Amundsen and Scott",
+    "Nansen and Shackleton",
+    "Peary and Cook",
+    "Byrd and Hillary"
+   ],
+   "sv": [
+    "Amundsen och Scott",
+    "Nansen och Shackleton",
+    "Peary och Cook",
+    "Byrd och Hillary"
+   ]
+  },
+  "fact": {
+   "en": "The Amundsen–Scott station sits on ice about {m:2700} thick that slowly moves – so the pole marker is relocated every year.",
+   "sv": "Amundsen–Scott-stationen ligger på is som är cirka {m:2700} tjock och sakta rör sig – därför flyttas polmarkeringen varje år."
+  },
+  "lat": -90,
+  "lon": 0
+ },
+ {
+  "id": "arctic_no_land",
+  "cat": "physical",
+  "strict": true,
+  "countries": [],
+  "continents": [],
+  "regions": [
+   "Arctic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is under your feet at the geographic North Pole?",
+   "sv": "Vad har man under fötterna på den geografiska nordpolen?"
+  },
+  "a": {
+   "en": [
+    "Floating sea ice",
+    "Solid rock",
+    "A glacier on land",
+    "Sand"
+   ],
+   "sv": [
+    "Flytande havsis",
+    "Fast berggrund",
+    "En glaciär på land",
+    "Sand"
+   ]
+  },
+  "fact": {
+   "en": "The North Pole is in the middle of the Arctic Ocean, about {m:4000} deep. In 2007 a Russian submarine planted a flag on the seabed below it.",
+   "sv": "Nordpolen ligger mitt i Norra ishavet, som är cirka {m:4000} djupt. 2007 placerade en rysk ubåt en flagga på havsbotten under den."
+  },
+  "lat": 90,
+  "lon": 0
+ },
+ {
+  "id": "arctic_ocean",
+  "cat": "records",
+  "strict": true,
+  "countries": [],
+  "continents": [],
+  "regions": [
+   "Arctic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which is the smallest of the world's five oceans?",
+   "sv": "Vilken är den minsta av världens fem oceaner?"
+  },
+  "a": {
+   "en": [
+    "The Arctic Ocean",
+    "The Indian Ocean",
+    "The Southern Ocean",
+    "The Atlantic Ocean"
+   ],
+   "sv": [
+    "Norra ishavet",
+    "Indiska oceanen",
+    "Södra ishavet",
+    "Atlanten"
+   ]
+  },
+  "fact": {
+   "en": "The Arctic Ocean is also the shallowest – and for much of the year it is covered by a lid of sea ice.",
+   "sv": "Norra ishavet är också den grundaste – och under stora delar av året täcks det av ett lock av havsis."
+  },
+  "lat": 85,
+  "lon": 0
+ },
+ {
+  "id": "arctic_bear_skin",
+  "cat": "animals",
+  "strict": true,
+  "countries": [],
+  "continents": [],
+  "regions": [
+   "Arctic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "What colour is a polar bear's skin under its fur?",
+   "sv": "Vilken färg har en isbjörns hud under pälsen?"
+  },
+  "a": {
+   "en": [
+    "Black",
+    "White",
+    "Pink",
+    "Yellow"
+   ],
+   "sv": [
+    "Svart",
+    "Vit",
+    "Rosa",
+    "Gul"
+   ]
+  },
+  "fact": {
+   "en": "The skin is black to absorb heat, and the hairs are actually transparent and hollow – they only look white.",
+   "sv": "Huden är svart för att ta upp värme, och håren är faktiskt genomskinliga och ihåliga – de ser bara vita ut."
+  }
+ },
+ {
+  "id": "arctic_nw_passage",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "CA"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Arctic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "The Northwest Passage is a sea route through the Arctic islands of which country?",
+   "sv": "Nordvästpassagen är en sjöväg genom de arktiska öarna i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Canada",
+    "Russia",
+    "Norway",
+    "Iceland"
+   ],
+   "sv": [
+    "Kanada",
+    "Ryssland",
+    "Norge",
+    "Island"
+   ]
+  },
+  "fact": {
+   "en": "Explorers searched for it for centuries; Roald Amundsen was first to sail through, from 1903 to 1906.",
+   "sv": "Upptäcktsresande letade efter den i århundraden; Roald Amundsen var först att segla igenom, 1903–1906."
+  },
+  "lat": 74.0,
+  "lon": -95.0
+ },
+ {
+  "id": "arctic_longyearbyen",
+  "cat": "cities",
+  "strict": true,
+  "countries": [
+   "NO",
+   "SJ"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic",
+   "Arctic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Longyearbyen on Svalbard is famous as one of the world's northernmost what?",
+   "sv": "Longyearbyen på Svalbard är känt som en av världens nordligaste vad?"
+  },
+  "a": {
+   "en": [
+    "Towns",
+    "Deserts",
+    "Volcanoes",
+    "Rainforests"
+   ],
+   "sv": [
+    "Städer",
+    "Öknar",
+    "Vulkaner",
+    "Regnskogar"
+   ]
+  },
+  "fact": {
+   "en": "At about 78°N, Longyearbyen has a school, a university centre and a supermarket – but cats are banned to protect birds.",
+   "sv": "På cirka 78°N har Longyearbyen skola, universitetscenter och mataffär – men katter är förbjudna för att skydda fåglarna."
+  },
+  "lat": 78.22,
+  "lon": 15.65
+ },
+ {
+  "id": "eg_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "EG"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "regions": [
+   "Middle East"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the capital of Egypt?",
+   "sv": "Vilken är huvudstaden i Egypten?"
+  },
+  "a": {
+   "en": [
+    "Cairo",
+    "Alexandria",
+    "Luxor",
+    "Giza"
+   ],
+   "sv": [
+    "Kairo",
+    "Alexandria",
+    "Luxor",
+    "Giza"
+   ]
+  },
+  "fact": {
+   "en": "Cairo is the largest city in the Arab world and sits on the Nile, close to the pyramids of Giza.",
+   "sv": "Kairo är arabvärldens största stad och ligger vid Nilen, nära pyramiderna i Giza."
+  },
+  "lat": 30.04,
+  "lon": 31.24
+ },
+ {
+  "id": "ke_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "KE"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the capital of Kenya?",
+   "sv": "Vilken är huvudstaden i Kenya?"
+  },
+  "a": {
+   "en": [
+    "Nairobi",
+    "Mombasa",
+    "Kampala",
+    "Dar es Salaam"
+   ],
+   "sv": [
+    "Nairobi",
+    "Mombasa",
+    "Kampala",
+    "Dar es Salaam"
+   ]
+  },
+  "fact": {
+   "en": "Nairobi has a national park inside the city limits – you can photograph giraffes with skyscrapers behind them.",
+   "sv": "Nairobi har en nationalpark inom stadsgränsen – man kan fotografera giraffer med skyskrapor i bakgrunden."
+  },
+  "lat": -1.29,
+  "lon": 36.82
+ },
+ {
+  "id": "ng_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "NG"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "What is the capital of Nigeria?",
+   "sv": "Vilken är huvudstaden i Nigeria?"
+  },
+  "a": {
+   "en": [
+    "Abuja",
+    "Lagos",
+    "Kano",
+    "Ibadan"
+   ],
+   "sv": [
+    "Abuja",
+    "Lagos",
+    "Kano",
+    "Ibadan"
+   ]
+  },
+  "fact": {
+   "en": "Lagos is the giant, but the capital moved to the purpose-built Abuja, in the centre of the country, in 1991.",
+   "sv": "Lagos är jätten, men huvudstaden flyttades 1991 till det nybyggda Abuja mitt i landet."
+  },
+  "lat": 9.06,
+  "lon": 7.49
+ },
+ {
+  "id": "ma_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "MA"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "What is the capital of Morocco?",
+   "sv": "Vilken är huvudstaden i Marocko?"
+  },
+  "a": {
+   "en": [
+    "Rabat",
+    "Marrakesh",
+    "Casablanca",
+    "Fez"
+   ],
+   "sv": [
+    "Rabat",
+    "Marrakech",
+    "Casablanca",
+    "Fès"
+   ]
+  },
+  "fact": {
+   "en": "Casablanca and Marrakesh are more famous, but Rabat on the Atlantic coast is the capital.",
+   "sv": "Casablanca och Marrakech är mer kända, men Rabat vid Atlantkusten är huvudstad."
+  },
+  "lat": 34.02,
+  "lon": -6.83
+ },
+ {
+  "id": "et_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "ET"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "regions": [
+   "Horn of Africa"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the capital of Ethiopia?",
+   "sv": "Vilken är huvudstaden i Etiopien?"
+  },
+  "a": {
+   "en": [
+    "Addis Ababa",
+    "Asmara",
+    "Nairobi",
+    "Djibouti"
+   ],
+   "sv": [
+    "Addis Abeba",
+    "Asmara",
+    "Nairobi",
+    "Djibouti"
+   ]
+  },
+  "fact": {
+   "en": "Addis Ababa ('new flower') sits about {m:2350} up and hosts the headquarters of the African Union.",
+   "sv": "Addis Abeba ('ny blomma') ligger cirka {m:2350} över havet och är säte för Afrikanska unionen."
+  },
+  "lat": 9.03,
+  "lon": 38.74
+ },
+ {
+  "id": "gh_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "GH"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the capital of Ghana?",
+   "sv": "Vilken är huvudstaden i Ghana?"
+  },
+  "a": {
+   "en": [
+    "Accra",
+    "Kumasi",
+    "Lagos",
+    "Lomé"
+   ],
+   "sv": [
+    "Accra",
+    "Kumasi",
+    "Lagos",
+    "Lomé"
+   ]
+  },
+  "fact": {
+   "en": "Ghana was the first sub-Saharan colony to gain independence, in 1957. Accra is on the Gulf of Guinea.",
+   "sv": "Ghana var den första kolonin söder om Sahara som blev självständig, 1957. Accra ligger vid Guineabukten."
+  },
+  "lat": 5.6,
+  "lon": -0.19
+ },
+ {
+  "id": "sn_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "SN"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "regions": [
+   "Sahel"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the capital of Senegal?",
+   "sv": "Vilken är huvudstaden i Senegal?"
+  },
+  "a": {
+   "en": [
+    "Dakar",
+    "Bamako",
+    "Saint-Louis",
+    "Banjul"
+   ],
+   "sv": [
+    "Dakar",
+    "Bamako",
+    "Saint-Louis",
+    "Banjul"
+   ]
+  },
+  "fact": {
+   "en": "Dakar is the westernmost city of mainland Africa – and once the finish line of the famous Paris–Dakar rally.",
+   "sv": "Dakar är fastlandsafrikas västligaste stad – och en gång målet för det berömda rallyt Paris–Dakar."
+  },
+  "lat": 14.72,
+  "lon": -17.47
+ },
+ {
+  "id": "tz_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "TZ"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the capital of Tanzania?",
+   "sv": "Vilken är huvudstaden i Tanzania?"
+  },
+  "a": {
+   "en": [
+    "Dodoma",
+    "Dar es Salaam",
+    "Arusha",
+    "Zanzibar City"
+   ],
+   "sv": [
+    "Dodoma",
+    "Dar es Salaam",
+    "Arusha",
+    "Zanzibar City"
+   ]
+  },
+  "fact": {
+   "en": "Dodoma is the official capital, although Dar es Salaam is the largest city and economic heart.",
+   "sv": "Dodoma är officiell huvudstad, även om Dar es Salaam är störst och landets ekonomiska hjärta."
+  },
+  "lat": -6.16,
+  "lon": 35.75
+ },
+ {
+  "id": "dz_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "DZ"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the capital of Algeria?",
+   "sv": "Vilken är huvudstaden i Algeriet?"
+  },
+  "a": {
+   "en": [
+    "Algiers",
+    "Oran",
+    "Tunis",
+    "Rabat"
+   ],
+   "sv": [
+    "Alger",
+    "Oran",
+    "Tunis",
+    "Rabat"
+   ]
+  },
+  "fact": {
+   "en": "Algiers is called 'Algiers the White' for its whitewashed buildings rising from the Mediterranean.",
+   "sv": "Alger kallas 'den vita' för sina vitkalkade hus som reser sig från Medelhavet."
+  },
+  "lat": 36.75,
+  "lon": 3.06
+ },
+ {
+  "id": "ug_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "UG"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the capital of Uganda?",
+   "sv": "Vilken är huvudstaden i Uganda?"
+  },
+  "a": {
+   "en": [
+    "Kampala",
+    "Entebbe",
+    "Nairobi",
+    "Kigali"
+   ],
+   "sv": [
+    "Kampala",
+    "Entebbe",
+    "Nairobi",
+    "Kigali"
+   ]
+  },
+  "fact": {
+   "en": "Kampala was built on seven hills, like Rome. The international airport is at Entebbe on Lake Victoria.",
+   "sv": "Kampala byggdes på sju kullar, som Rom. Den internationella flygplatsen ligger i Entebbe vid Victoriasjön."
+  },
+  "lat": 0.35,
+  "lon": 32.58
+ },
+ {
+  "id": "zw_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "ZW"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the capital of Zimbabwe?",
+   "sv": "Vilken är huvudstaden i Zimbabwe?"
+  },
+  "a": {
+   "en": [
+    "Harare",
+    "Bulawayo",
+    "Lusaka",
+    "Gaborone"
+   ],
+   "sv": [
+    "Harare",
+    "Bulawayo",
+    "Lusaka",
+    "Gaborone"
+   ]
+  },
+  "fact": {
+   "en": "Harare was called Salisbury until 1982. The country's name comes from the ancient stone city of Great Zimbabwe.",
+   "sv": "Harare hette Salisbury fram till 1982. Landets namn kommer från den forntida stenstaden Stora Zimbabwe."
+  },
+  "lat": -17.83,
+  "lon": 31.05
+ },
+ {
+  "id": "mg_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "MG"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the capital of Madagascar?",
+   "sv": "Vilken är huvudstaden i Madagaskar?"
+  },
+  "a": {
+   "en": [
+    "Antananarivo",
+    "Toamasina",
+    "Port Louis",
+    "Mahajanga"
+   ],
+   "sv": [
+    "Antananarivo",
+    "Toamasina",
+    "Port Louis",
+    "Mahajanga"
+   ]
+  },
+  "fact": {
+   "en": "Locals shorten it to 'Tana'. The name means 'city of the thousand' – after the soldiers who guarded it.",
+   "sv": "Invånarna förkortar det till 'Tana'. Namnet betyder 'de tusens stad' – efter soldaterna som vaktade den."
+  },
+  "lat": -18.88,
+  "lon": 47.51
+ },
+ {
+  "id": "na_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "NA"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Namibia?",
+   "sv": "Vilken är huvudstaden i Namibia?"
+  },
+  "a": {
+   "en": [
+    "Windhoek",
+    "Walvis Bay",
+    "Gaborone",
+    "Swakopmund"
+   ],
+   "sv": [
+    "Windhoek",
+    "Walvis Bay",
+    "Gaborone",
+    "Swakopmund"
+   ]
+  },
+  "fact": {
+   "en": "Windhoek has German colonial buildings – and hosts one of Africa's biggest Oktoberfests.",
+   "sv": "Windhoek har tyska kolonialbyggnader – och en av Afrikas största Oktoberfester."
+  },
+  "lat": -22.56,
+  "lon": 17.08
+ },
+ {
+  "id": "rw_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "RW"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Rwanda?",
+   "sv": "Vilken är huvudstaden i Rwanda?"
+  },
+  "a": {
+   "en": [
+    "Kigali",
+    "Kampala",
+    "Bujumbura",
+    "Goma"
+   ],
+   "sv": [
+    "Kigali",
+    "Kampala",
+    "Bujumbura",
+    "Goma"
+   ]
+  },
+  "fact": {
+   "en": "Kigali is often called one of Africa's cleanest cities – plastic bags have been banned in Rwanda since 2008.",
+   "sv": "Kigali kallas ofta en av Afrikas renaste städer – plastpåsar har varit förbjudna i Rwanda sedan 2008."
+  },
+  "lat": -1.95,
+  "lon": 30.06
+ },
+ {
+  "id": "bf_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "BF"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "regions": [
+   "Sahel"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Burkina Faso?",
+   "sv": "Vilken är huvudstaden i Burkina Faso?"
+  },
+  "a": {
+   "en": [
+    "Ouagadougou",
+    "Bamako",
+    "Niamey",
+    "Bobo-Dioulasso"
+   ],
+   "sv": [
+    "Ouagadougou",
+    "Bamako",
+    "Niamey",
+    "Bobo-Dioulasso"
+   ]
+  },
+  "fact": {
+   "en": "'Ouaga' hosts FESPACO, Africa's largest film festival, every two years.",
+   "sv": "'Ouaga' arrangerar FESPACO, Afrikas största filmfestival, vartannat år."
+  },
+  "lat": 12.37,
+  "lon": -1.52
+ },
+ {
+  "id": "ci_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "CI"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Côte d'Ivoire?",
+   "sv": "Vilken är huvudstaden i Elfenbenskusten?"
+  },
+  "a": {
+   "en": [
+    "Yamoussoukro",
+    "Abidjan",
+    "Accra",
+    "Bouaké"
+   ],
+   "sv": [
+    "Yamoussoukro",
+    "Abidjan",
+    "Accra",
+    "Bouaké"
+   ]
+  },
+  "fact": {
+   "en": "Abidjan is the big city, but Yamoussoukro is the official capital – and has one of the largest churches in the world.",
+   "sv": "Abidjan är storstaden, men Yamoussoukro är officiell huvudstad – och har en av världens största kyrkor."
+  },
+  "lat": 6.82,
+  "lon": -5.28
+ },
+ {
+  "id": "za_capitals",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "ZA"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "South Africa is unusual because it has how many capital cities?",
+   "sv": "Sydafrika är ovanligt eftersom det har hur många huvudstäder?"
+  },
+  "a": {
+   "en": [
+    "Three",
+    "One",
+    "Two",
+    "Five"
+   ],
+   "sv": [
+    "Tre",
+    "En",
+    "Två",
+    "Fem"
+   ]
+  },
+  "fact": {
+   "en": "Pretoria (government), Cape Town (parliament) and Bloemfontein (supreme court of appeal) share the job.",
+   "sv": "Pretoria (regering), Kapstaden (parlament) och Bloemfontein (högsta appellationsdomstolen) delar på uppgiften."
+  },
+  "num": {
+   "value": 3,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "cd_closest_capitals",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "CD",
+   "CG"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Kinshasa (DR Congo) and which other capital face each other across the Congo River – the closest pair of capitals in the world (apart from Rome and Vatican City)?",
+   "sv": "Kinshasa (Kongo-Kinshasa) och vilken annan huvudstad ligger mittemot varandra vid Kongofloden – världens närmaste huvudstadspar (förutom Rom och Vatikanstaten)?"
+  },
+  "a": {
+   "en": [
+    "Brazzaville",
+    "Luanda",
+    "Kampala",
+    "Bangui"
+   ],
+   "sv": [
+    "Brazzaville",
+    "Luanda",
+    "Kampala",
+    "Bangui"
+   ]
+  },
+  "fact": {
+   "en": "Brazzaville, capital of the Republic of the Congo, is just a few kilometres across the river from Kinshasa.",
+   "sv": "Brazzaville, huvudstad i Kongo-Brazzaville, ligger bara några kilometer från Kinshasa på andra sidan floden."
+  },
+  "lat": -4.3,
+  "lon": 15.29
+ },
+ {
+  "id": "af_kilimanjaro",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "TZ"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the highest mountain in Africa?",
+   "sv": "Vilket är Afrikas högsta berg?"
+  },
+  "a": {
+   "en": [
+    "Kilimanjaro",
+    "Mount Kenya",
+    "Mount Toubkal",
+    "Table Mountain"
+   ],
+   "sv": [
+    "Kilimanjaro",
+    "Mount Kenya",
+    "Toubkal",
+    "Taffelberget"
+   ]
+  },
+  "fact": {
+   "en": "Kilimanjaro in Tanzania is about {m:5895}. Even near the equator it has glaciers – but they are shrinking fast.",
+   "sv": "Kilimanjaro i Tanzania är cirka {m:5895}. Trots att det ligger nära ekvatorn har det glaciärer – men de krymper snabbt."
+  },
+  "lat": -3.07,
+  "lon": 37.35,
+  "num": {
+   "value": 5895,
+   "unit": "m"
+  }
+ },
+ {
+  "id": "af_sahara",
+  "cat": "physical",
+  "strict": true,
+  "countries": [],
+  "continents": [
+   "Africa"
+  ],
+  "regions": [
+   "Sahel"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the largest hot desert in the world?",
+   "sv": "Vilken är världens största varma öken?"
+  },
+  "a": {
+   "en": [
+    "The Sahara",
+    "The Kalahari",
+    "The Gobi",
+    "The Atacama"
+   ],
+   "sv": [
+    "Sahara",
+    "Kalahari",
+    "Gobi",
+    "Atacama"
+   ]
+  },
+  "fact": {
+   "en": "The Sahara is roughly as big as the USA. Only about a quarter of it is sand dunes – the rest is mostly rock and gravel.",
+   "sv": "Sahara är ungefär lika stor som USA. Bara cirka en fjärdedel är sanddyner – resten är mest sten och grus."
+  },
+  "lat": 23.0,
+  "lon": 12.0
+ },
+ {
+  "id": "af_nile_direction",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "EG",
+   "SD"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "regions": [
+   "Middle East"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "In which direction does the Nile flow into the sea?",
+   "sv": "I vilken riktning rinner Nilen ut i havet?"
+  },
+  "a": {
+   "en": [
+    "North, into the Mediterranean",
+    "South, into the Indian Ocean",
+    "West, into the Atlantic",
+    "East, into the Red Sea"
+   ],
+   "sv": [
+    "Norrut, ut i Medelhavet",
+    "Söderut, ut i Indiska oceanen",
+    "Västerut, ut i Atlanten",
+    "Österut, ut i Röda havet"
+   ]
+  },
+  "fact": {
+   "en": "The Nile flows north for about {km:6650}. On maps it looks 'upside down' – Upper Egypt is actually in the south!",
+   "sv": "Nilen rinner norrut i cirka {km:6650}. På kartan ser det 'upp och ner' ut – Övre Egypten ligger faktiskt i söder!"
+  },
+  "lat": 31.5,
+  "lon": 31.0
+ },
+ {
+  "id": "af_khartoum",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "SD"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "The Blue Nile and the White Nile meet in which city?",
+   "sv": "Blå Nilen och Vita Nilen möts i vilken stad?"
+  },
+  "a": {
+   "en": [
+    "Khartoum",
+    "Cairo",
+    "Juba",
+    "Addis Ababa"
+   ],
+   "sv": [
+    "Khartoum",
+    "Kairo",
+    "Juba",
+    "Addis Abeba"
+   ]
+  },
+  "fact": {
+   "en": "At Khartoum you can see the two rivers flow side by side in different colours before they mix.",
+   "sv": "I Khartoum ser man de två floderna rinna sida vid sida i olika färger innan de blandas."
+  },
+  "lat": 15.6,
+  "lon": 32.53
+ },
+ {
+  "id": "af_victoria_falls",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "ZM",
+   "ZW"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Victoria Falls lies on the border between Zambia and which country?",
+   "sv": "Victoriafallen ligger på gränsen mellan Zambia och vilket land?"
+  },
+  "a": {
+   "en": [
+    "Zimbabwe",
+    "Botswana",
+    "Mozambique",
+    "Malawi"
+   ],
+   "sv": [
+    "Zimbabwe",
+    "Botswana",
+    "Moçambique",
+    "Malawi"
+   ]
+  },
+  "fact": {
+   "en": "Its local name, Mosi-oa-Tunya, means 'the smoke that thunders' – the spray can be seen from many kilometres away.",
+   "sv": "Det lokala namnet Mosi-oa-Tunya betyder 'röken som dånar' – vattendimman syns på många kilometers avstånd."
+  },
+  "lat": -17.92,
+  "lon": 25.86
+ },
+ {
+  "id": "af_lake_victoria",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "UG",
+   "KE",
+   "TZ"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the largest lake in Africa?",
+   "sv": "Vilken är Afrikas största sjö?"
+  },
+  "a": {
+   "en": [
+    "Lake Victoria",
+    "Lake Tanganyika",
+    "Lake Chad",
+    "Lake Malawi"
+   ],
+   "sv": [
+    "Victoriasjön",
+    "Tanganyikasjön",
+    "Tchadsjön",
+    "Malawisjön"
+   ]
+  },
+  "fact": {
+   "en": "Lake Victoria (about {km2:68800}) is shared by Uganda, Kenya and Tanzania – the largest tropical lake in the world.",
+   "sv": "Victoriasjön (cirka {km2:68800}) delas av Uganda, Kenya och Tanzania – världens största tropiska sjö."
+  },
+  "lat": -1.0,
+  "lon": 33.0
+ },
+ {
+  "id": "af_tanganyika",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "TZ",
+   "CD",
+   "BI",
+   "ZM"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Lake Tanganyika is the world's second deepest lake and also what?",
+   "sv": "Tanganyikasjön är världens näst djupaste sjö och även vad?"
+  },
+  "a": {
+   "en": [
+    "The world's longest freshwater lake",
+    "The world's saltiest lake",
+    "The world's highest lake",
+    "The world's youngest lake"
+   ],
+   "sv": [
+    "Världens längsta sötvattensjö",
+    "Världens saltaste sjö",
+    "Världens högst belägna sjö",
+    "Världens yngsta sjö"
+   ]
+  },
+  "fact": {
+   "en": "About {km:670} long and up to about {m:1470} deep. Only Lake Baikal is deeper.",
+   "sv": "Cirka {km:670} lång och upp till cirka {m:1470} djup. Bara Bajkalsjön är djupare."
+  },
+  "lat": -6.0,
+  "lon": 29.5
+ },
+ {
+  "id": "af_malawi_fish",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "MW",
+   "MZ",
+   "TZ"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Lake Malawi holds which record?",
+   "sv": "Vilket rekord har Malawisjön?"
+  },
+  "a": {
+   "en": [
+    "More fish species than any other lake",
+    "The largest crocodiles",
+    "The coldest water in Africa",
+    "The only freshwater sharks"
+   ],
+   "sv": [
+    "Fler fiskarter än någon annan sjö",
+    "De största krokodilerna",
+    "Det kallaste vattnet i Afrika",
+    "De enda sötvattenshajarna"
+   ]
+  },
+  "fact": {
+   "en": "Lake Malawi has hundreds of colourful cichlid species found nowhere else – many popular in aquariums.",
+   "sv": "Malawisjön har hundratals färgglada ciklidarter som inte finns någon annanstans – många populära i akvarier."
+  },
+  "lat": -12.0,
+  "lon": 34.5
+ },
+ {
+  "id": "af_congo_deep",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "CD",
+   "CG"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "The Congo River holds which world record?",
+   "sv": "Vilket världsrekord har Kongofloden?"
+  },
+  "a": {
+   "en": [
+    "Deepest river",
+    "Longest river",
+    "Saltiest river",
+    "Only river flowing uphill"
+   ],
+   "sv": [
+    "Djupaste floden",
+    "Längsta floden",
+    "Saltaste floden",
+    "Enda floden som rinner uppför"
+   ]
+  },
+  "fact": {
+   "en": "Parts of the lower Congo are over {m:220} deep. It also crosses the equator twice.",
+   "sv": "Delar av nedre Kongo är över {m:220} djupa. Floden korsar dessutom ekvatorn två gånger."
+  },
+  "lat": -4.5,
+  "lon": 14.5
+ },
+ {
+  "id": "af_rift",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "ET",
+   "KE",
+   "TZ"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "regions": [
+   "Horn of Africa"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which huge crack in the Earth's crust runs through East Africa, from Ethiopia to Mozambique?",
+   "sv": "Vilken enorm spricka i jordskorpan löper genom Östafrika, från Etiopien till Moçambique?"
+  },
+  "a": {
+   "en": [
+    "The Great Rift Valley",
+    "The San Andreas Fault",
+    "The Mid-Atlantic Ridge",
+    "The Grand Canyon"
+   ],
+   "sv": [
+    "Östafrikanska gravsänkesystemet",
+    "San Andreasförkastningen",
+    "Mittatlantiska ryggen",
+    "Grand Canyon"
+   ]
+  },
+  "fact": {
+   "en": "East Africa is slowly splitting apart – in millions of years a new ocean may form there.",
+   "sv": "Östafrika håller långsamt på att spricka isär – om miljontals år kan ett nytt hav bildas där."
+  },
+  "lat": 0.0,
+  "lon": 36.0
+ },
+ {
+  "id": "af_madagascar_lemurs",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "MG"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Wild lemurs live only on which island?",
+   "sv": "Vilda lemurer lever bara på vilken ö?"
+  },
+  "a": {
+   "en": [
+    "Madagascar",
+    "Borneo",
+    "Sri Lanka",
+    "Cuba"
+   ],
+   "sv": [
+    "Madagaskar",
+    "Borneo",
+    "Sri Lanka",
+    "Kuba"
+   ]
+  },
+  "fact": {
+   "en": "Madagascar split from India about 88 million years ago, so around 90 % of its wildlife is found nowhere else.",
+   "sv": "Madagaskar skildes från Indien för cirka 88 miljoner år sedan, så omkring 90 % av djurlivet finns ingen annanstans."
+  },
+  "lat": -19.0,
+  "lon": 47.0
+ },
+ {
+  "id": "af_madagascar_size",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "MG"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Madagascar is the world's ... largest island.",
+   "sv": "Madagaskar är världens ... största ö."
+  },
+  "a": {
+   "en": [
+    "Fourth",
+    "Second",
+    "Tenth",
+    "First"
+   ],
+   "sv": [
+    "Fjärde",
+    "Näst",
+    "Tionde",
+    "Allra"
+   ]
+  },
+  "fact": {
+   "en": "After Greenland, New Guinea and Borneo comes Madagascar – about {km2:587000}, larger than France.",
+   "sv": "Efter Grönland, Nya Guinea och Borneo kommer Madagaskar – cirka {km2:587000}, större än Frankrike."
+  },
+  "lat": -19.0,
+  "lon": 47.0
+ },
+ {
+  "id": "af_namib",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "NA"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which desert, with some of the world's tallest red sand dunes, is often called the oldest desert on Earth?",
+   "sv": "Vilken öken, med några av världens högsta röda sanddyner, kallas ofta jordens äldsta öken?"
+  },
+  "a": {
+   "en": [
+    "The Namib",
+    "The Sahara",
+    "The Kalahari",
+    "The Atacama"
+   ],
+   "sv": [
+    "Namiböknen",
+    "Sahara",
+    "Kalahari",
+    "Atacama"
+   ]
+  },
+  "fact": {
+   "en": "The Namib has been dry for tens of millions of years. Beetles there drink by catching fog on their backs.",
+   "sv": "Namiböknen har varit torr i tiotals miljoner år. Skalbaggar där dricker genom att fånga dimma på ryggen."
+  },
+  "lat": -24.73,
+  "lon": 15.3
+ },
+ {
+  "id": "af_atlas",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "MA",
+   "DZ",
+   "TN"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which mountain range stretches across Morocco, Algeria and Tunisia?",
+   "sv": "Vilken bergskedja sträcker sig genom Marocko, Algeriet och Tunisien?"
+  },
+  "a": {
+   "en": [
+    "The Atlas Mountains",
+    "The Andes",
+    "The Drakensberg",
+    "The Zagros"
+   ],
+   "sv": [
+    "Atlasbergen",
+    "Anderna",
+    "Drakensberg",
+    "Zagros"
+   ]
+  },
+  "fact": {
+   "en": "The Atlas separates the Mediterranean coast from the Sahara. Its highest peak, Toubkal, is about {m:4167}.",
+   "sv": "Atlasbergen skiljer Medelhavskusten från Sahara. Högsta toppen, Toubkal, är cirka {m:4167}."
+  },
+  "lat": 31.06,
+  "lon": -7.92
+ },
+ {
+  "id": "dj_assal",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "DJ"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "regions": [
+   "Horn of Africa"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Africa's lowest point, Lake Assal, a salt lake about {m:-155} below sea level, is in which country?",
+   "sv": "Afrikas lägsta punkt, saltsjön Assal cirka {m:-155} under havsytan, ligger i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Djibouti",
+    "Egypt",
+    "Ethiopia",
+    "Algeria"
+   ],
+   "sv": [
+    "Djibouti",
+    "Egypten",
+    "Etiopien",
+    "Algeriet"
+   ]
+  },
+  "fact": {
+   "en": "Lake Assal is one of the saltiest bodies of water on Earth – even saltier than the Dead Sea.",
+   "sv": "Assalsjön är ett av de saltaste vattnen på jorden – ännu saltare än Döda havet."
+  },
+  "lat": 11.66,
+  "lon": 42.41
+ },
+ {
+  "id": "et_dallol",
+  "cat": "climate",
+  "strict": true,
+  "countries": [
+   "ET"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "regions": [
+   "Horn of Africa"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Dallol in Ethiopia's Danakil Depression holds which record?",
+   "sv": "Vilket rekord har Dallol i Etiopiens Danakilsänka?"
+  },
+  "a": {
+   "en": [
+    "Highest average annual temperature of any inhabited place",
+    "Most rain in a single day",
+    "Lowest temperature in Africa",
+    "Most lightning strikes"
+   ],
+   "sv": [
+    "Högsta årsmedeltemperatur på en bebodd plats",
+    "Mest regn under ett dygn",
+    "Lägsta temperaturen i Afrika",
+    "Flest blixtnedslag"
+   ]
+  },
+  "fact": {
+   "en": "Dallol averaged around {c:34} over a year in the 1960s. Its hot springs paint the ground neon yellow and green.",
+   "sv": "Dallol hade en årsmedeltemperatur på runt {c:34} på 1960-talet. De heta källorna färgar marken neongul och grön."
+  },
+  "lat": 14.24,
+  "lon": 40.3
+ },
+ {
+  "id": "za_table_mountain",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "ZA"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Flat-topped Table Mountain overlooks which city?",
+   "sv": "Det platta Taffelberget tronar över vilken stad?"
+  },
+  "a": {
+   "en": [
+    "Cape Town",
+    "Johannesburg",
+    "Durban",
+    "Nairobi"
+   ],
+   "sv": [
+    "Kapstaden",
+    "Johannesburg",
+    "Durban",
+    "Nairobi"
+   ]
+  },
+  "fact": {
+   "en": "When clouds pour over the top, locals say 'the tablecloth is on'.",
+   "sv": "När molnen väller över toppen säger lokalbefolkningen att 'duken är på'."
+  },
+  "lat": -33.96,
+  "lon": 18.4
+ },
+ {
+  "id": "za_agulhas",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "ZA"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the southernmost point of Africa?",
+   "sv": "Vilken är Afrikas sydligaste punkt?"
+  },
+  "a": {
+   "en": [
+    "Cape Agulhas",
+    "Cape of Good Hope",
+    "Cape Town",
+    "Cape Horn"
+   ],
+   "sv": [
+    "Kap Agulhas",
+    "Godahoppsudden",
+    "Kapstaden",
+    "Kap Horn"
+   ]
+  },
+  "fact": {
+   "en": "Many think it's the Cape of Good Hope, but Cape Agulhas is further south – and officially where the Atlantic meets the Indian Ocean.",
+   "sv": "Många tror att det är Godahoppsudden, men Kap Agulhas ligger längre söderut – och är officiellt där Atlanten möter Indiska oceanen."
+  },
+  "lat": -34.83,
+  "lon": 20.0
+ },
+ {
+  "id": "af_count",
+  "cat": "maps",
+  "strict": true,
+  "countries": [],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "How many sovereign countries are there in Africa (UN members)?",
+   "sv": "Hur många självständiga länder finns det i Afrika (FN-medlemmar)?"
+  },
+  "a": {
+   "en": [
+    "54",
+    "27",
+    "40",
+    "72"
+   ],
+   "sv": [
+    "54",
+    "27",
+    "40",
+    "72"
+   ]
+  },
+  "fact": {
+   "en": "54 – more than any other continent. The newest is South Sudan, independent since 2011.",
+   "sv": "54 – fler än på någon annan kontinent. Det nyaste är Sydsudan, självständigt sedan 2011."
+  },
+  "num": {
+   "value": 54,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "dz_largest",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "DZ"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which is the largest country in Africa by area?",
+   "sv": "Vilket är Afrikas största land till ytan?"
+  },
+  "a": {
+   "en": [
+    "Algeria",
+    "Sudan",
+    "DR Congo",
+    "Egypt"
+   ],
+   "sv": [
+    "Algeriet",
+    "Sudan",
+    "Kongo-Kinshasa",
+    "Egypten"
+   ]
+  },
+  "fact": {
+   "en": "Algeria (about {km2:2380000}) became number one when South Sudan split from Sudan in 2011. Over 80 % is Sahara.",
+   "sv": "Algeriet (cirka {km2:2380000}) blev etta när Sydsudan bröt sig loss från Sudan 2011. Över 80 % är Sahara."
+  }
+ },
+ {
+  "id": "ng_population",
+  "cat": "population",
+  "strict": true,
+  "countries": [
+   "NG"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which is the most populous country in Africa?",
+   "sv": "Vilket är Afrikas folkrikaste land?"
+  },
+  "a": {
+   "en": [
+    "Nigeria",
+    "Egypt",
+    "Ethiopia",
+    "South Africa"
+   ],
+   "sv": [
+    "Nigeria",
+    "Egypten",
+    "Etiopien",
+    "Sydafrika"
+   ]
+  },
+  "fact": {
+   "en": "Nigeria has well over 200 million people and is expected to become one of the most populous countries on Earth.",
+   "sv": "Nigeria har långt över 200 miljoner invånare och väntas bli ett av världens folkrikaste länder."
+  }
+ },
+ {
+  "id": "sc_smallest",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "SC"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which is Africa's smallest country by population (and area)?",
+   "sv": "Vilket är Afrikas minsta land till folkmängd (och yta)?"
+  },
+  "a": {
+   "en": [
+    "Seychelles",
+    "Gambia",
+    "Malta",
+    "Comoros"
+   ],
+   "sv": [
+    "Seychellerna",
+    "Gambia",
+    "Malta",
+    "Komorerna"
+   ]
+  },
+  "fact": {
+   "en": "The Seychelles have about 100,000 people on 115 islands – and giant tortoises that can live over 150 years.",
+   "sv": "Seychellerna har cirka 100 000 invånare på 115 öar – och jättesköldpaddor som kan bli över 150 år."
+  },
+  "lat": -4.68,
+  "lon": 55.49
+ },
+ {
+  "id": "ls_enclave",
+  "cat": "borders",
+  "strict": true,
+  "countries": [
+   "LS",
+   "ZA"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Lesotho is completely surrounded by which country?",
+   "sv": "Lesotho är helt omgivet av vilket land?"
+  },
+  "a": {
+   "en": [
+    "South Africa",
+    "Botswana",
+    "Namibia",
+    "Mozambique"
+   ],
+   "sv": [
+    "Sydafrika",
+    "Botswana",
+    "Namibia",
+    "Moçambique"
+   ]
+  },
+  "fact": {
+   "en": "Lesotho is the only independent country lying entirely above {m:1000} – the 'Kingdom in the Sky'.",
+   "sv": "Lesotho är det enda självständiga landet som helt ligger över {m:1000} – 'kungariket i skyn'."
+  },
+  "lat": -29.6,
+  "lon": 28.2
+ },
+ {
+  "id": "gm_river",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "GM",
+   "SN"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "regions": [
+   "Sahel"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "The Gambia, mainland Africa's smallest country, is shaped around what?",
+   "sv": "Gambia, fastlandsafrikas minsta land, är format kring vad?"
+  },
+  "a": {
+   "en": [
+    "A river",
+    "A mountain",
+    "A lake",
+    "A railway"
+   ],
+   "sv": [
+    "En flod",
+    "Ett berg",
+    "En sjö",
+    "En järnväg"
+   ]
+  },
+  "fact": {
+   "en": "The Gambia is a thin strip along the Gambia River, surrounded by Senegal except for its short Atlantic coast.",
+   "sv": "Gambia är en smal remsa längs Gambiafloden, omgiven av Senegal förutom en kort atlantkust."
+  },
+  "lat": 13.45,
+  "lon": -15.3
+ },
+ {
+  "id": "et_calendar",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "ET"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "regions": [
+   "Horn of Africa"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Ethiopia uses its own calendar. How many months does its year have?",
+   "sv": "Etiopien har en egen kalender. Hur många månader har året?"
+  },
+  "a": {
+   "en": [
+    "13",
+    "12",
+    "10",
+    "15"
+   ],
+   "sv": [
+    "13",
+    "12",
+    "10",
+    "15"
+   ]
+  },
+  "fact": {
+   "en": "Twelve months of 30 days plus a short 13th month of 5–6 days – and the calendar runs about seven to eight years behind ours.",
+   "sv": "Tolv månader med 30 dagar plus en kort trettonde månad med 5–6 dagar – och kalendern ligger cirka sju–åtta år efter vår."
+  },
+  "num": {
+   "value": 13,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "et_coffee",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "ET"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "regions": [
+   "Horn of Africa"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Coffee is believed to have originated in which country?",
+   "sv": "Kaffet tros ha sitt ursprung i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Ethiopia",
+    "Brazil",
+    "Colombia",
+    "Italy"
+   ],
+   "sv": [
+    "Etiopien",
+    "Brasilien",
+    "Colombia",
+    "Italien"
+   ]
+  },
+  "fact": {
+   "en": "Legend says a goat herder named Kaldi noticed his goats dancing after eating coffee berries.",
+   "sv": "Enligt legenden såg en getherde vid namn Kaldi sina getter dansa efter att de ätit kaffebär."
+  }
+ },
+ {
+  "id": "et_lalibela",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "ET"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "regions": [
+   "Horn of Africa"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Lalibela in Ethiopia is famous for churches made how?",
+   "sv": "Lalibela i Etiopien är känt för kyrkor byggda hur?"
+  },
+  "a": {
+   "en": [
+    "Carved downward into solid rock",
+    "Made of ice",
+    "Built on stilts in a lake",
+    "Made of glass"
+   ],
+   "sv": [
+    "Uthuggna nedåt i fast berg",
+    "Byggda av is",
+    "Byggda på pålar i en sjö",
+    "Byggda av glas"
+   ]
+  },
+  "fact": {
+   "en": "The 11 medieval churches were carved from the top down out of single blocks of rock – still in use today.",
+   "sv": "De 11 medeltida kyrkorna höggs ut uppifrån och ner ur enskilda klippblock – och används fortfarande."
+  },
+  "lat": 12.03,
+  "lon": 39.04
+ },
+ {
+  "id": "eg_pyramids",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "EG"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "regions": [
+   "Middle East"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Near which city are the Great Pyramids and the Sphinx?",
+   "sv": "Nära vilken stad ligger de stora pyramiderna och sfinxen?"
+  },
+  "a": {
+   "en": [
+    "Cairo (Giza)",
+    "Rome",
+    "Athens",
+    "Baghdad"
+   ],
+   "sv": [
+    "Kairo (Giza)",
+    "Rom",
+    "Aten",
+    "Bagdad"
+   ]
+  },
+  "fact": {
+   "en": "The Great Pyramid was the tallest human-made structure on Earth for about 3,800 years.",
+   "sv": "Den stora pyramiden var jordens högsta människobyggda konstruktion i ungefär 3 800 år."
+  },
+  "lat": 29.98,
+  "lon": 31.13
+ },
+ {
+  "id": "eg_abu_simbel",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "EG"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "regions": [
+   "Middle East"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "The temples of Abu Simbel were moved piece by piece in the 1960s. Why?",
+   "sv": "Templen i Abu Simbel flyttades bit för bit på 1960-talet. Varför?"
+  },
+  "a": {
+   "en": [
+    "To save them from a new dam's lake",
+    "To sell them to a museum",
+    "Because of an earthquake",
+    "To make room for a road"
+   ],
+   "sv": [
+    "För att rädda dem från en ny dammsjö",
+    "För att sälja dem till ett museum",
+    "På grund av en jordbävning",
+    "För att ge plats åt en väg"
+   ]
+  },
+  "fact": {
+   "en": "The Aswan High Dam created Lake Nasser. The temples were cut into blocks and rebuilt about {m:65} higher.",
+   "sv": "Assuanhöga dammen skapade Nassersjön. Templen sågades i block och byggdes upp cirka {m:65} högre upp."
+  },
+  "lat": 22.34,
+  "lon": 31.63
+ },
+ {
+  "id": "eg_suez",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "EG"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "regions": [
+   "Middle East",
+   "Mediterranean"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "The Suez Canal connects the Mediterranean with which sea?",
+   "sv": "Suezkanalen förbinder Medelhavet med vilket hav?"
+  },
+  "a": {
+   "en": [
+    "The Red Sea",
+    "The Black Sea",
+    "The Caspian Sea",
+    "The Arabian Sea"
+   ],
+   "sv": [
+    "Röda havet",
+    "Svarta havet",
+    "Kaspiska havet",
+    "Arabiska havet"
+   ]
+  },
+  "fact": {
+   "en": "Opened in 1869, it saves ships the long trip around Africa. In 2021 the giant ship Ever Given blocked it for six days.",
+   "sv": "Den öppnade 1869 och sparar fartygen den långa resan runt Afrika. 2021 blockerade jättefartyget Ever Given kanalen i sex dagar."
+  },
+  "lat": 30.5,
+  "lon": 32.35
+ },
+ {
+  "id": "sd_pyramids",
+  "cat": "oddities",
+  "strict": true,
+  "countries": [
+   "SD"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which country has more ancient pyramids than Egypt?",
+   "sv": "Vilket land har fler forntida pyramider än Egypten?"
+  },
+  "a": {
+   "en": [
+    "Sudan",
+    "Mexico",
+    "Peru",
+    "Libya"
+   ],
+   "sv": [
+    "Sudan",
+    "Mexiko",
+    "Peru",
+    "Libyen"
+   ]
+  },
+  "fact": {
+   "en": "Sudan has around 200 pyramids, built by the Kingdom of Kush – smaller and steeper than Egypt's. Meroë has the largest group.",
+   "sv": "Sudan har omkring 200 pyramider, byggda av kungariket Kush – mindre och brantare än Egyptens. Meroë har den största gruppen."
+  },
+  "lat": 16.94,
+  "lon": 33.75
+ },
+ {
+  "id": "ml_timbuktu",
+  "cat": "cities",
+  "strict": false,
+  "countries": [
+   "ML"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "regions": [
+   "Sahel"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "The legendary desert city of Timbuktu, once a great centre of learning, is in which country?",
+   "sv": "Den legendariska ökenstaden Timbuktu, en gång ett stort lärdomscentrum, ligger i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Mali",
+    "Morocco",
+    "Niger",
+    "Chad"
+   ],
+   "sv": [
+    "Mali",
+    "Marocko",
+    "Niger",
+    "Tchad"
+   ]
+  },
+  "fact": {
+   "en": "Timbuktu's libraries held hundreds of thousands of manuscripts. 'From here to Timbuktu' means 'very far away'.",
+   "sv": "Timbuktus bibliotek rymde hundratusentals handskrifter. På engelska betyder 'from here to Timbuktu' 'väldigt långt bort'."
+  },
+  "lat": 16.77,
+  "lon": -3.0
+ },
+ {
+  "id": "ml_djenne",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "ML"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "regions": [
+   "Sahel"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "The Great Mosque of Djenné in Mali is the largest building in the world made of what?",
+   "sv": "Stora moskén i Djenné i Mali är världens största byggnad gjord av vad?"
+  },
+  "a": {
+   "en": [
+    "Mud brick",
+    "Ice",
+    "Bamboo",
+    "Glass"
+   ],
+   "sv": [
+    "Lertegel",
+    "Is",
+    "Bambu",
+    "Glas"
+   ]
+  },
+  "fact": {
+   "en": "Every year the whole town joins a festival to re-plaster the mosque with fresh mud.",
+   "sv": "Varje år deltar hela staden i en festival där moskén putsas om med färsk lera."
+  },
+  "lat": 13.91,
+  "lon": -4.56
+ },
+ {
+  "id": "ml_mansa_musa",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "ML"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "regions": [
+   "Sahel"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Mansa Musa, often called the richest person in history, ruled which empire?",
+   "sv": "Mansa Musa, ofta kallad historiens rikaste person, styrde vilket rike?"
+  },
+  "a": {
+   "en": [
+    "The Mali Empire",
+    "The Roman Empire",
+    "The Ottoman Empire",
+    "The Inca Empire"
+   ],
+   "sv": [
+    "Maliriket",
+    "Romarriket",
+    "Osmanska riket",
+    "Inkariket"
+   ]
+  },
+  "fact": {
+   "en": "On his pilgrimage to Mecca in 1324 he gave away so much gold in Cairo that its value dropped for years.",
+   "sv": "På sin pilgrimsfärd till Mecka 1324 gav han bort så mycket guld i Kairo att guldpriset sjönk i flera år."
+  },
+  "lat": 12.65,
+  "lon": -8.0
+ },
+ {
+  "id": "za_mandela",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "ZA"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "On which island was Nelson Mandela imprisoned for 18 years?",
+   "sv": "På vilken ö satt Nelson Mandela fängslad i 18 år?"
+  },
+  "a": {
+   "en": [
+    "Robben Island",
+    "Alcatraz",
+    "Madagascar",
+    "Zanzibar"
+   ],
+   "sv": [
+    "Robben Island",
+    "Alcatraz",
+    "Madagaskar",
+    "Zanzibar"
+   ]
+  },
+  "fact": {
+   "en": "Mandela spent 27 years in prison in total and became South Africa's first democratically elected president in 1994.",
+   "sv": "Mandela satt sammanlagt 27 år i fängelse och blev Sydafrikas förste demokratiskt valde president 1994."
+  },
+  "lat": -33.81,
+  "lon": 18.37
+ }
+]

@@ -1,0 +1,115 @@
+policy_module(geoquiz, 1.0.0)
+
+########################################
+#
+# GeoQuiz - SELinux type enforcement policy
+#
+# Confines /usr/local/bin/geoquiz in the geoquiz_t domain:
+#   * reads its config in /etc/geoquiz (geoquiz_etc_t, read-only)
+#   * reads TLS certificates (geoquiz_etc_t under /etc/geoquiz/tls, cert_t
+#     under /etc/pki and /etc/letsencrypt)
+#   * reads/writes its state in /var/lib/geoquiz (geoquiz_var_lib_t)
+#   * binds its TCP listen port (geoquiz_port_t, assigned by build.sh) and
+#     optionally http_port_t (80/443)
+#   * accepts incoming connections; makes NO outbound connections
+#   * logs to the journal (stdout/stderr + syslog socket)
+#
+# Build & load: ./build.sh [--port PORT]
+#
+
+########################################
+#
+# Declarations
+#
+
+type geoquiz_t;
+type geoquiz_exec_t;
+init_daemon_domain(geoquiz_t, geoquiz_exec_t)
+
+type geoquiz_etc_t;
+files_config_file(geoquiz_etc_t)
+
+type geoquiz_var_lib_t;
+files_type(geoquiz_var_lib_t)
+
+type geoquiz_tmp_t;
+files_tmp_file(geoquiz_tmp_t)
+
+type geoquiz_port_t;
+corenet_port(geoquiz_port_t)
+
+# Boolean: allow binding the standard HTTP(S) ports 80/443 (http_port_t).
+gen_tunable(geoquiz_bind_http_port, false)
+
+########################################
+#
+# geoquiz_t local policy
+#
+
+# Process: only what a Go server needs. No ptrace, no execmem, no
+# setuid/setgid (systemd starts it as the geoquiz user).
+allow geoquiz_t self:process { fork signal_perms getsched setsched setrlimit getcap setcap };
+allow geoquiz_t self:capability net_bind_service;
+dontaudit geoquiz_t self:capability { dac_override dac_read_search sys_resource };
+allow geoquiz_t self:fifo_file rw_fifo_file_perms;
+allow geoquiz_t self:unix_stream_socket create_stream_socket_perms;
+allow geoquiz_t self:unix_dgram_socket create_socket_perms;
+allow geoquiz_t self:tcp_socket { create_stream_socket_perms listen accept };
+allow geoquiz_t self:udp_socket create_socket_perms;
+
+# Config: /etc/geoquiz (read-only, includes tls/).
+list_dirs_pattern(geoquiz_t, geoquiz_etc_t, geoquiz_etc_t)
+read_files_pattern(geoquiz_t, geoquiz_etc_t, geoquiz_etc_t)
+read_lnk_files_pattern(geoquiz_t, geoquiz_etc_t, geoquiz_etc_t)
+files_search_etc(geoquiz_t)
+
+# State: /var/lib/geoquiz (scores, rooms).
+manage_dirs_pattern(geoquiz_t, geoquiz_var_lib_t, geoquiz_var_lib_t)
+manage_files_pattern(geoquiz_t, geoquiz_var_lib_t, geoquiz_var_lib_t)
+manage_lnk_files_pattern(geoquiz_t, geoquiz_var_lib_t, geoquiz_var_lib_t)
+files_search_var_lib(geoquiz_t)
+
+# Private /tmp (atomic writes may use os.CreateTemp).
+manage_dirs_pattern(geoquiz_t, geoquiz_tmp_t, geoquiz_tmp_t)
+manage_files_pattern(geoquiz_t, geoquiz_tmp_t, geoquiz_tmp_t)
+files_tmp_filetrans(geoquiz_t, geoquiz_tmp_t, { file dir })
+
+# TLS certificates: /etc/pki, /etc/ssl, /etc/letsencrypt (cert_t).
+miscfiles_read_generic_certs(geoquiz_t)
+
+# Networking: bind the game port and accept inbound connections only.
+corenet_tcp_bind_generic_node(geoquiz_t)
+allow geoquiz_t geoquiz_port_t:tcp_socket name_bind;
+corenet_tcp_sendrecv_generic_if(geoquiz_t)
+corenet_tcp_sendrecv_generic_node(geoquiz_t)
+# NOTE: deliberately no corenet_tcp_connect_*() - the game never opens
+# outbound connections (map tiles are fetched by the browser, not the server).
+
+tunable_policy(`geoquiz_bind_http_port',`
+	corenet_tcp_bind_http_port(geoquiz_t)
+')
+
+# Go runtime: /proc/self/*, /sys/kernel/mm/transparent_hugepage/*, cpu info.
+kernel_read_system_state(geoquiz_t)
+kernel_read_kernel_sysctls(geoquiz_t)
+kernel_read_vm_sysctls(geoquiz_t)
+kernel_read_net_sysctls(geoquiz_t)
+dev_read_sysfs(geoquiz_t)
+dev_read_rand(geoquiz_t)
+dev_read_urand(geoquiz_t)
+allow geoquiz_t self:dir list_dir_perms;
+allow geoquiz_t self:file read_file_perms;
+allow geoquiz_t self:lnk_file read_lnk_file_perms;
+
+# Name resolution / localtime / misc read-only system files.
+files_read_etc_files(geoquiz_t)
+miscfiles_read_localization(geoquiz_t)
+sysnet_read_config(geoquiz_t)
+
+# Logging to the journal.
+logging_send_syslog_msg(geoquiz_t)
+init_use_fds(geoquiz_t)
+init_use_script_ptys(geoquiz_t)
+
+# Never allowed (and not audited when the Go runtime probes them).
+dontaudit geoquiz_t self:process execmem;

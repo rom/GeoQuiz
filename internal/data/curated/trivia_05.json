@@ -1,0 +1,5077 @@
+[
+ {
+  "id": "za_languages",
+  "cat": "language",
+  "strict": false,
+  "countries": [
+   "ZA"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "How many official languages does South Africa have?",
+   "sv": "Hur många officiella språk har Sydafrika?"
+  },
+  "a": {
+   "en": [
+    "12",
+    "2",
+    "5",
+    "1"
+   ],
+   "sv": [
+    "12",
+    "2",
+    "5",
+    "1"
+   ]
+  },
+  "fact": {
+   "en": "Including Zulu, Xhosa, Afrikaans, English – and since 2023, South African Sign Language.",
+   "sv": "Bland annat zulu, xhosa, afrikaans, engelska – och sedan 2023 sydafrikanskt teckenspråk."
+  },
+  "num": {
+   "value": 12,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "za_afrikaans",
+  "cat": "language",
+  "strict": false,
+  "countries": [
+   "ZA",
+   "NA"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Afrikaans, spoken in South Africa and Namibia, developed mainly from which European language?",
+   "sv": "Afrikaans, som talas i Sydafrika och Namibia, utvecklades främst ur vilket europeiskt språk?"
+  },
+  "a": {
+   "en": [
+    "Dutch",
+    "German",
+    "French",
+    "Portuguese"
+   ],
+   "sv": [
+    "Nederländska",
+    "Tyska",
+    "Franska",
+    "Portugisiska"
+   ]
+  },
+  "fact": {
+   "en": "Dutch settlers arrived at the Cape in 1652. Dutch and Afrikaans speakers can still roughly understand each other.",
+   "sv": "Holländska bosättare kom till Kap 1652. Nederländsk- och afrikaanstalande kan fortfarande ungefär förstå varandra."
+  }
+ },
+ {
+  "id": "za_currency",
+  "cat": "currency",
+  "strict": false,
+  "countries": [
+   "ZA"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "What is the currency of South Africa?",
+   "sv": "Vilken valuta har Sydafrika?"
+  },
+  "a": {
+   "en": [
+    "Rand",
+    "Rupee",
+    "Naira",
+    "Shilling"
+   ],
+   "sv": [
+    "Rand",
+    "Rupie",
+    "Naira",
+    "Shilling"
+   ]
+  },
+  "fact": {
+   "en": "The rand is named after the Witwatersrand, the ridge where the world's richest gold deposits were found.",
+   "sv": "Randen är uppkallad efter Witwatersrand, åsen där världens rikaste guldfyndigheter hittades."
+  }
+ },
+ {
+  "id": "af_swahili",
+  "cat": "language",
+  "strict": false,
+  "countries": [
+   "KE",
+   "TZ"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "In which language does 'hakuna matata' mean 'no worries'?",
+   "sv": "På vilket språk betyder 'hakuna matata' 'inga bekymmer'?"
+  },
+  "a": {
+   "en": [
+    "Swahili",
+    "Zulu",
+    "Arabic",
+    "Amharic"
+   ],
+   "sv": [
+    "Swahili",
+    "Zulu",
+    "Arabiska",
+    "Amhariska"
+   ]
+  },
+  "fact": {
+   "en": "Swahili is spoken by tens of millions in East Africa. 'Simba' means lion and 'safari' means journey.",
+   "sv": "Swahili talas av tiotals miljoner i Östafrika. 'Simba' betyder lejon och 'safari' betyder resa."
+  }
+ },
+ {
+  "id": "af_no_tiger",
+  "cat": "animals",
+  "strict": true,
+  "countries": [],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which of these animals does NOT live wild in Africa?",
+   "sv": "Vilket av dessa djur lever INTE vilt i Afrika?"
+  },
+  "a": {
+   "en": [
+    "Tiger",
+    "Lion",
+    "Giraffe",
+    "Zebra"
+   ],
+   "sv": [
+    "Tiger",
+    "Lejon",
+    "Giraff",
+    "Zebra"
+   ]
+  },
+  "fact": {
+   "en": "Tigers are Asian. Africa has lions, leopards and cheetahs – but no wild tigers.",
+   "sv": "Tigrar finns i Asien. Afrika har lejon, leoparder och geparder – men inga vilda tigrar."
+  }
+ },
+ {
+  "id": "af_big_five",
+  "cat": "animals",
+  "strict": true,
+  "countries": [],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which animal is NOT one of Africa's 'Big Five'?",
+   "sv": "Vilket djur hör INTE till Afrikas 'Big Five'?"
+  },
+  "a": {
+   "en": [
+    "Hippopotamus",
+    "Leopard",
+    "Buffalo",
+    "Rhinoceros"
+   ],
+   "sv": [
+    "Flodhäst",
+    "Leopard",
+    "Buffel",
+    "Noshörning"
+   ]
+  },
+  "fact": {
+   "en": "The Big Five are lion, leopard, elephant, rhino and buffalo – originally the animals hunters found hardest to hunt on foot.",
+   "sv": "Big Five är lejon, leopard, elefant, noshörning och buffel – ursprungligen de djur jägare tyckte var svårast att jaga till fots."
+  }
+ },
+ {
+  "id": "af_serengeti",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "TZ",
+   "KE"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Over a million wildebeest migrate each year between Tanzania's Serengeti and which Kenyan reserve?",
+   "sv": "Över en miljon gnuer vandrar varje år mellan Tanzanias Serengeti och vilket kenyanskt reservat?"
+  },
+  "a": {
+   "en": [
+    "Maasai Mara",
+    "Kruger",
+    "Etosha",
+    "Okavango"
+   ],
+   "sv": [
+    "Masai Mara",
+    "Kruger",
+    "Etosha",
+    "Okavango"
+   ]
+  },
+  "fact": {
+   "en": "The Great Migration crosses crocodile-filled rivers – one of the most dramatic wildlife spectacles on Earth.",
+   "sv": "Den stora migrationen korsar krokodilfyllda floder – ett av de mest dramatiska djurskådespelen på jorden."
+  },
+  "lat": -1.5,
+  "lon": 35.1
+ },
+ {
+  "id": "bw_okavango",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "BW"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "The Okavango Delta in Botswana is unusual because the river ends where?",
+   "sv": "Okavangodeltat i Botswana är ovanligt eftersom floden slutar var?"
+  },
+  "a": {
+   "en": [
+    "In the desert, never reaching the sea",
+    "In a glacier",
+    "In a volcano",
+    "Underground in a cave"
+   ],
+   "sv": [
+    "I öknen – den når aldrig havet",
+    "I en glaciär",
+    "I en vulkan",
+    "Under jorden i en grotta"
+   ]
+  },
+  "fact": {
+   "en": "The Okavango spreads out into the Kalahari and evaporates, creating a green oasis full of elephants.",
+   "sv": "Okavango breder ut sig i Kalahari och dunstar bort, vilket skapar en grön oas full av elefanter."
+  },
+  "lat": -19.3,
+  "lon": 22.9
+ },
+ {
+  "id": "af_gorillas",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "RW",
+   "UG",
+   "CD"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Mountain gorillas live in the volcanic mountains of Rwanda, Uganda and which other country?",
+   "sv": "Berggorillor lever i de vulkaniska bergen i Rwanda, Uganda och vilket annat land?"
+  },
+  "a": {
+   "en": [
+    "DR Congo",
+    "Kenya",
+    "Ethiopia",
+    "Nigeria"
+   ],
+   "sv": [
+    "Kongo-Kinshasa",
+    "Kenya",
+    "Etiopien",
+    "Nigeria"
+   ]
+  },
+  "fact": {
+   "en": "Only about 1,000 mountain gorillas exist, but thanks to protection their numbers are rising.",
+   "sv": "Det finns bara omkring 1 000 berggorillor, men tack vare skydd ökar antalet."
+  },
+  "lat": -1.45,
+  "lon": 29.5
+ },
+ {
+  "id": "af_cheetah",
+  "cat": "animals",
+  "strict": true,
+  "countries": [],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which is the fastest land animal, found mainly in Africa?",
+   "sv": "Vilket är det snabbaste landdjuret, som främst finns i Afrika?"
+  },
+  "a": {
+   "en": [
+    "Cheetah",
+    "Lion",
+    "Ostrich",
+    "Antelope"
+   ],
+   "sv": [
+    "Gepard",
+    "Lejon",
+    "Struts",
+    "Antilop"
+   ]
+  },
+  "fact": {
+   "en": "A cheetah can sprint at about {kmh:100} – but only for a short burst, then it needs a rest.",
+   "sv": "En gepard kan spurta i cirka {kmh:100} – men bara en kort stund, sedan måste den vila."
+  }
+ },
+ {
+  "id": "af_ostrich",
+  "cat": "animals",
+  "strict": true,
+  "countries": [],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which is the largest bird in the world, native to Africa?",
+   "sv": "Vilken är världens största fågel, hemmahörande i Afrika?"
+  },
+  "a": {
+   "en": [
+    "Ostrich",
+    "Emu",
+    "Condor",
+    "Albatross"
+   ],
+   "sv": [
+    "Struts",
+    "Emu",
+    "Kondor",
+    "Albatross"
+   ]
+  },
+  "fact": {
+   "en": "Ostriches can't fly but can run at about {kmh:70}. Their eyes are bigger than their brains.",
+   "sv": "Strutsar kan inte flyga men springer i cirka {kmh:70}. Ögonen är större än hjärnan."
+  }
+ },
+ {
+  "id": "mu_dodo",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "MU"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "The dodo, a flightless bird that went extinct in the 1600s, lived only on which island?",
+   "sv": "Dronten, en flygoförmögen fågel som dog ut på 1600-talet, levde bara på vilken ö?"
+  },
+  "a": {
+   "en": [
+    "Mauritius",
+    "Madagascar",
+    "Galápagos",
+    "Iceland"
+   ],
+   "sv": [
+    "Mauritius",
+    "Madagaskar",
+    "Galápagos",
+    "Island"
+   ]
+  },
+  "fact": {
+   "en": "Sailors, rats and pigs wiped out the dodo within decades. 'Dead as a dodo' became a saying.",
+   "sv": "Sjömän, råttor och grisar utrotade dronten inom några decennier. 'Död som en dront' blev ett talesätt."
+  },
+  "lat": -20.2,
+  "lon": 57.5
+ },
+ {
+  "id": "tz_zanzibar",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "TZ"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Zanzibar, off Tanzania, is famous as the 'Spice Island', especially for which spice?",
+   "sv": "Zanzibar utanför Tanzania är känt som 'kryddön', särskilt för vilken krydda?"
+  },
+  "a": {
+   "en": [
+    "Cloves",
+    "Saffron",
+    "Paprika",
+    "Cardamom"
+   ],
+   "sv": [
+    "Kryddnejlika",
+    "Saffran",
+    "Paprika",
+    "Kardemumma"
+   ]
+  },
+  "fact": {
+   "en": "Zanzibar was once the world's leading clove producer. Freddie Mercury was born there in 1946.",
+   "sv": "Zanzibar var en gång världens ledande producent av kryddnejlika. Freddie Mercury föddes där 1946."
+  },
+  "lat": -6.16,
+  "lon": 39.2
+ },
+ {
+  "id": "ci_cocoa",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "CI",
+   "GH"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which country is the world's largest producer of cocoa beans?",
+   "sv": "Vilket land är världens största producent av kakaobönor?"
+  },
+  "a": {
+   "en": [
+    "Côte d'Ivoire",
+    "Switzerland",
+    "Belgium",
+    "Brazil"
+   ],
+   "sv": [
+    "Elfenbenskusten",
+    "Schweiz",
+    "Belgien",
+    "Brasilien"
+   ]
+  },
+  "fact": {
+   "en": "Côte d'Ivoire and neighbouring Ghana grow over half the world's cocoa – Switzerland and Belgium only make the chocolate.",
+   "sv": "Elfenbenskusten och grannen Ghana odlar över hälften av världens kakao – Schweiz och Belgien gör bara chokladen."
+  }
+ },
+ {
+  "id": "ma_tagine",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "MA"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "A 'tagine' – both a cone-lidded clay pot and the stew cooked in it – is typical of which country?",
+   "sv": "En 'tagine' – både en lergryta med konformat lock och grytan som lagas i den – är typisk för vilket land?"
+  },
+  "a": {
+   "en": [
+    "Morocco",
+    "Kenya",
+    "South Africa",
+    "Ghana"
+   ],
+   "sv": [
+    "Marocko",
+    "Kenya",
+    "Sydafrika",
+    "Ghana"
+   ]
+  },
+  "fact": {
+   "en": "The cone-shaped lid sends steam back down, so the food stays moist with very little water – handy in the desert.",
+   "sv": "Det konformade locket leder tillbaka ångan så att maten håller sig saftig med mycket lite vatten – praktiskt i öknen."
+  }
+ },
+ {
+  "id": "ma_chefchaouen",
+  "cat": "cities",
+  "strict": true,
+  "countries": [
+   "MA"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which Moroccan mountain town is famous for its blue-painted streets and houses?",
+   "sv": "Vilken marockansk bergsstad är känd för sina blåmålade gator och hus?"
+  },
+  "a": {
+   "en": [
+    "Chefchaouen",
+    "Casablanca",
+    "Agadir",
+    "Tangier"
+   ],
+   "sv": [
+    "Chefchaouen",
+    "Casablanca",
+    "Agadir",
+    "Tanger"
+   ]
+  },
+  "fact": {
+   "en": "Chefchaouen in the Rif mountains is painted every shade of blue – theories say it keeps mosquitoes away or symbolises the sky.",
+   "sv": "Chefchaouen i Rifbergen är målad i alla blå nyanser – teorierna säger att det håller myggor borta eller symboliserar himlen."
+  },
+  "lat": 35.17,
+  "lon": -5.27
+ },
+ {
+  "id": "ma_marrakesh",
+  "cat": "landmarks",
+  "strict": false,
+  "countries": [
+   "MA"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "The famous square Jemaa el-Fnaa, full of snake charmers and food stalls, is in which city?",
+   "sv": "Det berömda torget Jemaa el-Fna, fullt av ormtjusare och matstånd, ligger i vilken stad?"
+  },
+  "a": {
+   "en": [
+    "Marrakesh",
+    "Cairo",
+    "Tunis",
+    "Dakar"
+   ],
+   "sv": [
+    "Marrakech",
+    "Kairo",
+    "Tunis",
+    "Dakar"
+   ]
+  },
+  "fact": {
+   "en": "The square changes from market by day to a giant open-air restaurant by night.",
+   "sv": "Torget förvandlas från marknad på dagen till en gigantisk utomhusrestaurang på kvällen."
+  },
+  "lat": 31.63,
+  "lon": -7.99
+ },
+ {
+  "id": "tn_star_wars",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "TN"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Luke Skywalker's desert home planet Tatooine was filmed in which country?",
+   "sv": "Luke Skywalkers ökenplanet Tatooine filmades i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Tunisia",
+    "Morocco",
+    "Egypt",
+    "Jordan"
+   ],
+   "sv": [
+    "Tunisien",
+    "Marocko",
+    "Egypten",
+    "Jordanien"
+   ]
+  },
+  "fact": {
+   "en": "Tatooine is even named after the Tunisian town of Tataouine. Luke's home was an underground hotel in Matmata.",
+   "sv": "Tatooine har till och med fått namn efter den tunisiska staden Tataouine. Lukes hem var ett underjordiskt hotell i Matmata."
+  },
+  "lat": 33.54,
+  "lon": 9.97
+ },
+ {
+  "id": "ng_nollywood",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "NG"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "'Nollywood' is the nickname for the film industry of which country?",
+   "sv": "'Nollywood' är smeknamnet på filmindustrin i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Nigeria",
+    "Norway",
+    "New Zealand",
+    "Nepal"
+   ],
+   "sv": [
+    "Nigeria",
+    "Norge",
+    "Nya Zeeland",
+    "Nepal"
+   ]
+  },
+  "fact": {
+   "en": "Nollywood releases more films per year than Hollywood, many made quickly on small budgets.",
+   "sv": "Nollywood släpper fler filmer per år än Hollywood, många gjorda snabbt med liten budget."
+  }
+ },
+ {
+  "id": "ke_runners",
+  "cat": "sport",
+  "strict": false,
+  "countries": [
+   "KE",
+   "ET"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "regions": [
+   "Horn of Africa"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which two neighbouring countries are especially famous for producing champion long-distance runners?",
+   "sv": "Vilka två grannländer är särskilt kända för att producera mästare i långdistanslöpning?"
+  },
+  "a": {
+   "en": [
+    "Kenya and Ethiopia",
+    "Egypt and Libya",
+    "Ghana and Togo",
+    "Angola and Namibia"
+   ],
+   "sv": [
+    "Kenya och Etiopien",
+    "Egypten och Libyen",
+    "Ghana och Togo",
+    "Angola och Namibia"
+   ]
+  },
+  "fact": {
+   "en": "High-altitude training in the Rift Valley highlands helps. Kenya's Eliud Kipchoge ran a marathon under two hours in 2019 (unofficially).",
+   "sv": "Höghöjdsträning i Riftdalens högland hjälper. Kenyanen Eliud Kipchoge sprang ett maraton under två timmar 2019 (inofficiellt)."
+  }
+ },
+ {
+  "id": "ly_desert",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "LY"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "About how much of Libya is desert?",
+   "sv": "Ungefär hur stor del av Libyen är öken?"
+  },
+  "a": {
+   "en": [
+    "Over 90 %",
+    "About 10 %",
+    "About 30 %",
+    "About 50 %"
+   ],
+   "sv": [
+    "Över 90 %",
+    "Cirka 10 %",
+    "Cirka 30 %",
+    "Cirka 50 %"
+   ]
+  },
+  "fact": {
+   "en": "Most Libyans live along the Mediterranean coast. A giant pipeline network, the 'Great Man-Made River', brings water from desert aquifers.",
+   "sv": "De flesta libyer bor längs Medelhavskusten. Ett gigantiskt ledningsnät, 'Den stora konstgjorda floden', hämtar vatten ur ökenns grundvatten."
+  }
+ },
+ {
+  "id": "cm_miniature",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "CM"
+  ],
+  "continents": [
+   "Africa"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which country is called 'Africa in miniature' because it has deserts, rainforests, mountains, savanna and beaches?",
+   "sv": "Vilket land kallas 'Afrika i miniatyr' eftersom det har öken, regnskog, berg, savann och stränder?"
+  },
+  "a": {
+   "en": [
+    "Cameroon",
+    "Egypt",
+    "Lesotho",
+    "Senegal"
+   ],
+   "sv": [
+    "Kamerun",
+    "Egypten",
+    "Lesotho",
+    "Senegal"
+   ]
+  },
+  "fact": {
+   "en": "Cameroon even has an active volcano, Mount Cameroon (about {m:4040}), one of the wettest places in Africa at its foot.",
+   "sv": "Kamerun har till och med en aktiv vulkan, Kamerunberget (cirka {m:4040}), med en av Afrikas regnigaste platser vid foten."
+  },
+  "lat": 4.2,
+  "lon": 9.17
+ },
+ {
+  "id": "br_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "BR"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the capital of Brazil?",
+   "sv": "Vilken är huvudstaden i Brasilien?"
+  },
+  "a": {
+   "en": [
+    "Brasília",
+    "Rio de Janeiro",
+    "São Paulo",
+    "Salvador"
+   ],
+   "sv": [
+    "Brasília",
+    "Rio de Janeiro",
+    "São Paulo",
+    "Salvador"
+   ]
+  },
+  "fact": {
+   "en": "Brasília was built from scratch in about four years and opened in 1960. Seen from above, its plan looks like an airplane.",
+   "sv": "Brasília byggdes från grunden på ungefär fyra år och invigdes 1960. Från ovan ser stadsplanen ut som ett flygplan."
+  },
+  "lat": -15.79,
+  "lon": -47.88
+ },
+ {
+  "id": "ar_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "AR"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the capital of Argentina?",
+   "sv": "Vilken är huvudstaden i Argentina?"
+  },
+  "a": {
+   "en": [
+    "Buenos Aires",
+    "Córdoba",
+    "Santiago",
+    "Montevideo"
+   ],
+   "sv": [
+    "Buenos Aires",
+    "Córdoba",
+    "Santiago",
+    "Montevideo"
+   ]
+  },
+  "fact": {
+   "en": "Buenos Aires means 'good airs'. Its Avenida 9 de Julio is one of the widest avenues in the world.",
+   "sv": "Buenos Aires betyder 'goda vindar'. Avenida 9 de Julio är en av världens bredaste avenyer."
+  },
+  "lat": -34.6,
+  "lon": -58.38
+ },
+ {
+  "id": "cl_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "CL"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the capital of Chile?",
+   "sv": "Vilken är huvudstaden i Chile?"
+  },
+  "a": {
+   "en": [
+    "Santiago",
+    "Valparaíso",
+    "Lima",
+    "Buenos Aires"
+   ],
+   "sv": [
+    "Santiago",
+    "Valparaíso",
+    "Lima",
+    "Buenos Aires"
+   ]
+  },
+  "fact": {
+   "en": "Santiago sits in a valley with the snowy Andes as a backdrop – you can ski and surf on the same day.",
+   "sv": "Santiago ligger i en dal med de snöklädda Anderna som fond – man kan åka skidor och surfa samma dag."
+  },
+  "lat": -33.45,
+  "lon": -70.67
+ },
+ {
+  "id": "pe_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "PE"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the capital of Peru?",
+   "sv": "Vilken är huvudstaden i Peru?"
+  },
+  "a": {
+   "en": [
+    "Lima",
+    "Cusco",
+    "Quito",
+    "Arequipa"
+   ],
+   "sv": [
+    "Lima",
+    "Cusco",
+    "Quito",
+    "Arequipa"
+   ]
+  },
+  "fact": {
+   "en": "Lima almost never gets real rain – it's one of the driest capitals in the world, yet often grey and misty.",
+   "sv": "Det regnar nästan aldrig ordentligt i Lima – en av världens torraste huvudstäder, men ofta grå och dimmig."
+  },
+  "lat": -12.05,
+  "lon": -77.04
+ },
+ {
+  "id": "co_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "CO"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the capital of Colombia?",
+   "sv": "Vilken är huvudstaden i Colombia?"
+  },
+  "a": {
+   "en": [
+    "Bogotá",
+    "Medellín",
+    "Cartagena",
+    "Caracas"
+   ],
+   "sv": [
+    "Bogotá",
+    "Medellín",
+    "Cartagena",
+    "Caracas"
+   ]
+  },
+  "fact": {
+   "en": "Bogotá lies about {m:2640} above sea level. Every Sunday many of its main roads close to cars for the 'Ciclovía'.",
+   "sv": "Bogotá ligger cirka {m:2640} över havet. Varje söndag stängs många huvudgator för bilar under 'Ciclovía'."
+  },
+  "lat": 4.71,
+  "lon": -74.07
+ },
+ {
+  "id": "ve_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "VE"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the capital of Venezuela?",
+   "sv": "Vilken är huvudstaden i Venezuela?"
+  },
+  "a": {
+   "en": [
+    "Caracas",
+    "Maracaibo",
+    "Bogotá",
+    "Valencia"
+   ],
+   "sv": [
+    "Caracas",
+    "Maracaibo",
+    "Bogotá",
+    "Valencia"
+   ]
+  },
+  "fact": {
+   "en": "Caracas is the birthplace of Simón Bolívar, the liberator of much of South America.",
+   "sv": "Caracas är födelsestad för Simón Bolívar, befriaren av stora delar av Sydamerika."
+  },
+  "lat": 10.48,
+  "lon": -66.9
+ },
+ {
+  "id": "ec_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "EC"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the capital of Ecuador?",
+   "sv": "Vilken är huvudstaden i Ecuador?"
+  },
+  "a": {
+   "en": [
+    "Quito",
+    "Guayaquil",
+    "Lima",
+    "Cuenca"
+   ],
+   "sv": [
+    "Quito",
+    "Guayaquil",
+    "Lima",
+    "Cuenca"
+   ]
+  },
+  "fact": {
+   "en": "Quito lies just south of the equator at about {m:2850} – its historic centre was one of the first UNESCO sites in 1978.",
+   "sv": "Quito ligger strax söder om ekvatorn på cirka {m:2850} – den historiska stadskärnan blev ett av de första världsarven 1978."
+  },
+  "lat": -0.18,
+  "lon": -78.47
+ },
+ {
+  "id": "uy_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "UY"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the capital of Uruguay?",
+   "sv": "Vilken är huvudstaden i Uruguay?"
+  },
+  "a": {
+   "en": [
+    "Montevideo",
+    "Punta del Este",
+    "Buenos Aires",
+    "Asunción"
+   ],
+   "sv": [
+    "Montevideo",
+    "Punta del Este",
+    "Buenos Aires",
+    "Asunción"
+   ]
+  },
+  "fact": {
+   "en": "Almost half of all Uruguayans live in Montevideo. Its riverside promenade, the Rambla, is over {km:20} long.",
+   "sv": "Nästan hälften av alla uruguayaner bor i Montevideo. Strandpromenaden Rambla är över {km:20} lång."
+  },
+  "lat": -34.9,
+  "lon": -56.16
+ },
+ {
+  "id": "py_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "PY"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the capital of Paraguay?",
+   "sv": "Vilken är huvudstaden i Paraguay?"
+  },
+  "a": {
+   "en": [
+    "Asunción",
+    "Ciudad del Este",
+    "Montevideo",
+    "La Paz"
+   ],
+   "sv": [
+    "Asunción",
+    "Ciudad del Este",
+    "Montevideo",
+    "La Paz"
+   ]
+  },
+  "fact": {
+   "en": "Asunción is one of the oldest cities in South America, founded in 1537 – called 'mother of cities'.",
+   "sv": "Asunción är en av Sydamerikas äldsta städer, grundad 1537 – kallad 'städernas moder'."
+  },
+  "lat": -25.26,
+  "lon": -57.58
+ },
+ {
+  "id": "gy_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "GY"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Guyana?",
+   "sv": "Vilken är huvudstaden i Guyana?"
+  },
+  "a": {
+   "en": [
+    "Georgetown",
+    "Paramaribo",
+    "Cayenne",
+    "Caracas"
+   ],
+   "sv": [
+    "Georgetown",
+    "Paramaribo",
+    "Cayenne",
+    "Caracas"
+   ]
+  },
+  "fact": {
+   "en": "Georgetown has one of the tallest wooden churches in the world, St George's Cathedral.",
+   "sv": "Georgetown har en av världens högsta träkyrkor, St George's Cathedral."
+  },
+  "lat": 6.8,
+  "lon": -58.16
+ },
+ {
+  "id": "sr_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "SR"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Suriname?",
+   "sv": "Vilken är huvudstaden i Surinam?"
+  },
+  "a": {
+   "en": [
+    "Paramaribo",
+    "Georgetown",
+    "Cayenne",
+    "Belém"
+   ],
+   "sv": [
+    "Paramaribo",
+    "Georgetown",
+    "Cayenne",
+    "Belém"
+   ]
+  },
+  "fact": {
+   "en": "Paramaribo's wooden Dutch colonial centre is a UNESCO site. A mosque and a synagogue stand side by side there.",
+   "sv": "Paramaribos holländska kolonialcentrum i trä är världsarv. Där står en moské och en synagoga sida vid sida."
+  },
+  "lat": 5.85,
+  "lon": -55.2
+ },
+ {
+  "id": "bo_capitals",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "BO"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Bolivia's government sits in La Paz. Which city is the constitutional capital?",
+   "sv": "Bolivias regering sitter i La Paz. Vilken stad är den konstitutionella huvudstaden?"
+  },
+  "a": {
+   "en": [
+    "Sucre",
+    "Santa Cruz",
+    "Cochabamba",
+    "Potosí"
+   ],
+   "sv": [
+    "Sucre",
+    "Santa Cruz",
+    "Cochabamba",
+    "Potosí"
+   ]
+  },
+  "fact": {
+   "en": "Sucre is the official capital and home of the supreme court. La Paz, at about {m:3640}, is the highest seat of government in the world.",
+   "sv": "Sucre är officiell huvudstad och säte för högsta domstolen. La Paz, på cirka {m:3640}, är världens högst belägna regeringssäte."
+  },
+  "lat": -19.04,
+  "lon": -65.26
+ },
+ {
+  "id": "sa_andes",
+  "cat": "records",
+  "strict": true,
+  "countries": [],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the longest continental mountain range in the world?",
+   "sv": "Vilken är världens längsta bergskedja på land?"
+  },
+  "a": {
+   "en": [
+    "The Andes",
+    "The Himalayas",
+    "The Rocky Mountains",
+    "The Alps"
+   ],
+   "sv": [
+    "Anderna",
+    "Himalaya",
+    "Klippiga bergen",
+    "Alperna"
+   ]
+  },
+  "fact": {
+   "en": "The Andes run about {km:7000} through seven countries, from Venezuela to the tip of Chile and Argentina.",
+   "sv": "Anderna sträcker sig cirka {km:7000} genom sju länder, från Venezuela till Chiles och Argentinas sydspets."
+  },
+  "num": {
+   "value": 7000,
+   "unit": "km"
+  }
+ },
+ {
+  "id": "ar_aconcagua",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "AR"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which is the highest mountain in the Americas – and outside Asia?",
+   "sv": "Vilket är det högsta berget i Amerika – och utanför Asien?"
+  },
+  "a": {
+   "en": [
+    "Aconcagua",
+    "Denali",
+    "Chimborazo",
+    "Huascarán"
+   ],
+   "sv": [
+    "Aconcagua",
+    "Denali",
+    "Chimborazo",
+    "Huascarán"
+   ]
+  },
+  "fact": {
+   "en": "Aconcagua in Argentina is about {m:6961}. It can be climbed without ropes on its normal route – but the altitude is brutal.",
+   "sv": "Aconcagua i Argentina är cirka {m:6961}. Normalleden kan klättras utan rep – men höjden är brutal."
+  },
+  "lat": -32.65,
+  "lon": -70.01,
+  "num": {
+   "value": 6961,
+   "unit": "m"
+  }
+ },
+ {
+  "id": "ve_angel_falls",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "VE"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "The world's highest waterfall, Angel Falls, is in which country?",
+   "sv": "Världens högsta vattenfall, Angelfallet, ligger i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Venezuela",
+    "Brazil",
+    "Norway",
+    "Canada"
+   ],
+   "sv": [
+    "Venezuela",
+    "Brasilien",
+    "Norge",
+    "Kanada"
+   ]
+  },
+  "fact": {
+   "en": "Angel Falls drops about {m:979} from a table mountain. It's named after American pilot Jimmie Angel, who landed on top in 1937.",
+   "sv": "Angelfallet störtar cirka {m:979} från ett platåberg. Det är uppkallat efter den amerikanske piloten Jimmie Angel, som landade på toppen 1937."
+  },
+  "lat": 5.97,
+  "lon": -62.54,
+  "num": {
+   "value": 979,
+   "unit": "m"
+  }
+ },
+ {
+  "id": "ar_iguazu",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "AR",
+   "BR"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Iguazú Falls lie on the border between Argentina and which country?",
+   "sv": "Iguazúfallen ligger på gränsen mellan Argentina och vilket land?"
+  },
+  "a": {
+   "en": [
+    "Brazil",
+    "Paraguay",
+    "Chile",
+    "Bolivia"
+   ],
+   "sv": [
+    "Brasilien",
+    "Paraguay",
+    "Chile",
+    "Bolivia"
+   ]
+  },
+  "fact": {
+   "en": "Around 275 separate falls make up Iguazú. Visiting Eleanor Roosevelt reportedly exclaimed: 'Poor Niagara!'",
+   "sv": "Iguazú består av runt 275 separata fall. Eleanor Roosevelt ska vid sitt besök ha utbrustit: 'Stackars Niagara!'"
+  },
+  "lat": -25.69,
+  "lon": -54.44
+ },
+ {
+  "id": "pe_titicaca",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "PE",
+   "BO"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Lake Titicaca, one of the highest navigable lakes in the world, is shared by Peru and which country?",
+   "sv": "Titicacasjön, en av världens högst belägna sjöar med båttrafik, delas av Peru och vilket land?"
+  },
+  "a": {
+   "en": [
+    "Bolivia",
+    "Chile",
+    "Ecuador",
+    "Argentina"
+   ],
+   "sv": [
+    "Bolivia",
+    "Chile",
+    "Ecuador",
+    "Argentina"
+   ]
+  },
+  "fact": {
+   "en": "It lies about {m:3810} above sea level. The Uros people live on floating islands woven from totora reeds.",
+   "sv": "Den ligger cirka {m:3810} över havet. Urofolket bor på flytande öar flätade av totoravass."
+  },
+  "lat": -15.8,
+  "lon": -69.4
+ },
+ {
+  "id": "bo_uyuni",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "BO"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Salar de Uyuni, the largest salt flat in the world, is in which country?",
+   "sv": "Salar de Uyuni, världens största saltöken, ligger i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Bolivia",
+    "Chile",
+    "USA",
+    "Australia"
+   ],
+   "sv": [
+    "Bolivia",
+    "Chile",
+    "USA",
+    "Australien"
+   ]
+  },
+  "fact": {
+   "en": "About {km2:10000} of salt crust – so flat that after rain it turns into a giant mirror. It also holds huge lithium reserves.",
+   "sv": "Cirka {km2:10000} saltskorpa – så platt att den efter regn blir en jättelik spegel. Den rymmer också enorma litiumreserver."
+  },
+  "lat": -20.13,
+  "lon": -67.49
+ },
+ {
+  "id": "cl_atacama",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "CL"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which is the driest non-polar desert in the world?",
+   "sv": "Vilken är världens torraste öken utanför polarområdena?"
+  },
+  "a": {
+   "en": [
+    "The Atacama",
+    "The Sahara",
+    "The Gobi",
+    "The Kalahari"
+   ],
+   "sv": [
+    "Atacama",
+    "Sahara",
+    "Gobi",
+    "Kalahari"
+   ]
+  },
+  "fact": {
+   "en": "Some weather stations in the Atacama have never recorded rain. NASA tests Mars rovers there.",
+   "sv": "Vissa väderstationer i Atacama har aldrig registrerat regn. NASA testar marsbilar där."
+  },
+  "lat": -24.5,
+  "lon": -69.25
+ },
+ {
+  "id": "cl_shape",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "CL"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Chile is famous for its shape. Roughly how long is it from north to south?",
+   "sv": "Chile är känt för sin form. Ungefär hur långt är det från norr till söder?"
+  },
+  "a": {
+   "en": [
+    "About {km:4300}",
+    "About {km:430}",
+    "About {km:1300}",
+    "About {km:12000}"
+   ],
+   "sv": [
+    "Cirka {km:4300}",
+    "Cirka {km:430}",
+    "Cirka {km:1300}",
+    "Cirka {km:12000}"
+   ]
+  },
+  "fact": {
+   "en": "Chile is about {km:4300} long but on average only about {km:175} wide – like a ribbon between the Andes and the Pacific.",
+   "sv": "Chile är cirka {km:4300} långt men i genomsnitt bara cirka {km:175} brett – som ett band mellan Anderna och Stilla havet."
+  },
+  "num": {
+   "value": 4300,
+   "unit": "km"
+  }
+ },
+ {
+  "id": "cl_alma",
+  "cat": "science",
+  "strict": false,
+  "countries": [
+   "CL"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Why are many of the world's biggest telescopes, such as ALMA, built in Chile's Atacama?",
+   "sv": "Varför byggs många av världens största teleskop, som ALMA, i Chiles Atacama?"
+  },
+  "a": {
+   "en": [
+    "Dry, clear skies at high altitude",
+    "Because it's close to the Moon",
+    "Because of strong magnetism",
+    "Because it's always night there"
+   ],
+   "sv": [
+    "Torr, klar himmel på hög höjd",
+    "För att det är nära månen",
+    "På grund av stark magnetism",
+    "För att det alltid är natt där"
+   ]
+  },
+  "fact": {
+   "en": "Very little water vapour and over 300 clear nights a year make it a paradise for astronomers.",
+   "sv": "Väldigt lite vattenånga och över 300 klara nätter om året gör platsen till ett paradis för astronomer."
+  },
+  "lat": -23.02,
+  "lon": -67.75
+ },
+ {
+  "id": "ec_galapagos",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "EC"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "The Galápagos Islands, which inspired Charles Darwin, belong to which country?",
+   "sv": "Galápagosöarna, som inspirerade Charles Darwin, tillhör vilket land?"
+  },
+  "a": {
+   "en": [
+    "Ecuador",
+    "Peru",
+    "Chile",
+    "Colombia"
+   ],
+   "sv": [
+    "Ecuador",
+    "Peru",
+    "Chile",
+    "Colombia"
+   ]
+  },
+  "fact": {
+   "en": "Darwin visited in 1835. The giant tortoises gave the islands their name – 'galápago' is an old Spanish word for tortoise.",
+   "sv": "Darwin besökte öarna 1835. Jättesköldpaddorna gav öarna deras namn – 'galápago' är ett gammalt spanskt ord för sköldpadda."
+  },
+  "lat": -0.95,
+  "lon": -90.97
+ },
+ {
+  "id": "ec_name",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "EC"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Ecuador is named after what?",
+   "sv": "Ecuador är uppkallat efter vad?"
+  },
+  "a": {
+   "en": [
+    "The equator",
+    "A Spanish king",
+    "A volcano",
+    "A river"
+   ],
+   "sv": [
+    "Ekvatorn",
+    "En spansk kung",
+    "En vulkan",
+    "En flod"
+   ]
+  },
+  "fact": {
+   "en": "'Ecuador' is Spanish for equator, which passes just north of Quito. Tourists love the 'Middle of the World' monument there.",
+   "sv": "'Ecuador' betyder ekvatorn på spanska, som passerar strax norr om Quito. Turisterna älskar monumentet 'Mitad del Mundo'."
+  },
+  "lat": 0.0,
+  "lon": -78.46
+ },
+ {
+  "id": "ec_chimborazo",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "EC"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Because the Earth bulges at the equator, the summit of which mountain is the farthest point from Earth's centre?",
+   "sv": "Eftersom jorden buktar ut vid ekvatorn är toppen på vilket berg den punkt som ligger längst från jordens mittpunkt?"
+  },
+  "a": {
+   "en": [
+    "Chimborazo",
+    "Mount Everest",
+    "Kilimanjaro",
+    "Aconcagua"
+   ],
+   "sv": [
+    "Chimborazo",
+    "Mount Everest",
+    "Kilimanjaro",
+    "Aconcagua"
+   ]
+  },
+  "fact": {
+   "en": "Chimborazo is 'only' about {m:6263} above sea level, but its summit is about {km:2} further from Earth's centre than Everest's.",
+   "sv": "Chimborazo är 'bara' cirka {m:6263} över havet, men toppen ligger cirka {km:2} längre från jordens mittpunkt än Everests."
+  },
+  "lat": -1.47,
+  "lon": -78.82
+ },
+ {
+  "id": "cl_easter",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "CL"
+  ],
+  "continents": [
+   "South America",
+   "Oceania"
+  ],
+  "regions": [
+   "Pacific"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "The giant stone heads called moai are on Easter Island, which belongs to which country?",
+   "sv": "De jättelika stenhuvudena moai finns på Påskön, som tillhör vilket land?"
+  },
+  "a": {
+   "en": [
+    "Chile",
+    "Peru",
+    "New Zealand",
+    "France"
+   ],
+   "sv": [
+    "Chile",
+    "Peru",
+    "Nya Zeeland",
+    "Frankrike"
+   ]
+  },
+  "fact": {
+   "en": "Easter Island lies about {km:3500} off the Chilean coast. Many moai actually have full bodies buried underground!",
+   "sv": "Påskön ligger cirka {km:3500} utanför Chiles kust. Många moai har faktiskt hela kroppar begravda under marken!"
+  },
+  "lat": -27.12,
+  "lon": -109.37
+ },
+ {
+  "id": "br_largest",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "BR"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Brazil covers roughly how much of South America?",
+   "sv": "Ungefär hur stor del av Sydamerika täcker Brasilien?"
+  },
+  "a": {
+   "en": [
+    "About half",
+    "About a tenth",
+    "About a quarter",
+    "About 90 %"
+   ],
+   "sv": [
+    "Ungefär hälften",
+    "Ungefär en tiondel",
+    "Ungefär en fjärdedel",
+    "Cirka 90 %"
+   ]
+  },
+  "fact": {
+   "en": "Brazil (about {km2:8500000}) is the fifth largest country in the world and borders every South American country except Chile and Ecuador.",
+   "sv": "Brasilien (cirka {km2:8500000}) är världens femte största land och gränsar till alla sydamerikanska länder utom Chile och Ecuador."
+  }
+ },
+ {
+  "id": "br_neighbours",
+  "cat": "borders",
+  "strict": true,
+  "countries": [
+   "BR"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which two South American countries do NOT border Brazil?",
+   "sv": "Vilka två sydamerikanska länder gränsar INTE till Brasilien?"
+  },
+  "a": {
+   "en": [
+    "Chile and Ecuador",
+    "Peru and Bolivia",
+    "Uruguay and Paraguay",
+    "Colombia and Venezuela"
+   ],
+   "sv": [
+    "Chile och Ecuador",
+    "Peru och Bolivia",
+    "Uruguay och Paraguay",
+    "Colombia och Venezuela"
+   ]
+  },
+  "fact": {
+   "en": "Brazil has ten neighbours (counting French Guiana as part of France) – only Chile and Ecuador miss out.",
+   "sv": "Brasilien har tio grannar (om man räknar Franska Guyana som Frankrike) – bara Chile och Ecuador saknas."
+  }
+ },
+ {
+  "id": "br_language",
+  "cat": "language",
+  "strict": false,
+  "countries": [
+   "BR",
+   "PT"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "regions": [
+   "EU",
+   "Iberia"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the main language of Brazil?",
+   "sv": "Vilket är Brasiliens huvudspråk?"
+  },
+  "a": {
+   "en": [
+    "Portuguese",
+    "Spanish",
+    "Brazilian",
+    "English"
+   ],
+   "sv": [
+    "Portugisiska",
+    "Spanska",
+    "Brasilianska",
+    "Engelska"
+   ]
+  },
+  "fact": {
+   "en": "Brazil has more Portuguese speakers than Portugal – about 20 times more! It was a Portuguese colony until 1822.",
+   "sv": "Brasilien har fler portugisisktalande än Portugal – ungefär 20 gånger fler! Landet var portugisisk koloni fram till 1822."
+  }
+ },
+ {
+  "id": "sa_landlocked",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "BO",
+   "PY"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which two South American countries are landlocked?",
+   "sv": "Vilka två sydamerikanska länder saknar kust?"
+  },
+  "a": {
+   "en": [
+    "Bolivia and Paraguay",
+    "Peru and Chile",
+    "Uruguay and Paraguay",
+    "Ecuador and Bolivia"
+   ],
+   "sv": [
+    "Bolivia och Paraguay",
+    "Peru och Chile",
+    "Uruguay och Paraguay",
+    "Ecuador och Bolivia"
+   ]
+  },
+  "fact": {
+   "en": "Bolivia lost its coast to Chile in a war in 1879–1884, yet it still has a navy that trains on Lake Titicaca!",
+   "sv": "Bolivia förlorade sin kust till Chile i ett krig 1879–1884, men har ändå en flotta som övar på Titicacasjön!"
+  }
+ },
+ {
+  "id": "co_two_coasts",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "CO"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which is the only South American country with coastlines on both the Pacific and the Caribbean Sea?",
+   "sv": "Vilket är det enda sydamerikanska landet med kust mot både Stilla havet och Karibiska havet?"
+  },
+  "a": {
+   "en": [
+    "Colombia",
+    "Venezuela",
+    "Panama",
+    "Ecuador"
+   ],
+   "sv": [
+    "Colombia",
+    "Venezuela",
+    "Panama",
+    "Ecuador"
+   ]
+  },
+  "fact": {
+   "en": "Colombia is named after Christopher Columbus – who never actually set foot there.",
+   "sv": "Colombia är uppkallat efter Christofer Columbus – som aldrig satte sin fot där."
+  }
+ },
+ {
+  "id": "br_pantanal",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "BR",
+   "BO",
+   "PY"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "The Pantanal, the world's largest tropical wetland, is mostly in which country?",
+   "sv": "Pantanal, världens största tropiska våtmark, ligger mest i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Brazil",
+    "Argentina",
+    "Colombia",
+    "Venezuela"
+   ],
+   "sv": [
+    "Brasilien",
+    "Argentina",
+    "Colombia",
+    "Venezuela"
+   ]
+  },
+  "fact": {
+   "en": "The Pantanal is one of the best places on Earth to see jaguars, often hunting caimans along the rivers.",
+   "sv": "Pantanal är en av de bästa platserna på jorden för att se jaguarer, som ofta jagar kajmaner längs floderna."
+  },
+  "lat": -17.5,
+  "lon": -57.0
+ },
+ {
+  "id": "ar_plata",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "AR",
+   "UY"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "The Río de la Plata between Argentina and Uruguay is considered the widest what in the world?",
+   "sv": "Río de la Plata mellan Argentina och Uruguay anses vara världens bredaste vad?"
+  },
+  "a": {
+   "en": [
+    "Estuary",
+    "Waterfall",
+    "Canyon",
+    "Bridge"
+   ],
+   "sv": [
+    "Flodmynning",
+    "Vattenfall",
+    "Kanjon",
+    "Bro"
+   ]
+  },
+  "fact": {
+   "en": "Up to about {km:220} wide at its mouth – Buenos Aires and Montevideo lie on opposite shores.",
+   "sv": "Upp till cirka {km:220} bred vid mynningen – Buenos Aires och Montevideo ligger på var sin strand."
+  },
+  "lat": -35.0,
+  "lon": -57.0
+ },
+ {
+  "id": "pe_machu_picchu",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "PE"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Machu Picchu, the 'lost city of the Incas', is in which country?",
+   "sv": "Machu Picchu, 'inkafolkets försvunna stad', ligger i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Peru",
+    "Mexico",
+    "Chile",
+    "Bolivia"
+   ],
+   "sv": [
+    "Peru",
+    "Mexiko",
+    "Chile",
+    "Bolivia"
+   ]
+  },
+  "fact": {
+   "en": "Built around 1450 on a mountain ridge about {m:2430} up. The Spanish conquerors never found it.",
+   "sv": "Den byggdes omkring 1450 på en bergsrygg cirka {m:2430} över havet. De spanska erövrarna hittade den aldrig."
+  },
+  "lat": -13.16,
+  "lon": -72.55
+ },
+ {
+  "id": "pe_cusco",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "PE"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which city was the capital of the Inca Empire?",
+   "sv": "Vilken stad var Inkarikets huvudstad?"
+  },
+  "a": {
+   "en": [
+    "Cusco",
+    "Lima",
+    "Quito",
+    "La Paz"
+   ],
+   "sv": [
+    "Cusco",
+    "Lima",
+    "Quito",
+    "La Paz"
+   ]
+  },
+  "fact": {
+   "en": "In the Inca language Quechua, Cusco may mean 'navel of the world'. Spanish churches were built on Inca stone walls that survived earthquakes better.",
+   "sv": "På inkaspråket quechua kan Cusco betyda 'världens navel'. Spanska kyrkor byggdes på inkamurar som klarade jordbävningar bättre."
+  },
+  "lat": -13.53,
+  "lon": -71.97
+ },
+ {
+  "id": "pe_nazca",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "PE"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "The Nazca Lines – giant drawings of animals in the desert – are best seen from where?",
+   "sv": "Nazcalinjerna – jättelika djurfigurer i öknen – syns bäst varifrån?"
+  },
+  "a": {
+   "en": [
+    "From the air",
+    "From under the ground",
+    "From a boat",
+    "From the Moon"
+   ],
+   "sv": [
+    "Från luften",
+    "Från under marken",
+    "Från en båt",
+    "Från månen"
+   ]
+  },
+  "fact": {
+   "en": "Made about 2,000 years ago, they include a hummingbird, a monkey and a spider – some over {m:300} across.",
+   "sv": "De gjordes för cirka 2 000 år sedan och föreställer bland annat en kolibri, en apa och en spindel – vissa över {m:300} breda."
+  },
+  "lat": -14.74,
+  "lon": -75.13
+ },
+ {
+  "id": "br_christ",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "BR"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "The giant statue Christ the Redeemer overlooks which city?",
+   "sv": "Den jättelika statyn Kristus Frälsaren blickar ut över vilken stad?"
+  },
+  "a": {
+   "en": [
+    "Rio de Janeiro",
+    "São Paulo",
+    "Buenos Aires",
+    "Lima"
+   ],
+   "sv": [
+    "Rio de Janeiro",
+    "São Paulo",
+    "Buenos Aires",
+    "Lima"
+   ]
+  },
+  "fact": {
+   "en": "The statue is about {m:30} tall (plus pedestal) on Corcovado mountain and gets hit by lightning several times a year.",
+   "sv": "Statyn är cirka {m:30} hög (plus sockel) på berget Corcovado och träffas av blixten flera gånger om året."
+  },
+  "lat": -22.95,
+  "lon": -43.21
+ },
+ {
+  "id": "br_carnival",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "BR"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which Brazilian city hosts what is often called the world's biggest carnival?",
+   "sv": "Vilken brasiliansk stad har det som ofta kallas världens största karneval?"
+  },
+  "a": {
+   "en": [
+    "Rio de Janeiro",
+    "Brasília",
+    "Manaus",
+    "Curitiba"
+   ],
+   "sv": [
+    "Rio de Janeiro",
+    "Brasília",
+    "Manaus",
+    "Curitiba"
+   ]
+  },
+  "fact": {
+   "en": "Samba schools rehearse all year for their parades in the Sambódromo.",
+   "sv": "Sambaskolorna repeterar hela året inför paraderna på Sambódromo."
+  },
+  "lat": -22.91,
+  "lon": -43.2
+ },
+ {
+  "id": "br_sao_paulo",
+  "cat": "cities",
+  "strict": true,
+  "countries": [
+   "BR"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which is the largest city in South America?",
+   "sv": "Vilken är Sydamerikas största stad?"
+  },
+  "a": {
+   "en": [
+    "São Paulo",
+    "Rio de Janeiro",
+    "Buenos Aires",
+    "Lima"
+   ],
+   "sv": [
+    "São Paulo",
+    "Rio de Janeiro",
+    "Buenos Aires",
+    "Lima"
+   ]
+  },
+  "fact": {
+   "en": "Greater São Paulo has over 20 million people. It has the largest Japanese community outside Japan.",
+   "sv": "Storstadsområdet São Paulo har över 20 miljoner invånare. Där finns den största japanska befolkningen utanför Japan."
+  },
+  "lat": -23.55,
+  "lon": -46.63
+ },
+ {
+  "id": "br_population",
+  "cat": "population",
+  "strict": true,
+  "countries": [
+   "BR"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "About how many people live in Brazil?",
+   "sv": "Ungefär hur många människor bor i Brasilien?"
+  },
+  "a": {
+   "en": [
+    "About 210 million",
+    "About 50 million",
+    "About 500 million",
+    "About 1 billion"
+   ],
+   "sv": [
+    "Cirka 210 miljoner",
+    "Cirka 50 miljoner",
+    "Cirka 500 miljoner",
+    "Cirka 1 miljard"
+   ]
+  },
+  "fact": {
+   "en": "Over 200 million – making Brazil the most populous country in the Southern Hemisphere apart from Indonesia, which straddles the equator.",
+   "sv": "Över 200 miljoner – Brasilien är det folkrikaste landet på södra halvklotet om man bortser från Indonesien, som ligger på båda sidor om ekvatorn."
+  }
+ },
+ {
+  "id": "br_coffee",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "BR"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which country produces the most coffee in the world?",
+   "sv": "Vilket land producerar mest kaffe i världen?"
+  },
+  "a": {
+   "en": [
+    "Brazil",
+    "Colombia",
+    "Ethiopia",
+    "Italy"
+   ],
+   "sv": [
+    "Brasilien",
+    "Colombia",
+    "Etiopien",
+    "Italien"
+   ]
+  },
+  "fact": {
+   "en": "Brazil has been number one for over 150 years and grows about a third of the world's coffee.",
+   "sv": "Brasilien har varit etta i över 150 år och odlar ungefär en tredjedel av världens kaffe."
+  }
+ },
+ {
+  "id": "ar_tango",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "AR",
+   "UY"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "The tango dance originated around the Río de la Plata in which two countries?",
+   "sv": "Tangon uppstod runt Río de la Plata i vilka två länder?"
+  },
+  "a": {
+   "en": [
+    "Argentina and Uruguay",
+    "Spain and Portugal",
+    "Brazil and Chile",
+    "Cuba and Mexico"
+   ],
+   "sv": [
+    "Argentina och Uruguay",
+    "Spanien och Portugal",
+    "Brasilien och Chile",
+    "Kuba och Mexiko"
+   ]
+  },
+  "fact": {
+   "en": "Tango was born in the port districts of Buenos Aires and Montevideo in the late 1800s. Finland also loves tango – it has its own Finnish style!",
+   "sv": "Tangon föddes i hamnkvarteren i Buenos Aires och Montevideo i slutet av 1800-talet. Även Finland älskar tango – med en egen finsk stil!"
+  }
+ },
+ {
+  "id": "ar_mate",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "AR",
+   "UY",
+   "PY"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "'Mate', a herbal drink sipped through a metal straw from a gourd, is especially popular in which countries?",
+   "sv": "'Mate', en örtdryck som sugs genom ett metallsugrör ur en kalebass, är särskilt populär i vilka länder?"
+  },
+  "a": {
+   "en": [
+    "Argentina, Uruguay and Paraguay",
+    "Mexico and Cuba",
+    "Peru and Ecuador",
+    "Colombia and Venezuela"
+   ],
+   "sv": [
+    "Argentina, Uruguay och Paraguay",
+    "Mexiko och Kuba",
+    "Peru och Ecuador",
+    "Colombia och Venezuela"
+   ]
+  },
+  "fact": {
+   "en": "Uruguayans carry a thermos of hot water under their arm everywhere. Sharing mate in a circle is a sign of friendship.",
+   "sv": "Uruguayaner bär en termos med varmvatten under armen överallt. Att dela mate i en ring är ett tecken på vänskap."
+  }
+ },
+ {
+  "id": "pe_potato",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "PE",
+   "BO"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "The potato was first domesticated in which region?",
+   "sv": "Var odlades potatisen först?"
+  },
+  "a": {
+   "en": [
+    "The Andes of Peru and Bolivia",
+    "Ireland",
+    "Germany",
+    "Russia"
+   ],
+   "sv": [
+    "Anderna i Peru och Bolivia",
+    "Irland",
+    "Tyskland",
+    "Ryssland"
+   ]
+  },
+  "fact": {
+   "en": "Peru has thousands of potato varieties. Andean people invented freeze-dried potatoes ('chuño') centuries ago.",
+   "sv": "Peru har tusentals potatissorter. Andinska folk uppfann frystorkad potatis ('chuño') för hundratals år sedan."
+  }
+ },
+ {
+  "id": "pe_ceviche",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "PE"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Ceviche – raw fish 'cooked' in lime juice – is the national dish of which country?",
+   "sv": "Ceviche – rå fisk 'tillagad' i limesaft – är nationalrätt i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Peru",
+    "Argentina",
+    "Brazil",
+    "Uruguay"
+   ],
+   "sv": [
+    "Peru",
+    "Argentina",
+    "Brazil",
+    "Uruguay"
+   ]
+  },
+  "fact": {
+   "en": "The acid in the lime changes the fish proteins much like heat does. Peru even has a national ceviche day.",
+   "sv": "Syran i limen förändrar fiskens proteiner ungefär som värme gör. Peru har till och med en nationell cevichedag."
+  }
+ },
+ {
+  "id": "ec_panama_hat",
+  "cat": "oddities",
+  "strict": false,
+  "countries": [
+   "EC"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "The famous 'Panama hat' is actually made in which country?",
+   "sv": "Den berömda 'panamahatten' tillverkas egentligen i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Ecuador",
+    "Panama",
+    "Colombia",
+    "Cuba"
+   ],
+   "sv": [
+    "Ecuador",
+    "Panama",
+    "Colombia",
+    "Cuba"
+   ]
+  },
+  "fact": {
+   "en": "The straw hats were shipped via Panama and became famous when workers on the Panama Canal wore them.",
+   "sv": "Stråhattarna skeppades via Panama och blev kända när arbetarna vid Panamakanalen bar dem."
+  }
+ },
+ {
+  "id": "sa_llama",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "PE",
+   "BO"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which woolly animals are used as pack animals in the Andes?",
+   "sv": "Vilka ulliga djur används som packdjur i Anderna?"
+  },
+  "a": {
+   "en": [
+    "Llamas",
+    "Camels",
+    "Yaks",
+    "Reindeer"
+   ],
+   "sv": [
+    "Lamor",
+    "Kameler",
+    "Jakar",
+    "Renar"
+   ]
+  },
+  "fact": {
+   "en": "Llamas carry loads, alpacas give fine wool. Annoy a llama and it may spit at you!",
+   "sv": "Lamor bär packning och alpackor ger fin ull. Retar du en lama kan den spotta på dig!"
+  }
+ },
+ {
+  "id": "sa_capybara",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "BR",
+   "VE",
+   "CO",
+   "AR"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which South American animal is the largest rodent in the world?",
+   "sv": "Vilket sydamerikanskt djur är världens största gnagare?"
+  },
+  "a": {
+   "en": [
+    "Capybara",
+    "Beaver",
+    "Porcupine",
+    "Guinea pig"
+   ],
+   "sv": [
+    "Kapybara (flodsvin)",
+    "Bäver",
+    "Piggsvin",
+    "Marsvin"
+   ]
+  },
+  "fact": {
+   "en": "Capybaras can weigh about {kg:60}. They are so calm that birds and monkeys often sit on their backs.",
+   "sv": "Kapybaror kan väga cirka {kg:60}. De är så lugna att fåglar och apor ofta sitter på deras rygg."
+  }
+ },
+ {
+  "id": "sa_pink_dolphin",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "BR",
+   "PE",
+   "CO"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which unusual animal swims in the Amazon River?",
+   "sv": "Vilket ovanligt djur simmar i Amazonfloden?"
+  },
+  "a": {
+   "en": [
+    "Pink river dolphin",
+    "Polar bear",
+    "Great white shark",
+    "Walrus"
+   ],
+   "sv": [
+    "Rosa floddelfin",
+    "Isbjörn",
+    "Vithaj",
+    "Valross"
+   ]
+  },
+  "fact": {
+   "en": "The boto, or Amazon river dolphin, turns pinker with age. Local legends say it turns into a man at night.",
+   "sv": "Boton, eller amazondelfinen, blir rosare med åldern. Lokala legender säger att den förvandlas till en man om natten."
+  },
+  "lat": -3.3,
+  "lon": -60.0
+ },
+ {
+  "id": "sa_penguins",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "AR",
+   "CL"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "In which South American region can you see wild Magellanic penguins?",
+   "sv": "I vilken sydamerikansk region kan man se vilda magellanpingviner?"
+  },
+  "a": {
+   "en": [
+    "Patagonia",
+    "The Amazon",
+    "The Atacama",
+    "The Caribbean coast"
+   ],
+   "sv": [
+    "Patagonien",
+    "Amazonas",
+    "Atacama",
+    "Karibiska kusten"
+   ]
+  },
+  "fact": {
+   "en": "Hundreds of thousands of Magellanic penguins nest at Punta Tombo in Argentina – named after explorer Ferdinand Magellan.",
+   "sv": "Hundratusentals magellanpingviner häckar vid Punta Tombo i Argentina – uppkallade efter upptäcktsresanden Ferdinand Magellan."
+  },
+  "lat": -44.05,
+  "lon": -65.22
+ },
+ {
+  "id": "gy_english",
+  "cat": "language",
+  "strict": false,
+  "countries": [
+   "GY"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which is the only South American country with English as its official language?",
+   "sv": "Vilket är det enda sydamerikanska landet med engelska som officiellt språk?"
+  },
+  "a": {
+   "en": [
+    "Guyana",
+    "Suriname",
+    "Belize",
+    "Uruguay"
+   ],
+   "sv": [
+    "Guyana",
+    "Surinam",
+    "Belize",
+    "Uruguay"
+   ]
+  },
+  "fact": {
+   "en": "Guyana was a British colony. Neighbouring Suriname speaks Dutch, and French Guiana French.",
+   "sv": "Guyana var brittisk koloni. Grannlandet Surinam talar nederländska och Franska Guyana franska."
+  }
+ },
+ {
+  "id": "gf_euro",
+  "cat": "currency",
+  "strict": false,
+  "countries": [
+   "GF",
+   "FR"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "French Guiana in South America uses which currency?",
+   "sv": "Vilken valuta används i Franska Guyana i Sydamerika?"
+  },
+  "a": {
+   "en": [
+    "The euro",
+    "The real",
+    "The peso",
+    "The dollar"
+   ],
+   "sv": [
+    "Euron",
+    "Realen",
+    "Peson",
+    "Dollarn"
+   ]
+  },
+  "fact": {
+   "en": "French Guiana is part of France and the EU. Europe's spaceport at Kourou launches Ariane rockets there.",
+   "sv": "Franska Guyana är en del av Frankrike och EU. Europas rymdbas i Kourou skjuter upp Arianeraketer därifrån."
+  },
+  "lat": 5.16,
+  "lon": -52.65
+ },
+ {
+  "id": "fk_falklands",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "GB",
+   "AR"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "regions": [
+   "British Isles"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "The Falkland Islands in the South Atlantic are a territory of which country?",
+   "sv": "Falklandsöarna i Sydatlanten är ett territorium som tillhör vilket land?"
+  },
+  "a": {
+   "en": [
+    "United Kingdom",
+    "Argentina",
+    "Chile",
+    "Spain"
+   ],
+   "sv": [
+    "Storbritannien",
+    "Argentina",
+    "Chile",
+    "Spanien"
+   ]
+  },
+  "fact": {
+   "en": "They are British, but Argentina claims them as 'Las Malvinas' – the two fought a war over them in 1982.",
+   "sv": "De är brittiska, men Argentina gör anspråk på dem som 'Las Malvinas' – länderna utkämpade ett krig om öarna 1982."
+  },
+  "lat": -51.7,
+  "lon": -59.0
+ },
+ {
+  "id": "uy_world_cup",
+  "cat": "sport",
+  "strict": false,
+  "countries": [
+   "UY"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which country hosted and won the first FIFA World Cup in 1930?",
+   "sv": "Vilket land arrangerade och vann det första fotbolls-VM 1930?"
+  },
+  "a": {
+   "en": [
+    "Uruguay",
+    "Brazil",
+    "Italy",
+    "Argentina"
+   ],
+   "sv": [
+    "Uruguay",
+    "Brasilien",
+    "Italien",
+    "Argentina"
+   ]
+  },
+  "fact": {
+   "en": "Uruguay beat Argentina 4–2 in the final in Montevideo. Only 13 teams took part.",
+   "sv": "Uruguay slog Argentina med 4–2 i finalen i Montevideo. Bara 13 lag deltog."
+  },
+  "lat": -34.89,
+  "lon": -56.15
+ },
+ {
+  "id": "br_world_cups",
+  "cat": "sport",
+  "strict": false,
+  "countries": [
+   "BR"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which country has won the most FIFA World Cups?",
+   "sv": "Vilket land har vunnit flest VM-guld i fotboll?"
+  },
+  "a": {
+   "en": [
+    "Brazil",
+    "Germany",
+    "Italy",
+    "Argentina"
+   ],
+   "sv": [
+    "Brasilien",
+    "Tyskland",
+    "Italien",
+    "Argentina"
+   ]
+  },
+  "fact": {
+   "en": "Brazil has five titles: 1958 (in Sweden!), 1962, 1970, 1994 and 2002.",
+   "sv": "Brasilien har fem titlar: 1958 (i Sverige!), 1962, 1970, 1994 och 2002."
+  }
+ },
+ {
+  "id": "ar_messi",
+  "cat": "sport",
+  "strict": false,
+  "countries": [
+   "AR"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Lionel Messi was born in which Argentine city?",
+   "sv": "I vilken argentinsk stad föddes Lionel Messi?"
+  },
+  "a": {
+   "en": [
+    "Rosario",
+    "Buenos Aires",
+    "Córdoba",
+    "Mendoza"
+   ],
+   "sv": [
+    "Rosario",
+    "Buenos Aires",
+    "Córdoba",
+    "Mendoza"
+   ]
+  },
+  "fact": {
+   "en": "Messi left Rosario for Barcelona at 13. He finally won the World Cup with Argentina in 2022.",
+   "sv": "Messi lämnade Rosario för Barcelona som 13-åring. Han vann till slut VM med Argentina 2022."
+  },
+  "lat": -32.95,
+  "lon": -60.65
+ },
+ {
+  "id": "bo_bolivar",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "BO"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Bolivia is named after which independence hero?",
+   "sv": "Bolivia är uppkallat efter vilken frihetshjälte?"
+  },
+  "a": {
+   "en": [
+    "Simón Bolívar",
+    "José de San Martín",
+    "Che Guevara",
+    "Bernardo O'Higgins"
+   ],
+   "sv": [
+    "Simón Bolívar",
+    "José de San Martín",
+    "Che Guevara",
+    "Bernardo O'Higgins"
+   ]
+  },
+  "fact": {
+   "en": "Bolívar helped free Venezuela, Colombia, Ecuador, Peru and Bolivia from Spanish rule in the 1810s–1820s.",
+   "sv": "Bolívar hjälpte till att befria Venezuela, Colombia, Ecuador, Peru och Bolivia från spanskt styre på 1810–1820-talen."
+  }
+ },
+ {
+  "id": "ar_name",
+  "cat": "language",
+  "strict": false,
+  "countries": [
+   "AR"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "The name 'Argentina' comes from the Latin word for which metal?",
+   "sv": "Namnet 'Argentina' kommer från det latinska ordet för vilken metall?"
+  },
+  "a": {
+   "en": [
+    "Silver",
+    "Gold",
+    "Copper",
+    "Iron"
+   ],
+   "sv": [
+    "Silver",
+    "Guld",
+    "Koppar",
+    "Järn"
+   ]
+  },
+  "fact": {
+   "en": "Early explorers hoped to find silver up the Río de la Plata – 'River of Silver'. They mostly found cows.",
+   "sv": "De första upptäcktsresande hoppades hitta silver längs Río de la Plata – 'Silverfloden'. De hittade mest kor."
+  }
+ },
+ {
+  "id": "bo_potosi",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "BO"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Cerro Rico ('Rich Mountain') above Potosí in Bolivia was once the world's biggest source of what?",
+   "sv": "Cerro Rico ('det rika berget') ovanför Potosí i Bolivia var en gång världens största källa till vad?"
+  },
+  "a": {
+   "en": [
+    "Silver",
+    "Diamonds",
+    "Oil",
+    "Salt"
+   ],
+   "sv": [
+    "Silver",
+    "Diamanter",
+    "Olja",
+    "Salt"
+   ]
+  },
+  "fact": {
+   "en": "In the 1500s–1600s Potosí's silver made it one of the largest cities in the world. 'Vale un Potosí' still means 'worth a fortune'.",
+   "sv": "På 1500–1600-talen gjorde silvret Potosí till en av världens största städer. 'Vale un Potosí' betyder fortfarande 'värt en förmögenhet'."
+  },
+  "lat": -19.62,
+  "lon": -65.75
+ },
+ {
+  "id": "ar_ushuaia",
+  "cat": "cities",
+  "strict": true,
+  "countries": [
+   "AR"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which Argentine town in Tierra del Fuego is often called 'the southernmost city in the world'?",
+   "sv": "Vilken argentinsk stad på Eldslandet kallas ofta 'världens sydligaste stad'?"
+  },
+  "a": {
+   "en": [
+    "Ushuaia",
+    "Punta Arenas",
+    "Río Gallegos",
+    "Bariloche"
+   ],
+   "sv": [
+    "Ushuaia",
+    "Punta Arenas",
+    "Río Gallegos",
+    "Bariloche"
+   ]
+  },
+  "fact": {
+   "en": "Ushuaia is the main departure port for ships to Antarctica. (Tiny Puerto Williams in Chile lies a bit further south.)",
+   "sv": "Ushuaia är den viktigaste avgångshamnen för fartyg till Antarktis. (Lilla Puerto Williams i Chile ligger lite längre söderut.)"
+  },
+  "lat": -54.8,
+  "lon": -68.3
+ },
+ {
+  "id": "cl_cape_horn",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "CL"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Cape Horn, feared by sailors for its storms, is at the southern tip of which continent?",
+   "sv": "Kap Horn, fruktat av sjömän för sina stormar, ligger på sydspetsen av vilken kontinent?"
+  },
+  "a": {
+   "en": [
+    "South America",
+    "Africa",
+    "Australia",
+    "Antarctica"
+   ],
+   "sv": [
+    "Sydamerika",
+    "Afrika",
+    "Australien",
+    "Antarktis"
+   ]
+  },
+  "fact": {
+   "en": "Sailors who rounded Cape Horn traditionally earned the right to wear a gold earring.",
+   "sv": "Sjömän som rundat Kap Horn fick traditionellt rätt att bära en guldring i örat."
+  },
+  "lat": -55.98,
+  "lon": -67.27
+ },
+ {
+  "id": "ve_catatumbo",
+  "cat": "climate",
+  "strict": true,
+  "countries": [
+   "VE"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Lake Maracaibo in Venezuela is famous for having more of what than almost anywhere else on Earth?",
+   "sv": "Maracaibosjön i Venezuela är känd för att ha mer av vad än nästan någon annanstans på jorden?"
+  },
+  "a": {
+   "en": [
+    "Lightning",
+    "Snow",
+    "Rainbows",
+    "Fog-free days"
+   ],
+   "sv": [
+    "Blixtar",
+    "Snö",
+    "Regnbågar",
+    "Dimfria dagar"
+   ]
+  },
+  "fact": {
+   "en": "The 'Catatumbo lightning' flickers on up to around 300 nights a year – sailors once used it as a natural lighthouse.",
+   "sv": "'Catatumboblixtarna' flimrar upp till omkring 300 nätter om året – sjöfarare använde dem förr som naturlig fyr."
+  },
+  "lat": 9.5,
+  "lon": -71.6
+ },
+ {
+  "id": "sa_orinoco",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "VE",
+   "CO"
+  ],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which great river flows through Venezuela into the Atlantic?",
+   "sv": "Vilken stor flod rinner genom Venezuela ut i Atlanten?"
+  },
+  "a": {
+   "en": [
+    "The Orinoco",
+    "The Amazon",
+    "The Paraná",
+    "The Magdalena"
+   ],
+   "sv": [
+    "Orinoco",
+    "Amazonfloden",
+    "Paraná",
+    "Magdalena"
+   ]
+  },
+  "fact": {
+   "en": "A natural channel, the Casiquiare, links the Orinoco to the Amazon basin – a rare water bridge between two river systems.",
+   "sv": "En naturlig kanal, Casiquiare, förbinder Orinoco med Amazonas avrinningsområde – en sällsynt vattenbro mellan två flodsystem."
+  },
+  "lat": 8.0,
+  "lon": -64.0
+ },
+ {
+  "id": "sa_no_animal",
+  "cat": "animals",
+  "strict": true,
+  "countries": [],
+  "continents": [
+   "South America"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which of these animals does NOT live wild in South America?",
+   "sv": "Vilket av dessa djur lever INTE vilt i Sydamerika?"
+  },
+  "a": {
+   "en": [
+    "Giraffe",
+    "Jaguar",
+    "Sloth",
+    "Anaconda"
+   ],
+   "sv": [
+    "Giraff",
+    "Jaguar",
+    "Sengångare",
+    "Anakonda"
+   ]
+  },
+  "fact": {
+   "en": "Giraffes are African. South America has jaguars, sloths, anacondas, toucans – and over 1,000 kinds of birds in Peru alone.",
+   "sv": "Giraffer är afrikanska. Sydamerika har jaguarer, sengångare, anakondor, tukaner – och över 1 000 fågelarter bara i Peru."
+  }
+ },
+ {
+  "id": "us_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "US"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the capital of the United States?",
+   "sv": "Vilken är huvudstaden i USA?"
+  },
+  "a": {
+   "en": [
+    "Washington, D.C.",
+    "New York",
+    "Los Angeles",
+    "Chicago"
+   ],
+   "sv": [
+    "Washington, D.C.",
+    "New York",
+    "Los Angeles",
+    "Chicago"
+   ]
+  },
+  "fact": {
+   "en": "Washington, D.C. isn't in any state – it's a special federal district. Fun fact: New York was briefly the first capital under the Constitution, in 1789–1790!",
+   "sv": "Washington, D.C. ligger inte i någon delstat – det är ett särskilt federalt distrikt. New York var faktiskt huvudstad en kort tid 1789–1790!"
+  },
+  "lat": 38.9,
+  "lon": -77.04
+ },
+ {
+  "id": "ca_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "CA"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the capital of Canada?",
+   "sv": "Vilken är huvudstaden i Kanada?"
+  },
+  "a": {
+   "en": [
+    "Ottawa",
+    "Toronto",
+    "Montreal",
+    "Vancouver"
+   ],
+   "sv": [
+    "Ottawa",
+    "Toronto",
+    "Montréal",
+    "Vancouver"
+   ]
+  },
+  "fact": {
+   "en": "Queen Victoria chose Ottawa in 1857 – partly as a compromise between English-speaking Toronto and French-speaking Quebec.",
+   "sv": "Drottning Victoria valde Ottawa 1857 – delvis som kompromiss mellan engelskspråkiga Toronto och franskspråkiga Québec."
+  },
+  "lat": 45.42,
+  "lon": -75.7
+ },
+ {
+  "id": "mx_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "MX"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the capital of Mexico?",
+   "sv": "Vilken är huvudstaden i Mexiko?"
+  },
+  "a": {
+   "en": [
+    "Mexico City",
+    "Cancún",
+    "Guadalajara",
+    "Monterrey"
+   ],
+   "sv": [
+    "Mexico City",
+    "Cancún",
+    "Guadalajara",
+    "Monterrey"
+   ]
+  },
+  "fact": {
+   "en": "Mexico City was built on the ruins of the Aztec capital Tenochtitlan, which stood on an island in a lake.",
+   "sv": "Mexico City byggdes på ruinerna av aztekernas huvudstad Tenochtitlan, som låg på en ö i en sjö."
+  },
+  "lat": 19.43,
+  "lon": -99.13
+ },
+ {
+  "id": "cu_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "CU"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Caribbean"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the capital of Cuba?",
+   "sv": "Vilken är huvudstaden i Kuba?"
+  },
+  "a": {
+   "en": [
+    "Havana",
+    "Santiago de Cuba",
+    "Kingston",
+    "Miami"
+   ],
+   "sv": [
+    "Havanna",
+    "Santiago de Cuba",
+    "Kingston",
+    "Miami"
+   ]
+  },
+  "fact": {
+   "en": "Havana's streets are famous for colourful 1950s American cars still driving around.",
+   "sv": "Havannas gator är kända för färgglada amerikanska bilar från 1950-talet som fortfarande rullar."
+  },
+  "lat": 23.11,
+  "lon": -82.37
+ },
+ {
+  "id": "jm_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "JM"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Caribbean"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the capital of Jamaica?",
+   "sv": "Vilken är huvudstaden i Jamaica?"
+  },
+  "a": {
+   "en": [
+    "Kingston",
+    "Montego Bay",
+    "Havana",
+    "Nassau"
+   ],
+   "sv": [
+    "Kingston",
+    "Montego Bay",
+    "Havanna",
+    "Nassau"
+   ]
+  },
+  "fact": {
+   "en": "Kingston is the home of reggae and the Bob Marley Museum.",
+   "sv": "Kingston är reggaens hemstad, med Bob Marley-museet."
+  },
+  "lat": 18.0,
+  "lon": -76.79
+ },
+ {
+  "id": "pa_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "PA"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Central America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the capital of Panama?",
+   "sv": "Vilken är huvudstaden i Panama?"
+  },
+  "a": {
+   "en": [
+    "Panama City",
+    "Colón",
+    "San José",
+    "Managua"
+   ],
+   "sv": [
+    "Panama City",
+    "Colón",
+    "San José",
+    "Managua"
+   ]
+  },
+  "fact": {
+   "en": "Panama City is the only capital with a tropical rainforest reserve inside its city limits.",
+   "sv": "Panama City är den enda huvudstaden med ett tropiskt regnskogsreservat inom stadsgränsen."
+  },
+  "lat": 8.98,
+  "lon": -79.52
+ },
+ {
+  "id": "cr_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "CR"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Central America"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the capital of Costa Rica?",
+   "sv": "Vilken är huvudstaden i Costa Rica?"
+  },
+  "a": {
+   "en": [
+    "San José",
+    "San Salvador",
+    "Managua",
+    "Limón"
+   ],
+   "sv": [
+    "San José",
+    "San Salvador",
+    "Managua",
+    "Limón"
+   ]
+  },
+  "fact": {
+   "en": "Don't confuse San José (Costa Rica) with San Salvador (El Salvador) or San Juan (Puerto Rico)!",
+   "sv": "Blanda inte ihop San José (Costa Rica) med San Salvador (El Salvador) eller San Juan (Puerto Rico)!"
+  },
+  "lat": 9.93,
+  "lon": -84.08
+ },
+ {
+  "id": "gt_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "GT"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Central America"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the capital of Guatemala?",
+   "sv": "Vilken är huvudstaden i Guatemala?"
+  },
+  "a": {
+   "en": [
+    "Guatemala City",
+    "Antigua",
+    "Tegucigalpa",
+    "Belmopan"
+   ],
+   "sv": [
+    "Guatemala City",
+    "Antigua",
+    "Tegucigalpa",
+    "Belmopan"
+   ]
+  },
+  "fact": {
+   "en": "The old capital Antigua was abandoned after earthquakes in 1773, and the capital moved to today's Guatemala City.",
+   "sv": "Den gamla huvudstaden Antigua övergavs efter jordbävningar 1773, och huvudstaden flyttade till dagens Guatemala City."
+  },
+  "lat": 14.63,
+  "lon": -90.51
+ },
+ {
+  "id": "hn_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "HN"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Central America"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Honduras?",
+   "sv": "Vilken är huvudstaden i Honduras?"
+  },
+  "a": {
+   "en": [
+    "Tegucigalpa",
+    "San Pedro Sula",
+    "Managua",
+    "San Salvador"
+   ],
+   "sv": [
+    "Tegucigalpa",
+    "San Pedro Sula",
+    "Managua",
+    "San Salvador"
+   ]
+  },
+  "fact": {
+   "en": "Tegucigalpa sits in a mountain valley. Its name may come from an ancient word meaning 'silver hills'.",
+   "sv": "Tegucigalpa ligger i en bergsdal. Namnet kan komma från ett gammalt ord för 'silverkullar'."
+  },
+  "lat": 14.07,
+  "lon": -87.19
+ },
+ {
+  "id": "ni_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "NI"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Central America"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Nicaragua?",
+   "sv": "Vilken är huvudstaden i Nicaragua?"
+  },
+  "a": {
+   "en": [
+    "Managua",
+    "León",
+    "Granada",
+    "Tegucigalpa"
+   ],
+   "sv": [
+    "Managua",
+    "León",
+    "Granada",
+    "Tegucigalpa"
+   ]
+  },
+  "fact": {
+   "en": "Managua lies on the shore of Lake Managua, with a chain of volcanoes nearby.",
+   "sv": "Managua ligger vid Managuasjöns strand, med en kedja av vulkaner i närheten."
+  },
+  "lat": 12.11,
+  "lon": -86.24
+ },
+ {
+  "id": "bz_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "BZ"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Central America"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of Belize?",
+   "sv": "Vilken är huvudstaden i Belize?"
+  },
+  "a": {
+   "en": [
+    "Belmopan",
+    "Belize City",
+    "Tegucigalpa",
+    "Mérida"
+   ],
+   "sv": [
+    "Belmopan",
+    "Belize City",
+    "Tegucigalpa",
+    "Mérida"
+   ]
+  },
+  "fact": {
+   "en": "After Hurricane Hattie hit Belize City in 1961, a new capital, Belmopan, was built inland. It's one of the smallest capitals in the Americas.",
+   "sv": "Efter att orkanen Hattie drabbat Belize City 1961 byggdes en ny huvudstad, Belmopan, inåt landet. Den är en av Amerikas minsta huvudstäder."
+  },
+  "lat": 17.25,
+  "lon": -88.77
+ },
+ {
+  "id": "ht_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "HT"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Caribbean"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the capital of Haiti?",
+   "sv": "Vilken är huvudstaden i Haiti?"
+  },
+  "a": {
+   "en": [
+    "Port-au-Prince",
+    "Santo Domingo",
+    "Kingston",
+    "Havana"
+   ],
+   "sv": [
+    "Port-au-Prince",
+    "Santo Domingo",
+    "Kingston",
+    "Havanna"
+   ]
+  },
+  "fact": {
+   "en": "Port-au-Prince means 'Port of the Prince' – named after a French ship, Le Prince.",
+   "sv": "Port-au-Prince betyder 'Prinsens hamn' – uppkallad efter ett franskt skepp, Le Prince."
+  },
+  "lat": 18.54,
+  "lon": -72.34
+ },
+ {
+  "id": "do_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "DO"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Caribbean"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the capital of the Dominican Republic?",
+   "sv": "Vilken är huvudstaden i Dominikanska republiken?"
+  },
+  "a": {
+   "en": [
+    "Santo Domingo",
+    "Punta Cana",
+    "Port-au-Prince",
+    "San Juan"
+   ],
+   "sv": [
+    "Santo Domingo",
+    "Punta Cana",
+    "Port-au-Prince",
+    "San Juan"
+   ]
+  },
+  "fact": {
+   "en": "Santo Domingo, founded in 1496, is the oldest continuously inhabited European-founded city in the Americas.",
+   "sv": "Santo Domingo, grundad 1496, är den äldsta kontinuerligt bebodda stad som grundats av européer i Amerika."
+  },
+  "lat": 18.49,
+  "lon": -69.93
+ },
+ {
+  "id": "bs_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "BS"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Caribbean"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "What is the capital of the Bahamas?",
+   "sv": "Vilken är huvudstaden i Bahamas?"
+  },
+  "a": {
+   "en": [
+    "Nassau",
+    "Freeport",
+    "Kingston",
+    "Havana"
+   ],
+   "sv": [
+    "Nassau",
+    "Freeport",
+    "Kingston",
+    "Havanna"
+   ]
+  },
+  "fact": {
+   "en": "Nassau is on New Providence island. The Bahamas have about 700 islands – one has famous swimming pigs.",
+   "sv": "Nassau ligger på ön New Providence. Bahamas har omkring 700 öar – på en av dem finns berömda simmande grisar."
+  },
+  "lat": 25.05,
+  "lon": -77.35
+ },
+ {
+  "id": "us_grand_canyon",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "US"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "In which country is the Grand Canyon?",
+   "sv": "I vilket land ligger Grand Canyon?"
+  },
+  "a": {
+   "en": [
+    "USA",
+    "Mexico",
+    "Canada",
+    "Peru"
+   ],
+   "sv": [
+    "USA",
+    "Mexiko",
+    "Kanada",
+    "Peru"
+   ]
+  },
+  "fact": {
+   "en": "The Colorado River carved it over millions of years. It's up to about {km:29} wide and over {km:1.8} deep.",
+   "sv": "Coloradofloden har skurit ut den under miljontals år. Den är upp till cirka {km:29} bred och över {km:1.8} djup."
+  },
+  "lat": 36.1,
+  "lon": -112.1
+ },
+ {
+  "id": "us_denali",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "US"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the highest mountain in North America?",
+   "sv": "Vilket är Nordamerikas högsta berg?"
+  },
+  "a": {
+   "en": [
+    "Denali",
+    "Mount Whitney",
+    "Mount Logan",
+    "Popocatépetl"
+   ],
+   "sv": [
+    "Denali",
+    "Mount Whitney",
+    "Mount Logan",
+    "Popocatépetl"
+   ]
+  },
+  "fact": {
+   "en": "Denali in Alaska is about {m:6190}. From base to peak it rises higher than Everest does from its plateau.",
+   "sv": "Denali i Alaska är cirka {m:6190}. Från fot till topp reser det sig högre än Everest gör från sin platå."
+  },
+  "lat": 63.07,
+  "lon": -151.0,
+  "num": {
+   "value": 6190,
+   "unit": "m"
+  }
+ },
+ {
+  "id": "us_mississippi",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "US"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which river flows south through the USA to New Orleans and the Gulf of Mexico?",
+   "sv": "Vilken flod rinner söderut genom USA till New Orleans och Mexikanska golfen?"
+  },
+  "a": {
+   "en": [
+    "The Mississippi",
+    "The Colorado",
+    "The Hudson",
+    "The Yukon"
+   ],
+   "sv": [
+    "Mississippi",
+    "Colorado",
+    "Hudson",
+    "Yukon"
+   ]
+  },
+  "fact": {
+   "en": "Together with the Missouri, it forms one of the longest river systems in the world, about {km:6275}.",
+   "sv": "Tillsammans med Missouri bildar den ett av världens längsta flodsystem, cirka {km:6275}."
+  },
+  "lat": 29.95,
+  "lon": -90.07
+ },
+ {
+  "id": "na_niagara",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "US",
+   "CA"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Niagara Falls lies on the border between which two countries?",
+   "sv": "Niagarafallen ligger på gränsen mellan vilka två länder?"
+  },
+  "a": {
+   "en": [
+    "USA and Canada",
+    "USA and Mexico",
+    "Canada and Greenland",
+    "Mexico and Guatemala"
+   ],
+   "sv": [
+    "USA och Kanada",
+    "USA och Mexiko",
+    "Kanada och Grönland",
+    "Mexiko och Guatemala"
+   ]
+  },
+  "fact": {
+   "en": "Daredevils have gone over the falls in barrels – the first was 63-year-old teacher Annie Edson Taylor in 1901. She survived!",
+   "sv": "Våghalsar har åkt över fallen i tunnor – den första var 63-åriga läraren Annie Edson Taylor 1901. Hon överlevde!"
+  },
+  "lat": 43.08,
+  "lon": -79.07
+ },
+ {
+  "id": "na_superior",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "US",
+   "CA"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which is the largest freshwater lake in the world by area?",
+   "sv": "Vilken är världens största sötvattensjö till ytan?"
+  },
+  "a": {
+   "en": [
+    "Lake Superior",
+    "Lake Victoria",
+    "Lake Baikal",
+    "Lake Michigan"
+   ],
+   "sv": [
+    "Övre sjön (Lake Superior)",
+    "Victoriasjön",
+    "Bajkalsjön",
+    "Michigansjön"
+   ]
+  },
+  "fact": {
+   "en": "Lake Superior covers about {km2:82000} – roughly the size of Austria. (Baikal holds more water, though.)",
+   "sv": "Lake Superior täcker cirka {km2:82000} – ungefär lika stort som Österrike. (Bajkal rymmer dock mer vatten.)"
+  },
+  "lat": 47.7,
+  "lon": -87.5
+ },
+ {
+  "id": "us_yellowstone",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "US"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Yellowstone, the world's first national park (1872), sits on top of what?",
+   "sv": "Yellowstone, världens första nationalpark (1872), ligger ovanpå vad?"
+  },
+  "a": {
+   "en": [
+    "A supervolcano",
+    "A meteorite crater",
+    "A frozen ocean",
+    "An old coral reef"
+   ],
+   "sv": [
+    "En supervulkan",
+    "En meteoritkrater",
+    "Ett fruset hav",
+    "Ett gammalt korallrev"
+   ]
+  },
+  "fact": {
+   "en": "The heat from the magma chamber powers over half of the world's geysers, including Old Faithful.",
+   "sv": "Värmen från magmakammaren driver över hälften av världens gejsrar, däribland Old Faithful."
+  },
+  "lat": 44.43,
+  "lon": -110.59
+ },
+ {
+  "id": "ca_lakes",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "CA"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which country has more lakes than any other?",
+   "sv": "Vilket land har fler sjöar än något annat?"
+  },
+  "a": {
+   "en": [
+    "Canada",
+    "Finland",
+    "Sweden",
+    "Russia"
+   ],
+   "sv": [
+    "Kanada",
+    "Finland",
+    "Sverige",
+    "Ryssland"
+   ]
+  },
+  "fact": {
+   "en": "Canada has around 60 % of all the world's lakes – estimates exceed 800,000 lakes larger than about 10 hectares.",
+   "sv": "Kanada har omkring 60 % av världens sjöar – uppskattningarna överstiger 800 000 sjöar större än cirka 10 hektar."
+  }
+ },
+ {
+  "id": "us_alaska",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "US",
+   "RU"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "From which country did the USA buy Alaska in 1867?",
+   "sv": "Från vilket land köpte USA Alaska 1867?"
+  },
+  "a": {
+   "en": [
+    "Russia",
+    "Canada",
+    "United Kingdom",
+    "Spain"
+   ],
+   "sv": [
+    "Ryssland",
+    "Kanada",
+    "Storbritannien",
+    "Spanien"
+   ]
+  },
+  "fact": {
+   "en": "The price was $7.2 million – about 2 cents per acre. Critics called it 'Seward's Folly' until gold was found.",
+   "sv": "Priset var 7,2 miljoner dollar – runt 2 cent per acre. Kritiker kallade det 'Sewards dårskap' tills man hittade guld."
+  },
+  "lat": 64.0,
+  "lon": -150.0
+ },
+ {
+  "id": "us_diomede",
+  "cat": "borders",
+  "strict": true,
+  "countries": [
+   "US",
+   "RU"
+  ],
+  "continents": [
+   "North America",
+   "Asia"
+  ],
+  "regions": [
+   "Arctic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Between the islands of Big Diomede (Russia) and Little Diomede (USA), roughly how far apart are the two countries?",
+   "sv": "Ungefär hur långt är det mellan Ryssland och USA vid öarna Stora Diomedes (Ryssland) och Lilla Diomedes (USA)?"
+  },
+  "a": {
+   "en": [
+    "About {km:4}",
+    "About {km:400}",
+    "About {km:40}",
+    "About {km:4000}"
+   ],
+   "sv": [
+    "Cirka {km:4}",
+    "Cirka {km:400}",
+    "Cirka {km:40}",
+    "Cirka {km:4000}"
+   ]
+  },
+  "fact": {
+   "en": "Only about {km:4} – and the Date Line runs between them, so Big Diomede is almost a full day 'ahead'. They're called Tomorrow Island and Yesterday Isle.",
+   "sv": "Bara cirka {km:4} – och datumlinjen går mellan öarna, så Stora Diomedes ligger nästan ett dygn 'före'. De kallas Morgondagens ö och Gårdagens ö."
+  },
+  "lat": 65.77,
+  "lon": -169.0,
+  "num": {
+   "value": 4,
+   "unit": "km"
+  }
+ },
+ {
+  "id": "us_largest_state",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "US"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which is the largest US state by area?",
+   "sv": "Vilken är USA:s största delstat till ytan?"
+  },
+  "a": {
+   "en": [
+    "Alaska",
+    "Texas",
+    "California",
+    "Montana"
+   ],
+   "sv": [
+    "Alaska",
+    "Texas",
+    "California",
+    "Montana"
+   ]
+  },
+  "fact": {
+   "en": "Alaska is more than twice the size of Texas – and nearly four times the size of Sweden.",
+   "sv": "Alaska är mer än dubbelt så stort som Texas – och nästan fyra gånger så stort som Sverige."
+  }
+ },
+ {
+  "id": "us_smallest_state",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "US"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which is the smallest US state by area?",
+   "sv": "Vilken är USA:s minsta delstat till ytan?"
+  },
+  "a": {
+   "en": [
+    "Rhode Island",
+    "Delaware",
+    "Connecticut",
+    "Hawaii"
+   ],
+   "sv": [
+    "Rhode Island",
+    "Delaware",
+    "Connecticut",
+    "Hawaii"
+   ]
+  },
+  "fact": {
+   "en": "Rhode Island is about {km2:4000} – and, despite the name, it isn't an island.",
+   "sv": "Rhode Island är cirka {km2:4000} – och trots namnet är det ingen ö."
+  },
+  "lat": 41.7,
+  "lon": -71.5
+ },
+ {
+  "id": "us_states",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "US"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "How many states does the USA have?",
+   "sv": "Hur många delstater har USA?"
+  },
+  "a": {
+   "en": [
+    "50",
+    "48",
+    "52",
+    "13"
+   ],
+   "sv": [
+    "50",
+    "48",
+    "52",
+    "13"
+   ]
+  },
+  "fact": {
+   "en": "50 states – one star each on the flag. Hawaii was the last to join, in 1959.",
+   "sv": "50 delstater – en stjärna var på flaggan. Hawaii var den senaste att ansluta, 1959."
+  },
+  "num": {
+   "value": 50,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "us_liberty",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "US",
+   "FR"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "EU"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "The Statue of Liberty in New York was a gift from which country?",
+   "sv": "Frihetsgudinnan i New York var en gåva från vilket land?"
+  },
+  "a": {
+   "en": [
+    "France",
+    "United Kingdom",
+    "Spain",
+    "Italy"
+   ],
+   "sv": [
+    "Frankrike",
+    "Storbritannien",
+    "Spanien",
+    "Italien"
+   ]
+  },
+  "fact": {
+   "en": "Gustave Eiffel – yes, of the tower – designed its inner iron framework. It arrived in 1885 in 350 pieces.",
+   "sv": "Gustave Eiffel – ja, han med tornet – konstruerade den inre järnstommen. Den kom 1885 i 350 delar."
+  },
+  "lat": 40.69,
+  "lon": -74.04
+ },
+ {
+  "id": "us_golden_gate",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "US"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "The Golden Gate Bridge is in which city?",
+   "sv": "I vilken stad ligger Golden Gate-bron?"
+  },
+  "a": {
+   "en": [
+    "San Francisco",
+    "Los Angeles",
+    "New York",
+    "Seattle"
+   ],
+   "sv": [
+    "San Francisco",
+    "Los Angeles",
+    "New York",
+    "Seattle"
+   ]
+  },
+  "fact": {
+   "en": "The bridge's colour is called 'International Orange'. It was chosen to stand out in the frequent fog.",
+   "sv": "Brons färg heter 'International Orange'. Den valdes för att synas i den täta dimman."
+  },
+  "lat": 37.82,
+  "lon": -122.48
+ },
+ {
+  "id": "us_rushmore",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "US"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "How many presidents' faces are carved into Mount Rushmore?",
+   "sv": "Hur många presidentansikten är uthuggna i Mount Rushmore?"
+  },
+  "a": {
+   "en": [
+    "4",
+    "3",
+    "5",
+    "6"
+   ],
+   "sv": [
+    "4",
+    "3",
+    "5",
+    "6"
+   ]
+  },
+  "fact": {
+   "en": "Washington, Jefferson, Theodore Roosevelt and Lincoln. Each face is about {m:18} tall.",
+   "sv": "Washington, Jefferson, Theodore Roosevelt och Lincoln. Varje ansikte är cirka {m:18} högt."
+  },
+  "lat": 43.88,
+  "lon": -103.46,
+  "num": {
+   "value": 4,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "us_nyc",
+  "cat": "cities",
+  "strict": true,
+  "countries": [
+   "US"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which is the most populous city in the USA?",
+   "sv": "Vilken är USA:s folkrikaste stad?"
+  },
+  "a": {
+   "en": [
+    "New York City",
+    "Los Angeles",
+    "Chicago",
+    "Washington, D.C."
+   ],
+   "sv": [
+    "New York City",
+    "Los Angeles",
+    "Chicago",
+    "Washington, D.C."
+   ]
+  },
+  "fact": {
+   "en": "About 8.5 million people live in New York City's five boroughs – more than 200 languages are spoken there.",
+   "sv": "Cirka 8,5 miljoner människor bor i New Yorks fem stadsdelar – där talas över 200 språk."
+  },
+  "lat": 40.71,
+  "lon": -74.0
+ },
+ {
+  "id": "us_population",
+  "cat": "population",
+  "strict": true,
+  "countries": [
+   "US"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "About how many people live in the USA?",
+   "sv": "Ungefär hur många människor bor i USA?"
+  },
+  "a": {
+   "en": [
+    "About 340 million",
+    "About 100 million",
+    "About 800 million",
+    "About 1.4 billion"
+   ],
+   "sv": [
+    "Cirka 340 miljoner",
+    "Cirka 100 miljoner",
+    "Cirka 800 miljoner",
+    "Cirka 1,4 miljarder"
+   ]
+  },
+  "fact": {
+   "en": "About 340 million – the third most populous country after India and China.",
+   "sv": "Cirka 340 miljoner – världens tredje folkrikaste land efter Indien och Kina."
+  }
+ },
+ {
+  "id": "us_route66",
+  "cat": "infrastructure",
+  "strict": false,
+  "countries": [
+   "US"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Historic Route 66 ran from Chicago to which Californian city area?",
+   "sv": "Den historiska Route 66 gick från Chicago till vilket område i Kalifornien?"
+  },
+  "a": {
+   "en": [
+    "Santa Monica (Los Angeles)",
+    "San Francisco",
+    "San Diego",
+    "Sacramento"
+   ],
+   "sv": [
+    "Santa Monica (Los Angeles)",
+    "San Francisco",
+    "San Diego",
+    "Sacramento"
+   ]
+  },
+  "fact": {
+   "en": "Route 66 opened in 1926 and stretched about {km:3940}. Songs and films made it the 'Mother Road'.",
+   "sv": "Route 66 öppnade 1926 och sträckte sig cirka {km:3940}. Sånger och filmer gjorde den till 'Mother Road'."
+  },
+  "lat": 34.01,
+  "lon": -118.5
+ },
+ {
+  "id": "us_san_andreas",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "US"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "The San Andreas Fault, where two tectonic plates slide past each other, runs through which state?",
+   "sv": "San Andreasförkastningen, där två kontinentalplattor glider förbi varandra, löper genom vilken delstat?"
+  },
+  "a": {
+   "en": [
+    "California",
+    "Texas",
+    "Florida",
+    "New York"
+   ],
+   "sv": [
+    "Kalifornien",
+    "Texas",
+    "Florida",
+    "New York"
+   ]
+  },
+  "fact": {
+   "en": "Los Angeles is slowly moving northwest towards San Francisco – at this rate they'll be neighbours in about 15 million years.",
+   "sv": "Los Angeles rör sig sakta nordväst mot San Francisco – i den här takten blir de grannar om ungefär 15 miljoner år."
+  },
+  "lat": 35.1,
+  "lon": -119.6
+ },
+ {
+  "id": "us_everglades",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "US"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Florida's Everglades is the only place where which two animals live side by side in the wild?",
+   "sv": "Floridas Everglades är det enda stället där vilka två djur lever sida vid sida i det vilda?"
+  },
+  "a": {
+   "en": [
+    "Alligators and crocodiles",
+    "Lions and tigers",
+    "Polar bears and penguins",
+    "Wolves and kangaroos"
+   ],
+   "sv": [
+    "Alligatorer och krokodiler",
+    "Lejon och tigrar",
+    "Isbjörnar och pingviner",
+    "Vargar och kängurur"
+   ]
+  },
+  "fact": {
+   "en": "Alligators like fresh water, crocodiles brackish – the Everglades has both.",
+   "sv": "Alligatorer gillar sötvatten, krokodiler bräckt vatten – i Everglades finns båda."
+  },
+  "lat": 25.3,
+  "lon": -80.9
+ },
+ {
+  "id": "na_no_penguin",
+  "cat": "animals",
+  "strict": true,
+  "countries": [],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which of these animals does NOT live wild in North America?",
+   "sv": "Vilket av dessa djur lever INTE vilt i Nordamerika?"
+  },
+  "a": {
+   "en": [
+    "Penguin",
+    "Bald eagle",
+    "Grizzly bear",
+    "Bison"
+   ],
+   "sv": [
+    "Pingvin",
+    "Vithövdad havsörn",
+    "Grizzlybjörn",
+    "Bison"
+   ]
+  },
+  "fact": {
+   "en": "Penguins live almost entirely in the Southern Hemisphere. North America has bald eagles, grizzlies and bison.",
+   "sv": "Pingviner lever nästan bara på södra halvklotet. Nordamerika har vithövdade havsörnar, grizzlybjörnar och bisonoxar."
+  }
+ },
+ {
+  "id": "na_monarch",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "MX",
+   "US",
+   "CA"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Millions of monarch butterflies fly thousands of kilometres each autumn to spend the winter in which country?",
+   "sv": "Miljontals monarkfjärilar flyger tusentals kilometer varje höst för att övervintra i vilket land?"
+  },
+  "a": {
+   "en": [
+    "Mexico",
+    "Brazil",
+    "Cuba",
+    "Canada"
+   ],
+   "sv": [
+    "Mexiko",
+    "Brasilien",
+    "Kuba",
+    "Kanada"
+   ]
+  },
+  "fact": {
+   "en": "They gather in the fir forests of central Mexico, sometimes so many that branches bend under them.",
+   "sv": "De samlas i granskogarna i centrala Mexiko, ibland så många att grenarna böjs under dem."
+  },
+  "lat": 19.6,
+  "lon": -100.27
+ },
+ {
+  "id": "ca_quebec",
+  "cat": "language",
+  "strict": false,
+  "countries": [
+   "CA"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "In which Canadian province is French the main language?",
+   "sv": "I vilken kanadensisk provins är franska huvudspråket?"
+  },
+  "a": {
+   "en": [
+    "Quebec",
+    "Ontario",
+    "British Columbia",
+    "Alberta"
+   ],
+   "sv": [
+    "Québec",
+    "Ontario",
+    "British Columbia",
+    "Alberta"
+   ]
+  },
+  "fact": {
+   "en": "Quebec's motto is 'Je me souviens' – 'I remember'. Montreal is one of the largest French-speaking cities in the world.",
+   "sv": "Québecs motto är 'Je me souviens' – 'Jag minns'. Montréal är en av världens största franskspråkiga städer."
+  },
+  "lat": 46.81,
+  "lon": -71.21
+ },
+ {
+  "id": "ca_maple",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "CA"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which country produces most of the world's maple syrup?",
+   "sv": "Vilket land producerar det mesta av världens lönnsirap?"
+  },
+  "a": {
+   "en": [
+    "Canada",
+    "USA",
+    "Sweden",
+    "Japan"
+   ],
+   "sv": [
+    "Kanada",
+    "USA",
+    "Sverige",
+    "Japan"
+   ]
+  },
+  "fact": {
+   "en": "Quebec alone makes about 70 % of the world's maple syrup – it even has a strategic syrup reserve!",
+   "sv": "Bara Québec gör cirka 70 % av världens lönnsirap – provinsen har till och med en strategisk sirapsreserv!"
+  },
+  "lat": 46.81,
+  "lon": -71.21
+ },
+ {
+  "id": "ca_provinces",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "CA"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Canada has 10 provinces and how many territories?",
+   "sv": "Kanada har 10 provinser och hur många territorier?"
+  },
+  "a": {
+   "en": [
+    "3",
+    "1",
+    "5",
+    "10"
+   ],
+   "sv": [
+    "3",
+    "1",
+    "5",
+    "10"
+   ]
+  },
+  "fact": {
+   "en": "Yukon, Northwest Territories and Nunavut – the territories cover about 40 % of Canada but have very few people.",
+   "sv": "Yukon, Northwestterritorierna och Nunavut – territorierna täcker cirka 40 % av Kanada men har mycket få invånare."
+  },
+  "num": {
+   "value": 3,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "ca_cn_tower",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "CA"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "The CN Tower, once the world's tallest free-standing structure, is in which city?",
+   "sv": "CN Tower, en gång världens högsta fristående konstruktion, ligger i vilken stad?"
+  },
+  "a": {
+   "en": [
+    "Toronto",
+    "Vancouver",
+    "Montreal",
+    "Ottawa"
+   ],
+   "sv": [
+    "Toronto",
+    "Vancouver",
+    "Montréal",
+    "Ottawa"
+   ]
+  },
+  "fact": {
+   "en": "At about {m:553}, it held the record for over 30 years. Brave visitors can walk around the outside on a ledge, attached by a harness.",
+   "sv": "Med cirka {m:553} höll den rekordet i över 30 år. Modiga besökare kan gå runt utsidan på en avsats, fastspända i en sele."
+  },
+  "lat": 43.64,
+  "lon": -79.39
+ },
+ {
+  "id": "ca_beaver",
+  "cat": "animals",
+  "strict": false,
+  "countries": [
+   "CA"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which animal is a national symbol of Canada and even appears on its 5-cent coin?",
+   "sv": "Vilket djur är en nationalsymbol för Kanada och finns till och med på 5-centsmyntet?"
+  },
+  "a": {
+   "en": [
+    "Beaver",
+    "Moose",
+    "Polar bear",
+    "Raccoon"
+   ],
+   "sv": [
+    "Bäver",
+    "Älg",
+    "Isbjörn",
+    "Tvättbjörn"
+   ]
+  },
+  "fact": {
+   "en": "The fur trade in beaver pelts drove the early exploration of Canada. Beavers can build dams visible from space.",
+   "sv": "Pälshandeln med bäverskinn drev på den tidiga utforskningen av Kanada. Bävrar kan bygga dammar som syns från rymden."
+  }
+ },
+ {
+  "id": "ca_fundy",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "CA"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Canada's Bay of Fundy has the world's highest what?",
+   "sv": "Kanadas Fundybukt har världens högsta vad?"
+  },
+  "a": {
+   "en": [
+    "Tides",
+    "Waterfalls",
+    "Sea cliffs",
+    "Waves"
+   ],
+   "sv": [
+    "Tidvatten",
+    "Vattenfall",
+    "Havsklippor",
+    "Vågor"
+   ]
+  },
+  "fact": {
+   "en": "The difference between high and low tide can reach about {m:16} – boats in the harbour end up sitting on the mud.",
+   "sv": "Skillnaden mellan flod och ebb kan nå cirka {m:16} – båtarna i hamnen blir stående på leran."
+  },
+  "lat": 45.0,
+  "lon": -65.0
+ },
+ {
+  "id": "ca_hockey",
+  "cat": "sport",
+  "strict": false,
+  "countries": [
+   "CA"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which sport is Canada's official national winter sport?",
+   "sv": "Vilken sport är Kanadas officiella nationella vintersport?"
+  },
+  "a": {
+   "en": [
+    "Ice hockey",
+    "Curling",
+    "Skiing",
+    "Figure skating"
+   ],
+   "sv": [
+    "Ishockey",
+    "Curling",
+    "Skidåkning",
+    "Konståkning"
+   ]
+  },
+  "fact": {
+   "en": "Modern indoor ice hockey's first organised game was played in Montreal in 1875. Lacrosse is the summer sport.",
+   "sv": "Den första organiserade inomhusmatchen i modern ishockey spelades i Montréal 1875. Lacrosse är sommarsporten."
+  }
+ },
+ {
+  "id": "ca_basketball",
+  "cat": "sport",
+  "strict": false,
+  "countries": [
+   "CA",
+   "US"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Basketball was invented in 1891 by James Naismith. Which country was he from?",
+   "sv": "Basket uppfanns 1891 av James Naismith. Vilket land kom han från?"
+  },
+  "a": {
+   "en": [
+    "Canada",
+    "USA",
+    "United Kingdom",
+    "Australia"
+   ],
+   "sv": [
+    "Kanada",
+    "USA",
+    "Storbritannien",
+    "Australien"
+   ]
+  },
+  "fact": {
+   "en": "Naismith was Canadian, working in Springfield, Massachusetts. The first 'hoops' were peach baskets – with bottoms!",
+   "sv": "Naismith var kanadensare men arbetade i Springfield i Massachusetts. De första korgarna var persikokorgar – med botten!"
+  }
+ },
+ {
+  "id": "mx_chichen",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "MX"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "The Maya pyramid of Chichén Itzá is on which Mexican peninsula?",
+   "sv": "Mayapyramiden Chichén Itzá ligger på vilken mexikansk halvö?"
+  },
+  "a": {
+   "en": [
+    "Yucatán",
+    "Baja California",
+    "Florida",
+    "Iberia"
+   ],
+   "sv": [
+    "Yucatán",
+    "Baja California",
+    "Florida",
+    "Iberiska halvön"
+   ]
+  },
+  "fact": {
+   "en": "At the equinoxes, shadows on the pyramid's stairs look like a serpent slithering down.",
+   "sv": "Vid dagjämningarna ser skuggorna på pyramidens trappor ut som en orm som slingrar sig nedför."
+  },
+  "lat": 20.68,
+  "lon": -88.57
+ },
+ {
+  "id": "mx_chicxulub",
+  "cat": "science",
+  "strict": true,
+  "countries": [
+   "MX"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "The asteroid crater linked to the extinction of the dinosaurs lies under which peninsula?",
+   "sv": "Asteroidkratern som förknippas med dinosauriernas utdöende ligger under vilken halvö?"
+  },
+  "a": {
+   "en": [
+    "Yucatán",
+    "Kamchatka",
+    "Arabia",
+    "Jutland"
+   ],
+   "sv": [
+    "Yucatán",
+    "Kamtjatka",
+    "Arabiska halvön",
+    "Jylland"
+   ]
+  },
+  "fact": {
+   "en": "The Chicxulub crater is about {km:180} wide. The impact 66 million years ago changed life on Earth.",
+   "sv": "Chicxulubkratern är cirka {km:180} bred. Nedslaget för 66 miljoner år sedan förändrade livet på jorden."
+  },
+  "lat": 21.3,
+  "lon": -89.5
+ },
+ {
+  "id": "mx_teotihuacan",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "MX"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "The Pyramid of the Sun stands in which ancient city near Mexico City?",
+   "sv": "Solpyramiden står i vilken forntida stad nära Mexico City?"
+  },
+  "a": {
+   "en": [
+    "Teotihuacan",
+    "Tikal",
+    "Machu Picchu",
+    "Palenque"
+   ],
+   "sv": [
+    "Teotihuacan",
+    "Tikal",
+    "Machu Picchu",
+    "Palenque"
+   ]
+  },
+  "fact": {
+   "en": "Teotihuacan was one of the largest cities in the world around AD 500 – the Aztecs later named it 'place where the gods were created'.",
+   "sv": "Teotihuacan var en av världens största städer runt år 500 – aztekerna gav den senare namnet 'platsen där gudarna skapades'."
+  },
+  "lat": 19.69,
+  "lon": -98.84
+ },
+ {
+  "id": "mx_sinking",
+  "cat": "cities",
+  "strict": true,
+  "countries": [
+   "MX"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Why is Mexico City sinking, in some places tens of centimetres a year?",
+   "sv": "Varför sjunker Mexico City, på vissa ställen tiotals centimeter per år?"
+  },
+  "a": {
+   "en": [
+    "It's built on an old lakebed and pumps out groundwater",
+    "Because of a meteorite",
+    "Because of melting glaciers",
+    "Because of too many tall buildings on sand dunes"
+   ],
+   "sv": [
+    "Den är byggd på en gammal sjöbotten och pumpar upp grundvatten",
+    "På grund av en meteorit",
+    "På grund av smältande glaciärer",
+    "För att den har för många höghus på sanddyner"
+   ]
+  },
+  "fact": {
+   "en": "As water is pumped out, the soft clay compacts. Some old buildings lean noticeably.",
+   "sv": "När vattnet pumpas upp packas den mjuka leran ihop. Vissa gamla byggnader lutar tydligt."
+  },
+  "lat": 19.43,
+  "lon": -99.13
+ },
+ {
+  "id": "mx_day_dead",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "MX"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "During which Mexican celebration do families decorate altars with marigolds and sugar skulls?",
+   "sv": "Under vilken mexikansk högtid dekorerar familjer altare med tagetes och sockerskallar?"
+  },
+  "a": {
+   "en": [
+    "Day of the Dead",
+    "Christmas",
+    "Cinco de Mayo",
+    "Carnival"
+   ],
+   "sv": [
+    "De dödas dag",
+    "Jul",
+    "Cinco de Mayo",
+    "Karneval"
+   ]
+  },
+  "fact": {
+   "en": "Día de los Muertos (1–2 November) is a joyful remembrance – the bright orange flowers are believed to guide spirits home.",
+   "sv": "Día de los Muertos (1–2 november) är ett glatt minnesfirande – de orangea blommorna tros vägleda andarna hem."
+  }
+ },
+ {
+  "id": "mx_chocolate",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "MX"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Chocolate was first enjoyed as a drink by which ancient peoples?",
+   "sv": "Choklad dracks först av vilka forntida folk?"
+  },
+  "a": {
+   "en": [
+    "Mesoamericans such as the Maya and Aztecs",
+    "The ancient Egyptians",
+    "The Vikings",
+    "The Romans"
+   ],
+   "sv": [
+    "Mesoamerikanska folk som mayafolket och aztekerna",
+    "De gamla egyptierna",
+    "Vikingarna",
+    "Romarna"
+   ]
+  },
+  "fact": {
+   "en": "The Aztecs drank it bitter, with chilli. Cacao beans were even used as money.",
+   "sv": "Aztekerna drack den bitter, med chili. Kakaobönor användes till och med som pengar."
+  }
+ },
+ {
+  "id": "mx_spanish",
+  "cat": "language",
+  "strict": false,
+  "countries": [
+   "MX"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which country has the most native Spanish speakers in the world?",
+   "sv": "Vilket land har flest personer med spanska som modersmål?"
+  },
+  "a": {
+   "en": [
+    "Mexico",
+    "Spain",
+    "Argentina",
+    "Colombia"
+   ],
+   "sv": [
+    "Mexiko",
+    "Spanien",
+    "Argentina",
+    "Colombia"
+   ]
+  },
+  "fact": {
+   "en": "Mexico has well over 100 million Spanish speakers – more than twice as many as Spain.",
+   "sv": "Mexiko har långt över 100 miljoner spansktalande – mer än dubbelt så många som Spanien."
+  }
+ },
+ {
+  "id": "pa_canal",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "PA"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Central America"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "The Panama Canal links the Pacific Ocean with which ocean?",
+   "sv": "Panamakanalen förbinder Stilla havet med vilket hav?"
+  },
+  "a": {
+   "en": [
+    "The Atlantic (via the Caribbean)",
+    "The Indian Ocean",
+    "The Arctic Ocean",
+    "The Southern Ocean"
+   ],
+   "sv": [
+    "Atlanten (via Karibiska havet)",
+    "Indiska oceanen",
+    "Norra ishavet",
+    "Södra ishavet"
+   ]
+  },
+  "fact": {
+   "en": "Opened in 1914, it lifts ships about {m:26} up to Gatun Lake with locks. Fun fact: the Pacific end is further EAST than the Atlantic end!",
+   "sv": "Den öppnade 1914 och lyfter fartyg cirka {m:26} upp till Gatunsjön med slussar. Kul detalj: Stillahavsänden ligger längre ÖSTERUT än Atlantänden!"
+  },
+  "lat": 9.08,
+  "lon": -79.68
+ },
+ {
+  "id": "cr_army",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "CR"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Central America"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which Central American country abolished its army in 1948?",
+   "sv": "Vilket centralamerikanskt land avskaffade sin armé 1948?"
+  },
+  "a": {
+   "en": [
+    "Costa Rica",
+    "Panama",
+    "Mexico",
+    "Guatemala"
+   ],
+   "sv": [
+    "Costa Rica",
+    "Panama",
+    "Mexico",
+    "Guatemala"
+   ]
+  },
+  "fact": {
+   "en": "Costa Rica spent the money on schools and healthcare. Its motto 'Pura vida' – pure life – is used as hello, goodbye and 'all good'.",
+   "sv": "Costa Rica lade pengarna på skolor och sjukvård. Mottot 'Pura vida' – rent liv – används som hej, hej då och 'allt bra'."
+  }
+ },
+ {
+  "id": "cr_biodiversity",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "CR"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Central America"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Costa Rica covers about 0.03 % of Earth's surface. Roughly what share of the world's species live there?",
+   "sv": "Costa Rica täcker cirka 0,03 % av jordens yta. Ungefär hur stor del av världens arter lever där?"
+  },
+  "a": {
+   "en": [
+    "About 5 %",
+    "About 0.03 %",
+    "About 25 %",
+    "About 50 %"
+   ],
+   "sv": [
+    "Cirka 5 %",
+    "Cirka 0,03 %",
+    "Cirka 25 %",
+    "Cirka 50 %"
+   ]
+  },
+  "fact": {
+   "en": "Around 5 % of all species on Earth – sloths, toucans, quetzals and glowing frogs galore.",
+   "sv": "Omkring 5 % av alla arter på jorden – sengångare, tukaner, quetzaler och lysande grodor i massor."
+  }
+ },
+ {
+  "id": "bz_blue_hole",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "BZ"
+  ],
+  "continents": [
+   "North America"
+  ],
+  "regions": [
+   "Central America"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "The Great Blue Hole, a giant underwater sinkhole loved by divers, is off the coast of which country?",
+   "sv": "Great Blue Hole, ett jättelikt undervattenshål som dykare älskar, ligger utanför vilket lands kust?"
+  },
+  "a": {
+   "en": [
+    "Belize",
+    "Bahamas",
+    "Cuba",
+    "Honduras"
+   ],
+   "sv": [
+    "Belize",
+    "Bahamas",
+    "Kuba",
+    "Honduras"
+   ]
+  },
+  "fact": {
+   "en": "It's about {m:300} wide and over {m:120} deep – a cave that flooded when sea levels rose after the Ice Age.",
+   "sv": "Det är cirka {m:300} brett och över {m:120} djupt – en grotta som svämmades över när havet steg efter istiden."
+  },
+  "lat": 17.32,
+  "lon": -87.53
+ }
+]
