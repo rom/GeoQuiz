@@ -105,7 +105,7 @@ scaled by difficulty), pass-and-play hot-seat with a hand-over screen,
 buzzer party on one keyboard (A/L/Z/M), and online rooms.
 
 The World Tour has 100 levels in 10 worlds of 10. Each world has a region
-sequence, a guardian character and a theme per level slot (warm-up, flags,
+sequence, a guardian character and a theme per level slot (picture round, flags,
 capitals, map hunt, higher/lower, nature, landmarks, numbers, time attack,
 boss). Boss levels need 70 % to pass, others 60 %; stars are given at 60, 80
 and 95 %. Level 100 is the Kraken Cartographer.

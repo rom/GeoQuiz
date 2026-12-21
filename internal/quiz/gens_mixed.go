@@ -76,7 +76,9 @@ func genLandmarkCity(g *gen) *Question {
 	}
 	// wrong options: cities of other landmarks, preferably in the same region
 	var wrong []Option
-	seen := map[string]bool{l.City["en"]: true}
+	// "Stockholm (Ekerö)" and "Stockholm" must not both be options
+	base := func(c string) string { return strings.TrimSpace(strings.SplitN(c, "(", 2)[0]) }
+	seen := map[string]bool{base(l.City["en"]): true}
 	ref := g.db.ByCode[l.Country]
 	all := append([]*data.Landmark(nil), g.db.Landmarks...)
 	shuffle(g.r, all)
@@ -85,8 +87,8 @@ func genLandmarkCity(g *gen) *Question {
 		return si && !sj && g.d >= 3
 	})
 	for _, o := range all {
-		if !seen[o.City["en"]] {
-			seen[o.City["en"]] = true
+		if !seen[base(o.City["en"])] {
+			seen[base(o.City["en"])] = true
 			wrong = append(wrong, Option{Text: o.City, Code: o.Country})
 		}
 	}

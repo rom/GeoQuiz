@@ -28,20 +28,31 @@ func init() {
 }
 
 // pictures returns the pictures with a photo in the given sub-categories that
-// may be asked as kind ("name" or "country").
+// may be asked as kind ("name" or "country"). Outside a world game, "what is
+// this?" mostly shows things from the area being played (a Nordic round
+// gets kanelbullar and Dala horses), with the odd surprise from elsewhere.
 func (g *gen) pictures(sub []string, kind string) []*data.Picture {
 	mf := maxFame(g.d, g.r) + 1 // photos are easier than names alone
-	var out []*data.Picture
+	var all, local []*data.Picture
 	for _, p := range g.db.Pictures {
-		if p.Image == "" || !p.Asks(kind) || p.Fame > mf || !contains(sub, p.Cat) {
+		if p.Image == "" || !p.Asks(kind) || !contains(sub, p.Cat) {
 			continue
 		}
-		if kind == "country" && !g.inScope[p.Country] {
-			continue
+		in := p.Country != "" && g.inScope[p.Country]
+		if in && p.Fame <= mf+1 { // local things may be a little less famous
+			local = append(local, p)
 		}
-		out = append(out, p)
+		if kind == "name" && p.Fame <= mf {
+			all = append(all, p)
+		}
 	}
-	return out
+	if kind == "country" {
+		return local
+	}
+	if g.p.Scope.Type != "" && g.p.Scope.Type != "world" && len(local) >= 2 && g.r.Float64() < 0.75 {
+		return local
+	}
+	return all
 }
 
 func contains(l []string, s string) bool {

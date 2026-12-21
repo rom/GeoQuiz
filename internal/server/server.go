@@ -237,7 +237,7 @@ func (s *Server) level(w http.ResponseWriter, r *http.Request) {
 		req.Exclude = req.Exclude[len(req.Exclude)-1000:]
 	}
 	p := quiz.Params{Scope: l.Scope, Difficulty: d, Strict: req.Strict, Categories: l.Categories, Modes: l.Modes, Kinds: l.Kinds,
-		Count: n, Seed: req.Seed, Exclude: req.Exclude}
+		Count: n, Seed: req.Seed, Exclude: req.Exclude, Photos: l.Photos}
 	qs, err := s.engine.GenerateWithFallback(p, &l.Fallback)
 	if (err != nil || len(qs) < n) && len(l.Categories) > 0 {
 		// the theme is too narrow for this scope: relax it
