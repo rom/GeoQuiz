@@ -1,0 +1,136 @@
+# GeoQuiz - hardened systemd unit
+#
+# Install:   sudo scripts/install.sh            (or copy to /etc/systemd/system/)
+# Enable:    sudo systemctl enable --now geoquiz
+# Reload:    sudo systemctl reload geoquiz      (SIGHUP: re-reads TLS cert/key)
+# Inspect:   systemd-analyze security geoquiz
+#
+# The binary additionally sandboxes itself at start-up (Landlock, seccomp,
+# capability drop, no_new_privs) - see docs/SECURITY.md. The two layers are
+# complementary: this unit restricts what the process can ever reach, the
+# in-process sandbox narrows it further once the listen socket is bound.
+
+[Unit]
+Description=GeoQuiz - quirky geography quiz game server
+Documentation=file:///usr/local/share/doc/geoquiz/SECURITY.md https://github.com/rom/geoquiz
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=geoquiz
+Group=geoquiz
+# A real, static system user is created by scripts/install.sh so that the
+# deploy hook in scripts/letsencrypt.sh can chown TLS files to it.
+DynamicUser=no
+
+ExecStart=/usr/local/bin/geoquiz -config /etc/geoquiz/geoquiz.json
+# SIGHUP makes GeoQuiz reload its TLS certificate and key without restarting.
+ExecReload=/bin/kill -HUP $MAINPID
+Restart=on-failure
+RestartSec=2s
+TimeoutStopSec=15s
+
+# /var/lib/geoquiz (scores, rooms state) - owned by geoquiz, mode 0700.
+StateDirectory=geoquiz
+StateDirectoryMode=0700
+# /etc/geoquiz (config + tls/) - read-only for the service.
+ConfigurationDirectory=geoquiz
+ConfigurationDirectoryMode=0750
+WorkingDirectory=/var/lib/geoquiz
+# Logs go to the journal (stdout/stderr); no LogsDirectory needed.
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=geoquiz
+
+# --------------------------------------------------------------------------
+# Privileges / capabilities
+# --------------------------------------------------------------------------
+NoNewPrivileges=yes
+# CAP_NET_BIND_SERVICE lets the unprivileged user bind ports < 1024 (80/443).
+# If you listen on a port >= 1024 (default 8080), REMOVE both lines below and
+# use "CapabilityBoundingSet=" (empty) instead for an empty bounding set.
+CapabilityBoundingSet=CAP_NET_BIND_SERVICE
+AmbientCapabilities=CAP_NET_BIND_SERVICE
+# PrivateUsers=yes would run the service in a user namespace in which the
+# ambient CAP_NET_BIND_SERVICE has no effect on the host network namespace,
+# so binding to 80/443 would fail. Keep it off while using ambient caps.
+PrivateUsers=no
+SecureBits=noroot-locked
+RestrictSUIDSGID=yes
+KeyringMode=private
+RemoveIPC=yes
+UMask=0077
+
+# --------------------------------------------------------------------------
+# Filesystem
+# --------------------------------------------------------------------------
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+DevicePolicy=closed
+ReadWritePaths=/var/lib/geoquiz
+# TLS files: /etc is already readable under ProtectSystem=strict; certificates
+# copied by scripts/letsencrypt.sh live in /etc/geoquiz/tls. If you point
+# tlsCert/tlsKey at /etc/letsencrypt directly, make sure the geoquiz user can
+# read them (the deploy hook approach is recommended instead).
+InaccessiblePaths=-/root -/var/spool -/var/mail
+NoExecPaths=/
+ExecPaths=/usr/local/bin/geoquiz -/usr/bin/kill -/bin/kill -/usr/lib -/lib -/lib64 -/usr/lib64
+
+# --------------------------------------------------------------------------
+# Kernel / process isolation
+# --------------------------------------------------------------------------
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+ProtectProc=invisible
+ProcSubset=pid
+RestrictNamespaces=yes
+RestrictRealtime=yes
+LockPersonality=yes
+# Go never needs W+X memory, so this is safe.
+MemoryDenyWriteExecute=yes
+PrivateMounts=yes
+PrivateIPC=yes
+
+# --------------------------------------------------------------------------
+# Network
+# --------------------------------------------------------------------------
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+# The server makes no outbound connections; you may additionally restrict
+# which clients can reach it (example - LAN only):
+#IPAddressDeny=any
+#IPAddressAllow=localhost 10.0.0.0/8 172.16.0.0/12 192.168.0.0/16
+
+# --------------------------------------------------------------------------
+# System call filter
+# --------------------------------------------------------------------------
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+SystemCallFilter=~@privileged @resources @mount @debug @cpu-emulation @obsolete @raw-io @reboot @swap @module @clock
+# Re-allow the few calls GeoQuiz itself needs that the deny-list above removes:
+#  - setrlimit/prlimit64: the Go runtime raises RLIMIT_NOFILE at start-up and
+#    the in-process sandbox sets RLIMIT_CORE=0 (keep setrlimit working!).
+#  - capset: the in-process sandbox drops all capabilities after binding.
+#  - @sandbox (seccomp, landlock_*): the in-process sandbox installs its own
+#    Landlock ruleset and seccomp-BPF filter.
+SystemCallFilter=setrlimit prlimit64 capset @sandbox
+SystemCallErrorNumber=EPERM
+
+# --------------------------------------------------------------------------
+# Resource limits
+# --------------------------------------------------------------------------
+LimitNOFILE=65536
+LimitCORE=0
+TasksMax=512
+MemoryMax=512M
+MemoryHigh=384M
+CPUQuota=200%
+
+[Install]
+WantedBy=multi-user.target

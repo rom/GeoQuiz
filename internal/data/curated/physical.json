@@ -1,0 +1,6844 @@
+{
+  "mountains": [
+    {
+      "id": "everest",
+      "name": {
+        "en": "Mount Everest",
+        "sv": "Mount Everest"
+      },
+      "heightM": 8849,
+      "countries": [
+        "NP",
+        "CN"
+      ],
+      "continent": "Asia",
+      "range": {
+        "en": "Himalayas",
+        "sv": "Himalaya"
+      },
+      "lat": 27.9881,
+      "lon": 86.925,
+      "fame": 1,
+      "volcano": false
+    },
+    {
+      "id": "k2",
+      "name": {
+        "en": "K2",
+        "sv": "K2"
+      },
+      "heightM": 8611,
+      "countries": [
+        "PK",
+        "CN"
+      ],
+      "continent": "Asia",
+      "range": {
+        "en": "Karakoram",
+        "sv": "Karakoram"
+      },
+      "lat": 35.8825,
+      "lon": 76.5133,
+      "fame": 1,
+      "volcano": false
+    },
+    {
+      "id": "kangchenjunga",
+      "name": {
+        "en": "Kangchenjunga",
+        "sv": "Kangchenjunga"
+      },
+      "heightM": 8586,
+      "countries": [
+        "NP",
+        "IN"
+      ],
+      "continent": "Asia",
+      "range": {
+        "en": "Himalayas",
+        "sv": "Himalaya"
+      },
+      "lat": 27.7025,
+      "lon": 88.1475,
+      "fame": 2,
+      "volcano": false
+    },
+    {
+      "id": "lhotse",
+      "name": {
+        "en": "Lhotse",
+        "sv": "Lhotse"
+      },
+      "heightM": 8516,
+      "countries": [
+        "NP",
+        "CN"
+      ],
+      "continent": "Asia",
+      "range": {
+        "en": "Himalayas",
+        "sv": "Himalaya"
+      },
+      "lat": 27.9617,
+      "lon": 86.9333,
+      "fame": 2,
+      "volcano": false
+    },
+    {
+      "id": "makalu",
+      "name": {
+        "en": "Makalu",
+        "sv": "Makalu"
+      },
+      "heightM": 8485,
+      "countries": [
+        "NP",
+        "CN"
+      ],
+      "continent": "Asia",
+      "range": {
+        "en": "Himalayas",
+        "sv": "Himalaya"
+      },
+      "lat": 27.8897,
+      "lon": 87.0889,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "cho_oyu",
+      "name": {
+        "en": "Cho Oyu",
+        "sv": "Cho Oyu"
+      },
+      "heightM": 8188,
+      "countries": [
+        "NP",
+        "CN"
+      ],
+      "continent": "Asia",
+      "range": {
+        "en": "Himalayas",
+        "sv": "Himalaya"
+      },
+      "lat": 28.0942,
+      "lon": 86.6608,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "dhaulagiri",
+      "name": {
+        "en": "Dhaulagiri",
+        "sv": "Dhaulagiri"
+      },
+      "heightM": 8167,
+      "countries": [
+        "NP"
+      ],
+      "continent": "Asia",
+      "range": {
+        "en": "Himalayas",
+        "sv": "Himalaya"
+      },
+      "lat": 28.6967,
+      "lon": 83.4875,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "manaslu",
+      "name": {
+        "en": "Manaslu",
+        "sv": "Manaslu"
+      },
+      "heightM": 8163,
+      "countries": [
+        "NP"
+      ],
+      "continent": "Asia",
+      "range": {
+        "en": "Himalayas",
+        "sv": "Himalaya"
+      },
+      "lat": 28.5497,
+      "lon": 84.5597,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "nanga_parbat",
+      "name": {
+        "en": "Nanga Parbat",
+        "sv": "Nanga Parbat"
+      },
+      "heightM": 8126,
+      "countries": [
+        "PK"
+      ],
+      "continent": "Asia",
+      "range": {
+        "en": "Himalayas",
+        "sv": "Himalaya"
+      },
+      "lat": 35.2375,
+      "lon": 74.5892,
+      "fame": 2,
+      "volcano": false
+    },
+    {
+      "id": "annapurna",
+      "name": {
+        "en": "Annapurna",
+        "sv": "Annapurna"
+      },
+      "heightM": 8091,
+      "countries": [
+        "NP"
+      ],
+      "continent": "Asia",
+      "range": {
+        "en": "Himalayas",
+        "sv": "Himalaya"
+      },
+      "lat": 28.5958,
+      "lon": 83.8203,
+      "fame": 2,
+      "volcano": false
+    },
+    {
+      "id": "gasherbrum_i",
+      "name": {
+        "en": "Gasherbrum I",
+        "sv": "Gasherbrum I"
+      },
+      "heightM": 8080,
+      "countries": [
+        "PK",
+        "CN"
+      ],
+      "continent": "Asia",
+      "range": {
+        "en": "Karakoram",
+        "sv": "Karakoram"
+      },
+      "lat": 35.7244,
+      "lon": 76.6964,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "broad_peak",
+      "name": {
+        "en": "Broad Peak",
+        "sv": "Broad Peak"
+      },
+      "heightM": 8051,
+      "countries": [
+        "PK",
+        "CN"
+      ],
+      "continent": "Asia",
+      "range": {
+        "en": "Karakoram",
+        "sv": "Karakoram"
+      },
+      "lat": 35.8106,
+      "lon": 76.5681,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "gasherbrum_ii",
+      "name": {
+        "en": "Gasherbrum II",
+        "sv": "Gasherbrum II"
+      },
+      "heightM": 8035,
+      "countries": [
+        "PK",
+        "CN"
+      ],
+      "continent": "Asia",
+      "range": {
+        "en": "Karakoram",
+        "sv": "Karakoram"
+      },
+      "lat": 35.7578,
+      "lon": 76.6533,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "shishapangma",
+      "name": {
+        "en": "Shishapangma",
+        "sv": "Shishapangma"
+      },
+      "heightM": 8027,
+      "countries": [
+        "CN"
+      ],
+      "continent": "Asia",
+      "range": {
+        "en": "Himalayas",
+        "sv": "Himalaya"
+      },
+      "lat": 28.3525,
+      "lon": 85.7797,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "aconcagua",
+      "name": {
+        "en": "Aconcagua",
+        "sv": "Aconcagua"
+      },
+      "heightM": 6961,
+      "countries": [
+        "AR"
+      ],
+      "continent": "South America",
+      "range": {
+        "en": "Andes",
+        "sv": "Anderna"
+      },
+      "lat": -32.6532,
+      "lon": -70.0109,
+      "fame": 1,
+      "volcano": false
+    },
+    {
+      "id": "denali",
+      "name": {
+        "en": "Denali",
+        "sv": "Denali"
+      },
+      "heightM": 6190,
+      "countries": [
+        "US"
+      ],
+      "continent": "North America",
+      "range": {
+        "en": "Alaska Range",
+        "sv": "Alaskakedjan"
+      },
+      "lat": 63.0692,
+      "lon": -151.007,
+      "fame": 1,
+      "volcano": false
+    },
+    {
+      "id": "kilimanjaro",
+      "name": {
+        "en": "Kilimanjaro",
+        "sv": "Kilimanjaro"
+      },
+      "heightM": 5895,
+      "countries": [
+        "TZ"
+      ],
+      "continent": "Africa",
+      "range": {
+        "en": "East African Rift",
+        "sv": "Östafrikanska riftzonen"
+      },
+      "lat": -3.0674,
+      "lon": 37.3556,
+      "fame": 1,
+      "volcano": true
+    },
+    {
+      "id": "elbrus",
+      "name": {
+        "en": "Elbrus",
+        "sv": "Elbrus"
+      },
+      "heightM": 5642,
+      "countries": [
+        "RU"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Caucasus",
+        "sv": "Kaukasus"
+      },
+      "lat": 43.3499,
+      "lon": 42.4453,
+      "fame": 2,
+      "volcano": true
+    },
+    {
+      "id": "vinson",
+      "name": {
+        "en": "Vinson Massif",
+        "sv": "Vinsonmassivet"
+      },
+      "heightM": 4892,
+      "countries": [],
+      "continent": "Antarctica",
+      "range": {
+        "en": "Sentinel Range",
+        "sv": "Sentinelbergen"
+      },
+      "lat": -78.5254,
+      "lon": -85.6171,
+      "fame": 2,
+      "volcano": false
+    },
+    {
+      "id": "puncak_jaya",
+      "name": {
+        "en": "Puncak Jaya",
+        "sv": "Puncak Jaya"
+      },
+      "heightM": 4884,
+      "countries": [
+        "ID"
+      ],
+      "continent": "Oceania",
+      "range": {
+        "en": "Sudirman Range",
+        "sv": "Sudirmanbergen"
+      },
+      "lat": -4.0833,
+      "lon": 137.1833,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "mont_blanc",
+      "name": {
+        "en": "Mont Blanc",
+        "sv": "Mont Blanc"
+      },
+      "heightM": 4806,
+      "countries": [
+        "FR",
+        "IT"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Alps",
+        "sv": "Alperna"
+      },
+      "lat": 45.8326,
+      "lon": 6.8652,
+      "fame": 1,
+      "volcano": false
+    },
+    {
+      "id": "kosciuszko",
+      "name": {
+        "en": "Mount Kosciuszko",
+        "sv": "Kosciuszko"
+      },
+      "heightM": 2228,
+      "countries": [
+        "AU"
+      ],
+      "continent": "Oceania",
+      "range": {
+        "en": "Australian Alps",
+        "sv": "Australiska alperna"
+      },
+      "lat": -36.4559,
+      "lon": 148.2633,
+      "fame": 2,
+      "volcano": false
+    },
+    {
+      "id": "kebnekaise",
+      "name": {
+        "en": "Kebnekaise",
+        "sv": "Kebnekaise"
+      },
+      "heightM": 2097,
+      "countries": [
+        "SE"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Scandinavian Mountains",
+        "sv": "Skanderna"
+      },
+      "lat": 67.9,
+      "lon": 18.5167,
+      "fame": 2,
+      "volcano": false
+    },
+    {
+      "id": "galdhopiggen",
+      "name": {
+        "en": "Galdhøpiggen",
+        "sv": "Galdhøpiggen"
+      },
+      "heightM": 2469,
+      "countries": [
+        "NO"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Jotunheimen",
+        "sv": "Jotunheimen"
+      },
+      "lat": 61.6364,
+      "lon": 8.3125,
+      "fame": 2,
+      "volcano": false
+    },
+    {
+      "id": "halti",
+      "name": {
+        "en": "Halti (Haltitunturi)",
+        "sv": "Halti (Haltitunturi)"
+      },
+      "heightM": 1324,
+      "countries": [
+        "FI",
+        "NO"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Scandinavian Mountains",
+        "sv": "Skanderna"
+      },
+      "lat": 69.3089,
+      "lon": 21.265,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "hvannadalshnukur",
+      "name": {
+        "en": "Hvannadalshnúkur",
+        "sv": "Hvannadalshnúkur"
+      },
+      "heightM": 2110,
+      "countries": [
+        "IS"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Öræfajökull",
+        "sv": "Öræfajökull"
+      },
+      "lat": 64.0144,
+      "lon": -16.675,
+      "fame": 3,
+      "volcano": true
+    },
+    {
+      "id": "zugspitze",
+      "name": {
+        "en": "Zugspitze",
+        "sv": "Zugspitze"
+      },
+      "heightM": 2962,
+      "countries": [
+        "DE",
+        "AT"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Wetterstein (Alps)",
+        "sv": "Wetterstein (Alperna)"
+      },
+      "lat": 47.4211,
+      "lon": 10.9853,
+      "fame": 2,
+      "volcano": false
+    },
+    {
+      "id": "ben_nevis",
+      "name": {
+        "en": "Ben Nevis",
+        "sv": "Ben Nevis"
+      },
+      "heightM": 1345,
+      "countries": [
+        "GB"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Grampian Mountains",
+        "sv": "Grampianbergen"
+      },
+      "lat": 56.7969,
+      "lon": -5.0036,
+      "fame": 2,
+      "volcano": false
+    },
+    {
+      "id": "olympus",
+      "name": {
+        "en": "Mount Olympus",
+        "sv": "Olympen"
+      },
+      "heightM": 2918,
+      "countries": [
+        "GR"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Olympus massif",
+        "sv": "Olymposmassivet"
+      },
+      "lat": 40.0859,
+      "lon": 22.3583,
+      "fame": 1,
+      "volcano": false
+    },
+    {
+      "id": "etna",
+      "name": {
+        "en": "Etna",
+        "sv": "Etna"
+      },
+      "heightM": 3357,
+      "countries": [
+        "IT"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Sicily",
+        "sv": "Sicilien"
+      },
+      "lat": 37.751,
+      "lon": 14.9934,
+      "fame": 1,
+      "volcano": true
+    },
+    {
+      "id": "fuji",
+      "name": {
+        "en": "Mount Fuji",
+        "sv": "Fuji"
+      },
+      "heightM": 3776,
+      "countries": [
+        "JP"
+      ],
+      "continent": "Asia",
+      "range": {
+        "en": "Fuji Volcanic Zone",
+        "sv": "Fujis vulkaniska zon"
+      },
+      "lat": 35.3606,
+      "lon": 138.7274,
+      "fame": 1,
+      "volcano": true
+    },
+    {
+      "id": "mauna_kea",
+      "name": {
+        "en": "Mauna Kea",
+        "sv": "Mauna Kea"
+      },
+      "heightM": 4207,
+      "countries": [
+        "US"
+      ],
+      "continent": "Oceania",
+      "range": {
+        "en": "Hawaiian Islands",
+        "sv": "Hawaiiöarna"
+      },
+      "lat": 19.8207,
+      "lon": -155.4681,
+      "fame": 2,
+      "volcano": true
+    },
+    {
+      "id": "matterhorn",
+      "name": {
+        "en": "Matterhorn",
+        "sv": "Matterhorn"
+      },
+      "heightM": 4478,
+      "countries": [
+        "CH",
+        "IT"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Pennine Alps",
+        "sv": "Penninska alperna"
+      },
+      "lat": 45.9763,
+      "lon": 7.6586,
+      "fame": 1,
+      "volcano": false
+    },
+    {
+      "id": "dufourspitze",
+      "name": {
+        "en": "Dufourspitze (Monte Rosa)",
+        "sv": "Dufourspitze (Monte Rosa)"
+      },
+      "heightM": 4634,
+      "countries": [
+        "CH"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Pennine Alps",
+        "sv": "Penninska alperna"
+      },
+      "lat": 45.9369,
+      "lon": 7.8668,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "grossglockner",
+      "name": {
+        "en": "Grossglockner",
+        "sv": "Grossglockner"
+      },
+      "heightM": 3798,
+      "countries": [
+        "AT"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Hohe Tauern",
+        "sv": "Hohe Tauern"
+      },
+      "lat": 47.0742,
+      "lon": 12.6947,
+      "fame": 2,
+      "volcano": false
+    },
+    {
+      "id": "triglav",
+      "name": {
+        "en": "Triglav",
+        "sv": "Triglav"
+      },
+      "heightM": 2864,
+      "countries": [
+        "SI"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Julian Alps",
+        "sv": "Julische alperna"
+      },
+      "lat": 46.3783,
+      "lon": 13.8369,
+      "fame": 2,
+      "volcano": false
+    },
+    {
+      "id": "mulhacen",
+      "name": {
+        "en": "Mulhacén",
+        "sv": "Mulhacén"
+      },
+      "heightM": 3479,
+      "countries": [
+        "ES"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Sierra Nevada",
+        "sv": "Sierra Nevada"
+      },
+      "lat": 37.0533,
+      "lon": -3.3111,
+      "fame": 2,
+      "volcano": false
+    },
+    {
+      "id": "teide",
+      "name": {
+        "en": "Teide",
+        "sv": "Teide"
+      },
+      "heightM": 3715,
+      "countries": [
+        "ES"
+      ],
+      "continent": "Africa",
+      "range": {
+        "en": "Tenerife, Canary Islands",
+        "sv": "Teneriffa, Kanarieöarna"
+      },
+      "lat": 28.2724,
+      "lon": -16.6425,
+      "fame": 2,
+      "volcano": true
+    },
+    {
+      "id": "moldoveanu",
+      "name": {
+        "en": "Moldoveanu",
+        "sv": "Moldoveanu"
+      },
+      "heightM": 2544,
+      "countries": [
+        "RO"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Făgăraș Mountains (Carpathians)",
+        "sv": "Făgărașbergen (Karpaterna)"
+      },
+      "lat": 45.6,
+      "lon": 24.7364,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "musala",
+      "name": {
+        "en": "Musala",
+        "sv": "Musala"
+      },
+      "heightM": 2925,
+      "countries": [
+        "BG"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Rila",
+        "sv": "Rila"
+      },
+      "lat": 42.1794,
+      "lon": 23.5853,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "gerlachovsky_stit",
+      "name": {
+        "en": "Gerlachovský štít",
+        "sv": "Gerlachovský štít"
+      },
+      "heightM": 2655,
+      "countries": [
+        "SK"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "High Tatras",
+        "sv": "Höga Tatra"
+      },
+      "lat": 49.1642,
+      "lon": 20.1336,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "rysy",
+      "name": {
+        "en": "Rysy",
+        "sv": "Rysy"
+      },
+      "heightM": 2499,
+      "countries": [
+        "PL",
+        "SK"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "High Tatras",
+        "sv": "Höga Tatra"
+      },
+      "lat": 49.1794,
+      "lon": 20.0881,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "snezka",
+      "name": {
+        "en": "Sněžka",
+        "sv": "Sněžka (Snöklockan)"
+      },
+      "heightM": 1603,
+      "countries": [
+        "CZ",
+        "PL"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Giant Mountains (Krkonoše)",
+        "sv": "Riesengebirge (Krkonoše)"
+      },
+      "lat": 50.736,
+      "lon": 15.74,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "kekes",
+      "name": {
+        "en": "Kékes",
+        "sv": "Kékes"
+      },
+      "heightM": 1014,
+      "countries": [
+        "HU"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Mátra",
+        "sv": "Mátra"
+      },
+      "lat": 47.8728,
+      "lon": 20.0094,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "carrauntoohil",
+      "name": {
+        "en": "Carrauntoohil",
+        "sv": "Carrauntoohil"
+      },
+      "heightM": 1038,
+      "countries": [
+        "IE"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "MacGillycuddy's Reeks",
+        "sv": "MacGillycuddy's Reeks"
+      },
+      "lat": 51.9992,
+      "lon": -9.7428,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "snowdon",
+      "name": {
+        "en": "Snowdon (Yr Wyddfa)",
+        "sv": "Snowdon (Yr Wyddfa)"
+      },
+      "heightM": 1085,
+      "countries": [
+        "GB"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Snowdonia",
+        "sv": "Snowdonia"
+      },
+      "lat": 53.0685,
+      "lon": -4.0763,
+      "fame": 2,
+      "volcano": false
+    },
+    {
+      "id": "mount_pico",
+      "name": {
+        "en": "Mount Pico",
+        "sv": "Pico"
+      },
+      "heightM": 2351,
+      "countries": [
+        "PT"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Azores",
+        "sv": "Azorerna"
+      },
+      "lat": 38.4686,
+      "lon": -28.3994,
+      "fame": 3,
+      "volcano": true
+    },
+    {
+      "id": "aneto",
+      "name": {
+        "en": "Aneto",
+        "sv": "Aneto"
+      },
+      "heightM": 3404,
+      "countries": [
+        "ES"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Pyrenees",
+        "sv": "Pyrenéerna"
+      },
+      "lat": 42.6311,
+      "lon": 0.6567,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "korab",
+      "name": {
+        "en": "Korab",
+        "sv": "Korab"
+      },
+      "heightM": 2764,
+      "countries": [
+        "MK",
+        "AL"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Korab Mountains",
+        "sv": "Korabbergen"
+      },
+      "lat": 41.7906,
+      "lon": 20.5458,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "ararat",
+      "name": {
+        "en": "Mount Ararat",
+        "sv": "Ararat"
+      },
+      "heightM": 5137,
+      "countries": [
+        "TR"
+      ],
+      "continent": "Asia",
+      "range": {
+        "en": "Armenian Highlands",
+        "sv": "Armeniska högländerna"
+      },
+      "lat": 39.7019,
+      "lon": 44.2983,
+      "fame": 2,
+      "volcano": true
+    },
+    {
+      "id": "elbert",
+      "name": {
+        "en": "Mount Elbert",
+        "sv": "Mount Elbert"
+      },
+      "heightM": 4401,
+      "countries": [
+        "US"
+      ],
+      "continent": "North America",
+      "range": {
+        "en": "Rocky Mountains",
+        "sv": "Klippiga bergen"
+      },
+      "lat": 39.1178,
+      "lon": -106.4453,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "whitney",
+      "name": {
+        "en": "Mount Whitney",
+        "sv": "Mount Whitney"
+      },
+      "heightM": 4421,
+      "countries": [
+        "US"
+      ],
+      "continent": "North America",
+      "range": {
+        "en": "Sierra Nevada",
+        "sv": "Sierra Nevada"
+      },
+      "lat": 36.5786,
+      "lon": -118.292,
+      "fame": 2,
+      "volcano": false
+    },
+    {
+      "id": "logan",
+      "name": {
+        "en": "Mount Logan",
+        "sv": "Mount Logan"
+      },
+      "heightM": 5959,
+      "countries": [
+        "CA"
+      ],
+      "continent": "North America",
+      "range": {
+        "en": "Saint Elias Mountains",
+        "sv": "Saint Eliasbergen"
+      },
+      "lat": 60.5672,
+      "lon": -140.4053,
+      "fame": 2,
+      "volcano": false
+    },
+    {
+      "id": "pico_de_orizaba",
+      "name": {
+        "en": "Pico de Orizaba",
+        "sv": "Pico de Orizaba"
+      },
+      "heightM": 5636,
+      "countries": [
+        "MX"
+      ],
+      "continent": "North America",
+      "range": {
+        "en": "Trans-Mexican Volcanic Belt",
+        "sv": "Transmexikanska vulkanbältet"
+      },
+      "lat": 19.03,
+      "lon": -97.2683,
+      "fame": 2,
+      "volcano": true
+    },
+    {
+      "id": "rainier",
+      "name": {
+        "en": "Mount Rainier",
+        "sv": "Mount Rainier"
+      },
+      "heightM": 4392,
+      "countries": [
+        "US"
+      ],
+      "continent": "North America",
+      "range": {
+        "en": "Cascade Range",
+        "sv": "Kaskadbergen"
+      },
+      "lat": 46.8529,
+      "lon": -121.7604,
+      "fame": 2,
+      "volcano": true
+    },
+    {
+      "id": "st_helens",
+      "name": {
+        "en": "Mount St. Helens",
+        "sv": "Mount S:t Helens"
+      },
+      "heightM": 2549,
+      "countries": [
+        "US"
+      ],
+      "continent": "North America",
+      "range": {
+        "en": "Cascade Range",
+        "sv": "Kaskadbergen"
+      },
+      "lat": 46.1914,
+      "lon": -122.1956,
+      "fame": 2,
+      "volcano": true
+    },
+    {
+      "id": "chimborazo",
+      "name": {
+        "en": "Chimborazo",
+        "sv": "Chimborazo"
+      },
+      "heightM": 6263,
+      "countries": [
+        "EC"
+      ],
+      "continent": "South America",
+      "range": {
+        "en": "Andes",
+        "sv": "Anderna"
+      },
+      "lat": -1.4692,
+      "lon": -78.8175,
+      "fame": 2,
+      "volcano": true
+    },
+    {
+      "id": "cotopaxi",
+      "name": {
+        "en": "Cotopaxi",
+        "sv": "Cotopaxi"
+      },
+      "heightM": 5897,
+      "countries": [
+        "EC"
+      ],
+      "continent": "South America",
+      "range": {
+        "en": "Andes",
+        "sv": "Anderna"
+      },
+      "lat": -0.6836,
+      "lon": -78.4378,
+      "fame": 2,
+      "volcano": true
+    },
+    {
+      "id": "huascaran",
+      "name": {
+        "en": "Huascarán",
+        "sv": "Huascarán"
+      },
+      "heightM": 6768,
+      "countries": [
+        "PE"
+      ],
+      "continent": "South America",
+      "range": {
+        "en": "Cordillera Blanca (Andes)",
+        "sv": "Cordillera Blanca (Anderna)"
+      },
+      "lat": -9.1217,
+      "lon": -77.6042,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "ojos_del_salado",
+      "name": {
+        "en": "Ojos del Salado",
+        "sv": "Ojos del Salado"
+      },
+      "heightM": 6893,
+      "countries": [
+        "AR",
+        "CL"
+      ],
+      "continent": "South America",
+      "range": {
+        "en": "Andes",
+        "sv": "Anderna"
+      },
+      "lat": -27.1092,
+      "lon": -68.5414,
+      "fame": 3,
+      "volcano": true
+    },
+    {
+      "id": "sajama",
+      "name": {
+        "en": "Nevado Sajama",
+        "sv": "Nevado Sajama"
+      },
+      "heightM": 6542,
+      "countries": [
+        "BO"
+      ],
+      "continent": "South America",
+      "range": {
+        "en": "Andes",
+        "sv": "Anderna"
+      },
+      "lat": -18.1083,
+      "lon": -68.8833,
+      "fame": 3,
+      "volcano": true
+    },
+    {
+      "id": "pico_bolivar",
+      "name": {
+        "en": "Pico Bolívar",
+        "sv": "Pico Bolívar"
+      },
+      "heightM": 4978,
+      "countries": [
+        "VE"
+      ],
+      "continent": "South America",
+      "range": {
+        "en": "Cordillera de Mérida (Andes)",
+        "sv": "Cordillera de Mérida (Anderna)"
+      },
+      "lat": 8.5411,
+      "lon": -71.0461,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "cristobal_colon",
+      "name": {
+        "en": "Pico Cristóbal Colón",
+        "sv": "Pico Cristóbal Colón"
+      },
+      "heightM": 5730,
+      "countries": [
+        "CO"
+      ],
+      "continent": "South America",
+      "range": {
+        "en": "Sierra Nevada de Santa Marta",
+        "sv": "Sierra Nevada de Santa Marta"
+      },
+      "lat": 10.8386,
+      "lon": -73.6864,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "mount_kenya",
+      "name": {
+        "en": "Mount Kenya",
+        "sv": "Mount Kenya"
+      },
+      "heightM": 5199,
+      "countries": [
+        "KE"
+      ],
+      "continent": "Africa",
+      "range": {
+        "en": "East African Rift",
+        "sv": "Östafrikanska riftzonen"
+      },
+      "lat": -0.1521,
+      "lon": 37.3084,
+      "fame": 2,
+      "volcano": true
+    },
+    {
+      "id": "mount_stanley",
+      "name": {
+        "en": "Mount Stanley",
+        "sv": "Mount Stanley"
+      },
+      "heightM": 5109,
+      "countries": [
+        "CD",
+        "UG"
+      ],
+      "continent": "Africa",
+      "range": {
+        "en": "Rwenzori Mountains",
+        "sv": "Rwenzoribergen"
+      },
+      "lat": 0.3858,
+      "lon": 29.8719,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "ras_dashen",
+      "name": {
+        "en": "Ras Dashen",
+        "sv": "Ras Dashen"
+      },
+      "heightM": 4550,
+      "countries": [
+        "ET"
+      ],
+      "continent": "Africa",
+      "range": {
+        "en": "Simien Mountains",
+        "sv": "Simienbergen"
+      },
+      "lat": 13.2364,
+      "lon": 38.3722,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "toubkal",
+      "name": {
+        "en": "Toubkal",
+        "sv": "Toubkal"
+      },
+      "heightM": 4167,
+      "countries": [
+        "MA"
+      ],
+      "continent": "Africa",
+      "range": {
+        "en": "Atlas Mountains",
+        "sv": "Atlasbergen"
+      },
+      "lat": 31.0597,
+      "lon": -7.915,
+      "fame": 2,
+      "volcano": false
+    },
+    {
+      "id": "mount_cameroon",
+      "name": {
+        "en": "Mount Cameroon",
+        "sv": "Kamerunberget"
+      },
+      "heightM": 4040,
+      "countries": [
+        "CM"
+      ],
+      "continent": "Africa",
+      "range": {
+        "en": "Cameroon Line",
+        "sv": "Kamerunlinjen"
+      },
+      "lat": 4.2033,
+      "lon": 9.17,
+      "fame": 3,
+      "volcano": true
+    },
+    {
+      "id": "thabana_ntlenyana",
+      "name": {
+        "en": "Thabana Ntlenyana",
+        "sv": "Thabana Ntlenyana"
+      },
+      "heightM": 3482,
+      "countries": [
+        "LS"
+      ],
+      "continent": "Africa",
+      "range": {
+        "en": "Drakensberg",
+        "sv": "Drakensberg"
+      },
+      "lat": -29.4675,
+      "lon": 29.2697,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "table_mountain",
+      "name": {
+        "en": "Table Mountain",
+        "sv": "Taffelberget"
+      },
+      "heightM": 1085,
+      "countries": [
+        "ZA"
+      ],
+      "continent": "Africa",
+      "range": {
+        "en": "Cape Fold Mountains",
+        "sv": "Kapveckbergen"
+      },
+      "lat": -33.9628,
+      "lon": 18.4098,
+      "fame": 1,
+      "volcano": false
+    },
+    {
+      "id": "aoraki",
+      "name": {
+        "en": "Aoraki / Mount Cook",
+        "sv": "Aoraki / Mount Cook"
+      },
+      "heightM": 3724,
+      "countries": [
+        "NZ"
+      ],
+      "continent": "Oceania",
+      "range": {
+        "en": "Southern Alps",
+        "sv": "Sydalperna"
+      },
+      "lat": -43.595,
+      "lon": 170.1418,
+      "fame": 2,
+      "volcano": false
+    },
+    {
+      "id": "mount_wilhelm",
+      "name": {
+        "en": "Mount Wilhelm",
+        "sv": "Mount Wilhelm"
+      },
+      "heightM": 4509,
+      "countries": [
+        "PG"
+      ],
+      "continent": "Oceania",
+      "range": {
+        "en": "Bismarck Range",
+        "sv": "Bismarckbergen"
+      },
+      "lat": -5.78,
+      "lon": 145.03,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "kinabalu",
+      "name": {
+        "en": "Mount Kinabalu",
+        "sv": "Kinabalu"
+      },
+      "heightM": 4095,
+      "countries": [
+        "MY"
+      ],
+      "continent": "Asia",
+      "range": {
+        "en": "Crocker Range",
+        "sv": "Crockerbergen"
+      },
+      "lat": 6.0753,
+      "lon": 116.5583,
+      "fame": 2,
+      "volcano": false
+    },
+    {
+      "id": "damavand",
+      "name": {
+        "en": "Mount Damavand",
+        "sv": "Damavand"
+      },
+      "heightM": 5609,
+      "countries": [
+        "IR"
+      ],
+      "continent": "Asia",
+      "range": {
+        "en": "Alborz",
+        "sv": "Elburzbergen"
+      },
+      "lat": 35.955,
+      "lon": 52.11,
+      "fame": 2,
+      "volcano": true
+    },
+    {
+      "id": "mount_sinai",
+      "name": {
+        "en": "Mount Sinai",
+        "sv": "Sinai berg"
+      },
+      "heightM": 2285,
+      "countries": [
+        "EG"
+      ],
+      "continent": "Asia",
+      "range": {
+        "en": "Sinai Mountains",
+        "sv": "Sinaibergen"
+      },
+      "lat": 28.5394,
+      "lon": 33.975,
+      "fame": 2,
+      "volcano": false
+    },
+    {
+      "id": "yushan",
+      "name": {
+        "en": "Yushan (Jade Mountain)",
+        "sv": "Yushan (Jadeberget)"
+      },
+      "heightM": 3952,
+      "countries": [
+        "TW"
+      ],
+      "continent": "Asia",
+      "range": {
+        "en": "Yushan Range",
+        "sv": "Yushanbergen"
+      },
+      "lat": 23.47,
+      "lon": 120.9572,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "mount_apo",
+      "name": {
+        "en": "Mount Apo",
+        "sv": "Apo"
+      },
+      "heightM": 2954,
+      "countries": [
+        "PH"
+      ],
+      "continent": "Asia",
+      "range": {
+        "en": "Mindanao",
+        "sv": "Mindanao"
+      },
+      "lat": 6.9875,
+      "lon": 125.2706,
+      "fame": 3,
+      "volcano": true
+    },
+    {
+      "id": "hallasan",
+      "name": {
+        "en": "Hallasan",
+        "sv": "Hallasan"
+      },
+      "heightM": 1947,
+      "countries": [
+        "KR"
+      ],
+      "continent": "Asia",
+      "range": {
+        "en": "Jeju Island",
+        "sv": "Jejuön"
+      },
+      "lat": 33.3617,
+      "lon": 126.5292,
+      "fame": 3,
+      "volcano": true
+    },
+    {
+      "id": "paektu",
+      "name": {
+        "en": "Paektu Mountain",
+        "sv": "Paektusan"
+      },
+      "heightM": 2744,
+      "countries": [
+        "KP",
+        "CN"
+      ],
+      "continent": "Asia",
+      "range": {
+        "en": "Changbai Mountains",
+        "sv": "Changbaibergen"
+      },
+      "lat": 42.0056,
+      "lon": 128.0556,
+      "fame": 3,
+      "volcano": true
+    },
+    {
+      "id": "ismoil_somoni",
+      "name": {
+        "en": "Ismoil Somoni Peak",
+        "sv": "Ismoil Somonitoppen"
+      },
+      "heightM": 7495,
+      "countries": [
+        "TJ"
+      ],
+      "continent": "Asia",
+      "range": {
+        "en": "Pamir",
+        "sv": "Pamir"
+      },
+      "lat": 38.9433,
+      "lon": 72.0156,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "jengish_chokusu",
+      "name": {
+        "en": "Jengish Chokusu (Victory Peak)",
+        "sv": "Jengish Chokusu (Pik Pobeda)"
+      },
+      "heightM": 7439,
+      "countries": [
+        "KG",
+        "CN"
+      ],
+      "continent": "Asia",
+      "range": {
+        "en": "Tian Shan",
+        "sv": "Tianshan"
+      },
+      "lat": 42.0352,
+      "lon": 80.1251,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "kailash",
+      "name": {
+        "en": "Mount Kailash",
+        "sv": "Kailash"
+      },
+      "heightM": 6638,
+      "countries": [
+        "CN"
+      ],
+      "continent": "Asia",
+      "range": {
+        "en": "Transhimalaya",
+        "sv": "Transhimalaya"
+      },
+      "lat": 31.0669,
+      "lon": 81.3125,
+      "fame": 2,
+      "volcano": false
+    },
+    {
+      "id": "vesuvius",
+      "name": {
+        "en": "Mount Vesuvius",
+        "sv": "Vesuvius"
+      },
+      "heightM": 1281,
+      "countries": [
+        "IT"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Campanian volcanic arc",
+        "sv": "Kampaniska vulkanbågen"
+      },
+      "lat": 40.8214,
+      "lon": 14.426,
+      "fame": 1,
+      "volcano": true
+    },
+    {
+      "id": "pico_duarte",
+      "name": {
+        "en": "Pico Duarte",
+        "sv": "Pico Duarte"
+      },
+      "heightM": 3098,
+      "countries": [
+        "DO"
+      ],
+      "continent": "North America",
+      "range": {
+        "en": "Cordillera Central",
+        "sv": "Cordillera Central"
+      },
+      "lat": 19.0228,
+      "lon": -70.9981,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "scafell_pike",
+      "name": {
+        "en": "Scafell Pike",
+        "sv": "Scafell Pike"
+      },
+      "heightM": 978,
+      "countries": [
+        "GB"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Cumbrian Mountains",
+        "sv": "Cumbrian Mountains"
+      },
+      "lat": 54.4543,
+      "lon": -3.2117,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "gunnbjorn_fjeld",
+      "name": {
+        "en": "Gunnbjørn Fjeld",
+        "sv": "Gunnbjørn Fjeld"
+      },
+      "heightM": 3694,
+      "countries": [
+        "GL"
+      ],
+      "continent": "North America",
+      "range": {
+        "en": "Watkins Range",
+        "sv": "Watkinsbergen"
+      },
+      "lat": 68.9192,
+      "lon": -29.8981,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "erebus",
+      "name": {
+        "en": "Mount Erebus",
+        "sv": "Erebus"
+      },
+      "heightM": 3794,
+      "countries": [],
+      "continent": "Antarctica",
+      "range": {
+        "en": "Ross Island",
+        "sv": "Rossön"
+      },
+      "lat": -77.53,
+      "lon": 167.17,
+      "fame": 2,
+      "volcano": true
+    },
+    {
+      "id": "areskutan",
+      "name": {
+        "en": "Åreskutan",
+        "sv": "Åreskutan"
+      },
+      "heightM": 1420,
+      "countries": [
+        "SE"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Scandinavian Mountains",
+        "sv": "Skanderna"
+      },
+      "lat": 63.4333,
+      "lon": 13.0833,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "helagsfjallet",
+      "name": {
+        "en": "Helagsfjället",
+        "sv": "Helagsfjället"
+      },
+      "heightM": 1797,
+      "countries": [
+        "SE"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Scandinavian Mountains",
+        "sv": "Skanderna"
+      },
+      "lat": 62.9203,
+      "lon": 12.4636,
+      "fame": 3,
+      "volcano": false
+    },
+    {
+      "id": "gaustatoppen",
+      "name": {
+        "en": "Gaustatoppen",
+        "sv": "Gaustatoppen"
+      },
+      "heightM": 1883,
+      "countries": [
+        "NO"
+      ],
+      "continent": "Europe",
+      "range": {
+        "en": "Telemark",
+        "sv": "Telemark"
+      },
+      "lat": 59.8508,
+      "lon": 8.6481,
+      "fame": 3,
+      "volcano": false
+    }
+  ],
+  "rivers": [
+    {
+      "id": "nile",
+      "name": {
+        "en": "Nile",
+        "sv": "Nilen"
+      },
+      "lengthKm": 6650,
+      "countries": [
+        "BI",
+        "RW",
+        "TZ",
+        "UG",
+        "KE",
+        "CD",
+        "ET",
+        "SS",
+        "SD",
+        "EG"
+      ],
+      "continent": "Africa",
+      "mouth": {
+        "en": "Mediterranean Sea",
+        "sv": "Medelhavet"
+      },
+      "lat": 31.4667,
+      "lon": 30.3667,
+      "fame": 1
+    },
+    {
+      "id": "amazon",
+      "name": {
+        "en": "Amazon",
+        "sv": "Amazonfloden"
+      },
+      "lengthKm": 6400,
+      "countries": [
+        "PE",
+        "CO",
+        "BR"
+      ],
+      "continent": "South America",
+      "mouth": {
+        "en": "Atlantic Ocean",
+        "sv": "Atlanten"
+      },
+      "lat": -0.16,
+      "lon": -49.0,
+      "fame": 1
+    },
+    {
+      "id": "yangtze",
+      "name": {
+        "en": "Yangtze",
+        "sv": "Yangtze"
+      },
+      "lengthKm": 6300,
+      "countries": [
+        "CN"
+      ],
+      "continent": "Asia",
+      "mouth": {
+        "en": "East China Sea",
+        "sv": "Östkinesiska havet"
+      },
+      "lat": 31.39,
+      "lon": 121.98,
+      "fame": 1
+    },
+    {
+      "id": "mississippi",
+      "name": {
+        "en": "Mississippi",
+        "sv": "Mississippifloden"
+      },
+      "lengthKm": 3730,
+      "countries": [
+        "US"
+      ],
+      "continent": "North America",
+      "mouth": {
+        "en": "Gulf of Mexico",
+        "sv": "Mexikanska golfen"
+      },
+      "lat": 29.15,
+      "lon": -89.25,
+      "fame": 1
+    },
+    {
+      "id": "missouri",
+      "name": {
+        "en": "Missouri",
+        "sv": "Missourifloden"
+      },
+      "lengthKm": 3767,
+      "countries": [
+        "US"
+      ],
+      "continent": "North America",
+      "mouth": {
+        "en": "Mississippi River",
+        "sv": "Mississippifloden"
+      },
+      "lat": 38.81,
+      "lon": -90.12,
+      "fame": 2
+    },
+    {
+      "id": "yenisei",
+      "name": {
+        "en": "Yenisei",
+        "sv": "Jenisej"
+      },
+      "lengthKm": 3487,
+      "countries": [
+        "MN",
+        "RU"
+      ],
+      "continent": "Asia",
+      "mouth": {
+        "en": "Kara Sea",
+        "sv": "Karahavet"
+      },
+      "lat": 71.83,
+      "lon": 82.67,
+      "fame": 2
+    },
+    {
+      "id": "ob",
+      "name": {
+        "en": "Ob",
+        "sv": "Ob"
+      },
+      "lengthKm": 3650,
+      "countries": [
+        "RU"
+      ],
+      "continent": "Asia",
+      "mouth": {
+        "en": "Gulf of Ob",
+        "sv": "Obviken"
+      },
+      "lat": 66.6,
+      "lon": 71.5,
+      "fame": 2
+    },
+    {
+      "id": "yellow_river",
+      "name": {
+        "en": "Yellow River (Huang He)",
+        "sv": "Gula floden (Huang He)"
+      },
+      "lengthKm": 5464,
+      "countries": [
+        "CN"
+      ],
+      "continent": "Asia",
+      "mouth": {
+        "en": "Bohai Sea",
+        "sv": "Bohaihavet"
+      },
+      "lat": 37.76,
+      "lon": 119.27,
+      "fame": 2
+    },
+    {
+      "id": "mekong",
+      "name": {
+        "en": "Mekong",
+        "sv": "Mekongfloden"
+      },
+      "lengthKm": 4909,
+      "countries": [
+        "CN",
+        "MM",
+        "LA",
+        "TH",
+        "KH",
+        "VN"
+      ],
+      "continent": "Asia",
+      "mouth": {
+        "en": "South China Sea",
+        "sv": "Sydkinesiska havet"
+      },
+      "lat": 10.0,
+      "lon": 106.7,
+      "fame": 1
+    },
+    {
+      "id": "congo",
+      "name": {
+        "en": "Congo River",
+        "sv": "Kongofloden"
+      },
+      "lengthKm": 4700,
+      "countries": [
+        "CD",
+        "CG",
+        "AO",
+        "CF",
+        "CM",
+        "ZM"
+      ],
+      "continent": "Africa",
+      "mouth": {
+        "en": "Atlantic Ocean",
+        "sv": "Atlanten"
+      },
+      "lat": -6.08,
+      "lon": 12.27,
+      "fame": 2
+    },
+    {
+      "id": "niger",
+      "name": {
+        "en": "Niger",
+        "sv": "Niger"
+      },
+      "lengthKm": 4180,
+      "countries": [
+        "GN",
+        "ML",
+        "NE",
+        "BJ",
+        "NG"
+      ],
+      "continent": "Africa",
+      "mouth": {
+        "en": "Gulf of Guinea",
+        "sv": "Guineabukten"
+      },
+      "lat": 4.3,
+      "lon": 6.0,
+      "fame": 2
+    },
+    {
+      "id": "zambezi",
+      "name": {
+        "en": "Zambezi",
+        "sv": "Zambezi"
+      },
+      "lengthKm": 2574,
+      "countries": [
+        "ZM",
+        "AO",
+        "NA",
+        "BW",
+        "ZW",
+        "MZ"
+      ],
+      "continent": "Africa",
+      "mouth": {
+        "en": "Indian Ocean",
+        "sv": "Indiska oceanen"
+      },
+      "lat": -18.8,
+      "lon": 36.3,
+      "fame": 2
+    },
+    {
+      "id": "lena",
+      "name": {
+        "en": "Lena",
+        "sv": "Lena"
+      },
+      "lengthKm": 4400,
+      "countries": [
+        "RU"
+      ],
+      "continent": "Asia",
+      "mouth": {
+        "en": "Laptev Sea",
+        "sv": "Laptevhavet"
+      },
+      "lat": 72.4,
+      "lon": 126.8,
+      "fame": 3
+    },
+    {
+      "id": "amur",
+      "name": {
+        "en": "Amur",
+        "sv": "Amur"
+      },
+      "lengthKm": 2824,
+      "countries": [
+        "RU",
+        "CN"
+      ],
+      "continent": "Asia",
+      "mouth": {
+        "en": "Strait of Tartary",
+        "sv": "Tatarsundet"
+      },
+      "lat": 52.95,
+      "lon": 141.1,
+      "fame": 3
+    },
+    {
+      "id": "volga",
+      "name": {
+        "en": "Volga",
+        "sv": "Volga"
+      },
+      "lengthKm": 3530,
+      "countries": [
+        "RU"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Caspian Sea",
+        "sv": "Kaspiska havet"
+      },
+      "lat": 45.7,
+      "lon": 47.9,
+      "fame": 1
+    },
+    {
+      "id": "danube",
+      "name": {
+        "en": "Danube",
+        "sv": "Donau"
+      },
+      "lengthKm": 2850,
+      "countries": [
+        "DE",
+        "AT",
+        "SK",
+        "HU",
+        "HR",
+        "RS",
+        "BG",
+        "RO",
+        "MD",
+        "UA"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Black Sea",
+        "sv": "Svarta havet"
+      },
+      "lat": 45.22,
+      "lon": 29.75,
+      "fame": 1
+    },
+    {
+      "id": "rhine",
+      "name": {
+        "en": "Rhine",
+        "sv": "Rhen"
+      },
+      "lengthKm": 1230,
+      "countries": [
+        "CH",
+        "LI",
+        "AT",
+        "DE",
+        "FR",
+        "NL"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "North Sea",
+        "sv": "Nordsjön"
+      },
+      "lat": 51.98,
+      "lon": 4.08,
+      "fame": 1
+    },
+    {
+      "id": "elbe",
+      "name": {
+        "en": "Elbe",
+        "sv": "Elbe"
+      },
+      "lengthKm": 1094,
+      "countries": [
+        "CZ",
+        "DE"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "North Sea",
+        "sv": "Nordsjön"
+      },
+      "lat": 53.9,
+      "lon": 8.7,
+      "fame": 2
+    },
+    {
+      "id": "oder",
+      "name": {
+        "en": "Oder",
+        "sv": "Oder"
+      },
+      "lengthKm": 840,
+      "countries": [
+        "CZ",
+        "PL",
+        "DE"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Baltic Sea",
+        "sv": "Östersjön"
+      },
+      "lat": 53.9,
+      "lon": 14.3,
+      "fame": 2
+    },
+    {
+      "id": "vistula",
+      "name": {
+        "en": "Vistula",
+        "sv": "Wisła (Weichsel)"
+      },
+      "lengthKm": 1047,
+      "countries": [
+        "PL"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Baltic Sea",
+        "sv": "Östersjön"
+      },
+      "lat": 54.36,
+      "lon": 18.95,
+      "fame": 2
+    },
+    {
+      "id": "seine",
+      "name": {
+        "en": "Seine",
+        "sv": "Seine"
+      },
+      "lengthKm": 777,
+      "countries": [
+        "FR"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "English Channel",
+        "sv": "Engelska kanalen"
+      },
+      "lat": 49.43,
+      "lon": 0.25,
+      "fame": 1
+    },
+    {
+      "id": "loire",
+      "name": {
+        "en": "Loire",
+        "sv": "Loire"
+      },
+      "lengthKm": 1006,
+      "countries": [
+        "FR"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Bay of Biscay",
+        "sv": "Biscayabukten"
+      },
+      "lat": 47.28,
+      "lon": -2.17,
+      "fame": 2
+    },
+    {
+      "id": "rhone",
+      "name": {
+        "en": "Rhône",
+        "sv": "Rhône"
+      },
+      "lengthKm": 813,
+      "countries": [
+        "CH",
+        "FR"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Mediterranean Sea",
+        "sv": "Medelhavet"
+      },
+      "lat": 43.33,
+      "lon": 4.83,
+      "fame": 2
+    },
+    {
+      "id": "thames",
+      "name": {
+        "en": "Thames",
+        "sv": "Themsen"
+      },
+      "lengthKm": 346,
+      "countries": [
+        "GB"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "North Sea",
+        "sv": "Nordsjön"
+      },
+      "lat": 51.5,
+      "lon": 0.6,
+      "fame": 1
+    },
+    {
+      "id": "tagus",
+      "name": {
+        "en": "Tagus",
+        "sv": "Tajo"
+      },
+      "lengthKm": 1007,
+      "countries": [
+        "ES",
+        "PT"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Atlantic Ocean",
+        "sv": "Atlanten"
+      },
+      "lat": 38.68,
+      "lon": -9.25,
+      "fame": 2
+    },
+    {
+      "id": "ebro",
+      "name": {
+        "en": "Ebro",
+        "sv": "Ebro"
+      },
+      "lengthKm": 910,
+      "countries": [
+        "ES"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Mediterranean Sea",
+        "sv": "Medelhavet"
+      },
+      "lat": 40.72,
+      "lon": 0.87,
+      "fame": 3
+    },
+    {
+      "id": "po",
+      "name": {
+        "en": "Po",
+        "sv": "Po"
+      },
+      "lengthKm": 652,
+      "countries": [
+        "IT"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Adriatic Sea",
+        "sv": "Adriatiska havet"
+      },
+      "lat": 44.95,
+      "lon": 12.5,
+      "fame": 2
+    },
+    {
+      "id": "tiber",
+      "name": {
+        "en": "Tiber",
+        "sv": "Tibern"
+      },
+      "lengthKm": 406,
+      "countries": [
+        "IT"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Tyrrhenian Sea",
+        "sv": "Tyrrenska havet"
+      },
+      "lat": 41.74,
+      "lon": 12.23,
+      "fame": 2
+    },
+    {
+      "id": "dnieper",
+      "name": {
+        "en": "Dnieper",
+        "sv": "Dnepr"
+      },
+      "lengthKm": 2201,
+      "countries": [
+        "RU",
+        "BY",
+        "UA"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Black Sea",
+        "sv": "Svarta havet"
+      },
+      "lat": 46.6,
+      "lon": 31.9,
+      "fame": 2
+    },
+    {
+      "id": "don",
+      "name": {
+        "en": "Don",
+        "sv": "Don"
+      },
+      "lengthKm": 1870,
+      "countries": [
+        "RU"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Sea of Azov",
+        "sv": "Azovska sjön"
+      },
+      "lat": 47.1,
+      "lon": 39.3,
+      "fame": 3
+    },
+    {
+      "id": "dniester",
+      "name": {
+        "en": "Dniester",
+        "sv": "Dnestr"
+      },
+      "lengthKm": 1362,
+      "countries": [
+        "UA",
+        "MD"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Black Sea",
+        "sv": "Svarta havet"
+      },
+      "lat": 46.1,
+      "lon": 30.4,
+      "fame": 3
+    },
+    {
+      "id": "ural",
+      "name": {
+        "en": "Ural River",
+        "sv": "Uralfloden"
+      },
+      "lengthKm": 2428,
+      "countries": [
+        "RU",
+        "KZ"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Caspian Sea",
+        "sv": "Kaspiska havet"
+      },
+      "lat": 46.9,
+      "lon": 51.8,
+      "fame": 3
+    },
+    {
+      "id": "neva",
+      "name": {
+        "en": "Neva",
+        "sv": "Neva"
+      },
+      "lengthKm": 74,
+      "countries": [
+        "RU"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Gulf of Finland",
+        "sv": "Finska viken"
+      },
+      "lat": 59.95,
+      "lon": 30.25,
+      "fame": 3
+    },
+    {
+      "id": "daugava",
+      "name": {
+        "en": "Daugava (Western Dvina)",
+        "sv": "Daugava (Düna)"
+      },
+      "lengthKm": 1020,
+      "countries": [
+        "RU",
+        "BY",
+        "LV"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Gulf of Riga",
+        "sv": "Rigabukten"
+      },
+      "lat": 57.06,
+      "lon": 24.03,
+      "fame": 3
+    },
+    {
+      "id": "klaralven",
+      "name": {
+        "en": "Klarälven",
+        "sv": "Klarälven"
+      },
+      "lengthKm": 460,
+      "countries": [
+        "NO",
+        "SE"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Lake Vänern",
+        "sv": "Vänern"
+      },
+      "lat": 59.38,
+      "lon": 13.5,
+      "fame": 2
+    },
+    {
+      "id": "dalalven",
+      "name": {
+        "en": "Dalälven",
+        "sv": "Dalälven"
+      },
+      "lengthKm": 520,
+      "countries": [
+        "SE"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Bothnian Sea",
+        "sv": "Bottenhavet"
+      },
+      "lat": 60.63,
+      "lon": 17.45,
+      "fame": 2
+    },
+    {
+      "id": "torne",
+      "name": {
+        "en": "Torne River",
+        "sv": "Torne älv"
+      },
+      "lengthKm": 520,
+      "countries": [
+        "SE",
+        "FI"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Bay of Bothnia",
+        "sv": "Bottenviken"
+      },
+      "lat": 65.82,
+      "lon": 24.15,
+      "fame": 2
+    },
+    {
+      "id": "gota_alv",
+      "name": {
+        "en": "Göta älv",
+        "sv": "Göta älv"
+      },
+      "lengthKm": 93,
+      "countries": [
+        "SE"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Kattegat",
+        "sv": "Kattegatt"
+      },
+      "lat": 57.7,
+      "lon": 11.85,
+      "fame": 2
+    },
+    {
+      "id": "ljusnan",
+      "name": {
+        "en": "Ljusnan",
+        "sv": "Ljusnan"
+      },
+      "lengthKm": 443,
+      "countries": [
+        "SE"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Bothnian Sea",
+        "sv": "Bottenhavet"
+      },
+      "lat": 61.2,
+      "lon": 17.15,
+      "fame": 3
+    },
+    {
+      "id": "indalsalven",
+      "name": {
+        "en": "Indalsälven",
+        "sv": "Indalsälven"
+      },
+      "lengthKm": 430,
+      "countries": [
+        "SE"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Bothnian Sea",
+        "sv": "Bottenhavet"
+      },
+      "lat": 62.53,
+      "lon": 17.45,
+      "fame": 3
+    },
+    {
+      "id": "angermanalven",
+      "name": {
+        "en": "Ångerman River",
+        "sv": "Ångermanälven"
+      },
+      "lengthKm": 460,
+      "countries": [
+        "SE"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Bothnian Sea",
+        "sv": "Bottenhavet"
+      },
+      "lat": 62.8,
+      "lon": 17.95,
+      "fame": 3
+    },
+    {
+      "id": "ume_alv",
+      "name": {
+        "en": "Ume River",
+        "sv": "Ume älv"
+      },
+      "lengthKm": 470,
+      "countries": [
+        "SE"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Gulf of Bothnia (Kvarken)",
+        "sv": "Bottniska viken (Kvarken)"
+      },
+      "lat": 63.75,
+      "lon": 20.3,
+      "fame": 3
+    },
+    {
+      "id": "lule_alv",
+      "name": {
+        "en": "Lule River",
+        "sv": "Lule älv"
+      },
+      "lengthKm": 461,
+      "countries": [
+        "SE"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Bay of Bothnia",
+        "sv": "Bottenviken"
+      },
+      "lat": 65.55,
+      "lon": 22.2,
+      "fame": 3
+    },
+    {
+      "id": "glomma",
+      "name": {
+        "en": "Glomma",
+        "sv": "Glomma"
+      },
+      "lengthKm": 621,
+      "countries": [
+        "NO"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Skagerrak",
+        "sv": "Skagerrak"
+      },
+      "lat": 59.2,
+      "lon": 10.95,
+      "fame": 3
+    },
+    {
+      "id": "kemijoki",
+      "name": {
+        "en": "Kemijoki",
+        "sv": "Kemi älv"
+      },
+      "lengthKm": 550,
+      "countries": [
+        "FI"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Bay of Bothnia",
+        "sv": "Bottenviken"
+      },
+      "lat": 65.78,
+      "lon": 24.5,
+      "fame": 3
+    },
+    {
+      "id": "indus",
+      "name": {
+        "en": "Indus",
+        "sv": "Indus"
+      },
+      "lengthKm": 3180,
+      "countries": [
+        "CN",
+        "IN",
+        "PK"
+      ],
+      "continent": "Asia",
+      "mouth": {
+        "en": "Arabian Sea",
+        "sv": "Arabiska havet"
+      },
+      "lat": 23.99,
+      "lon": 67.4,
+      "fame": 2
+    },
+    {
+      "id": "ganges",
+      "name": {
+        "en": "Ganges",
+        "sv": "Ganges"
+      },
+      "lengthKm": 2525,
+      "countries": [
+        "IN",
+        "BD"
+      ],
+      "continent": "Asia",
+      "mouth": {
+        "en": "Bay of Bengal",
+        "sv": "Bengaliska viken"
+      },
+      "lat": 22.0,
+      "lon": 89.0,
+      "fame": 1
+    },
+    {
+      "id": "brahmaputra",
+      "name": {
+        "en": "Brahmaputra",
+        "sv": "Brahmaputra"
+      },
+      "lengthKm": 2900,
+      "countries": [
+        "CN",
+        "IN",
+        "BD"
+      ],
+      "continent": "Asia",
+      "mouth": {
+        "en": "Ganges (Padma)",
+        "sv": "Ganges (Padma)"
+      },
+      "lat": 23.8,
+      "lon": 89.75,
+      "fame": 2
+    },
+    {
+      "id": "euphrates",
+      "name": {
+        "en": "Euphrates",
+        "sv": "Eufrat"
+      },
+      "lengthKm": 2800,
+      "countries": [
+        "TR",
+        "SY",
+        "IQ"
+      ],
+      "continent": "Asia",
+      "mouth": {
+        "en": "Shatt al-Arab",
+        "sv": "Shatt al-Arab"
+      },
+      "lat": 31.0,
+      "lon": 47.43,
+      "fame": 2
+    },
+    {
+      "id": "tigris",
+      "name": {
+        "en": "Tigris",
+        "sv": "Tigris"
+      },
+      "lengthKm": 1850,
+      "countries": [
+        "TR",
+        "SY",
+        "IQ"
+      ],
+      "continent": "Asia",
+      "mouth": {
+        "en": "Shatt al-Arab",
+        "sv": "Shatt al-Arab"
+      },
+      "lat": 31.0,
+      "lon": 47.43,
+      "fame": 2
+    },
+    {
+      "id": "jordan",
+      "name": {
+        "en": "Jordan River",
+        "sv": "Jordanfloden"
+      },
+      "lengthKm": 251,
+      "countries": [
+        "IL",
+        "JO",
+        "SY"
+      ],
+      "continent": "Asia",
+      "mouth": {
+        "en": "Dead Sea",
+        "sv": "Döda havet"
+      },
+      "lat": 31.76,
+      "lon": 35.56,
+      "fame": 2
+    },
+    {
+      "id": "colorado",
+      "name": {
+        "en": "Colorado River",
+        "sv": "Coloradofloden"
+      },
+      "lengthKm": 2330,
+      "countries": [
+        "US",
+        "MX"
+      ],
+      "continent": "North America",
+      "mouth": {
+        "en": "Gulf of California",
+        "sv": "Californiaviken"
+      },
+      "lat": 31.8,
+      "lon": -114.8,
+      "fame": 2
+    },
+    {
+      "id": "st_lawrence",
+      "name": {
+        "en": "Saint Lawrence River",
+        "sv": "Saint Lawrencefloden"
+      },
+      "lengthKm": 1197,
+      "countries": [
+        "CA",
+        "US"
+      ],
+      "continent": "North America",
+      "mouth": {
+        "en": "Gulf of Saint Lawrence",
+        "sv": "Saint Lawrencebukten"
+      },
+      "lat": 49.5,
+      "lon": -67.0,
+      "fame": 2
+    },
+    {
+      "id": "yukon",
+      "name": {
+        "en": "Yukon River",
+        "sv": "Yukonfloden"
+      },
+      "lengthKm": 3190,
+      "countries": [
+        "CA",
+        "US"
+      ],
+      "continent": "North America",
+      "mouth": {
+        "en": "Bering Sea",
+        "sv": "Berings hav"
+      },
+      "lat": 62.6,
+      "lon": -164.8,
+      "fame": 2
+    },
+    {
+      "id": "mackenzie",
+      "name": {
+        "en": "Mackenzie River",
+        "sv": "Mackenziefloden"
+      },
+      "lengthKm": 1738,
+      "countries": [
+        "CA"
+      ],
+      "continent": "North America",
+      "mouth": {
+        "en": "Beaufort Sea",
+        "sv": "Beauforthavet"
+      },
+      "lat": 69.3,
+      "lon": -134.9,
+      "fame": 3
+    },
+    {
+      "id": "rio_grande",
+      "name": {
+        "en": "Rio Grande",
+        "sv": "Rio Grande"
+      },
+      "lengthKm": 3051,
+      "countries": [
+        "US",
+        "MX"
+      ],
+      "continent": "North America",
+      "mouth": {
+        "en": "Gulf of Mexico",
+        "sv": "Mexikanska golfen"
+      },
+      "lat": 25.96,
+      "lon": -97.15,
+      "fame": 2
+    },
+    {
+      "id": "columbia",
+      "name": {
+        "en": "Columbia River",
+        "sv": "Columbiafloden"
+      },
+      "lengthKm": 2000,
+      "countries": [
+        "CA",
+        "US"
+      ],
+      "continent": "North America",
+      "mouth": {
+        "en": "Pacific Ocean",
+        "sv": "Stilla havet"
+      },
+      "lat": 46.25,
+      "lon": -124.05,
+      "fame": 3
+    },
+    {
+      "id": "hudson",
+      "name": {
+        "en": "Hudson River",
+        "sv": "Hudsonfloden"
+      },
+      "lengthKm": 507,
+      "countries": [
+        "US"
+      ],
+      "continent": "North America",
+      "mouth": {
+        "en": "Atlantic Ocean",
+        "sv": "Atlanten"
+      },
+      "lat": 40.7,
+      "lon": -74.02,
+      "fame": 2
+    },
+    {
+      "id": "parana",
+      "name": {
+        "en": "Paraná",
+        "sv": "Paranáfloden"
+      },
+      "lengthKm": 4880,
+      "countries": [
+        "BR",
+        "PY",
+        "AR"
+      ],
+      "continent": "South America",
+      "mouth": {
+        "en": "Río de la Plata",
+        "sv": "Río de la Plata"
+      },
+      "lat": -34.0,
+      "lon": -58.4,
+      "fame": 2
+    },
+    {
+      "id": "orinoco",
+      "name": {
+        "en": "Orinoco",
+        "sv": "Orinocofloden"
+      },
+      "lengthKm": 2140,
+      "countries": [
+        "VE",
+        "CO"
+      ],
+      "continent": "South America",
+      "mouth": {
+        "en": "Atlantic Ocean",
+        "sv": "Atlanten"
+      },
+      "lat": 8.6,
+      "lon": -60.8,
+      "fame": 2
+    },
+    {
+      "id": "sao_francisco",
+      "name": {
+        "en": "São Francisco River",
+        "sv": "São Franciscofloden"
+      },
+      "lengthKm": 2830,
+      "countries": [
+        "BR"
+      ],
+      "continent": "South America",
+      "mouth": {
+        "en": "Atlantic Ocean",
+        "sv": "Atlanten"
+      },
+      "lat": -10.5,
+      "lon": -36.4,
+      "fame": 3
+    },
+    {
+      "id": "murray",
+      "name": {
+        "en": "Murray River",
+        "sv": "Murrayfloden"
+      },
+      "lengthKm": 2508,
+      "countries": [
+        "AU"
+      ],
+      "continent": "Oceania",
+      "mouth": {
+        "en": "Southern Ocean (Encounter Bay)",
+        "sv": "Södra ishavet (Encounter Bay)"
+      },
+      "lat": -35.56,
+      "lon": 138.88,
+      "fame": 2
+    },
+    {
+      "id": "darling",
+      "name": {
+        "en": "Darling River",
+        "sv": "Darlingfloden"
+      },
+      "lengthKm": 1472,
+      "countries": [
+        "AU"
+      ],
+      "continent": "Oceania",
+      "mouth": {
+        "en": "Murray River",
+        "sv": "Murrayfloden"
+      },
+      "lat": -34.1,
+      "lon": 141.9,
+      "fame": 3
+    },
+    {
+      "id": "waikato",
+      "name": {
+        "en": "Waikato River",
+        "sv": "Waikatofloden"
+      },
+      "lengthKm": 425,
+      "countries": [
+        "NZ"
+      ],
+      "continent": "Oceania",
+      "mouth": {
+        "en": "Tasman Sea",
+        "sv": "Tasmanhavet"
+      },
+      "lat": -37.37,
+      "lon": 174.71,
+      "fame": 3
+    },
+    {
+      "id": "limpopo",
+      "name": {
+        "en": "Limpopo",
+        "sv": "Limpopo"
+      },
+      "lengthKm": 1750,
+      "countries": [
+        "ZA",
+        "BW",
+        "ZW",
+        "MZ"
+      ],
+      "continent": "Africa",
+      "mouth": {
+        "en": "Indian Ocean",
+        "sv": "Indiska oceanen"
+      },
+      "lat": -25.2,
+      "lon": 33.5,
+      "fame": 3
+    },
+    {
+      "id": "orange",
+      "name": {
+        "en": "Orange River",
+        "sv": "Oranjefloden"
+      },
+      "lengthKm": 2200,
+      "countries": [
+        "LS",
+        "ZA",
+        "NA"
+      ],
+      "continent": "Africa",
+      "mouth": {
+        "en": "Atlantic Ocean",
+        "sv": "Atlanten"
+      },
+      "lat": -28.6,
+      "lon": 16.45,
+      "fame": 3
+    },
+    {
+      "id": "senegal",
+      "name": {
+        "en": "Senegal River",
+        "sv": "Senegalfloden"
+      },
+      "lengthKm": 1086,
+      "countries": [
+        "GN",
+        "ML",
+        "MR",
+        "SN"
+      ],
+      "continent": "Africa",
+      "mouth": {
+        "en": "Atlantic Ocean",
+        "sv": "Atlanten"
+      },
+      "lat": 15.8,
+      "lon": -16.5,
+      "fame": 3
+    },
+    {
+      "id": "shannon",
+      "name": {
+        "en": "River Shannon",
+        "sv": "Shannon"
+      },
+      "lengthKm": 360,
+      "countries": [
+        "IE"
+      ],
+      "continent": "Europe",
+      "mouth": {
+        "en": "Atlantic Ocean",
+        "sv": "Atlanten"
+      },
+      "lat": 52.6,
+      "lon": -9.6,
+      "fame": 3
+    },
+    {
+      "id": "irrawaddy",
+      "name": {
+        "en": "Irrawaddy",
+        "sv": "Irrawaddy"
+      },
+      "lengthKm": 2170,
+      "countries": [
+        "MM"
+      ],
+      "continent": "Asia",
+      "mouth": {
+        "en": "Andaman Sea",
+        "sv": "Andamanska havet"
+      },
+      "lat": 15.9,
+      "lon": 95.0,
+      "fame": 3
+    },
+    {
+      "id": "salween",
+      "name": {
+        "en": "Salween",
+        "sv": "Salween"
+      },
+      "lengthKm": 2815,
+      "countries": [
+        "CN",
+        "MM",
+        "TH"
+      ],
+      "continent": "Asia",
+      "mouth": {
+        "en": "Andaman Sea",
+        "sv": "Andamanska havet"
+      },
+      "lat": 16.5,
+      "lon": 97.6,
+      "fame": 3
+    },
+    {
+      "id": "amu_darya",
+      "name": {
+        "en": "Amu Darya",
+        "sv": "Amu-Darja"
+      },
+      "lengthKm": 2540,
+      "countries": [
+        "AF",
+        "TJ",
+        "UZ",
+        "TM"
+      ],
+      "continent": "Asia",
+      "mouth": {
+        "en": "Aral Sea",
+        "sv": "Aralsjön"
+      },
+      "lat": 43.7,
+      "lon": 59.0,
+      "fame": 3
+    },
+    {
+      "id": "syr_darya",
+      "name": {
+        "en": "Syr Darya",
+        "sv": "Syr-Darja"
+      },
+      "lengthKm": 2212,
+      "countries": [
+        "KG",
+        "UZ",
+        "TJ",
+        "KZ"
+      ],
+      "continent": "Asia",
+      "mouth": {
+        "en": "Aral Sea",
+        "sv": "Aralsjön"
+      },
+      "lat": 46.1,
+      "lon": 61.0,
+      "fame": 3
+    }
+  ],
+  "lakes": [
+    {
+      "id": "caspian_sea",
+      "name": {
+        "en": "Caspian Sea",
+        "sv": "Kaspiska havet"
+      },
+      "areaKm2": 371000,
+      "maxDepthM": 1025,
+      "countries": [
+        "RU",
+        "KZ",
+        "TM",
+        "IR",
+        "AZ"
+      ],
+      "continent": "Asia",
+      "lat": 41.7,
+      "lon": 50.6,
+      "fame": 1,
+      "salt": true
+    },
+    {
+      "id": "superior",
+      "name": {
+        "en": "Lake Superior",
+        "sv": "Övre sjön"
+      },
+      "areaKm2": 82100,
+      "maxDepthM": 406,
+      "countries": [
+        "US",
+        "CA"
+      ],
+      "continent": "North America",
+      "lat": 47.7,
+      "lon": -87.5,
+      "fame": 1,
+      "salt": false
+    },
+    {
+      "id": "victoria",
+      "name": {
+        "en": "Lake Victoria",
+        "sv": "Victoriasjön"
+      },
+      "areaKm2": 68870,
+      "maxDepthM": 84,
+      "countries": [
+        "UG",
+        "KE",
+        "TZ"
+      ],
+      "continent": "Africa",
+      "lat": -1.0,
+      "lon": 33.0,
+      "fame": 1,
+      "salt": false
+    },
+    {
+      "id": "huron",
+      "name": {
+        "en": "Lake Huron",
+        "sv": "Huronsjön"
+      },
+      "areaKm2": 59600,
+      "maxDepthM": 229,
+      "countries": [
+        "US",
+        "CA"
+      ],
+      "continent": "North America",
+      "lat": 44.8,
+      "lon": -82.4,
+      "fame": 2,
+      "salt": false
+    },
+    {
+      "id": "michigan",
+      "name": {
+        "en": "Lake Michigan",
+        "sv": "Michigansjön"
+      },
+      "areaKm2": 58000,
+      "maxDepthM": 281,
+      "countries": [
+        "US"
+      ],
+      "continent": "North America",
+      "lat": 44.0,
+      "lon": -87.0,
+      "fame": 2,
+      "salt": false
+    },
+    {
+      "id": "tanganyika",
+      "name": {
+        "en": "Lake Tanganyika",
+        "sv": "Tanganyikasjön"
+      },
+      "areaKm2": 32900,
+      "maxDepthM": 1470,
+      "countries": [
+        "TZ",
+        "CD",
+        "BI",
+        "ZM"
+      ],
+      "continent": "Africa",
+      "lat": -6.0,
+      "lon": 29.5,
+      "fame": 2,
+      "salt": false
+    },
+    {
+      "id": "baikal",
+      "name": {
+        "en": "Lake Baikal",
+        "sv": "Bajkalsjön"
+      },
+      "areaKm2": 31500,
+      "maxDepthM": 1642,
+      "countries": [
+        "RU"
+      ],
+      "continent": "Asia",
+      "lat": 53.5,
+      "lon": 108.0,
+      "fame": 1,
+      "salt": false
+    },
+    {
+      "id": "great_bear",
+      "name": {
+        "en": "Great Bear Lake",
+        "sv": "Stora björnsjön"
+      },
+      "areaKm2": 31153,
+      "maxDepthM": 446,
+      "countries": [
+        "CA"
+      ],
+      "continent": "North America",
+      "lat": 66.0,
+      "lon": -121.0,
+      "fame": 3,
+      "salt": false
+    },
+    {
+      "id": "malawi",
+      "name": {
+        "en": "Lake Malawi",
+        "sv": "Malawisjön"
+      },
+      "areaKm2": 29600,
+      "maxDepthM": 706,
+      "countries": [
+        "MW",
+        "MZ",
+        "TZ"
+      ],
+      "continent": "Africa",
+      "lat": -12.0,
+      "lon": 34.5,
+      "fame": 2,
+      "salt": false
+    },
+    {
+      "id": "great_slave",
+      "name": {
+        "en": "Great Slave Lake",
+        "sv": "Stora slavsjön"
+      },
+      "areaKm2": 27200,
+      "maxDepthM": 614,
+      "countries": [
+        "CA"
+      ],
+      "continent": "North America",
+      "lat": 61.7,
+      "lon": -114.0,
+      "fame": 3,
+      "salt": false
+    },
+    {
+      "id": "erie",
+      "name": {
+        "en": "Lake Erie",
+        "sv": "Eriesjön"
+      },
+      "areaKm2": 25700,
+      "maxDepthM": 64,
+      "countries": [
+        "US",
+        "CA"
+      ],
+      "continent": "North America",
+      "lat": 42.2,
+      "lon": -81.2,
+      "fame": 2,
+      "salt": false
+    },
+    {
+      "id": "winnipeg",
+      "name": {
+        "en": "Lake Winnipeg",
+        "sv": "Winnipegsjön"
+      },
+      "areaKm2": 24514,
+      "maxDepthM": 36,
+      "countries": [
+        "CA"
+      ],
+      "continent": "North America",
+      "lat": 52.1,
+      "lon": -97.25,
+      "fame": 3,
+      "salt": false
+    },
+    {
+      "id": "ontario",
+      "name": {
+        "en": "Lake Ontario",
+        "sv": "Ontariosjön"
+      },
+      "areaKm2": 18960,
+      "maxDepthM": 244,
+      "countries": [
+        "US",
+        "CA"
+      ],
+      "continent": "North America",
+      "lat": 43.7,
+      "lon": -77.9,
+      "fame": 2,
+      "salt": false
+    },
+    {
+      "id": "ladoga",
+      "name": {
+        "en": "Lake Ladoga",
+        "sv": "Ladoga"
+      },
+      "areaKm2": 17700,
+      "maxDepthM": 230,
+      "countries": [
+        "RU"
+      ],
+      "continent": "Europe",
+      "lat": 60.8,
+      "lon": 31.5,
+      "fame": 2,
+      "salt": false
+    },
+    {
+      "id": "onega",
+      "name": {
+        "en": "Lake Onega",
+        "sv": "Onega"
+      },
+      "areaKm2": 9700,
+      "maxDepthM": 127,
+      "countries": [
+        "RU"
+      ],
+      "continent": "Europe",
+      "lat": 61.7,
+      "lon": 35.4,
+      "fame": 3,
+      "salt": false
+    },
+    {
+      "id": "titicaca",
+      "name": {
+        "en": "Lake Titicaca",
+        "sv": "Titicacasjön"
+      },
+      "areaKm2": 8372,
+      "maxDepthM": 281,
+      "countries": [
+        "PE",
+        "BO"
+      ],
+      "continent": "South America",
+      "lat": -15.9,
+      "lon": -69.3,
+      "fame": 1,
+      "salt": false
+    },
+    {
+      "id": "nicaragua",
+      "name": {
+        "en": "Lake Nicaragua",
+        "sv": "Nicaraguasjön"
+      },
+      "areaKm2": 8264,
+      "maxDepthM": 26,
+      "countries": [
+        "NI"
+      ],
+      "continent": "North America",
+      "lat": 11.6,
+      "lon": -85.4,
+      "fame": 3,
+      "salt": false
+    },
+    {
+      "id": "vanern",
+      "name": {
+        "en": "Lake Vänern",
+        "sv": "Vänern"
+      },
+      "areaKm2": 5650,
+      "maxDepthM": 106,
+      "countries": [
+        "SE"
+      ],
+      "continent": "Europe",
+      "lat": 58.9,
+      "lon": 13.2,
+      "fame": 2,
+      "salt": false
+    },
+    {
+      "id": "vattern",
+      "name": {
+        "en": "Lake Vättern",
+        "sv": "Vättern"
+      },
+      "areaKm2": 1893,
+      "maxDepthM": 128,
+      "countries": [
+        "SE"
+      ],
+      "continent": "Europe",
+      "lat": 58.4,
+      "lon": 14.6,
+      "fame": 2,
+      "salt": false
+    },
+    {
+      "id": "malaren",
+      "name": {
+        "en": "Lake Mälaren",
+        "sv": "Mälaren"
+      },
+      "areaKm2": 1140,
+      "maxDepthM": 64,
+      "countries": [
+        "SE"
+      ],
+      "continent": "Europe",
+      "lat": 59.4,
+      "lon": 17.2,
+      "fame": 2,
+      "salt": false
+    },
+    {
+      "id": "hjalmaren",
+      "name": {
+        "en": "Lake Hjälmaren",
+        "sv": "Hjälmaren"
+      },
+      "areaKm2": 478,
+      "maxDepthM": 22,
+      "countries": [
+        "SE"
+      ],
+      "continent": "Europe",
+      "lat": 59.25,
+      "lon": 15.75,
+      "fame": 3,
+      "salt": false
+    },
+    {
+      "id": "storsjon",
+      "name": {
+        "en": "Storsjön",
+        "sv": "Storsjön"
+      },
+      "areaKm2": 456,
+      "maxDepthM": 74,
+      "countries": [
+        "SE"
+      ],
+      "continent": "Europe",
+      "lat": 63.2,
+      "lon": 14.4,
+      "fame": 3,
+      "salt": false
+    },
+    {
+      "id": "siljan",
+      "name": {
+        "en": "Lake Siljan",
+        "sv": "Siljan"
+      },
+      "areaKm2": 290,
+      "maxDepthM": 134,
+      "countries": [
+        "SE"
+      ],
+      "continent": "Europe",
+      "lat": 60.9,
+      "lon": 14.8,
+      "fame": 3,
+      "salt": false
+    },
+    {
+      "id": "tornetrask",
+      "name": {
+        "en": "Torneträsk",
+        "sv": "Torneträsk"
+      },
+      "areaKm2": 330,
+      "maxDepthM": 168,
+      "countries": [
+        "SE"
+      ],
+      "continent": "Europe",
+      "lat": 68.35,
+      "lon": 19.2,
+      "fame": 3,
+      "salt": false
+    },
+    {
+      "id": "inari",
+      "name": {
+        "en": "Lake Inari",
+        "sv": "Enare träsk"
+      },
+      "areaKm2": 1040,
+      "maxDepthM": 92,
+      "countries": [
+        "FI"
+      ],
+      "continent": "Europe",
+      "lat": 69.0,
+      "lon": 27.9,
+      "fame": 3,
+      "salt": false
+    },
+    {
+      "id": "saimaa",
+      "name": {
+        "en": "Lake Saimaa",
+        "sv": "Saimen"
+      },
+      "areaKm2": 4400,
+      "maxDepthM": 86,
+      "countries": [
+        "FI"
+      ],
+      "continent": "Europe",
+      "lat": 61.3,
+      "lon": 28.2,
+      "fame": 2,
+      "salt": false
+    },
+    {
+      "id": "mjosa",
+      "name": {
+        "en": "Mjøsa",
+        "sv": "Mjøsa"
+      },
+      "areaKm2": 365,
+      "maxDepthM": 453,
+      "countries": [
+        "NO"
+      ],
+      "continent": "Europe",
+      "lat": 60.7,
+      "lon": 10.85,
+      "fame": 3,
+      "salt": false
+    },
+    {
+      "id": "hornindalsvatnet",
+      "name": {
+        "en": "Hornindalsvatnet",
+        "sv": "Hornindalsvatnet"
+      },
+      "areaKm2": 50,
+      "maxDepthM": 514,
+      "countries": [
+        "NO"
+      ],
+      "continent": "Europe",
+      "lat": 61.93,
+      "lon": 6.38,
+      "fame": 3,
+      "salt": false
+    },
+    {
+      "id": "thingvallavatn",
+      "name": {
+        "en": "Þingvallavatn",
+        "sv": "Þingvallavatn"
+      },
+      "areaKm2": 84,
+      "maxDepthM": 114,
+      "countries": [
+        "IS"
+      ],
+      "continent": "Europe",
+      "lat": 64.18,
+      "lon": -21.15,
+      "fame": 3,
+      "salt": false
+    },
+    {
+      "id": "peipus",
+      "name": {
+        "en": "Lake Peipus",
+        "sv": "Peipussjön"
+      },
+      "areaKm2": 3555,
+      "maxDepthM": 15,
+      "countries": [
+        "EE",
+        "RU"
+      ],
+      "continent": "Europe",
+      "lat": 58.7,
+      "lon": 27.5,
+      "fame": 3,
+      "salt": false
+    },
+    {
+      "id": "geneva",
+      "name": {
+        "en": "Lake Geneva",
+        "sv": "Genèvesjön"
+      },
+      "areaKm2": 580,
+      "maxDepthM": 310,
+      "countries": [
+        "CH",
+        "FR"
+      ],
+      "continent": "Europe",
+      "lat": 46.45,
+      "lon": 6.55,
+      "fame": 2,
+      "salt": false
+    },
+    {
+      "id": "constance",
+      "name": {
+        "en": "Lake Constance",
+        "sv": "Bodensjön"
+      },
+      "areaKm2": 536,
+      "maxDepthM": 251,
+      "countries": [
+        "DE",
+        "AT",
+        "CH"
+      ],
+      "continent": "Europe",
+      "lat": 47.6,
+      "lon": 9.4,
+      "fame": 2,
+      "salt": false
+    },
+    {
+      "id": "garda",
+      "name": {
+        "en": "Lake Garda",
+        "sv": "Gardasjön"
+      },
+      "areaKm2": 370,
+      "maxDepthM": 346,
+      "countries": [
+        "IT"
+      ],
+      "continent": "Europe",
+      "lat": 45.65,
+      "lon": 10.67,
+      "fame": 2,
+      "salt": false
+    },
+    {
+      "id": "como",
+      "name": {
+        "en": "Lake Como",
+        "sv": "Comosjön"
+      },
+      "areaKm2": 146,
+      "maxDepthM": 425,
+      "countries": [
+        "IT"
+      ],
+      "continent": "Europe",
+      "lat": 46.0,
+      "lon": 9.27,
+      "fame": 2,
+      "salt": false
+    },
+    {
+      "id": "balaton",
+      "name": {
+        "en": "Lake Balaton",
+        "sv": "Balaton"
+      },
+      "areaKm2": 592,
+      "maxDepthM": 12,
+      "countries": [
+        "HU"
+      ],
+      "continent": "Europe",
+      "lat": 46.85,
+      "lon": 17.75,
+      "fame": 2,
+      "salt": false
+    },
+    {
+      "id": "loch_ness",
+      "name": {
+        "en": "Loch Ness",
+        "sv": "Loch Ness"
+      },
+      "areaKm2": 56,
+      "maxDepthM": 230,
+      "countries": [
+        "GB"
+      ],
+      "continent": "Europe",
+      "lat": 57.3,
+      "lon": -4.45,
+      "fame": 1,
+      "salt": false
+    },
+    {
+      "id": "lough_neagh",
+      "name": {
+        "en": "Lough Neagh",
+        "sv": "Lough Neagh"
+      },
+      "areaKm2": 392,
+      "maxDepthM": 25,
+      "countries": [
+        "GB"
+      ],
+      "continent": "Europe",
+      "lat": 54.6,
+      "lon": -6.4,
+      "fame": 3,
+      "salt": false
+    },
+    {
+      "id": "ohrid",
+      "name": {
+        "en": "Lake Ohrid",
+        "sv": "Ohridsjön"
+      },
+      "areaKm2": 358,
+      "maxDepthM": 288,
+      "countries": [
+        "MK",
+        "AL"
+      ],
+      "continent": "Europe",
+      "lat": 41.0,
+      "lon": 20.7,
+      "fame": 3,
+      "salt": false
+    },
+    {
+      "id": "dead_sea",
+      "name": {
+        "en": "Dead Sea",
+        "sv": "Döda havet"
+      },
+      "areaKm2": 605,
+      "maxDepthM": 298,
+      "countries": [
+        "IL",
+        "JO",
+        "PS"
+      ],
+      "continent": "Asia",
+      "lat": 31.5,
+      "lon": 35.5,
+      "fame": 1,
+      "salt": true
+    },
+    {
+      "id": "great_salt_lake",
+      "name": {
+        "en": "Great Salt Lake",
+        "sv": "Stora saltsjön"
+      },
+      "areaKm2": 4400,
+      "maxDepthM": 10,
+      "countries": [
+        "US"
+      ],
+      "continent": "North America",
+      "lat": 41.1,
+      "lon": -112.5,
+      "fame": 2,
+      "salt": true
+    },
+    {
+      "id": "tahoe",
+      "name": {
+        "en": "Lake Tahoe",
+        "sv": "Tahoesjön"
+      },
+      "areaKm2": 490,
+      "maxDepthM": 501,
+      "countries": [
+        "US"
+      ],
+      "continent": "North America",
+      "lat": 39.1,
+      "lon": -120.04,
+      "fame": 2,
+      "salt": false
+    },
+    {
+      "id": "crater_lake",
+      "name": {
+        "en": "Crater Lake",
+        "sv": "Crater Lake"
+      },
+      "areaKm2": 53,
+      "maxDepthM": 594,
+      "countries": [
+        "US"
+      ],
+      "continent": "North America",
+      "lat": 42.94,
+      "lon": -122.1,
+      "fame": 2,
+      "salt": false
+    },
+    {
+      "id": "issyk_kul",
+      "name": {
+        "en": "Issyk-Kul",
+        "sv": "Issyk-Kul"
+      },
+      "areaKm2": 6236,
+      "maxDepthM": 668,
+      "countries": [
+        "KG"
+      ],
+      "continent": "Asia",
+      "lat": 42.45,
+      "lon": 77.2,
+      "fame": 3,
+      "salt": true
+    },
+    {
+      "id": "tonle_sap",
+      "name": {
+        "en": "Tonle Sap",
+        "sv": "Tonle Sap"
+      },
+      "areaKm2": 2700,
+      "maxDepthM": 10,
+      "countries": [
+        "KH"
+      ],
+      "continent": "Asia",
+      "lat": 12.9,
+      "lon": 104.1,
+      "fame": 3,
+      "salt": false
+    },
+    {
+      "id": "toba",
+      "name": {
+        "en": "Lake Toba",
+        "sv": "Tobasjön"
+      },
+      "areaKm2": 1130,
+      "maxDepthM": 505,
+      "countries": [
+        "ID"
+      ],
+      "continent": "Asia",
+      "lat": 2.6,
+      "lon": 98.85,
+      "fame": 3,
+      "salt": false
+    },
+    {
+      "id": "khovsgol",
+      "name": {
+        "en": "Lake Khövsgöl",
+        "sv": "Chövsgölsjön"
+      },
+      "areaKm2": 2760,
+      "maxDepthM": 267,
+      "countries": [
+        "MN"
+      ],
+      "continent": "Asia",
+      "lat": 51.0,
+      "lon": 100.5,
+      "fame": 3,
+      "salt": false
+    },
+    {
+      "id": "qinghai",
+      "name": {
+        "en": "Qinghai Lake",
+        "sv": "Qinghaisjön"
+      },
+      "areaKm2": 4317,
+      "maxDepthM": 32,
+      "countries": [
+        "CN"
+      ],
+      "continent": "Asia",
+      "lat": 36.9,
+      "lon": 100.2,
+      "fame": 3,
+      "salt": true
+    },
+    {
+      "id": "van",
+      "name": {
+        "en": "Lake Van",
+        "sv": "Vansjön"
+      },
+      "areaKm2": 3755,
+      "maxDepthM": 451,
+      "countries": [
+        "TR"
+      ],
+      "continent": "Asia",
+      "lat": 38.6,
+      "lon": 42.9,
+      "fame": 3,
+      "salt": true
+    },
+    {
+      "id": "chad",
+      "name": {
+        "en": "Lake Chad",
+        "sv": "Tchadsjön"
+      },
+      "areaKm2": 1350,
+      "maxDepthM": 11,
+      "countries": [
+        "TD",
+        "CM",
+        "NE",
+        "NG"
+      ],
+      "continent": "Africa",
+      "lat": 13.0,
+      "lon": 14.5,
+      "fame": 2,
+      "salt": false
+    },
+    {
+      "id": "turkana",
+      "name": {
+        "en": "Lake Turkana",
+        "sv": "Turkanasjön"
+      },
+      "areaKm2": 6405,
+      "maxDepthM": 109,
+      "countries": [
+        "KE",
+        "ET"
+      ],
+      "continent": "Africa",
+      "lat": 3.6,
+      "lon": 36.1,
+      "fame": 3,
+      "salt": true
+    },
+    {
+      "id": "kivu",
+      "name": {
+        "en": "Lake Kivu",
+        "sv": "Kivusjön"
+      },
+      "areaKm2": 2700,
+      "maxDepthM": 485,
+      "countries": [
+        "CD",
+        "RW"
+      ],
+      "continent": "Africa",
+      "lat": -2.0,
+      "lon": 29.15,
+      "fame": 3,
+      "salt": false
+    },
+    {
+      "id": "volta",
+      "name": {
+        "en": "Lake Volta",
+        "sv": "Voltasjön"
+      },
+      "areaKm2": 8502,
+      "maxDepthM": 75,
+      "countries": [
+        "GH"
+      ],
+      "continent": "Africa",
+      "lat": 7.4,
+      "lon": -0.2,
+      "fame": 3,
+      "salt": false
+    },
+    {
+      "id": "nasser",
+      "name": {
+        "en": "Lake Nasser",
+        "sv": "Nassersjön"
+      },
+      "areaKm2": 5250,
+      "maxDepthM": 180,
+      "countries": [
+        "EG",
+        "SD"
+      ],
+      "continent": "Africa",
+      "lat": 22.8,
+      "lon": 32.5,
+      "fame": 3,
+      "salt": false
+    },
+    {
+      "id": "eyre",
+      "name": {
+        "en": "Lake Eyre (Kati Thanda)",
+        "sv": "Eyresjön (Kati Thanda)"
+      },
+      "areaKm2": 9500,
+      "maxDepthM": 6,
+      "countries": [
+        "AU"
+      ],
+      "continent": "Oceania",
+      "lat": -28.4,
+      "lon": 137.3,
+      "fame": 3,
+      "salt": true
+    },
+    {
+      "id": "taupo",
+      "name": {
+        "en": "Lake Taupō",
+        "sv": "Tauposjön"
+      },
+      "areaKm2": 616,
+      "maxDepthM": 186,
+      "countries": [
+        "NZ"
+      ],
+      "continent": "Oceania",
+      "lat": -38.8,
+      "lon": 175.9,
+      "fame": 3,
+      "salt": false
+    },
+    {
+      "id": "bled",
+      "name": {
+        "en": "Lake Bled",
+        "sv": "Bledsjön"
+      },
+      "areaKm2": 1.45,
+      "maxDepthM": 30,
+      "countries": [
+        "SI"
+      ],
+      "continent": "Europe",
+      "lat": 46.36,
+      "lon": 14.09,
+      "fame": 2,
+      "salt": false
+    },
+    {
+      "id": "lucerne",
+      "name": {
+        "en": "Lake Lucerne",
+        "sv": "Vierwaldstättersjön"
+      },
+      "areaKm2": 114,
+      "maxDepthM": 214,
+      "countries": [
+        "CH"
+      ],
+      "continent": "Europe",
+      "lat": 47.0,
+      "lon": 8.45,
+      "fame": 3,
+      "salt": false
+    },
+    {
+      "id": "maggiore",
+      "name": {
+        "en": "Lake Maggiore",
+        "sv": "Lago Maggiore"
+      },
+      "areaKm2": 212,
+      "maxDepthM": 372,
+      "countries": [
+        "IT",
+        "CH"
+      ],
+      "continent": "Europe",
+      "lat": 45.95,
+      "lon": 8.65,
+      "fame": 3,
+      "salt": false
+    },
+    {
+      "id": "kariba",
+      "name": {
+        "en": "Lake Kariba",
+        "sv": "Karibasjön"
+      },
+      "areaKm2": 5580,
+      "maxDepthM": 97,
+      "countries": [
+        "ZM",
+        "ZW"
+      ],
+      "continent": "Africa",
+      "lat": -17.0,
+      "lon": 28.0,
+      "fame": 3,
+      "salt": false
+    }
+  ],
+  "deserts": [
+    {
+      "id": "sahara",
+      "name": {
+        "en": "Sahara",
+        "sv": "Sahara"
+      },
+      "areaKm2": 9200000,
+      "countries": [
+        "DZ",
+        "EG",
+        "LY",
+        "MA",
+        "EH",
+        "MR",
+        "ML",
+        "NE",
+        "TD",
+        "SD",
+        "TN"
+      ],
+      "continent": "Africa",
+      "lat": 23.0,
+      "lon": 12.0,
+      "fame": 1,
+      "kind": "hot"
+    },
+    {
+      "id": "antarctic",
+      "name": {
+        "en": "Antarctic Desert",
+        "sv": "Antarktiska öknen"
+      },
+      "areaKm2": 14200000,
+      "countries": [],
+      "continent": "Antarctica",
+      "lat": -80.0,
+      "lon": 0.0,
+      "fame": 2,
+      "kind": "cold"
+    },
+    {
+      "id": "arabian",
+      "name": {
+        "en": "Arabian Desert",
+        "sv": "Arabiska öknen"
+      },
+      "areaKm2": 2330000,
+      "countries": [
+        "SA",
+        "YE",
+        "OM",
+        "AE",
+        "QA",
+        "KW",
+        "JO",
+        "IQ"
+      ],
+      "continent": "Asia",
+      "lat": 22.0,
+      "lon": 48.0,
+      "fame": 2,
+      "kind": "hot"
+    },
+    {
+      "id": "gobi",
+      "name": {
+        "en": "Gobi Desert",
+        "sv": "Gobiöknen"
+      },
+      "areaKm2": 1295000,
+      "countries": [
+        "MN",
+        "CN"
+      ],
+      "continent": "Asia",
+      "lat": 42.6,
+      "lon": 103.5,
+      "fame": 1,
+      "kind": "cold"
+    },
+    {
+      "id": "kalahari",
+      "name": {
+        "en": "Kalahari Desert",
+        "sv": "Kalahariöknen"
+      },
+      "areaKm2": 900000,
+      "countries": [
+        "BW",
+        "NA",
+        "ZA"
+      ],
+      "continent": "Africa",
+      "lat": -23.0,
+      "lon": 22.0,
+      "fame": 2,
+      "kind": "hot"
+    },
+    {
+      "id": "great_victoria",
+      "name": {
+        "en": "Great Victoria Desert",
+        "sv": "Stora Victoriaöknen"
+      },
+      "areaKm2": 348750,
+      "countries": [
+        "AU"
+      ],
+      "continent": "Oceania",
+      "lat": -29.0,
+      "lon": 127.0,
+      "fame": 3,
+      "kind": "hot"
+    },
+    {
+      "id": "patagonian",
+      "name": {
+        "en": "Patagonian Desert",
+        "sv": "Patagoniska öknen"
+      },
+      "areaKm2": 673000,
+      "countries": [
+        "AR",
+        "CL"
+      ],
+      "continent": "South America",
+      "lat": -45.0,
+      "lon": -69.0,
+      "fame": 3,
+      "kind": "cold"
+    },
+    {
+      "id": "syrian",
+      "name": {
+        "en": "Syrian Desert",
+        "sv": "Syriska öknen"
+      },
+      "areaKm2": 500000,
+      "countries": [
+        "SY",
+        "JO",
+        "IQ",
+        "SA"
+      ],
+      "continent": "Asia",
+      "lat": 32.0,
+      "lon": 40.0,
+      "fame": 3,
+      "kind": "hot"
+    },
+    {
+      "id": "great_basin",
+      "name": {
+        "en": "Great Basin Desert",
+        "sv": "Great Basin-öknen"
+      },
+      "areaKm2": 492000,
+      "countries": [
+        "US"
+      ],
+      "continent": "North America",
+      "lat": 40.0,
+      "lon": -117.0,
+      "fame": 3,
+      "kind": "cold"
+    },
+    {
+      "id": "chihuahuan",
+      "name": {
+        "en": "Chihuahuan Desert",
+        "sv": "Chihuahuaöknen"
+      },
+      "areaKm2": 501000,
+      "countries": [
+        "MX",
+        "US"
+      ],
+      "continent": "North America",
+      "lat": 30.0,
+      "lon": -106.0,
+      "fame": 3,
+      "kind": "hot"
+    },
+    {
+      "id": "karakum",
+      "name": {
+        "en": "Karakum Desert",
+        "sv": "Karakumöknen"
+      },
+      "areaKm2": 350000,
+      "countries": [
+        "TM"
+      ],
+      "continent": "Asia",
+      "lat": 39.0,
+      "lon": 60.0,
+      "fame": 3,
+      "kind": "cold"
+    },
+    {
+      "id": "kyzylkum",
+      "name": {
+        "en": "Kyzylkum Desert",
+        "sv": "Kyzylkumöknen"
+      },
+      "areaKm2": 298000,
+      "countries": [
+        "UZ",
+        "KZ",
+        "TM"
+      ],
+      "continent": "Asia",
+      "lat": 42.0,
+      "lon": 64.0,
+      "fame": 3,
+      "kind": "cold"
+    },
+    {
+      "id": "taklamakan",
+      "name": {
+        "en": "Taklamakan Desert",
+        "sv": "Taklamakanöknen"
+      },
+      "areaKm2": 337000,
+      "countries": [
+        "CN"
+      ],
+      "continent": "Asia",
+      "lat": 38.9,
+      "lon": 82.5,
+      "fame": 2,
+      "kind": "cold"
+    },
+    {
+      "id": "thar",
+      "name": {
+        "en": "Thar Desert",
+        "sv": "Tharöknen"
+      },
+      "areaKm2": 200000,
+      "countries": [
+        "IN",
+        "PK"
+      ],
+      "continent": "Asia",
+      "lat": 27.0,
+      "lon": 71.0,
+      "fame": 2,
+      "kind": "hot"
+    },
+    {
+      "id": "great_sandy",
+      "name": {
+        "en": "Great Sandy Desert",
+        "sv": "Stora sandöknen"
+      },
+      "areaKm2": 284993,
+      "countries": [
+        "AU"
+      ],
+      "continent": "Oceania",
+      "lat": -20.5,
+      "lon": 123.5,
+      "fame": 3,
+      "kind": "hot"
+    },
+    {
+      "id": "simpson",
+      "name": {
+        "en": "Simpson Desert",
+        "sv": "Simpsonöknen"
+      },
+      "areaKm2": 176500,
+      "countries": [
+        "AU"
+      ],
+      "continent": "Oceania",
+      "lat": -25.0,
+      "lon": 137.0,
+      "fame": 3,
+      "kind": "hot"
+    },
+    {
+      "id": "sonoran",
+      "name": {
+        "en": "Sonoran Desert",
+        "sv": "Sonoraöknen"
+      },
+      "areaKm2": 260000,
+      "countries": [
+        "US",
+        "MX"
+      ],
+      "continent": "North America",
+      "lat": 32.0,
+      "lon": -112.5,
+      "fame": 2,
+      "kind": "hot"
+    },
+    {
+      "id": "mojave",
+      "name": {
+        "en": "Mojave Desert",
+        "sv": "Mojaveöknen"
+      },
+      "areaKm2": 124000,
+      "countries": [
+        "US"
+      ],
+      "continent": "North America",
+      "lat": 35.0,
+      "lon": -115.5,
+      "fame": 2,
+      "kind": "hot"
+    },
+    {
+      "id": "atacama",
+      "name": {
+        "en": "Atacama Desert",
+        "sv": "Atacamaöknen"
+      },
+      "areaKm2": 105000,
+      "countries": [
+        "CL"
+      ],
+      "continent": "South America",
+      "lat": -24.5,
+      "lon": -69.25,
+      "fame": 1,
+      "kind": "coastal"
+    },
+    {
+      "id": "namib",
+      "name": {
+        "en": "Namib Desert",
+        "sv": "Namiböknen"
+      },
+      "areaKm2": 81000,
+      "countries": [
+        "NA",
+        "AO",
+        "ZA"
+      ],
+      "continent": "Africa",
+      "lat": -24.0,
+      "lon": 15.0,
+      "fame": 2,
+      "kind": "coastal"
+    },
+    {
+      "id": "dasht_e_kavir",
+      "name": {
+        "en": "Dasht-e Kavir",
+        "sv": "Dasht-e Kavir"
+      },
+      "areaKm2": 77600,
+      "countries": [
+        "IR"
+      ],
+      "continent": "Asia",
+      "lat": 34.5,
+      "lon": 54.5,
+      "fame": 3,
+      "kind": "hot"
+    },
+    {
+      "id": "lut",
+      "name": {
+        "en": "Lut Desert (Dasht-e Lut)",
+        "sv": "Lutöknen (Dasht-e Lut)"
+      },
+      "areaKm2": 51800,
+      "countries": [
+        "IR"
+      ],
+      "continent": "Asia",
+      "lat": 30.5,
+      "lon": 58.5,
+      "fame": 3,
+      "kind": "hot"
+    },
+    {
+      "id": "negev",
+      "name": {
+        "en": "Negev",
+        "sv": "Negevöknen"
+      },
+      "areaKm2": 13000,
+      "countries": [
+        "IL"
+      ],
+      "continent": "Asia",
+      "lat": 30.5,
+      "lon": 34.9,
+      "fame": 3,
+      "kind": "hot"
+    },
+    {
+      "id": "danakil",
+      "name": {
+        "en": "Danakil Desert",
+        "sv": "Danakilöknen"
+      },
+      "areaKm2": 137000,
+      "countries": [
+        "ET",
+        "ER",
+        "DJ"
+      ],
+      "continent": "Africa",
+      "lat": 13.5,
+      "lon": 41.0,
+      "fame": 3,
+      "kind": "hot"
+    },
+    {
+      "id": "sechura",
+      "name": {
+        "en": "Sechura Desert",
+        "sv": "Sechuraöknen"
+      },
+      "areaKm2": 188735,
+      "countries": [
+        "PE"
+      ],
+      "continent": "South America",
+      "lat": -6.0,
+      "lon": -80.5,
+      "fame": 3,
+      "kind": "coastal"
+    }
+  ],
+  "islands": [
+    {
+      "id": "greenland",
+      "name": {
+        "en": "Greenland",
+        "sv": "Grönland"
+      },
+      "areaKm2": 2166086,
+      "countries": [
+        "GL"
+      ],
+      "continent": "North America",
+      "lat": 72.0,
+      "lon": -40.0,
+      "fame": 1
+    },
+    {
+      "id": "new_guinea",
+      "name": {
+        "en": "New Guinea",
+        "sv": "Nya Guinea"
+      },
+      "areaKm2": 785753,
+      "countries": [
+        "PG",
+        "ID"
+      ],
+      "continent": "Oceania",
+      "lat": -5.5,
+      "lon": 141.0,
+      "fame": 2
+    },
+    {
+      "id": "borneo",
+      "name": {
+        "en": "Borneo",
+        "sv": "Borneo"
+      },
+      "areaKm2": 748168,
+      "countries": [
+        "ID",
+        "MY",
+        "BN"
+      ],
+      "continent": "Asia",
+      "lat": 0.9,
+      "lon": 114.0,
+      "fame": 1
+    },
+    {
+      "id": "madagascar",
+      "name": {
+        "en": "Madagascar",
+        "sv": "Madagaskar"
+      },
+      "areaKm2": 587041,
+      "countries": [
+        "MG"
+      ],
+      "continent": "Africa",
+      "lat": -19.0,
+      "lon": 46.7,
+      "fame": 1
+    },
+    {
+      "id": "baffin",
+      "name": {
+        "en": "Baffin Island",
+        "sv": "Baffinön"
+      },
+      "areaKm2": 507451,
+      "countries": [
+        "CA"
+      ],
+      "continent": "North America",
+      "lat": 68.0,
+      "lon": -70.0,
+      "fame": 3
+    },
+    {
+      "id": "sumatra",
+      "name": {
+        "en": "Sumatra",
+        "sv": "Sumatra"
+      },
+      "areaKm2": 473481,
+      "countries": [
+        "ID"
+      ],
+      "continent": "Asia",
+      "lat": 0.0,
+      "lon": 102.0,
+      "fame": 2
+    },
+    {
+      "id": "honshu",
+      "name": {
+        "en": "Honshu",
+        "sv": "Honshu"
+      },
+      "areaKm2": 227960,
+      "countries": [
+        "JP"
+      ],
+      "continent": "Asia",
+      "lat": 36.0,
+      "lon": 138.0,
+      "fame": 2
+    },
+    {
+      "id": "victoria_island",
+      "name": {
+        "en": "Victoria Island",
+        "sv": "Victoriaön"
+      },
+      "areaKm2": 217291,
+      "countries": [
+        "CA"
+      ],
+      "continent": "North America",
+      "lat": 71.0,
+      "lon": -110.0,
+      "fame": 3
+    },
+    {
+      "id": "great_britain",
+      "name": {
+        "en": "Great Britain",
+        "sv": "Storbritannien"
+      },
+      "areaKm2": 209331,
+      "countries": [
+        "GB"
+      ],
+      "continent": "Europe",
+      "lat": 54.0,
+      "lon": -2.0,
+      "fame": 1
+    },
+    {
+      "id": "ellesmere",
+      "name": {
+        "en": "Ellesmere Island",
+        "sv": "Ellesmereön"
+      },
+      "areaKm2": 196236,
+      "countries": [
+        "CA"
+      ],
+      "continent": "North America",
+      "lat": 79.8,
+      "lon": -80.0,
+      "fame": 3
+    },
+    {
+      "id": "sulawesi",
+      "name": {
+        "en": "Sulawesi",
+        "sv": "Sulawesi"
+      },
+      "areaKm2": 180681,
+      "countries": [
+        "ID"
+      ],
+      "continent": "Asia",
+      "lat": -2.0,
+      "lon": 121.0,
+      "fame": 3
+    },
+    {
+      "id": "south_island",
+      "name": {
+        "en": "South Island",
+        "sv": "Sydön"
+      },
+      "areaKm2": 150437,
+      "countries": [
+        "NZ"
+      ],
+      "continent": "Oceania",
+      "lat": -43.5,
+      "lon": 171.0,
+      "fame": 2
+    },
+    {
+      "id": "java",
+      "name": {
+        "en": "Java",
+        "sv": "Java"
+      },
+      "areaKm2": 138794,
+      "countries": [
+        "ID"
+      ],
+      "continent": "Asia",
+      "lat": -7.5,
+      "lon": 110.0,
+      "fame": 2
+    },
+    {
+      "id": "north_island",
+      "name": {
+        "en": "North Island",
+        "sv": "Nordön"
+      },
+      "areaKm2": 113729,
+      "countries": [
+        "NZ"
+      ],
+      "continent": "Oceania",
+      "lat": -38.5,
+      "lon": 176.0,
+      "fame": 2
+    },
+    {
+      "id": "luzon",
+      "name": {
+        "en": "Luzon",
+        "sv": "Luzon"
+      },
+      "areaKm2": 109965,
+      "countries": [
+        "PH"
+      ],
+      "continent": "Asia",
+      "lat": 16.0,
+      "lon": 121.0,
+      "fame": 3
+    },
+    {
+      "id": "newfoundland",
+      "name": {
+        "en": "Newfoundland",
+        "sv": "Newfoundland"
+      },
+      "areaKm2": 108860,
+      "countries": [
+        "CA"
+      ],
+      "continent": "North America",
+      "lat": 49.0,
+      "lon": -56.0,
+      "fame": 3
+    },
+    {
+      "id": "cuba",
+      "name": {
+        "en": "Cuba",
+        "sv": "Kuba"
+      },
+      "areaKm2": 104556,
+      "countries": [
+        "CU"
+      ],
+      "continent": "North America",
+      "lat": 21.5,
+      "lon": -79.5,
+      "fame": 1
+    },
+    {
+      "id": "iceland",
+      "name": {
+        "en": "Iceland",
+        "sv": "Island"
+      },
+      "areaKm2": 101826,
+      "countries": [
+        "IS"
+      ],
+      "continent": "Europe",
+      "lat": 64.9,
+      "lon": -18.6,
+      "fame": 1
+    },
+    {
+      "id": "mindanao",
+      "name": {
+        "en": "Mindanao",
+        "sv": "Mindanao"
+      },
+      "areaKm2": 97530,
+      "countries": [
+        "PH"
+      ],
+      "continent": "Asia",
+      "lat": 7.5,
+      "lon": 125.0,
+      "fame": 3
+    },
+    {
+      "id": "ireland",
+      "name": {
+        "en": "Ireland",
+        "sv": "Irland"
+      },
+      "areaKm2": 84421,
+      "countries": [
+        "IE",
+        "GB"
+      ],
+      "continent": "Europe",
+      "lat": 53.4,
+      "lon": -8.0,
+      "fame": 1
+    },
+    {
+      "id": "hokkaido",
+      "name": {
+        "en": "Hokkaido",
+        "sv": "Hokkaido"
+      },
+      "areaKm2": 77981,
+      "countries": [
+        "JP"
+      ],
+      "continent": "Asia",
+      "lat": 43.5,
+      "lon": 142.8,
+      "fame": 3
+    },
+    {
+      "id": "hispaniola",
+      "name": {
+        "en": "Hispaniola",
+        "sv": "Hispaniola"
+      },
+      "areaKm2": 76192,
+      "countries": [
+        "HT",
+        "DO"
+      ],
+      "continent": "North America",
+      "lat": 19.0,
+      "lon": -71.0,
+      "fame": 2
+    },
+    {
+      "id": "sakhalin",
+      "name": {
+        "en": "Sakhalin",
+        "sv": "Sachalin"
+      },
+      "areaKm2": 72493,
+      "countries": [
+        "RU"
+      ],
+      "continent": "Asia",
+      "lat": 50.5,
+      "lon": 143.0,
+      "fame": 3
+    },
+    {
+      "id": "sri_lanka",
+      "name": {
+        "en": "Sri Lanka",
+        "sv": "Sri Lanka"
+      },
+      "areaKm2": 65610,
+      "countries": [
+        "LK"
+      ],
+      "continent": "Asia",
+      "lat": 7.9,
+      "lon": 80.7,
+      "fame": 1
+    },
+    {
+      "id": "tasmania",
+      "name": {
+        "en": "Tasmania",
+        "sv": "Tasmanien"
+      },
+      "areaKm2": 64519,
+      "countries": [
+        "AU"
+      ],
+      "continent": "Oceania",
+      "lat": -42.0,
+      "lon": 146.6,
+      "fame": 2
+    },
+    {
+      "id": "spitsbergen",
+      "name": {
+        "en": "Spitsbergen",
+        "sv": "Spetsbergen"
+      },
+      "areaKm2": 37673,
+      "countries": [
+        "NO"
+      ],
+      "continent": "Europe",
+      "lat": 78.5,
+      "lon": 16.0,
+      "fame": 2
+    },
+    {
+      "id": "taiwan",
+      "name": {
+        "en": "Taiwan",
+        "sv": "Taiwan"
+      },
+      "areaKm2": 35808,
+      "countries": [
+        "TW"
+      ],
+      "continent": "Asia",
+      "lat": 23.7,
+      "lon": 121.0,
+      "fame": 2
+    },
+    {
+      "id": "sicily",
+      "name": {
+        "en": "Sicily",
+        "sv": "Sicilien"
+      },
+      "areaKm2": 25711,
+      "countries": [
+        "IT"
+      ],
+      "continent": "Europe",
+      "lat": 37.6,
+      "lon": 14.0,
+      "fame": 1
+    },
+    {
+      "id": "sardinia",
+      "name": {
+        "en": "Sardinia",
+        "sv": "Sardinien"
+      },
+      "areaKm2": 24090,
+      "countries": [
+        "IT"
+      ],
+      "continent": "Europe",
+      "lat": 40.1,
+      "lon": 9.0,
+      "fame": 2
+    },
+    {
+      "id": "hawaii",
+      "name": {
+        "en": "Hawaiʻi (Big Island)",
+        "sv": "Hawaii (Big Island)"
+      },
+      "areaKm2": 10432,
+      "countries": [
+        "US"
+      ],
+      "continent": "Oceania",
+      "lat": 19.6,
+      "lon": -155.5,
+      "fame": 1
+    },
+    {
+      "id": "cyprus",
+      "name": {
+        "en": "Cyprus",
+        "sv": "Cypern"
+      },
+      "areaKm2": 9251,
+      "countries": [
+        "CY"
+      ],
+      "continent": "Asia",
+      "lat": 35.0,
+      "lon": 33.2,
+      "fame": 2
+    },
+    {
+      "id": "corsica",
+      "name": {
+        "en": "Corsica",
+        "sv": "Korsika"
+      },
+      "areaKm2": 8680,
+      "countries": [
+        "FR"
+      ],
+      "continent": "Europe",
+      "lat": 42.15,
+      "lon": 9.1,
+      "fame": 2
+    },
+    {
+      "id": "crete",
+      "name": {
+        "en": "Crete",
+        "sv": "Kreta"
+      },
+      "areaKm2": 8336,
+      "countries": [
+        "GR"
+      ],
+      "continent": "Europe",
+      "lat": 35.2,
+      "lon": 24.9,
+      "fame": 1
+    },
+    {
+      "id": "zealand",
+      "name": {
+        "en": "Zealand",
+        "sv": "Själland"
+      },
+      "areaKm2": 7031,
+      "countries": [
+        "DK"
+      ],
+      "continent": "Europe",
+      "lat": 55.5,
+      "lon": 11.8,
+      "fame": 2
+    },
+    {
+      "id": "bali",
+      "name": {
+        "en": "Bali",
+        "sv": "Bali"
+      },
+      "areaKm2": 5780,
+      "countries": [
+        "ID"
+      ],
+      "continent": "Asia",
+      "lat": -8.4,
+      "lon": 115.2,
+      "fame": 1
+    },
+    {
+      "id": "mallorca",
+      "name": {
+        "en": "Mallorca",
+        "sv": "Mallorca"
+      },
+      "areaKm2": 3640,
+      "countries": [
+        "ES"
+      ],
+      "continent": "Europe",
+      "lat": 39.6,
+      "lon": 2.95,
+      "fame": 1
+    },
+    {
+      "id": "gotland",
+      "name": {
+        "en": "Gotland",
+        "sv": "Gotland"
+      },
+      "areaKm2": 2994,
+      "countries": [
+        "SE"
+      ],
+      "continent": "Europe",
+      "lat": 57.5,
+      "lon": 18.5,
+      "fame": 2
+    },
+    {
+      "id": "funen",
+      "name": {
+        "en": "Funen",
+        "sv": "Fyn"
+      },
+      "areaKm2": 2985,
+      "countries": [
+        "DK"
+      ],
+      "continent": "Europe",
+      "lat": 55.3,
+      "lon": 10.4,
+      "fame": 3
+    },
+    {
+      "id": "saaremaa",
+      "name": {
+        "en": "Saaremaa",
+        "sv": "Ösel (Saaremaa)"
+      },
+      "areaKm2": 2673,
+      "countries": [
+        "EE"
+      ],
+      "continent": "Europe",
+      "lat": 58.4,
+      "lon": 22.5,
+      "fame": 3
+    },
+    {
+      "id": "tenerife",
+      "name": {
+        "en": "Tenerife",
+        "sv": "Teneriffa"
+      },
+      "areaKm2": 2034,
+      "countries": [
+        "ES"
+      ],
+      "continent": "Africa",
+      "lat": 28.27,
+      "lon": -16.6,
+      "fame": 2
+    },
+    {
+      "id": "oland",
+      "name": {
+        "en": "Öland",
+        "sv": "Öland"
+      },
+      "areaKm2": 1342,
+      "countries": [
+        "SE"
+      ],
+      "continent": "Europe",
+      "lat": 56.7,
+      "lon": 16.6,
+      "fame": 2
+    },
+    {
+      "id": "tahiti",
+      "name": {
+        "en": "Tahiti",
+        "sv": "Tahiti"
+      },
+      "areaKm2": 1045,
+      "countries": [
+        "PF"
+      ],
+      "continent": "Oceania",
+      "lat": -17.65,
+      "lon": -149.43,
+      "fame": 2
+    },
+    {
+      "id": "aland",
+      "name": {
+        "en": "Åland (main island)",
+        "sv": "Fasta Åland"
+      },
+      "areaKm2": 685,
+      "countries": [
+        "FI"
+      ],
+      "continent": "Europe",
+      "lat": 60.2,
+      "lon": 19.95,
+      "fame": 2
+    },
+    {
+      "id": "bornholm",
+      "name": {
+        "en": "Bornholm",
+        "sv": "Bornholm"
+      },
+      "areaKm2": 588,
+      "countries": [
+        "DK"
+      ],
+      "continent": "Europe",
+      "lat": 55.1,
+      "lon": 14.9,
+      "fame": 2
+    },
+    {
+      "id": "malta",
+      "name": {
+        "en": "Malta",
+        "sv": "Malta"
+      },
+      "areaKm2": 246,
+      "countries": [
+        "MT"
+      ],
+      "continent": "Europe",
+      "lat": 35.9,
+      "lon": 14.4,
+      "fame": 2
+    },
+    {
+      "id": "easter_island",
+      "name": {
+        "en": "Easter Island",
+        "sv": "Påskön"
+      },
+      "areaKm2": 164,
+      "countries": [
+        "CL"
+      ],
+      "continent": "Oceania",
+      "lat": -27.1,
+      "lon": -109.35,
+      "fame": 1
+    },
+    {
+      "id": "santorini",
+      "name": {
+        "en": "Santorini",
+        "sv": "Santorini"
+      },
+      "areaKm2": 76,
+      "countries": [
+        "GR"
+      ],
+      "continent": "Europe",
+      "lat": 36.4,
+      "lon": 25.43,
+      "fame": 1
+    },
+    {
+      "id": "manhattan",
+      "name": {
+        "en": "Manhattan",
+        "sv": "Manhattan"
+      },
+      "areaKm2": 59,
+      "countries": [
+        "US"
+      ],
+      "continent": "North America",
+      "lat": 40.78,
+      "lon": -73.97,
+      "fame": 1
+    }
+  ],
+  "volcanoes": [
+    {
+      "id": "vesuvius",
+      "name": {
+        "en": "Mount Vesuvius",
+        "sv": "Vesuvius"
+      },
+      "heightM": 1281,
+      "countries": [
+        "IT"
+      ],
+      "continent": "Europe",
+      "lat": 40.821,
+      "lon": 14.426,
+      "fame": 1,
+      "lastEruption": 1944
+    },
+    {
+      "id": "etna",
+      "name": {
+        "en": "Etna",
+        "sv": "Etna"
+      },
+      "heightM": 3357,
+      "countries": [
+        "IT"
+      ],
+      "continent": "Europe",
+      "lat": 37.751,
+      "lon": 14.993,
+      "fame": 1,
+      "lastEruption": 2025
+    },
+    {
+      "id": "stromboli",
+      "name": {
+        "en": "Stromboli",
+        "sv": "Stromboli"
+      },
+      "heightM": 924,
+      "countries": [
+        "IT"
+      ],
+      "continent": "Europe",
+      "lat": 38.789,
+      "lon": 15.213,
+      "fame": 2,
+      "lastEruption": 2025
+    },
+    {
+      "id": "hekla",
+      "name": {
+        "en": "Hekla",
+        "sv": "Hekla"
+      },
+      "heightM": 1491,
+      "countries": [
+        "IS"
+      ],
+      "continent": "Europe",
+      "lat": 63.983,
+      "lon": -19.666,
+      "fame": 2,
+      "lastEruption": 2000
+    },
+    {
+      "id": "eyjafjallajokull",
+      "name": {
+        "en": "Eyjafjallajökull",
+        "sv": "Eyjafjallajökull"
+      },
+      "heightM": 1651,
+      "countries": [
+        "IS"
+      ],
+      "continent": "Europe",
+      "lat": 63.63,
+      "lon": -19.62,
+      "fame": 2,
+      "lastEruption": 2010
+    },
+    {
+      "id": "fagradalsfjall",
+      "name": {
+        "en": "Fagradalsfjall",
+        "sv": "Fagradalsfjall"
+      },
+      "heightM": 385,
+      "countries": [
+        "IS"
+      ],
+      "continent": "Europe",
+      "lat": 63.903,
+      "lon": -22.273,
+      "fame": 3,
+      "lastEruption": 2023
+    },
+    {
+      "id": "katla",
+      "name": {
+        "en": "Katla",
+        "sv": "Katla"
+      },
+      "heightM": 1512,
+      "countries": [
+        "IS"
+      ],
+      "continent": "Europe",
+      "lat": 63.633,
+      "lon": -19.05,
+      "fame": 3,
+      "lastEruption": 1918
+    },
+    {
+      "id": "krakatoa",
+      "name": {
+        "en": "Krakatoa (Anak Krakatau)",
+        "sv": "Krakatau (Anak Krakatau)"
+      },
+      "heightM": 155,
+      "countries": [
+        "ID"
+      ],
+      "continent": "Asia",
+      "lat": -6.102,
+      "lon": 105.423,
+      "fame": 2,
+      "lastEruption": 2023
+    },
+    {
+      "id": "tambora",
+      "name": {
+        "en": "Mount Tambora",
+        "sv": "Tambora"
+      },
+      "heightM": 2850,
+      "countries": [
+        "ID"
+      ],
+      "continent": "Asia",
+      "lat": -8.25,
+      "lon": 118.0,
+      "fame": 2,
+      "lastEruption": 1967
+    },
+    {
+      "id": "merapi",
+      "name": {
+        "en": "Mount Merapi",
+        "sv": "Merapi"
+      },
+      "heightM": 2930,
+      "countries": [
+        "ID"
+      ],
+      "continent": "Asia",
+      "lat": -7.54,
+      "lon": 110.446,
+      "fame": 3,
+      "lastEruption": 2025
+    },
+    {
+      "id": "pinatubo",
+      "name": {
+        "en": "Mount Pinatubo",
+        "sv": "Pinatubo"
+      },
+      "heightM": 1486,
+      "countries": [
+        "PH"
+      ],
+      "continent": "Asia",
+      "lat": 15.13,
+      "lon": 120.35,
+      "fame": 2,
+      "lastEruption": 1991
+    },
+    {
+      "id": "mayon",
+      "name": {
+        "en": "Mayon",
+        "sv": "Mayon"
+      },
+      "heightM": 2462,
+      "countries": [
+        "PH"
+      ],
+      "continent": "Asia",
+      "lat": 13.257,
+      "lon": 123.685,
+      "fame": 3,
+      "lastEruption": 2023
+    },
+    {
+      "id": "fuji",
+      "name": {
+        "en": "Mount Fuji",
+        "sv": "Fuji"
+      },
+      "heightM": 3776,
+      "countries": [
+        "JP"
+      ],
+      "continent": "Asia",
+      "lat": 35.361,
+      "lon": 138.727,
+      "fame": 1,
+      "lastEruption": 1707
+    },
+    {
+      "id": "sakurajima",
+      "name": {
+        "en": "Sakurajima",
+        "sv": "Sakurajima"
+      },
+      "heightM": 1117,
+      "countries": [
+        "JP"
+      ],
+      "continent": "Asia",
+      "lat": 31.58,
+      "lon": 130.66,
+      "fame": 3,
+      "lastEruption": 2025
+    },
+    {
+      "id": "mauna_loa",
+      "name": {
+        "en": "Mauna Loa",
+        "sv": "Mauna Loa"
+      },
+      "heightM": 4169,
+      "countries": [
+        "US"
+      ],
+      "continent": "Oceania",
+      "lat": 19.475,
+      "lon": -155.608,
+      "fame": 2,
+      "lastEruption": 2022
+    },
+    {
+      "id": "kilauea",
+      "name": {
+        "en": "Kīlauea",
+        "sv": "Kīlauea"
+      },
+      "heightM": 1247,
+      "countries": [
+        "US"
+      ],
+      "continent": "Oceania",
+      "lat": 19.421,
+      "lon": -155.287,
+      "fame": 2,
+      "lastEruption": 2025
+    },
+    {
+      "id": "st_helens",
+      "name": {
+        "en": "Mount St. Helens",
+        "sv": "Mount S:t Helens"
+      },
+      "heightM": 2549,
+      "countries": [
+        "US"
+      ],
+      "continent": "North America",
+      "lat": 46.191,
+      "lon": -122.196,
+      "fame": 2,
+      "lastEruption": 2008
+    },
+    {
+      "id": "yellowstone",
+      "name": {
+        "en": "Yellowstone Caldera",
+        "sv": "Yellowstonekalderan"
+      },
+      "heightM": 2805,
+      "countries": [
+        "US"
+      ],
+      "continent": "North America",
+      "lat": 44.43,
+      "lon": -110.67,
+      "fame": 1,
+      "lastEruption": null
+    },
+    {
+      "id": "popocatepetl",
+      "name": {
+        "en": "Popocatépetl",
+        "sv": "Popocatépetl"
+      },
+      "heightM": 5393,
+      "countries": [
+        "MX"
+      ],
+      "continent": "North America",
+      "lat": 19.023,
+      "lon": -98.622,
+      "fame": 2,
+      "lastEruption": 2025
+    },
+    {
+      "id": "paricutin",
+      "name": {
+        "en": "Parícutin",
+        "sv": "Parícutin"
+      },
+      "heightM": 2800,
+      "countries": [
+        "MX"
+      ],
+      "continent": "North America",
+      "lat": 19.493,
+      "lon": -102.251,
+      "fame": 3,
+      "lastEruption": 1952
+    },
+    {
+      "id": "cotopaxi",
+      "name": {
+        "en": "Cotopaxi",
+        "sv": "Cotopaxi"
+      },
+      "heightM": 5897,
+      "countries": [
+        "EC"
+      ],
+      "continent": "South America",
+      "lat": -0.677,
+      "lon": -78.436,
+      "fame": 2,
+      "lastEruption": 2023
+    },
+    {
+      "id": "kilimanjaro",
+      "name": {
+        "en": "Kilimanjaro",
+        "sv": "Kilimanjaro"
+      },
+      "heightM": 5895,
+      "countries": [
+        "TZ"
+      ],
+      "continent": "Africa",
+      "lat": -3.07,
+      "lon": 37.35,
+      "fame": 1,
+      "lastEruption": null
+    },
+    {
+      "id": "nyiragongo",
+      "name": {
+        "en": "Mount Nyiragongo",
+        "sv": "Nyiragongo"
+      },
+      "heightM": 3470,
+      "countries": [
+        "CD"
+      ],
+      "continent": "Africa",
+      "lat": -1.52,
+      "lon": 29.25,
+      "fame": 2,
+      "lastEruption": 2021
+    },
+    {
+      "id": "mount_cameroon",
+      "name": {
+        "en": "Mount Cameroon",
+        "sv": "Kamerunberget"
+      },
+      "heightM": 4040,
+      "countries": [
+        "CM"
+      ],
+      "continent": "Africa",
+      "lat": 4.203,
+      "lon": 9.17,
+      "fame": 3,
+      "lastEruption": 2012
+    },
+    {
+      "id": "teide",
+      "name": {
+        "en": "Teide",
+        "sv": "Teide"
+      },
+      "heightM": 3715,
+      "countries": [
+        "ES"
+      ],
+      "continent": "Africa",
+      "lat": 28.272,
+      "lon": -16.642,
+      "fame": 2,
+      "lastEruption": 1909
+    },
+    {
+      "id": "cumbre_vieja",
+      "name": {
+        "en": "Cumbre Vieja (La Palma)",
+        "sv": "Cumbre Vieja (La Palma)"
+      },
+      "heightM": 1949,
+      "countries": [
+        "ES"
+      ],
+      "continent": "Africa",
+      "lat": 28.57,
+      "lon": -17.84,
+      "fame": 3,
+      "lastEruption": 2021
+    },
+    {
+      "id": "santorini",
+      "name": {
+        "en": "Santorini (Thera)",
+        "sv": "Santorini (Thera)"
+      },
+      "heightM": 367,
+      "countries": [
+        "GR"
+      ],
+      "continent": "Europe",
+      "lat": 36.404,
+      "lon": 25.396,
+      "fame": 2,
+      "lastEruption": 1950
+    },
+    {
+      "id": "ruapehu",
+      "name": {
+        "en": "Mount Ruapehu",
+        "sv": "Ruapehu"
+      },
+      "heightM": 2797,
+      "countries": [
+        "NZ"
+      ],
+      "continent": "Oceania",
+      "lat": -39.28,
+      "lon": 175.57,
+      "fame": 3,
+      "lastEruption": 2007
+    },
+    {
+      "id": "elbrus",
+      "name": {
+        "en": "Elbrus",
+        "sv": "Elbrus"
+      },
+      "heightM": 5642,
+      "countries": [
+        "RU"
+      ],
+      "continent": "Europe",
+      "lat": 43.35,
+      "lon": 42.44,
+      "fame": 2,
+      "lastEruption": 50
+    },
+    {
+      "id": "mount_pelee",
+      "name": {
+        "en": "Mount Pelée",
+        "sv": "Mont Pelée"
+      },
+      "heightM": 1397,
+      "countries": [
+        "FR"
+      ],
+      "continent": "North America",
+      "lat": 14.81,
+      "lon": -61.17,
+      "fame": 3,
+      "lastEruption": 1932
+    },
+    {
+      "id": "hunga_tonga",
+      "name": {
+        "en": "Hunga Tonga–Hunga Haʻapai",
+        "sv": "Hunga Tonga–Hunga Haʻapai"
+      },
+      "heightM": 114,
+      "countries": [
+        "TO"
+      ],
+      "continent": "Oceania",
+      "lat": -20.55,
+      "lon": -175.39,
+      "fame": 2,
+      "lastEruption": 2022
+    }
+  ],
+  "waterfalls": [
+    {
+      "id": "angel_falls",
+      "name": {
+        "en": "Angel Falls",
+        "sv": "Angelfallet"
+      },
+      "heightM": 979,
+      "countries": [
+        "VE"
+      ],
+      "continent": "South America",
+      "lat": 5.968,
+      "lon": -62.536,
+      "fame": 1
+    },
+    {
+      "id": "tugela_falls",
+      "name": {
+        "en": "Tugela Falls",
+        "sv": "Tugelafallen"
+      },
+      "heightM": 948,
+      "countries": [
+        "ZA"
+      ],
+      "continent": "Africa",
+      "lat": -28.752,
+      "lon": 28.894,
+      "fame": 3
+    },
+    {
+      "id": "vinnufossen",
+      "name": {
+        "en": "Vinnufossen",
+        "sv": "Vinnufossen"
+      },
+      "heightM": 860,
+      "countries": [
+        "NO"
+      ],
+      "continent": "Europe",
+      "lat": 62.624,
+      "lon": 8.571,
+      "fame": 3
+    },
+    {
+      "id": "yosemite_falls",
+      "name": {
+        "en": "Yosemite Falls",
+        "sv": "Yosemitefallen"
+      },
+      "heightM": 739,
+      "countries": [
+        "US"
+      ],
+      "continent": "North America",
+      "lat": 37.757,
+      "lon": -119.597,
+      "fame": 2
+    },
+    {
+      "id": "mardalsfossen",
+      "name": {
+        "en": "Mardalsfossen",
+        "sv": "Mardalsfossen"
+      },
+      "heightM": 705,
+      "countries": [
+        "NO"
+      ],
+      "continent": "Europe",
+      "lat": 62.484,
+      "lon": 8.119,
+      "fame": 3
+    },
+    {
+      "id": "langfoss",
+      "name": {
+        "en": "Langfoss",
+        "sv": "Langfoss"
+      },
+      "heightM": 612,
+      "countries": [
+        "NO"
+      ],
+      "continent": "Europe",
+      "lat": 59.849,
+      "lon": 6.374,
+      "fame": 3
+    },
+    {
+      "id": "sutherland_falls",
+      "name": {
+        "en": "Sutherland Falls",
+        "sv": "Sutherlandfallen"
+      },
+      "heightM": 580,
+      "countries": [
+        "NZ"
+      ],
+      "continent": "Oceania",
+      "lat": -44.797,
+      "lon": 167.73,
+      "fame": 3
+    },
+    {
+      "id": "krimml_falls",
+      "name": {
+        "en": "Krimml Waterfalls",
+        "sv": "Krimmlfallen"
+      },
+      "heightM": 380,
+      "countries": [
+        "AT"
+      ],
+      "continent": "Europe",
+      "lat": 47.208,
+      "lon": 12.172,
+      "fame": 3
+    },
+    {
+      "id": "kaieteur_falls",
+      "name": {
+        "en": "Kaieteur Falls",
+        "sv": "Kaieteurfallet"
+      },
+      "heightM": 226,
+      "countries": [
+        "GY"
+      ],
+      "continent": "South America",
+      "lat": 5.175,
+      "lon": -59.48,
+      "fame": 3
+    },
+    {
+      "id": "voringsfossen",
+      "name": {
+        "en": "Vøringsfossen",
+        "sv": "Vøringsfossen"
+      },
+      "heightM": 182,
+      "countries": [
+        "NO"
+      ],
+      "continent": "Europe",
+      "lat": 60.425,
+      "lon": 7.249,
+      "fame": 2
+    },
+    {
+      "id": "njupeskar",
+      "name": {
+        "en": "Njupeskär",
+        "sv": "Njupeskär"
+      },
+      "heightM": 125,
+      "countries": [
+        "SE"
+      ],
+      "continent": "Europe",
+      "lat": 61.638,
+      "lon": 12.687,
+      "fame": 2
+    },
+    {
+      "id": "victoria_falls",
+      "name": {
+        "en": "Victoria Falls",
+        "sv": "Victoriafallen"
+      },
+      "heightM": 108,
+      "countries": [
+        "ZM",
+        "ZW"
+      ],
+      "continent": "Africa",
+      "lat": -17.924,
+      "lon": 25.857,
+      "fame": 1
+    },
+    {
+      "id": "kegon_falls",
+      "name": {
+        "en": "Kegon Falls",
+        "sv": "Kegonfallet"
+      },
+      "heightM": 97,
+      "countries": [
+        "JP"
+      ],
+      "continent": "Asia",
+      "lat": 36.738,
+      "lon": 139.502,
+      "fame": 3
+    },
+    {
+      "id": "storforsen",
+      "name": {
+        "en": "Storforsen",
+        "sv": "Storforsen"
+      },
+      "heightM": 82,
+      "countries": [
+        "SE"
+      ],
+      "continent": "Europe",
+      "lat": 65.866,
+      "lon": 20.983,
+      "fame": 3
+    },
+    {
+      "id": "iguazu_falls",
+      "name": {
+        "en": "Iguazu Falls",
+        "sv": "Iguazúfallen"
+      },
+      "heightM": 82,
+      "countries": [
+        "AR",
+        "BR"
+      ],
+      "continent": "South America",
+      "lat": -25.695,
+      "lon": -54.437,
+      "fame": 1
+    },
+    {
+      "id": "huangguoshu",
+      "name": {
+        "en": "Huangguoshu Waterfall",
+        "sv": "Huangguoshufallet"
+      },
+      "heightM": 78,
+      "countries": [
+        "CN"
+      ],
+      "continent": "Asia",
+      "lat": 25.99,
+      "lon": 105.67,
+      "fame": 3
+    },
+    {
+      "id": "ban_gioc",
+      "name": {
+        "en": "Ban Gioc–Detian Falls",
+        "sv": "Ban Gioc–Detianfallen"
+      },
+      "heightM": 70,
+      "countries": [
+        "CN",
+        "VN"
+      ],
+      "continent": "Asia",
+      "lat": 22.855,
+      "lon": 106.723,
+      "fame": 3
+    },
+    {
+      "id": "skogafoss",
+      "name": {
+        "en": "Skógafoss",
+        "sv": "Skógafoss"
+      },
+      "heightM": 60,
+      "countries": [
+        "IS"
+      ],
+      "continent": "Europe",
+      "lat": 63.532,
+      "lon": -19.511,
+      "fame": 2
+    },
+    {
+      "id": "seljalandsfoss",
+      "name": {
+        "en": "Seljalandsfoss",
+        "sv": "Seljalandsfoss"
+      },
+      "heightM": 60,
+      "countries": [
+        "IS"
+      ],
+      "continent": "Europe",
+      "lat": 63.616,
+      "lon": -19.989,
+      "fame": 2
+    },
+    {
+      "id": "niagara_falls",
+      "name": {
+        "en": "Niagara Falls",
+        "sv": "Niagarafallen"
+      },
+      "heightM": 51,
+      "countries": [
+        "CA",
+        "US"
+      ],
+      "continent": "North America",
+      "lat": 43.08,
+      "lon": -79.075,
+      "fame": 1
+    },
+    {
+      "id": "blue_nile_falls",
+      "name": {
+        "en": "Blue Nile Falls",
+        "sv": "Blå Nilens fall"
+      },
+      "heightM": 45,
+      "countries": [
+        "ET"
+      ],
+      "continent": "Africa",
+      "lat": 11.49,
+      "lon": 37.59,
+      "fame": 3
+    },
+    {
+      "id": "dettifoss",
+      "name": {
+        "en": "Dettifoss",
+        "sv": "Dettifoss"
+      },
+      "heightM": 44,
+      "countries": [
+        "IS"
+      ],
+      "continent": "Europe",
+      "lat": 65.815,
+      "lon": -16.385,
+      "fame": 3
+    },
+    {
+      "id": "murchison_falls",
+      "name": {
+        "en": "Murchison Falls",
+        "sv": "Murchisonfallen"
+      },
+      "heightM": 43,
+      "countries": [
+        "UG"
+      ],
+      "continent": "Africa",
+      "lat": 2.278,
+      "lon": 31.686,
+      "fame": 3
+    },
+    {
+      "id": "tannforsen",
+      "name": {
+        "en": "Tännforsen",
+        "sv": "Tännforsen"
+      },
+      "heightM": 38,
+      "countries": [
+        "SE"
+      ],
+      "continent": "Europe",
+      "lat": 63.443,
+      "lon": 12.653,
+      "fame": 3
+    },
+    {
+      "id": "gullfoss",
+      "name": {
+        "en": "Gullfoss",
+        "sv": "Gullfoss"
+      },
+      "heightM": 32,
+      "countries": [
+        "IS"
+      ],
+      "continent": "Europe",
+      "lat": 64.327,
+      "lon": -20.12,
+      "fame": 2
+    },
+    {
+      "id": "rhine_falls",
+      "name": {
+        "en": "Rhine Falls",
+        "sv": "Rhenfallet"
+      },
+      "heightM": 23,
+      "countries": [
+        "CH"
+      ],
+      "continent": "Europe",
+      "lat": 47.678,
+      "lon": 8.615,
+      "fame": 2
+    }
+  ],
+  "seas": [
+    {
+      "id": "pacific",
+      "name": {
+        "en": "Pacific Ocean",
+        "sv": "Stilla havet"
+      },
+      "areaKm2": 165250000,
+      "maxDepthM": 10994,
+      "lat": 0.0,
+      "lon": -160.0,
+      "fame": 1,
+      "kind": "ocean"
+    },
+    {
+      "id": "atlantic",
+      "name": {
+        "en": "Atlantic Ocean",
+        "sv": "Atlanten"
+      },
+      "areaKm2": 106460000,
+      "maxDepthM": 8376,
+      "lat": 0.0,
+      "lon": -30.0,
+      "fame": 1,
+      "kind": "ocean"
+    },
+    {
+      "id": "indian",
+      "name": {
+        "en": "Indian Ocean",
+        "sv": "Indiska oceanen"
+      },
+      "areaKm2": 70560000,
+      "maxDepthM": 7290,
+      "lat": -20.0,
+      "lon": 80.0,
+      "fame": 1,
+      "kind": "ocean"
+    },
+    {
+      "id": "southern",
+      "name": {
+        "en": "Southern Ocean",
+        "sv": "Södra ishavet"
+      },
+      "areaKm2": 21960000,
+      "maxDepthM": 7236,
+      "lat": -65.0,
+      "lon": 0.0,
+      "fame": 2,
+      "kind": "ocean"
+    },
+    {
+      "id": "arctic",
+      "name": {
+        "en": "Arctic Ocean",
+        "sv": "Norra ishavet"
+      },
+      "areaKm2": 14060000,
+      "maxDepthM": 5550,
+      "lat": 85.0,
+      "lon": 0.0,
+      "fame": 1,
+      "kind": "ocean"
+    },
+    {
+      "id": "philippine",
+      "name": {
+        "en": "Philippine Sea",
+        "sv": "Filippinska havet"
+      },
+      "areaKm2": 5695000,
+      "maxDepthM": 10540,
+      "lat": 20.0,
+      "lon": 130.0,
+      "fame": 3,
+      "kind": "sea"
+    },
+    {
+      "id": "coral",
+      "name": {
+        "en": "Coral Sea",
+        "sv": "Korallhavet"
+      },
+      "areaKm2": 4791000,
+      "maxDepthM": 9140,
+      "lat": -18.0,
+      "lon": 155.0,
+      "fame": 2,
+      "kind": "sea"
+    },
+    {
+      "id": "arabian",
+      "name": {
+        "en": "Arabian Sea",
+        "sv": "Arabiska havet"
+      },
+      "areaKm2": 3862000,
+      "maxDepthM": 4652,
+      "lat": 15.0,
+      "lon": 65.0,
+      "fame": 2,
+      "kind": "sea"
+    },
+    {
+      "id": "south_china",
+      "name": {
+        "en": "South China Sea",
+        "sv": "Sydkinesiska havet"
+      },
+      "areaKm2": 3500000,
+      "maxDepthM": 5016,
+      "lat": 12.0,
+      "lon": 113.0,
+      "fame": 2,
+      "kind": "sea"
+    },
+    {
+      "id": "caribbean",
+      "name": {
+        "en": "Caribbean Sea",
+        "sv": "Karibiska havet"
+      },
+      "areaKm2": 2754000,
+      "maxDepthM": 7686,
+      "lat": 15.0,
+      "lon": -75.0,
+      "fame": 1,
+      "kind": "sea"
+    },
+    {
+      "id": "mediterranean",
+      "name": {
+        "en": "Mediterranean Sea",
+        "sv": "Medelhavet"
+      },
+      "areaKm2": 2500000,
+      "maxDepthM": 5267,
+      "lat": 35.0,
+      "lon": 18.0,
+      "fame": 1,
+      "kind": "sea"
+    },
+    {
+      "id": "tasman",
+      "name": {
+        "en": "Tasman Sea",
+        "sv": "Tasmanhavet"
+      },
+      "areaKm2": 2300000,
+      "maxDepthM": 5943,
+      "lat": -40.0,
+      "lon": 160.0,
+      "fame": 3,
+      "kind": "sea"
+    },
+    {
+      "id": "bay_of_bengal",
+      "name": {
+        "en": "Bay of Bengal",
+        "sv": "Bengaliska viken"
+      },
+      "areaKm2": 2172000,
+      "maxDepthM": 4694,
+      "lat": 15.0,
+      "lon": 88.0,
+      "fame": 2,
+      "kind": "bay"
+    },
+    {
+      "id": "bering",
+      "name": {
+        "en": "Bering Sea",
+        "sv": "Berings hav"
+      },
+      "areaKm2": 2000000,
+      "maxDepthM": 4097,
+      "lat": 58.0,
+      "lon": -178.0,
+      "fame": 2,
+      "kind": "sea"
+    },
+    {
+      "id": "okhotsk",
+      "name": {
+        "en": "Sea of Okhotsk",
+        "sv": "Ochotska havet"
+      },
+      "areaKm2": 1583000,
+      "maxDepthM": 3372,
+      "lat": 53.0,
+      "lon": 150.0,
+      "fame": 3,
+      "kind": "sea"
+    },
+    {
+      "id": "gulf_of_mexico",
+      "name": {
+        "en": "Gulf of Mexico",
+        "sv": "Mexikanska golfen"
+      },
+      "areaKm2": 1550000,
+      "maxDepthM": 4384,
+      "lat": 25.0,
+      "lon": -90.0,
+      "fame": 1,
+      "kind": "gulf"
+    },
+    {
+      "id": "barents",
+      "name": {
+        "en": "Barents Sea",
+        "sv": "Barents hav"
+      },
+      "areaKm2": 1400000,
+      "maxDepthM": 600,
+      "lat": 75.0,
+      "lon": 40.0,
+      "fame": 3,
+      "kind": "sea"
+    },
+    {
+      "id": "norwegian",
+      "name": {
+        "en": "Norwegian Sea",
+        "sv": "Norska havet"
+      },
+      "areaKm2": 1383000,
+      "maxDepthM": 3970,
+      "lat": 69.0,
+      "lon": 3.0,
+      "fame": 3,
+      "kind": "sea"
+    },
+    {
+      "id": "hudson_bay",
+      "name": {
+        "en": "Hudson Bay",
+        "sv": "Hudson Bay"
+      },
+      "areaKm2": 1230000,
+      "maxDepthM": 270,
+      "lat": 60.0,
+      "lon": -85.0,
+      "fame": 2,
+      "kind": "bay"
+    },
+    {
+      "id": "sea_of_japan",
+      "name": {
+        "en": "Sea of Japan",
+        "sv": "Japanska havet"
+      },
+      "areaKm2": 978000,
+      "maxDepthM": 3742,
+      "lat": 40.0,
+      "lon": 135.0,
+      "fame": 2,
+      "kind": "sea"
+    },
+    {
+      "id": "north_sea",
+      "name": {
+        "en": "North Sea",
+        "sv": "Nordsjön"
+      },
+      "areaKm2": 570000,
+      "maxDepthM": 725,
+      "lat": 56.0,
+      "lon": 3.0,
+      "fame": 1,
+      "kind": "sea"
+    },
+    {
+      "id": "red_sea",
+      "name": {
+        "en": "Red Sea",
+        "sv": "Röda havet"
+      },
+      "areaKm2": 438000,
+      "maxDepthM": 3040,
+      "lat": 20.0,
+      "lon": 38.5,
+      "fame": 1,
+      "kind": "sea"
+    },
+    {
+      "id": "black_sea",
+      "name": {
+        "en": "Black Sea",
+        "sv": "Svarta havet"
+      },
+      "areaKm2": 436400,
+      "maxDepthM": 2212,
+      "lat": 43.4,
+      "lon": 34.0,
+      "fame": 1,
+      "kind": "sea"
+    },
+    {
+      "id": "baltic",
+      "name": {
+        "en": "Baltic Sea",
+        "sv": "Östersjön"
+      },
+      "areaKm2": 377000,
+      "maxDepthM": 459,
+      "lat": 58.0,
+      "lon": 20.0,
+      "fame": 1,
+      "kind": "sea"
+    },
+    {
+      "id": "persian_gulf",
+      "name": {
+        "en": "Persian Gulf",
+        "sv": "Persiska viken"
+      },
+      "areaKm2": 251000,
+      "maxDepthM": 90,
+      "lat": 26.5,
+      "lon": 52.5,
+      "fame": 2,
+      "kind": "gulf"
+    },
+    {
+      "id": "bay_of_biscay",
+      "name": {
+        "en": "Bay of Biscay",
+        "sv": "Biscayabukten"
+      },
+      "areaKm2": 223000,
+      "maxDepthM": 4735,
+      "lat": 45.5,
+      "lon": -4.5,
+      "fame": 2,
+      "kind": "bay"
+    },
+    {
+      "id": "aegean",
+      "name": {
+        "en": "Aegean Sea",
+        "sv": "Egeiska havet"
+      },
+      "areaKm2": 214000,
+      "maxDepthM": 3544,
+      "lat": 39.0,
+      "lon": 25.0,
+      "fame": 2,
+      "kind": "sea"
+    },
+    {
+      "id": "adriatic",
+      "name": {
+        "en": "Adriatic Sea",
+        "sv": "Adriatiska havet"
+      },
+      "areaKm2": 138600,
+      "maxDepthM": 1233,
+      "lat": 43.0,
+      "lon": 15.5,
+      "fame": 2,
+      "kind": "sea"
+    },
+    {
+      "id": "gulf_of_bothnia",
+      "name": {
+        "en": "Gulf of Bothnia",
+        "sv": "Bottniska viken"
+      },
+      "areaKm2": 117000,
+      "maxDepthM": 293,
+      "lat": 63.5,
+      "lon": 20.5,
+      "fame": 2,
+      "kind": "gulf"
+    },
+    {
+      "id": "bothnian_sea",
+      "name": {
+        "en": "Bothnian Sea",
+        "sv": "Bottenhavet"
+      },
+      "areaKm2": 79000,
+      "maxDepthM": 293,
+      "lat": 62.0,
+      "lon": 19.5,
+      "fame": 2,
+      "kind": "sea"
+    },
+    {
+      "id": "english_channel",
+      "name": {
+        "en": "English Channel",
+        "sv": "Engelska kanalen"
+      },
+      "areaKm2": 75000,
+      "maxDepthM": 174,
+      "lat": 50.2,
+      "lon": -1.0,
+      "fame": 2,
+      "kind": "sea"
+    },
+    {
+      "id": "bothnian_bay",
+      "name": {
+        "en": "Bay of Bothnia",
+        "sv": "Bottenviken"
+      },
+      "areaKm2": 36800,
+      "maxDepthM": 147,
+      "lat": 65.0,
+      "lon": 23.5,
+      "fame": 2,
+      "kind": "bay"
+    },
+    {
+      "id": "skagerrak",
+      "name": {
+        "en": "Skagerrak",
+        "sv": "Skagerrak"
+      },
+      "areaKm2": 32000,
+      "maxDepthM": 700,
+      "lat": 58.0,
+      "lon": 9.5,
+      "fame": 2,
+      "kind": "sea"
+    },
+    {
+      "id": "gulf_of_finland",
+      "name": {
+        "en": "Gulf of Finland",
+        "sv": "Finska viken"
+      },
+      "areaKm2": 30000,
+      "maxDepthM": 121,
+      "lat": 59.9,
+      "lon": 26.0,
+      "fame": 2,
+      "kind": "gulf"
+    },
+    {
+      "id": "kattegat",
+      "name": {
+        "en": "Kattegat",
+        "sv": "Kattegatt"
+      },
+      "areaKm2": 30000,
+      "maxDepthM": 130,
+      "lat": 57.0,
+      "lon": 11.3,
+      "fame": 2,
+      "kind": "sea"
+    },
+    {
+      "id": "gulf_of_riga",
+      "name": {
+        "en": "Gulf of Riga",
+        "sv": "Rigabukten"
+      },
+      "areaKm2": 18100,
+      "maxDepthM": 54,
+      "lat": 57.6,
+      "lon": 23.5,
+      "fame": 3,
+      "kind": "gulf"
+    }
+  ]
+}

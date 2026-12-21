@@ -1,0 +1,8496 @@
+[
+{
+"code": "AD",
+"a3": "AND",
+"name": {
+"en": "Andorra",
+"sv": "Andorra"
+},
+"official": {
+"en": "Principality of Andorra",
+"sv": "Furstendömet Andorra"
+},
+"capital": {
+"en": "Andorra la Vella",
+"sv": "Andorra la Vella"
+},
+"continent": "Europe",
+"subregion": "Southern Europe",
+"regions": [
+"Iberia"
+],
+"pop": 77142,
+"areaKm2": 468,
+"borders": [
+"ES",
+"FR"
+],
+"landlocked": true,
+"independent": true,
+"lat": 42.55,
+"lon": 1.54,
+"bbox": [
+1.42,
+42.43,
+1.74,
+42.64
+],
+"fame": 3,
+"capLat": 42.5,
+"capLon": 1.516
+},
+{
+"code": "AE",
+"a3": "ARE",
+"name": {
+"en": "United Arab Emirates",
+"sv": "Förenade Arabemiraten"
+},
+"official": {
+"en": "United Arab Emirates",
+"sv": "Förenade Arabemiraten"
+},
+"capital": {
+"en": "Abu Dhabi",
+"sv": "Abu Dhabi"
+},
+"continent": "Asia",
+"subregion": "Western Asia",
+"regions": [
+"Middle East"
+],
+"pop": 9770529,
+"areaKm2": 83600,
+"borders": [
+"OM",
+"SA"
+],
+"landlocked": false,
+"independent": true,
+"lat": 23.47,
+"lon": 54.55,
+"bbox": [
+51.57,
+22.62,
+56.39,
+26.07
+],
+"fame": 2,
+"capLat": 24.467,
+"capLon": 54.367
+},
+{
+"code": "AF",
+"a3": "AFG",
+"name": {
+"en": "Afghanistan",
+"sv": "Afghanistan"
+},
+"official": {
+"en": "Islamic Republic of Afghanistan",
+"sv": "Islamiska republiken Afghanistan"
+},
+"capital": {
+"en": "Kabul",
+"sv": "Kabul"
+},
+"continent": "Asia",
+"subregion": "Southern Asia",
+"regions": [
+"Central Asia"
+],
+"pop": 38041754,
+"areaKm2": 652230,
+"borders": [
+"CN",
+"IR",
+"PK",
+"TJ",
+"TM",
+"UZ"
+],
+"landlocked": true,
+"independent": true,
+"lat": 34.16,
+"lon": 66.5,
+"bbox": [
+60.49,
+29.39,
+74.88,
+38.46
+],
+"fame": 2,
+"capLat": 34.519,
+"capLon": 69.181
+},
+{
+"code": "AG",
+"a3": "ATG",
+"name": {
+"en": "Antigua and Barbuda",
+"sv": "Antigua och Barbuda"
+},
+"official": {
+"en": "Antigua and Barbuda",
+"sv": "Antigua och Barbuda"
+},
+"capital": {
+"en": "Saint John's",
+"sv": "Saint John's"
+},
+"continent": "North America",
+"subregion": "Caribbean",
+"regions": [
+"Caribbean"
+],
+"pop": 97118,
+"areaKm2": 442,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": 17.35,
+"lon": -61.79,
+"bbox": [
+-61.89,
+17.0,
+-61.69,
+17.7
+],
+"fame": 3,
+"capLat": 17.118,
+"capLon": -61.85
+},
+{
+"code": "AL",
+"a3": "ALB",
+"name": {
+"en": "Albania",
+"sv": "Albanien"
+},
+"official": {
+"en": "Republic of Albania",
+"sv": "Republiken Albanien"
+},
+"capital": {
+"en": "Tirana",
+"sv": "Tirana"
+},
+"continent": "Europe",
+"subregion": "Southern Europe",
+"regions": [
+"Balkans",
+"Mediterranean"
+],
+"pop": 2854191,
+"areaKm2": 28748,
+"borders": [
+"GR",
+"ME",
+"MK",
+"XK"
+],
+"landlocked": false,
+"independent": true,
+"lat": 40.65,
+"lon": 20.11,
+"bbox": [
+19.28,
+39.65,
+21.03,
+42.65
+],
+"fame": 3,
+"capLat": 41.328,
+"capLon": 19.819
+},
+{
+"code": "AM",
+"a3": "ARM",
+"name": {
+"en": "Armenia",
+"sv": "Armenien"
+},
+"official": {
+"en": "Republic of Armenia",
+"sv": "Republiken Armenien"
+},
+"capital": {
+"en": "Yerevan",
+"sv": "Jerevan"
+},
+"continent": "Asia",
+"subregion": "Western Asia",
+"regions": [],
+"pop": 2957731,
+"areaKm2": 29743,
+"borders": [
+"AZ",
+"GE",
+"IR",
+"TR"
+],
+"landlocked": true,
+"independent": true,
+"lat": 40.46,
+"lon": 44.8,
+"bbox": [
+43.44,
+38.87,
+46.58,
+41.28
+],
+"fame": 3,
+"capLat": 40.183,
+"capLon": 44.512
+},
+{
+"code": "AO",
+"a3": "AGO",
+"name": {
+"en": "Angola",
+"sv": "Angola"
+},
+"official": {
+"en": "Republic of Angola",
+"sv": "Republiken Angola"
+},
+"capital": {
+"en": "Luanda",
+"sv": "Luanda"
+},
+"continent": "Africa",
+"subregion": "Middle Africa",
+"regions": [],
+"pop": 31825295,
+"areaKm2": 1246700,
+"borders": [
+"CD",
+"CG",
+"NA",
+"ZM"
+],
+"landlocked": false,
+"independent": true,
+"lat": -12.18,
+"lon": 17.98,
+"bbox": [
+11.74,
+-18.02,
+24.05,
+-5.86
+],
+"fame": 2,
+"capLat": -8.836,
+"capLon": 13.232
+},
+{
+"code": "AQ",
+"a3": "ATA",
+"name": {
+"en": "Antarctica",
+"sv": "Antarktis"
+},
+"official": {
+"en": "Antarctica",
+"sv": "Antarktis"
+},
+"capital": null,
+"continent": "Antarctica",
+"subregion": "Antarctica",
+"regions": [],
+"pop": 4490,
+"areaKm2": 14000000,
+"borders": [],
+"landlocked": false,
+"independent": false,
+"lat": -79.84,
+"lon": 35.89,
+"bbox": [
+-180,
+-90.0,
+180,
+-63.23
+],
+"fame": 2
+},
+{
+"code": "AR",
+"a3": "ARG",
+"name": {
+"en": "Argentina",
+"sv": "Argentina"
+},
+"official": {
+"en": "Argentine Republic",
+"sv": "Republiken Argentina"
+},
+"capital": {
+"en": "Buenos Aires",
+"sv": "Buenos Aires"
+},
+"continent": "South America",
+"subregion": "South America",
+"regions": [],
+"pop": 44938712,
+"areaKm2": 2780400,
+"borders": [
+"BO",
+"BR",
+"CL",
+"PY",
+"UY"
+],
+"landlocked": false,
+"independent": true,
+"lat": -33.5,
+"lon": -64.17,
+"bbox": [
+-73.58,
+-52.36,
+-53.67,
+-21.8
+],
+"fame": 1,
+"capLat": -34.601,
+"capLon": -58.399
+},
+{
+"code": "AT",
+"a3": "AUT",
+"name": {
+"en": "Austria",
+"sv": "Österrike"
+},
+"official": {
+"en": "Republic of Austria",
+"sv": "Republiken Österrike"
+},
+"capital": {
+"en": "Vienna",
+"sv": "Wien"
+},
+"continent": "Europe",
+"subregion": "Western Europe",
+"regions": [
+"EU",
+"Alps"
+],
+"pop": 8877067,
+"areaKm2": 83871,
+"borders": [
+"CH",
+"CZ",
+"DE",
+"HU",
+"IT",
+"LI",
+"SI",
+"SK"
+],
+"landlocked": true,
+"independent": true,
+"lat": 47.52,
+"lon": 14.13,
+"bbox": [
+9.52,
+46.41,
+17.15,
+49.0
+],
+"fame": 1,
+"capLat": 48.202,
+"capLon": 16.365
+},
+{
+"code": "AU",
+"a3": "AUS",
+"name": {
+"en": "Australia",
+"sv": "Australien"
+},
+"official": {
+"en": "Commonwealth of Australia",
+"sv": "Australiska statsförbundet"
+},
+"capital": {
+"en": "Canberra",
+"sv": "Canberra"
+},
+"continent": "Oceania",
+"subregion": "Australia and New Zealand",
+"regions": [],
+"pop": 25364307,
+"areaKm2": 7692024,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": -24.13,
+"lon": 134.05,
+"bbox": [
+113.18,
+-39.15,
+153.62,
+-10.71
+],
+"fame": 1,
+"capLat": -35.283,
+"capLon": 149.129
+},
+{
+"code": "AW",
+"a3": "ABW",
+"name": {
+"en": "Aruba",
+"sv": "Aruba"
+},
+"official": {
+"en": "Aruba",
+"sv": "Aruba"
+},
+"capital": {
+"en": "Oranjestad",
+"sv": "Oranjestad"
+},
+"continent": "North America",
+"subregion": "Caribbean",
+"regions": [],
+"pop": 106314,
+"areaKm2": 180,
+"borders": [],
+"landlocked": false,
+"independent": false,
+"lat": 12.52,
+"lon": -69.97,
+"bbox": [
+-70.07,
+12.44,
+-69.9,
+12.6
+],
+"fame": 3,
+"capLat": 12.53,
+"capLon": -70.029
+},
+{
+"code": "AX",
+"a3": "ALA",
+"name": {
+"en": "Åland",
+"sv": "Åland"
+},
+"official": {
+"en": "Åland Islands",
+"sv": "Åland"
+},
+"capital": {
+"en": "Mariehamn",
+"sv": "Mariehamn"
+},
+"continent": "Europe",
+"subregion": "Northern Europe",
+"regions": [],
+"pop": 29884,
+"areaKm2": 1580,
+"borders": [],
+"landlocked": false,
+"independent": false,
+"lat": 60.16,
+"lon": 19.87,
+"bbox": [
+19.52,
+60.08,
+20.26,
+60.41
+],
+"fame": 3,
+"capLat": 60.097,
+"capLon": 19.949
+},
+{
+"code": "AZ",
+"a3": "AZE",
+"name": {
+"en": "Azerbaijan",
+"sv": "Azerbajdzjan"
+},
+"official": {
+"en": "Republic of Azerbaijan",
+"sv": "Republiken Azerbajdzjan"
+},
+"capital": {
+"en": "Baku",
+"sv": "Baku"
+},
+"continent": "Asia",
+"subregion": "Western Asia",
+"regions": [],
+"pop": 10023318,
+"areaKm2": 86600,
+"borders": [
+"AM",
+"GE",
+"IR",
+"RU",
+"TR"
+],
+"landlocked": true,
+"independent": true,
+"lat": 40.4,
+"lon": 47.21,
+"bbox": [
+45.0,
+38.4,
+50.37,
+41.89
+],
+"fame": 2,
+"capLat": 40.397,
+"capLon": 49.86
+},
+{
+"code": "BA",
+"a3": "BIH",
+"name": {
+"en": "Bosnia and Herzegovina",
+"sv": "Bosnien och Hercegovina"
+},
+"official": {
+"en": "Bosnia and Herzegovina",
+"sv": "Bosnien och Hercegovina"
+},
+"capital": {
+"en": "Sarajevo",
+"sv": "Sarajevo"
+},
+"continent": "Europe",
+"subregion": "Southern Europe",
+"regions": [
+"Balkans",
+"Mediterranean"
+],
+"pop": 3301000,
+"areaKm2": 51209,
+"borders": [
+"HR",
+"ME",
+"RS"
+],
+"landlocked": false,
+"independent": true,
+"lat": 44.09,
+"lon": 18.07,
+"bbox": [
+15.74,
+42.56,
+19.58,
+45.28
+],
+"fame": 3,
+"capLat": 43.85,
+"capLon": 18.383
+},
+{
+"code": "BB",
+"a3": "BRB",
+"name": {
+"en": "Barbados",
+"sv": "Barbados"
+},
+"official": {
+"en": "Barbados",
+"sv": "Barbados"
+},
+"capital": {
+"en": "Bridgetown",
+"sv": "Bridgetown"
+},
+"continent": "North America",
+"subregion": "Caribbean",
+"regions": [
+"Caribbean"
+],
+"pop": 287025,
+"areaKm2": 430,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": 13.16,
+"lon": -59.57,
+"bbox": [
+-59.65,
+13.06,
+-59.43,
+13.32
+],
+"fame": 3,
+"capLat": 13.102,
+"capLon": -59.617
+},
+{
+"code": "BD",
+"a3": "BGD",
+"name": {
+"en": "Bangladesh",
+"sv": "Bangladesh"
+},
+"official": {
+"en": "People's Republic of Bangladesh",
+"sv": "Folkrepubliken Bangladesh"
+},
+"capital": {
+"en": "Dhaka",
+"sv": "Dhaka"
+},
+"continent": "Asia",
+"subregion": "Southern Asia",
+"regions": [],
+"pop": 163046161,
+"areaKm2": 147570,
+"borders": [
+"IN",
+"MM"
+],
+"landlocked": false,
+"independent": true,
+"lat": 24.21,
+"lon": 89.68,
+"bbox": [
+88.02,
+20.79,
+92.63,
+26.57
+],
+"fame": 1,
+"capLat": 23.725,
+"capLon": 90.407
+},
+{
+"code": "BE",
+"a3": "BEL",
+"name": {
+"en": "Belgium",
+"sv": "Belgien"
+},
+"official": {
+"en": "Kingdom of Belgium",
+"sv": "Konungariket Belgien"
+},
+"capital": {
+"en": "Brussels",
+"sv": "Bryssel"
+},
+"continent": "Europe",
+"subregion": "Western Europe",
+"regions": [
+"EU",
+"Benelux"
+],
+"pop": 11484055,
+"areaKm2": 30528,
+"borders": [
+"DE",
+"FR",
+"LU",
+"NL"
+],
+"landlocked": false,
+"independent": true,
+"lat": 50.79,
+"lon": 4.8,
+"bbox": [
+2.52,
+49.51,
+6.36,
+51.49
+],
+"fame": 1,
+"capLat": 50.835,
+"capLon": 4.331
+},
+{
+"code": "BF",
+"a3": "BFA",
+"name": {
+"en": "Burkina Faso",
+"sv": "Burkina Faso"
+},
+"official": {
+"en": "Burkina Faso",
+"sv": "Burkina Faso"
+},
+"capital": {
+"en": "Ouagadougou",
+"sv": "Ouagadougou"
+},
+"continent": "Africa",
+"subregion": "Western Africa",
+"regions": [
+"Sahel"
+],
+"pop": 20321378,
+"areaKm2": 272967,
+"borders": [
+"BJ",
+"CI",
+"GH",
+"ML",
+"NE",
+"TG"
+],
+"landlocked": true,
+"independent": true,
+"lat": 12.67,
+"lon": -1.36,
+"bbox": [
+-5.52,
+9.42,
+2.39,
+15.08
+],
+"fame": 2,
+"capLat": 12.372,
+"capLon": -1.527
+},
+{
+"code": "BG",
+"a3": "BGR",
+"name": {
+"en": "Bulgaria",
+"sv": "Bulgarien"
+},
+"official": {
+"en": "Republic of Bulgaria",
+"sv": "Republiken Bulgarien"
+},
+"capital": {
+"en": "Sofia",
+"sv": "Sofia"
+},
+"continent": "Europe",
+"subregion": "Eastern Europe",
+"regions": [
+"EU",
+"Balkans"
+],
+"pop": 6975761,
+"areaKm2": 110879,
+"borders": [
+"GR",
+"MK",
+"RO",
+"RS",
+"TR"
+],
+"landlocked": false,
+"independent": true,
+"lat": 42.51,
+"lon": 25.16,
+"bbox": [
+22.34,
+41.24,
+28.59,
+44.24
+],
+"fame": 2,
+"capLat": 42.685,
+"capLon": 23.315
+},
+{
+"code": "BH",
+"a3": "BHR",
+"name": {
+"en": "Bahrain",
+"sv": "Bahrain"
+},
+"official": {
+"en": "Kingdom of Bahrain",
+"sv": "Konungariket Bahrain"
+},
+"capital": {
+"en": "Manama",
+"sv": "Manama"
+},
+"continent": "Asia",
+"subregion": "Western Asia",
+"regions": [
+"Middle East"
+],
+"pop": 1641172,
+"areaKm2": 765,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": 26.06,
+"lon": 50.55,
+"bbox": [
+50.45,
+25.81,
+50.62,
+26.25
+],
+"fame": 2,
+"capLat": 26.236,
+"capLon": 50.583
+},
+{
+"code": "BI",
+"a3": "BDI",
+"name": {
+"en": "Burundi",
+"sv": "Burundi"
+},
+"official": {
+"en": "Republic of Burundi",
+"sv": "Republiken Burundi"
+},
+"capital": {
+"en": "Gitega",
+"sv": "Gitega"
+},
+"continent": "Africa",
+"subregion": "Eastern Africa",
+"regions": [],
+"pop": 11530580,
+"areaKm2": 27834,
+"borders": [
+"CD",
+"RW",
+"TZ"
+],
+"landlocked": true,
+"independent": true,
+"lat": -3.33,
+"lon": 29.92,
+"bbox": [
+29.01,
+-4.46,
+30.81,
+-2.31
+],
+"fame": 2,
+"capLat": -3.426,
+"capLon": 29.844
+},
+{
+"code": "BJ",
+"a3": "BEN",
+"name": {
+"en": "Benin",
+"sv": "Benin"
+},
+"official": {
+"en": "Republic of Benin",
+"sv": "Republiken Benin"
+},
+"capital": {
+"en": "Porto-Novo",
+"sv": "Porto-Novo"
+},
+"continent": "Africa",
+"subregion": "Western Africa",
+"regions": [],
+"pop": 11801151,
+"areaKm2": 112622,
+"borders": [
+"BF",
+"NE",
+"NG",
+"TG"
+],
+"landlocked": false,
+"independent": true,
+"lat": 10.32,
+"lon": 2.35,
+"bbox": [
+0.76,
+6.22,
+3.83,
+12.38
+],
+"fame": 2,
+"capLat": 6.483,
+"capLon": 2.617
+},
+{
+"code": "BN",
+"a3": "BRN",
+"name": {
+"en": "Brunei",
+"sv": "Brunei"
+},
+"official": {
+"en": "Nation of Brunei, Abode of Peace",
+"sv": "Brunei Darussalam"
+},
+"capital": {
+"en": "Bandar Seri Begawan",
+"sv": "Bandar Seri Begawan"
+},
+"continent": "Asia",
+"subregion": "South-Eastern Asia",
+"regions": [
+"Southeast Asia"
+],
+"pop": 433285,
+"areaKm2": 5765,
+"borders": [
+"MY"
+],
+"landlocked": false,
+"independent": true,
+"lat": 4.45,
+"lon": 114.55,
+"bbox": [
+114.06,
+4.02,
+115.33,
+5.02
+],
+"fame": 3,
+"capLat": 4.883,
+"capLon": 114.933
+},
+{
+"code": "BO",
+"a3": "BOL",
+"name": {
+"en": "Bolivia",
+"sv": "Bolivia"
+},
+"official": {
+"en": "Plurinational State of Bolivia",
+"sv": "Mångnationella staten Bolivia"
+},
+"capital": {
+"en": "Sucre",
+"sv": "Sucre"
+},
+"continent": "South America",
+"subregion": "South America",
+"regions": [],
+"pop": 11513100,
+"areaKm2": 1098581,
+"borders": [
+"AR",
+"BR",
+"CL",
+"PE",
+"PY"
+],
+"landlocked": true,
+"independent": true,
+"lat": -16.67,
+"lon": -64.59,
+"bbox": [
+-69.65,
+-22.89,
+-57.5,
+-9.71
+],
+"fame": 2,
+"capLat": -19.041,
+"capLon": -65.26
+},
+{
+"code": "BR",
+"a3": "BRA",
+"name": {
+"en": "Brazil",
+"sv": "Brasilien"
+},
+"official": {
+"en": "Federative Republic of Brazil",
+"sv": "Förbundsrepubliken Brasilien"
+},
+"capital": {
+"en": "Brasília",
+"sv": "Brasília"
+},
+"continent": "South America",
+"subregion": "South America",
+"regions": [],
+"pop": 211049527,
+"areaKm2": 8515767,
+"borders": [
+"AR",
+"BO",
+"CO",
+"GY",
+"PE",
+"PY",
+"SR",
+"UY",
+"VE"
+],
+"landlocked": false,
+"independent": true,
+"lat": -12.1,
+"lon": -49.56,
+"bbox": [
+-74.0,
+-33.74,
+-34.81,
+5.26
+],
+"fame": 1,
+"capLat": -15.781,
+"capLon": -47.918
+},
+{
+"code": "BS",
+"a3": "BHS",
+"name": {
+"en": "The Bahamas",
+"sv": "Bahamas"
+},
+"official": {
+"en": "Commonwealth of the Bahamas",
+"sv": "Samväldet Bahamas"
+},
+"capital": {
+"en": "Nassau",
+"sv": "Nassau"
+},
+"continent": "North America",
+"subregion": "Caribbean",
+"regions": [
+"Caribbean"
+],
+"pop": 389482,
+"areaKm2": 13943,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": 26.4,
+"lon": -77.15,
+"bbox": [
+-78.99,
+20.94,
+-73.01,
+26.94
+],
+"fame": 2,
+"capLat": 25.083,
+"capLon": -77.35
+},
+{
+"code": "BT",
+"a3": "BTN",
+"name": {
+"en": "Bhutan",
+"sv": "Bhutan"
+},
+"official": {
+"en": "Kingdom of Bhutan",
+"sv": "Konungariket Bhutan"
+},
+"capital": {
+"en": "Thimphu",
+"sv": "Thimphu"
+},
+"continent": "Asia",
+"subregion": "Southern Asia",
+"regions": [],
+"pop": 763092,
+"areaKm2": 38394,
+"borders": [
+"CN",
+"IN"
+],
+"landlocked": true,
+"independent": true,
+"lat": 27.54,
+"lon": 90.04,
+"bbox": [
+88.74,
+26.7,
+92.08,
+28.31
+],
+"fame": 3,
+"capLat": 27.473,
+"capLon": 89.639
+},
+{
+"code": "BW",
+"a3": "BWA",
+"name": {
+"en": "Botswana",
+"sv": "Botswana"
+},
+"official": {
+"en": "Republic of Botswana",
+"sv": "Republiken Botswana"
+},
+"capital": {
+"en": "Gaborone",
+"sv": "Gaborone"
+},
+"continent": "Africa",
+"subregion": "Southern Africa",
+"regions": [],
+"pop": 2303697,
+"areaKm2": 582000,
+"borders": [
+"NA",
+"ZA",
+"ZM",
+"ZW"
+],
+"landlocked": true,
+"independent": true,
+"lat": -22.1,
+"lon": 24.18,
+"bbox": [
+19.98,
+-26.85,
+29.36,
+-17.79
+],
+"fame": 2,
+"capLat": -24.646,
+"capLon": 25.912
+},
+{
+"code": "BY",
+"a3": "BLR",
+"name": {
+"en": "Belarus",
+"sv": "Belarus"
+},
+"official": {
+"en": "Republic of Belarus",
+"sv": "Republiken Vitryssland"
+},
+"capital": {
+"en": "Minsk",
+"sv": "Minsk"
+},
+"continent": "Europe",
+"subregion": "Eastern Europe",
+"regions": [],
+"pop": 9466856,
+"areaKm2": 207600,
+"borders": [
+"LT",
+"LV",
+"PL",
+"RU",
+"UA"
+],
+"landlocked": true,
+"independent": true,
+"lat": 53.82,
+"lon": 28.42,
+"bbox": [
+23.18,
+51.27,
+32.71,
+56.15
+],
+"fame": 2,
+"capLat": 53.902,
+"capLon": 27.565
+},
+{
+"code": "BZ",
+"a3": "BLZ",
+"name": {
+"en": "Belize",
+"sv": "Belize"
+},
+"official": {
+"en": "Belize",
+"sv": "Belize"
+},
+"capital": {
+"en": "Belmopan",
+"sv": "Belmopan"
+},
+"continent": "North America",
+"subregion": "Central America",
+"regions": [
+"Central America"
+],
+"pop": 390353,
+"areaKm2": 22966,
+"borders": [
+"GT",
+"MX"
+],
+"landlocked": false,
+"independent": true,
+"lat": 17.2,
+"lon": -88.71,
+"bbox": [
+-89.23,
+15.89,
+-88.09,
+18.48
+],
+"fame": 3,
+"capLat": 17.252,
+"capLon": -88.767
+},
+{
+"code": "CA",
+"a3": "CAN",
+"name": {
+"en": "Canada",
+"sv": "Kanada"
+},
+"official": {
+"en": "Canada",
+"sv": "Kanada"
+},
+"capital": {
+"en": "Ottawa",
+"sv": "Ottawa"
+},
+"continent": "North America",
+"subregion": "Northern America",
+"regions": [
+"Arctic"
+],
+"pop": 37589262,
+"areaKm2": 9984670,
+"borders": [
+"US"
+],
+"landlocked": false,
+"independent": true,
+"lat": 60.32,
+"lon": -101.91,
+"bbox": [
+-141.0,
+41.67,
+-55.67,
+73.85
+],
+"fame": 1,
+"capLat": 45.419,
+"capLon": -75.702
+},
+{
+"code": "CD",
+"a3": "COD",
+"name": {
+"en": "Democratic Republic of the Congo",
+"sv": "Kongo-Kinshasa"
+},
+"official": {
+"en": "Democratic Republic of the Congo",
+"sv": "Demokratiska republiken Kongo"
+},
+"capital": {
+"en": "Kinshasa",
+"sv": "Kinshasa"
+},
+"continent": "Africa",
+"subregion": "Middle Africa",
+"regions": [],
+"pop": 86790567,
+"areaKm2": 2344858,
+"borders": [
+"AO",
+"BI",
+"CF",
+"CG",
+"RW",
+"SS",
+"TZ",
+"UG",
+"ZM"
+],
+"landlocked": false,
+"independent": true,
+"lat": -1.86,
+"lon": 23.46,
+"bbox": [
+12.21,
+-13.45,
+31.27,
+5.31
+],
+"fame": 1,
+"capLat": -4.328,
+"capLon": 15.313
+},
+{
+"code": "CF",
+"a3": "CAF",
+"name": {
+"en": "Central African Republic",
+"sv": "Centralafrikanska republiken"
+},
+"official": {
+"en": "Central African Republic",
+"sv": "Centralafrikanska republiken"
+},
+"capital": {
+"en": "Bangui",
+"sv": "Bangui"
+},
+"continent": "Africa",
+"subregion": "Middle Africa",
+"regions": [],
+"pop": 4745185,
+"areaKm2": 622984,
+"borders": [
+"CD",
+"CG",
+"CM",
+"SD",
+"SS",
+"TD"
+],
+"landlocked": true,
+"independent": true,
+"lat": 6.99,
+"lon": 20.91,
+"bbox": [
+14.43,
+2.27,
+27.4,
+11.0
+],
+"fame": 2,
+"capLat": 4.367,
+"capLon": 18.558
+},
+{
+"code": "CG",
+"a3": "COG",
+"name": {
+"en": "Republic of the Congo",
+"sv": "Kongo-Brazzaville"
+},
+"official": {
+"en": "Republic of the Congo",
+"sv": "Republiken Kongo"
+},
+"capital": {
+"en": "Brazzaville",
+"sv": "Brazzaville"
+},
+"continent": "Africa",
+"subregion": "Middle Africa",
+"regions": [],
+"pop": 5380508,
+"areaKm2": 342000,
+"borders": [
+"AO",
+"CD",
+"CF",
+"CM",
+"GA"
+],
+"landlocked": false,
+"independent": true,
+"lat": 0.14,
+"lon": 15.9,
+"bbox": [
+11.13,
+-5.0,
+18.62,
+3.69
+],
+"fame": 2,
+"capLat": -4.257,
+"capLon": 15.283
+},
+{
+"code": "CH",
+"a3": "CHE",
+"name": {
+"en": "Switzerland",
+"sv": "Schweiz"
+},
+"official": {
+"en": "Swiss Confederation",
+"sv": "Schweiziska edsförbundet"
+},
+"capital": {
+"en": "Bern",
+"sv": "Bern"
+},
+"continent": "Europe",
+"subregion": "Western Europe",
+"regions": [
+"Alps"
+],
+"pop": 8574832,
+"areaKm2": 41284,
+"borders": [
+"AT",
+"DE",
+"FR",
+"IT",
+"LI"
+],
+"landlocked": true,
+"independent": true,
+"lat": 46.72,
+"lon": 7.46,
+"bbox": [
+5.97,
+45.83,
+10.45,
+47.78
+],
+"fame": 1,
+"capLat": 46.917,
+"capLon": 7.467
+},
+{
+"code": "CI",
+"a3": "CIV",
+"name": {
+"en": "Ivory Coast",
+"sv": "Elfenbenskusten"
+},
+"official": {
+"en": "Republic of Côte d'Ivoire",
+"sv": "Republiken Elfenbenskusten"
+},
+"capital": {
+"en": "Yamoussoukro",
+"sv": "Yamoussoukro"
+},
+"continent": "Africa",
+"subregion": "Western Africa",
+"regions": [],
+"pop": 25716544,
+"areaKm2": 322463,
+"borders": [
+"BF",
+"GH",
+"GN",
+"LR",
+"ML"
+],
+"landlocked": false,
+"independent": true,
+"lat": 7.49,
+"lon": -5.57,
+"bbox": [
+-8.59,
+4.35,
+-2.51,
+10.72
+],
+"fame": 2,
+"capLat": 6.818,
+"capLon": -5.276
+},
+{
+"code": "CL",
+"a3": "CHL",
+"name": {
+"en": "Chile",
+"sv": "Chile"
+},
+"official": {
+"en": "Republic of Chile",
+"sv": "Republiken Chile"
+},
+"capital": {
+"en": "Santiago",
+"sv": "Santiago de Chile"
+},
+"continent": "South America",
+"subregion": "South America",
+"regions": [],
+"pop": 18952038,
+"areaKm2": 756102,
+"borders": [
+"AR",
+"BO",
+"PE"
+],
+"landlocked": false,
+"independent": true,
+"lat": -38.15,
+"lon": -72.32,
+"bbox": [
+-75.71,
+-53.88,
+-67.01,
+-17.51
+],
+"fame": 1,
+"capLat": -33.448,
+"capLon": -70.669
+},
+{
+"code": "CM",
+"a3": "CMR",
+"name": {
+"en": "Cameroon",
+"sv": "Kamerun"
+},
+"official": {
+"en": "Republic of Cameroon",
+"sv": "Republiken Kamerun"
+},
+"capital": {
+"en": "Yaoundé",
+"sv": "Yaoundé"
+},
+"continent": "Africa",
+"subregion": "Middle Africa",
+"regions": [],
+"pop": 25876380,
+"areaKm2": 475442,
+"borders": [
+"CF",
+"CG",
+"GA",
+"GQ",
+"NG",
+"TD"
+],
+"landlocked": false,
+"independent": true,
+"lat": 4.59,
+"lon": 12.47,
+"bbox": [
+8.53,
+1.68,
+16.18,
+13.08
+],
+"fame": 2,
+"capLat": 3.869,
+"capLon": 11.515
+},
+{
+"code": "CN",
+"a3": "CHN",
+"name": {
+"en": "China",
+"sv": "Kina"
+},
+"official": {
+"en": "People's Republic of China",
+"sv": "Folkrepubliken Kina"
+},
+"capital": {
+"en": "Beijing",
+"sv": "Peking"
+},
+"continent": "Asia",
+"subregion": "Eastern Asia",
+"regions": [],
+"pop": 1397715000,
+"areaKm2": 9706961,
+"borders": [
+"AF",
+"BT",
+"HK",
+"IN",
+"KG",
+"KP",
+"KZ",
+"LA",
+"MM",
+"MN",
+"MO",
+"NP",
+"PK",
+"RU",
+"TJ",
+"VN"
+],
+"landlocked": false,
+"independent": true,
+"lat": 32.5,
+"lon": 106.34,
+"bbox": [
+73.61,
+20.26,
+134.75,
+53.56
+],
+"fame": 1,
+"capLat": 39.931,
+"capLon": 116.386
+},
+{
+"code": "CO",
+"a3": "COL",
+"name": {
+"en": "Colombia",
+"sv": "Colombia"
+},
+"official": {
+"en": "Republic of Colombia",
+"sv": "Republiken Colombia"
+},
+"capital": {
+"en": "Bogotá",
+"sv": "Bogotá"
+},
+"continent": "South America",
+"subregion": "South America",
+"regions": [],
+"pop": 50339443,
+"areaKm2": 1141748,
+"borders": [
+"BR",
+"EC",
+"PA",
+"PE",
+"VE"
+],
+"landlocked": false,
+"independent": true,
+"lat": 3.37,
+"lon": -73.17,
+"bbox": [
+-79.03,
+-4.24,
+-66.88,
+12.43
+],
+"fame": 1,
+"capLat": 4.598,
+"capLon": -74.085
+},
+{
+"code": "CR",
+"a3": "CRI",
+"name": {
+"en": "Costa Rica",
+"sv": "Costa Rica"
+},
+"official": {
+"en": "Republic of Costa Rica",
+"sv": "Republiken Costa Rica"
+},
+"capital": {
+"en": "San José",
+"sv": "San José"
+},
+"continent": "North America",
+"subregion": "Central America",
+"regions": [
+"Central America"
+],
+"pop": 5047561,
+"areaKm2": 51100,
+"borders": [
+"NI",
+"PA"
+],
+"landlocked": false,
+"independent": true,
+"lat": 10.07,
+"lon": -84.08,
+"bbox": [
+-85.91,
+8.07,
+-82.56,
+11.19
+],
+"fame": 3,
+"capLat": 9.937,
+"capLon": -84.086
+},
+{
+"code": "CU",
+"a3": "CUB",
+"name": {
+"en": "Cuba",
+"sv": "Kuba"
+},
+"official": {
+"en": "Republic of Cuba",
+"sv": "Republiken Kuba"
+},
+"capital": {
+"en": "Havana",
+"sv": "Havanna"
+},
+"continent": "North America",
+"subregion": "Caribbean",
+"regions": [
+"Caribbean"
+],
+"pop": 11333483,
+"areaKm2": 109884,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": 21.33,
+"lon": -77.98,
+"bbox": [
+-84.89,
+19.86,
+-74.14,
+23.19
+],
+"fame": 1,
+"capLat": 23.134,
+"capLon": -82.366
+},
+{
+"code": "CV",
+"a3": "CPV",
+"name": {
+"en": "Cape Verde",
+"sv": "Kap Verde"
+},
+"official": {
+"en": "Republic of Cabo Verde",
+"sv": "Republiken Kap Verde"
+},
+"capital": {
+"en": "Praia",
+"sv": "Praia"
+},
+"continent": "Africa",
+"subregion": "Western Africa",
+"regions": [],
+"pop": 549935,
+"areaKm2": 4033,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": 15.07,
+"lon": -23.64,
+"bbox": [
+-25.34,
+14.82,
+-22.68,
+17.19
+],
+"fame": 2,
+"capLat": 14.917,
+"capLon": -23.517
+},
+{
+"code": "CW",
+"a3": "CUW",
+"name": {
+"en": "Curaçao",
+"sv": "Curaçao"
+},
+"official": {
+"en": "Country of Curaçao",
+"sv": "Curaçao"
+},
+"capital": {
+"en": "Willemstad",
+"sv": "Willemstad"
+},
+"continent": "North America",
+"subregion": "Caribbean",
+"regions": [],
+"pop": 157538,
+"areaKm2": 444,
+"borders": [],
+"landlocked": false,
+"independent": false,
+"lat": 12.15,
+"lon": -68.92,
+"bbox": [
+-69.16,
+12.05,
+-68.75,
+12.38
+],
+"fame": 3,
+"capLat": 12.2,
+"capLon": -69.02
+},
+{
+"code": "CY",
+"a3": "CYP",
+"name": {
+"en": "Cyprus",
+"sv": "Cypern"
+},
+"official": {
+"en": "Republic of Cyprus",
+"sv": "Republiken Cypern"
+},
+"capital": {
+"en": "Nicosia",
+"sv": "Nicosia"
+},
+"continent": "Europe",
+"subregion": "Western Asia",
+"regions": [
+"EU",
+"Mediterranean",
+"Middle East"
+],
+"pop": 1198575,
+"areaKm2": 9251,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": 34.91,
+"lon": 33.08,
+"bbox": [
+32.3,
+34.57,
+34.05,
+35.18
+],
+"fame": 2,
+"capLat": 35.167,
+"capLon": 33.367
+},
+{
+"code": "CZ",
+"a3": "CZE",
+"name": {
+"en": "Czech Republic",
+"sv": "Tjeckien"
+},
+"official": {
+"en": "Czech Republic",
+"sv": "Republiken Tjeckien"
+},
+"capital": {
+"en": "Prague",
+"sv": "Prag"
+},
+"continent": "Europe",
+"subregion": "Eastern Europe",
+"regions": [
+"EU"
+],
+"pop": 10669709,
+"areaKm2": 78865,
+"borders": [
+"AT",
+"DE",
+"PL",
+"SK"
+],
+"landlocked": true,
+"independent": true,
+"lat": 49.88,
+"lon": 15.38,
+"bbox": [
+12.09,
+48.58,
+18.83,
+51.04
+],
+"fame": 2,
+"capLat": 50.085,
+"capLon": 14.464
+},
+{
+"code": "DE",
+"a3": "DEU",
+"name": {
+"en": "Germany",
+"sv": "Tyskland"
+},
+"official": {
+"en": "Federal Republic of Germany",
+"sv": "Förbundsrepubliken Tyskland"
+},
+"capital": {
+"en": "Berlin",
+"sv": "Berlin"
+},
+"continent": "Europe",
+"subregion": "Western Europe",
+"regions": [
+"EU",
+"Alps"
+],
+"pop": 83132799,
+"areaKm2": 357114,
+"borders": [
+"AT",
+"BE",
+"CH",
+"CZ",
+"DK",
+"FR",
+"LU",
+"NL",
+"PL"
+],
+"landlocked": false,
+"independent": true,
+"lat": 50.96,
+"lon": 9.68,
+"bbox": [
+5.87,
+47.28,
+15.02,
+54.9
+],
+"fame": 1,
+"capLat": 52.524,
+"capLon": 13.4
+},
+{
+"code": "DJ",
+"a3": "DJI",
+"name": {
+"en": "Djibouti",
+"sv": "Djibouti"
+},
+"official": {
+"en": "Republic of Djibouti",
+"sv": "Republiken Djibouti"
+},
+"capital": {
+"en": "Djibouti",
+"sv": "Djibouti"
+},
+"continent": "Africa",
+"subregion": "Eastern Africa",
+"regions": [
+"Horn of Africa"
+],
+"pop": 973560,
+"areaKm2": 23200,
+"borders": [
+"ER",
+"ET",
+"SO"
+],
+"landlocked": false,
+"independent": true,
+"lat": 11.98,
+"lon": 42.5,
+"bbox": [
+41.76,
+10.94,
+43.41,
+12.71
+],
+"fame": 3,
+"capLat": 11.595,
+"capLon": 43.148
+},
+{
+"code": "DK",
+"a3": "DNK",
+"name": {
+"en": "Denmark",
+"sv": "Danmark"
+},
+"official": {
+"en": "Kingdom of Denmark",
+"sv": "Konungariket Danmark"
+},
+"capital": {
+"en": "Copenhagen",
+"sv": "Köpenhamn"
+},
+"continent": "Europe",
+"subregion": "Northern Europe",
+"regions": [
+"EU",
+"Nordic",
+"Scandinavia"
+],
+"pop": 5818553,
+"areaKm2": 43094,
+"borders": [
+"DE"
+],
+"landlocked": false,
+"independent": true,
+"lat": 55.97,
+"lon": 9.02,
+"bbox": [
+8.12,
+54.77,
+12.61,
+57.74
+],
+"fame": 1,
+"capLat": 55.681,
+"capLon": 12.562
+},
+{
+"code": "DM",
+"a3": "DMA",
+"name": {
+"en": "Dominica",
+"sv": "Dominica"
+},
+"official": {
+"en": "Commonwealth of Dominica",
+"sv": "Samväldet Dominica"
+},
+"capital": {
+"en": "Roseau",
+"sv": "Roseau"
+},
+"continent": "North America",
+"subregion": "Caribbean",
+"regions": [
+"Caribbean"
+],
+"pop": 71808,
+"areaKm2": 751,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": 15.46,
+"lon": -61.34,
+"bbox": [
+-61.48,
+15.23,
+-61.25,
+15.6
+],
+"fame": 3,
+"capLat": 15.301,
+"capLon": -61.387
+},
+{
+"code": "DO",
+"a3": "DOM",
+"name": {
+"en": "Dominican Republic",
+"sv": "Dominikanska republiken"
+},
+"official": {
+"en": "Dominican Republic",
+"sv": "Dominikanska republiken"
+},
+"capital": {
+"en": "Santo Domingo",
+"sv": "Santo Domingo"
+},
+"continent": "North America",
+"subregion": "Caribbean",
+"regions": [
+"Caribbean"
+],
+"pop": 10738958,
+"areaKm2": 48671,
+"borders": [
+"HT"
+],
+"landlocked": false,
+"independent": true,
+"lat": 19.1,
+"lon": -70.65,
+"bbox": [
+-72.0,
+17.64,
+-68.34,
+19.91
+],
+"fame": 2,
+"capLat": 18.472,
+"capLon": -69.902
+},
+{
+"code": "DZ",
+"a3": "DZA",
+"name": {
+"en": "Algeria",
+"sv": "Algeriet"
+},
+"official": {
+"en": "People's Democratic Republic of Algeria",
+"sv": "Demokratiska folkrepubliken Algeriet"
+},
+"capital": {
+"en": "Algiers",
+"sv": "Alger"
+},
+"continent": "Africa",
+"subregion": "Northern Africa",
+"regions": [
+"Mediterranean"
+],
+"pop": 43053054,
+"areaKm2": 2381741,
+"borders": [
+"EH",
+"LY",
+"MA",
+"ML",
+"MR",
+"NE",
+"TN"
+],
+"landlocked": false,
+"independent": true,
+"lat": 27.4,
+"lon": 2.81,
+"bbox": [
+-8.68,
+18.99,
+11.97,
+37.09
+],
+"fame": 2,
+"capLat": 36.765,
+"capLon": 3.049
+},
+{
+"code": "EC",
+"a3": "ECU",
+"name": {
+"en": "Ecuador",
+"sv": "Ecuador"
+},
+"official": {
+"en": "Republic of Ecuador",
+"sv": "Republiken Ecuador"
+},
+"capital": {
+"en": "Quito",
+"sv": "Quito"
+},
+"continent": "South America",
+"subregion": "South America",
+"regions": [],
+"pop": 17373662,
+"areaKm2": 276841,
+"borders": [
+"CO",
+"PE"
+],
+"landlocked": false,
+"independent": true,
+"lat": -1.26,
+"lon": -78.19,
+"bbox": [
+-80.96,
+-4.99,
+-75.25,
+1.46
+],
+"fame": 2,
+"capLat": -0.213,
+"capLon": -78.502
+},
+{
+"code": "EE",
+"a3": "EST",
+"name": {
+"en": "Estonia",
+"sv": "Estland"
+},
+"official": {
+"en": "Republic of Estonia",
+"sv": "Republiken Estland"
+},
+"capital": {
+"en": "Tallinn",
+"sv": "Tallinn"
+},
+"continent": "Europe",
+"subregion": "Northern Europe",
+"regions": [
+"EU",
+"Baltics"
+],
+"pop": 1326590,
+"areaKm2": 45227,
+"borders": [
+"LV",
+"RU"
+],
+"landlocked": false,
+"independent": true,
+"lat": 58.72,
+"lon": 25.87,
+"bbox": [
+23.43,
+57.53,
+28.15,
+59.63
+],
+"fame": 2,
+"capLat": 59.434,
+"capLon": 24.728
+},
+{
+"code": "EG",
+"a3": "EGY",
+"name": {
+"en": "Egypt",
+"sv": "Egypten"
+},
+"official": {
+"en": "Arab Republic of Egypt",
+"sv": "Arabrepubliken Egypten"
+},
+"capital": {
+"en": "Cairo",
+"sv": "Kairo"
+},
+"continent": "Africa",
+"subregion": "Northern Africa",
+"regions": [
+"Mediterranean",
+"Middle East"
+],
+"pop": 100388073,
+"areaKm2": 1002450,
+"borders": [
+"IL",
+"LY",
+"PS",
+"SD"
+],
+"landlocked": false,
+"independent": true,
+"lat": 26.19,
+"lon": 29.45,
+"bbox": [
+24.7,
+21.99,
+36.87,
+31.65
+],
+"fame": 1,
+"capLat": 30.052,
+"capLon": 31.248
+},
+{
+"code": "EH",
+"a3": "ESH",
+"name": {
+"en": "Western Sahara",
+"sv": "Västsahara"
+},
+"official": {
+"en": "Sahrawi Arab Democratic Republic",
+"sv": "Västsahara"
+},
+"capital": {
+"en": "El Aaiún",
+"sv": "El Aaiún"
+},
+"continent": "Africa",
+"subregion": "Northern Africa",
+"regions": [],
+"pop": 603253,
+"areaKm2": 266000,
+"borders": [
+"DZ",
+"MA",
+"MR"
+],
+"landlocked": false,
+"independent": false,
+"lat": 23.97,
+"lon": -12.63,
+"bbox": [
+-17.1,
+20.81,
+-8.68,
+27.66
+],
+"fame": 3
+},
+{
+"code": "ER",
+"a3": "ERI",
+"name": {
+"en": "Eritrea",
+"sv": "Eritrea"
+},
+"official": {
+"en": "State of Eritrea",
+"sv": "Staten Eritrea"
+},
+"capital": {
+"en": "Asmara",
+"sv": "Asmara"
+},
+"continent": "Africa",
+"subregion": "Eastern Africa",
+"regions": [
+"Sahel",
+"Horn of Africa"
+],
+"pop": 6081196,
+"areaKm2": 117600,
+"borders": [
+"DJ",
+"ET",
+"SD"
+],
+"landlocked": false,
+"independent": true,
+"lat": 15.79,
+"lon": 38.29,
+"bbox": [
+36.43,
+12.38,
+43.12,
+18.01
+],
+"fame": 2,
+"capLat": 15.333,
+"capLon": 38.933
+},
+{
+"code": "ES",
+"a3": "ESP",
+"name": {
+"en": "Spain",
+"sv": "Spanien"
+},
+"official": {
+"en": "Kingdom of Spain",
+"sv": "Konungariket Spanien"
+},
+"capital": {
+"en": "Madrid",
+"sv": "Madrid"
+},
+"continent": "Europe",
+"subregion": "Southern Europe",
+"regions": [
+"EU",
+"Iberia",
+"Mediterranean"
+],
+"pop": 47076781,
+"areaKm2": 505992,
+"borders": [
+"AD",
+"FR",
+"MA",
+"PT"
+],
+"landlocked": false,
+"independent": true,
+"lat": 40.09,
+"lon": -3.46,
+"bbox": [
+-9.24,
+36.03,
+3.31,
+43.76
+],
+"fame": 1,
+"capLat": 40.402,
+"capLon": -3.685
+},
+{
+"code": "ET",
+"a3": "ETH",
+"name": {
+"en": "Ethiopia",
+"sv": "Etiopien"
+},
+"official": {
+"en": "Federal Democratic Republic of Ethiopia",
+"sv": "Demokratiska förbundsrepubliken Etiopien"
+},
+"capital": {
+"en": "Addis Ababa",
+"sv": "Addis Abeba"
+},
+"continent": "Africa",
+"subregion": "Eastern Africa",
+"regions": [
+"Horn of Africa"
+],
+"pop": 112078730,
+"areaKm2": 1104300,
+"borders": [
+"DJ",
+"ER",
+"KE",
+"SD",
+"SO",
+"SS"
+],
+"landlocked": true,
+"independent": true,
+"lat": 8.03,
+"lon": 39.09,
+"bbox": [
+33.01,
+3.46,
+47.98,
+14.85
+],
+"fame": 1,
+"capLat": 9.035,
+"capLon": 38.698
+},
+{
+"code": "FI",
+"a3": "FIN",
+"name": {
+"en": "Finland",
+"sv": "Finland"
+},
+"official": {
+"en": "Republic of Finland",
+"sv": "Republiken Finland"
+},
+"capital": {
+"en": "Helsinki",
+"sv": "Helsingfors"
+},
+"continent": "Europe",
+"subregion": "Northern Europe",
+"regions": [
+"EU",
+"Nordic",
+"Arctic"
+],
+"pop": 5520314,
+"areaKm2": 338424,
+"borders": [
+"NO",
+"RU",
+"SE"
+],
+"landlocked": false,
+"independent": true,
+"lat": 63.25,
+"lon": 27.28,
+"bbox": [
+20.62,
+59.82,
+31.54,
+70.06
+],
+"fame": 1,
+"capLat": 60.178,
+"capLon": 24.932
+},
+{
+"code": "FJ",
+"a3": "FJI",
+"name": {
+"en": "Fiji",
+"sv": "Fiji"
+},
+"official": {
+"en": "Republic of Fiji",
+"sv": "Republiken Fiji"
+},
+"capital": {
+"en": "Suva",
+"sv": "Suva"
+},
+"continent": "Oceania",
+"subregion": "Melanesia",
+"regions": [
+"Pacific"
+],
+"pop": 889953,
+"areaKm2": 18272,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": -17.83,
+"lon": 177.98,
+"bbox": [
+177.25,
+-18.26,
+180.0,
+-16.15
+],
+"fame": 3,
+"capLat": -18.133,
+"capLon": 178.442
+},
+{
+"code": "FK",
+"a3": "FLK",
+"name": {
+"en": "Falkland Islands",
+"sv": "Falklandsöarna"
+},
+"official": {
+"en": "Falkland Islands",
+"sv": "Falklandsöarna"
+},
+"capital": {
+"en": "Stanley",
+"sv": "Stanley"
+},
+"continent": "South America",
+"subregion": "South America",
+"regions": [],
+"pop": 3398,
+"areaKm2": 12173,
+"borders": [],
+"landlocked": false,
+"independent": false,
+"lat": -51.61,
+"lon": -58.74,
+"bbox": [
+-60.96,
+-52.31,
+-57.79,
+-51.27
+],
+"fame": 3,
+"capLat": -51.7,
+"capLon": -57.85
+},
+{
+"code": "FM",
+"a3": "FSM",
+"name": {
+"en": "Federated States of Micronesia",
+"sv": "Mikronesiska federationen"
+},
+"official": {
+"en": "Federated States of Micronesia",
+"sv": "Mikronesiska federationen"
+},
+"capital": {
+"en": "Palikir",
+"sv": "Palikir"
+},
+"continent": "Oceania",
+"subregion": "Micronesia",
+"regions": [
+"Pacific"
+],
+"pop": 113815,
+"areaKm2": 702,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": 6.89,
+"lon": 158.23,
+"bbox": [
+138.07,
+6.79,
+158.33,
+9.59
+],
+"fame": 3,
+"capLat": 6.917,
+"capLon": 158.15
+},
+{
+"code": "FR",
+"a3": "FRA",
+"name": {
+"en": "France",
+"sv": "Frankrike"
+},
+"official": {
+"en": "French Republic",
+"sv": "Republiken Frankrike"
+},
+"capital": {
+"en": "Paris",
+"sv": "Paris"
+},
+"continent": "Europe",
+"subregion": "Western Europe",
+"regions": [
+"EU",
+"Alps",
+"Mediterranean"
+],
+"pop": 67059887,
+"areaKm2": 551695,
+"borders": [
+"AD",
+"BE",
+"CH",
+"DE",
+"ES",
+"IT",
+"LU",
+"MC"
+],
+"landlocked": false,
+"independent": true,
+"lat": 46.7,
+"lon": 2.55,
+"bbox": [
+-4.76,
+42.35,
+8.14,
+51.1
+],
+"fame": 1,
+"capLat": 48.869,
+"capLon": 2.331
+},
+{
+"code": "GA",
+"a3": "GAB",
+"name": {
+"en": "Gabon",
+"sv": "Gabon"
+},
+"official": {
+"en": "Gabonese Republic",
+"sv": "Republiken Gabon"
+},
+"capital": {
+"en": "Libreville",
+"sv": "Libreville"
+},
+"continent": "Africa",
+"subregion": "Middle Africa",
+"regions": [],
+"pop": 2172579,
+"areaKm2": 267668,
+"borders": [
+"CG",
+"CM",
+"GQ"
+],
+"landlocked": false,
+"independent": true,
+"lat": -0.44,
+"lon": 11.84,
+"bbox": [
+8.7,
+-3.92,
+14.48,
+2.3
+],
+"fame": 2,
+"capLat": 0.385,
+"capLon": 9.458
+},
+{
+"code": "GB",
+"a3": "GBR",
+"name": {
+"en": "United Kingdom",
+"sv": "Storbritannien"
+},
+"official": {
+"en": "United Kingdom of Great Britain and Northern Ireland",
+"sv": "Förenade konungariket Storbritannien och Nordirland"
+},
+"capital": {
+"en": "London",
+"sv": "London"
+},
+"continent": "Europe",
+"subregion": "Northern Europe",
+"regions": [
+"British Isles"
+],
+"pop": 66834405,
+"areaKm2": 242900,
+"borders": [
+"IE"
+],
+"landlocked": false,
+"independent": true,
+"lat": 54.4,
+"lon": -2.12,
+"bbox": [
+-6.13,
+50.02,
+1.75,
+58.65
+],
+"fame": 1,
+"capLat": 51.502,
+"capLon": -0.119
+},
+{
+"code": "GD",
+"a3": "GRD",
+"name": {
+"en": "Grenada",
+"sv": "Grenada"
+},
+"official": {
+"en": "Grenada",
+"sv": "Grenada"
+},
+"capital": {
+"en": "St. George's",
+"sv": "Saint George's"
+},
+"continent": "North America",
+"subregion": "Caribbean",
+"regions": [
+"Caribbean"
+],
+"pop": 112003,
+"areaKm2": 344,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": 12.11,
+"lon": -61.68,
+"bbox": [
+-61.78,
+12.01,
+-61.61,
+12.24
+],
+"fame": 3,
+"capLat": 12.053,
+"capLon": -61.742
+},
+{
+"code": "GE",
+"a3": "GEO",
+"name": {
+"en": "Georgia",
+"sv": "Georgien"
+},
+"official": {
+"en": "Georgia",
+"sv": "Georgien"
+},
+"capital": {
+"en": "Tbilisi",
+"sv": "Tbilisi"
+},
+"continent": "Asia",
+"subregion": "Western Asia",
+"regions": [],
+"pop": 3720382,
+"areaKm2": 69700,
+"borders": [
+"AM",
+"AZ",
+"RU",
+"TR"
+],
+"landlocked": false,
+"independent": true,
+"lat": 41.87,
+"lon": 43.74,
+"bbox": [
+39.98,
+41.07,
+46.67,
+43.57
+],
+"fame": 3,
+"capLat": 41.727,
+"capLon": 44.789
+},
+{
+"code": "GG",
+"a3": "GGY",
+"name": {
+"en": "Guernsey",
+"sv": "Guernsey"
+},
+"official": {
+"en": "Bailiwick of Guernsey",
+"sv": "Guernsey"
+},
+"capital": {
+"en": "St. Peter Port",
+"sv": "St. Peter Port"
+},
+"continent": "Europe",
+"subregion": "Northern Europe",
+"regions": [],
+"pop": 62792,
+"areaKm2": 78,
+"borders": [],
+"landlocked": false,
+"independent": false,
+"lat": 49.46,
+"lon": -2.56,
+"bbox": [
+-2.64,
+49.43,
+-2.51,
+49.51
+],
+"fame": 3
+},
+{
+"code": "GH",
+"a3": "GHA",
+"name": {
+"en": "Ghana",
+"sv": "Ghana"
+},
+"official": {
+"en": "Republic of Ghana",
+"sv": "Republiken Ghana"
+},
+"capital": {
+"en": "Accra",
+"sv": "Accra"
+},
+"continent": "Africa",
+"subregion": "Western Africa",
+"regions": [],
+"pop": 30417856,
+"areaKm2": 238533,
+"borders": [
+"BF",
+"CI",
+"TG"
+],
+"landlocked": false,
+"independent": true,
+"lat": 7.72,
+"lon": -1.04,
+"bbox": [
+-3.24,
+4.76,
+1.19,
+11.17
+],
+"fame": 2,
+"capLat": 5.552,
+"capLon": -0.219
+},
+{
+"code": "GL",
+"a3": "GRL",
+"name": {
+"en": "Greenland",
+"sv": "Grönland"
+},
+"official": {
+"en": "Greenland",
+"sv": "Grönland"
+},
+"capital": {
+"en": "Nuuk",
+"sv": "Nuuk"
+},
+"continent": "North America",
+"subregion": "Northern America",
+"regions": [
+"Arctic"
+],
+"pop": 56225,
+"areaKm2": 2166086,
+"borders": [],
+"landlocked": false,
+"independent": false,
+"lat": 74.32,
+"lon": -39.34,
+"bbox": [
+-72.82,
+59.82,
+-11.43,
+83.6
+],
+"fame": 2,
+"capLat": 64.198,
+"capLon": -51.733
+},
+{
+"code": "GM",
+"a3": "GMB",
+"name": {
+"en": "The Gambia",
+"sv": "Gambia"
+},
+"official": {
+"en": "Republic of the Gambia",
+"sv": "Republiken Gambia"
+},
+"capital": {
+"en": "Banjul",
+"sv": "Banjul"
+},
+"continent": "Africa",
+"subregion": "Western Africa",
+"regions": [
+"Sahel"
+],
+"pop": 2347706,
+"areaKm2": 10689,
+"borders": [
+"SN"
+],
+"landlocked": false,
+"independent": true,
+"lat": 13.64,
+"lon": -15.0,
+"bbox": [
+-16.82,
+13.06,
+-13.83,
+13.81
+],
+"fame": 3,
+"capLat": 13.454,
+"capLon": -16.592
+},
+{
+"code": "GN",
+"a3": "GIN",
+"name": {
+"en": "Guinea",
+"sv": "Guinea"
+},
+"official": {
+"en": "Republic of Guinea",
+"sv": "Republiken Guinea"
+},
+"capital": {
+"en": "Conakry",
+"sv": "Conakry"
+},
+"continent": "Africa",
+"subregion": "Western Africa",
+"regions": [],
+"pop": 12771246,
+"areaKm2": 245857,
+"borders": [
+"CI",
+"GW",
+"LR",
+"ML",
+"SL",
+"SN"
+],
+"landlocked": false,
+"independent": true,
+"lat": 10.62,
+"lon": -10.02,
+"bbox": [
+-15.05,
+7.22,
+-7.68,
+12.67
+],
+"fame": 2,
+"capLat": 9.533,
+"capLon": -13.682
+},
+{
+"code": "GQ",
+"a3": "GNQ",
+"name": {
+"en": "Equatorial Guinea",
+"sv": "Ekvatorialguinea"
+},
+"official": {
+"en": "Republic of Equatorial Guinea",
+"sv": "Republiken Ekvatorialguinea"
+},
+"capital": {
+"en": "Ciudad de la Paz",
+"sv": "Ciudad de la Paz"
+},
+"continent": "Africa",
+"subregion": "Middle Africa",
+"regions": [],
+"pop": 1355986,
+"areaKm2": 28051,
+"borders": [
+"CM",
+"GA"
+],
+"landlocked": false,
+"independent": true,
+"lat": 2.33,
+"lon": 8.99,
+"bbox": [
+9.39,
+0.96,
+11.34,
+2.3
+],
+"fame": 2,
+"capLat": 3.75,
+"capLon": 8.783
+},
+{
+"code": "GR",
+"a3": "GRC",
+"name": {
+"en": "Greece",
+"sv": "Grekland"
+},
+"official": {
+"en": "Hellenic Republic",
+"sv": "Republiken Grekland"
+},
+"capital": {
+"en": "Athens",
+"sv": "Aten"
+},
+"continent": "Europe",
+"subregion": "Southern Europe",
+"regions": [
+"EU",
+"Balkans",
+"Mediterranean"
+],
+"pop": 10716322,
+"areaKm2": 131990,
+"borders": [
+"AL",
+"BG",
+"MK",
+"TR"
+],
+"landlocked": false,
+"independent": true,
+"lat": 39.49,
+"lon": 21.73,
+"bbox": [
+20.0,
+36.45,
+26.62,
+41.74
+],
+"fame": 1,
+"capLat": 37.985,
+"capLon": 23.731
+},
+{
+"code": "GT",
+"a3": "GTM",
+"name": {
+"en": "Guatemala",
+"sv": "Guatemala"
+},
+"official": {
+"en": "Republic of Guatemala",
+"sv": "Republiken Guatemala"
+},
+"capital": {
+"en": "Guatemala City",
+"sv": "Guatemala City"
+},
+"continent": "North America",
+"subregion": "Central America",
+"regions": [
+"Central America"
+],
+"pop": 16604026,
+"areaKm2": 108889,
+"borders": [
+"BZ",
+"HN",
+"MX",
+"SV"
+],
+"landlocked": false,
+"independent": true,
+"lat": 14.98,
+"lon": -90.5,
+"bbox": [
+-92.24,
+13.74,
+-88.23,
+17.82
+],
+"fame": 2,
+"capLat": 14.623,
+"capLon": -90.529
+},
+{
+"code": "GW",
+"a3": "GNB",
+"name": {
+"en": "Guinea-Bissau",
+"sv": "Guinea-Bissau"
+},
+"official": {
+"en": "Republic of Guinea-Bissau",
+"sv": "Republiken Guinea-Bissau"
+},
+"capital": {
+"en": "Bissau",
+"sv": "Bissau"
+},
+"continent": "Africa",
+"subregion": "Western Africa",
+"regions": [],
+"pop": 1920922,
+"areaKm2": 36125,
+"borders": [
+"GN",
+"SN"
+],
+"landlocked": false,
+"independent": true,
+"lat": 12.16,
+"lon": -14.52,
+"bbox": [
+-16.71,
+10.94,
+-13.67,
+12.68
+],
+"fame": 3,
+"capLat": 11.865,
+"capLon": -15.598
+},
+{
+"code": "GY",
+"a3": "GUY",
+"name": {
+"en": "Guyana",
+"sv": "Guyana"
+},
+"official": {
+"en": "Co-operative Republic of Guyana",
+"sv": "Kooperativa republiken Guyana"
+},
+"capital": {
+"en": "Georgetown",
+"sv": "Georgetown"
+},
+"continent": "South America",
+"subregion": "South America",
+"regions": [],
+"pop": 782766,
+"areaKm2": 214969,
+"borders": [
+"BR",
+"SR",
+"VE"
+],
+"landlocked": false,
+"independent": true,
+"lat": 5.12,
+"lon": -58.94,
+"bbox": [
+-61.38,
+1.2,
+-56.48,
+8.55
+],
+"fame": 2,
+"capLat": 6.802,
+"capLon": -58.167
+},
+{
+"code": "HK",
+"a3": "HKG",
+"name": {
+"en": "Hong Kong",
+"sv": "Hongkong"
+},
+"official": {
+"en": "Hong Kong Special Administrative Region of the People's Republic of China",
+"sv": "Hongkong"
+},
+"capital": {
+"en": "City of Victoria",
+"sv": "City of Victoria"
+},
+"continent": "Asia",
+"subregion": "Eastern Asia",
+"regions": [],
+"pop": 7507400,
+"areaKm2": 1104,
+"borders": [
+"CN"
+],
+"landlocked": false,
+"independent": false,
+"lat": 22.45,
+"lon": 114.1,
+"bbox": [
+113.84,
+22.21,
+114.34,
+22.56
+],
+"fame": 2
+},
+{
+"code": "HN",
+"a3": "HND",
+"name": {
+"en": "Honduras",
+"sv": "Honduras"
+},
+"official": {
+"en": "Republic of Honduras",
+"sv": "Republiken Honduras"
+},
+"capital": {
+"en": "Tegucigalpa",
+"sv": "Tegucigalpa"
+},
+"continent": "North America",
+"subregion": "Central America",
+"regions": [
+"Central America"
+],
+"pop": 9746117,
+"areaKm2": 112492,
+"borders": [
+"GT",
+"NI",
+"SV"
+],
+"landlocked": false,
+"independent": true,
+"lat": 14.79,
+"lon": -86.89,
+"bbox": [
+-89.34,
+12.98,
+-83.16,
+16.02
+],
+"fame": 2,
+"capLat": 14.104,
+"capLon": -87.219
+},
+{
+"code": "HR",
+"a3": "HRV",
+"name": {
+"en": "Croatia",
+"sv": "Kroatien"
+},
+"official": {
+"en": "Republic of Croatia",
+"sv": "Republiken Kroatien"
+},
+"capital": {
+"en": "Zagreb",
+"sv": "Zagreb"
+},
+"continent": "Europe",
+"subregion": "Southern Europe",
+"regions": [
+"EU",
+"Balkans",
+"Mediterranean"
+],
+"pop": 4067500,
+"areaKm2": 56594,
+"borders": [
+"BA",
+"HU",
+"ME",
+"RS",
+"SI"
+],
+"landlocked": false,
+"independent": true,
+"lat": 45.81,
+"lon": 16.37,
+"bbox": [
+13.52,
+42.94,
+19.4,
+46.52
+],
+"fame": 2,
+"capLat": 45.8,
+"capLon": 16.0
+},
+{
+"code": "HT",
+"a3": "HTI",
+"name": {
+"en": "Haiti",
+"sv": "Haiti"
+},
+"official": {
+"en": "Republic of Haiti",
+"sv": "Republiken Haiti"
+},
+"capital": {
+"en": "Port-au-Prince",
+"sv": "Port-au-Prince"
+},
+"continent": "North America",
+"subregion": "Caribbean",
+"regions": [
+"Caribbean"
+],
+"pop": 11263077,
+"areaKm2": 27750,
+"borders": [
+"DO"
+],
+"landlocked": false,
+"independent": true,
+"lat": 19.26,
+"lon": -72.22,
+"bbox": [
+-74.48,
+18.04,
+-71.65,
+19.93
+],
+"fame": 2,
+"capLat": 18.543,
+"capLon": -72.338
+},
+{
+"code": "HU",
+"a3": "HUN",
+"name": {
+"en": "Hungary",
+"sv": "Ungern"
+},
+"official": {
+"en": "Hungary",
+"sv": "Ungern"
+},
+"capital": {
+"en": "Budapest",
+"sv": "Budapest"
+},
+"continent": "Europe",
+"subregion": "Eastern Europe",
+"regions": [
+"EU"
+],
+"pop": 9769949,
+"areaKm2": 93028,
+"borders": [
+"AT",
+"HR",
+"RO",
+"RS",
+"SI",
+"SK",
+"UA"
+],
+"landlocked": true,
+"independent": true,
+"lat": 47.09,
+"lon": 19.45,
+"bbox": [
+16.09,
+45.75,
+22.86,
+48.55
+],
+"fame": 2,
+"capLat": 47.502,
+"capLon": 19.081
+},
+{
+"code": "ID",
+"a3": "IDN",
+"name": {
+"en": "Indonesia",
+"sv": "Indonesien"
+},
+"official": {
+"en": "Republic of Indonesia",
+"sv": "Republiken Indonesien"
+},
+"capital": {
+"en": "Jakarta",
+"sv": "Jakarta"
+},
+"continent": "Asia",
+"subregion": "South-Eastern Asia",
+"regions": [
+"Southeast Asia"
+],
+"pop": 270625568,
+"areaKm2": 1904569,
+"borders": [
+"MY",
+"PG",
+"TL"
+],
+"landlocked": false,
+"independent": true,
+"lat": -0.95,
+"lon": 101.89,
+"bbox": [
+95.21,
+-9.11,
+140.98,
+5.63
+],
+"fame": 1,
+"capLat": -6.172,
+"capLon": 106.827
+},
+{
+"code": "IE",
+"a3": "IRL",
+"name": {
+"en": "Ireland",
+"sv": "Irland"
+},
+"official": {
+"en": "Republic of Ireland",
+"sv": "Irland"
+},
+"capital": {
+"en": "Dublin",
+"sv": "Dublin"
+},
+"continent": "Europe",
+"subregion": "Northern Europe",
+"regions": [
+"EU",
+"British Isles"
+],
+"pop": 4941444,
+"areaKm2": 70273,
+"borders": [
+"GB"
+],
+"landlocked": false,
+"independent": true,
+"lat": 53.08,
+"lon": -7.8,
+"bbox": [
+-10.39,
+51.47,
+-6.03,
+55.37
+],
+"fame": 1,
+"capLat": 53.335,
+"capLon": -6.251
+},
+{
+"code": "IL",
+"a3": "ISR",
+"name": {
+"en": "Israel",
+"sv": "Israel"
+},
+"official": {
+"en": "State of Israel",
+"sv": "Staten Israel"
+},
+"capital": {
+"en": "Jerusalem",
+"sv": "Jerusalem"
+},
+"continent": "Asia",
+"subregion": "Western Asia",
+"regions": [
+"Mediterranean",
+"Middle East"
+],
+"pop": 9053300,
+"areaKm2": 20770,
+"borders": [
+"EG",
+"JO",
+"LB",
+"PS",
+"SY"
+],
+"landlocked": false,
+"independent": true,
+"lat": 30.91,
+"lon": 34.85,
+"bbox": [
+34.25,
+29.48,
+35.89,
+33.42
+],
+"fame": 1,
+"capLat": 31.778,
+"capLon": 35.207
+},
+{
+"code": "IM",
+"a3": "IMN",
+"name": {
+"en": "Isle of Man",
+"sv": "Isle of Man"
+},
+"official": {
+"en": "Isle of Man",
+"sv": "Isle of Man"
+},
+"capital": {
+"en": "Douglas",
+"sv": "Douglas"
+},
+"continent": "Europe",
+"subregion": "Northern Europe",
+"regions": [],
+"pop": 84584,
+"areaKm2": 572,
+"borders": [],
+"landlocked": false,
+"independent": false,
+"lat": 54.22,
+"lon": -4.53,
+"bbox": [
+-4.77,
+54.06,
+-4.34,
+54.41
+],
+"fame": 3,
+"capLat": 54.15,
+"capLon": -4.48
+},
+{
+"code": "IN",
+"a3": "IND",
+"name": {
+"en": "India",
+"sv": "Indien"
+},
+"official": {
+"en": "Republic of India",
+"sv": "Republiken Indien"
+},
+"capital": {
+"en": "New Delhi",
+"sv": "New Delhi"
+},
+"continent": "Asia",
+"subregion": "Southern Asia",
+"regions": [],
+"pop": 1366417754,
+"areaKm2": 3287590,
+"borders": [
+"BD",
+"BT",
+"CN",
+"MM",
+"NP",
+"PK"
+],
+"landlocked": false,
+"independent": true,
+"lat": 22.69,
+"lon": 79.36,
+"bbox": [
+68.17,
+8.08,
+97.34,
+35.5
+],
+"fame": 1,
+"capLat": 28.6,
+"capLon": 77.2
+},
+{
+"code": "IO",
+"a3": "IOT",
+"name": {
+"en": "British Indian Ocean Territory",
+"sv": "Brittiska territoriet i Indiska Oceanen"
+},
+"official": {
+"en": "British Indian Ocean Territory",
+"sv": "Brittiska territoriet i Indiska Oceanen"
+},
+"capital": {
+"en": "Diego Garcia",
+"sv": "Diego Garcia"
+},
+"continent": "Africa",
+"subregion": "Seven seas (open ocean)",
+"regions": [],
+"pop": 3000,
+"areaKm2": 60,
+"borders": [],
+"landlocked": false,
+"independent": false,
+"lat": -6.19,
+"lon": 71.35,
+"bbox": [
+72.35,
+-7.44,
+72.5,
+-7.23
+],
+"fame": 3
+},
+{
+"code": "IQ",
+"a3": "IRQ",
+"name": {
+"en": "Iraq",
+"sv": "Irak"
+},
+"official": {
+"en": "Republic of Iraq",
+"sv": "Republiken Irak"
+},
+"capital": {
+"en": "Baghdad",
+"sv": "Bagdad"
+},
+"continent": "Asia",
+"subregion": "Western Asia",
+"regions": [
+"Middle East"
+],
+"pop": 39309783,
+"areaKm2": 438317,
+"borders": [
+"IR",
+"JO",
+"KW",
+"SA",
+"SY",
+"TR"
+],
+"landlocked": false,
+"independent": true,
+"lat": 33.09,
+"lon": 43.26,
+"bbox": [
+38.77,
+29.06,
+48.55,
+37.37
+],
+"fame": 1,
+"capLat": 33.341,
+"capLon": 44.392
+},
+{
+"code": "IR",
+"a3": "IRN",
+"name": {
+"en": "Iran",
+"sv": "Iran"
+},
+"official": {
+"en": "Islamic Republic of Iran",
+"sv": "Islamiska republiken Iran"
+},
+"capital": {
+"en": "Tehran",
+"sv": "Teheran"
+},
+"continent": "Asia",
+"subregion": "Southern Asia",
+"regions": [
+"Middle East"
+],
+"pop": 82913906,
+"areaKm2": 1648195,
+"borders": [
+"AF",
+"AM",
+"AZ",
+"IQ",
+"PK",
+"TM",
+"TR"
+],
+"landlocked": false,
+"independent": true,
+"lat": 32.17,
+"lon": 54.93,
+"bbox": [
+44.03,
+25.1,
+63.31,
+39.77
+],
+"fame": 1,
+"capLat": 35.674,
+"capLon": 51.422
+},
+{
+"code": "IS",
+"a3": "ISL",
+"name": {
+"en": "Iceland",
+"sv": "Island"
+},
+"official": {
+"en": "Iceland",
+"sv": "Island"
+},
+"capital": {
+"en": "Reykjavik",
+"sv": "Reykjavík"
+},
+"continent": "Europe",
+"subregion": "Northern Europe",
+"regions": [
+"Nordic",
+"Arctic"
+],
+"pop": 361313,
+"areaKm2": 103000,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": 64.78,
+"lon": -18.67,
+"bbox": [
+-24.48,
+63.41,
+-13.56,
+66.53
+],
+"fame": 1,
+"capLat": 64.15,
+"capLon": -21.95
+},
+{
+"code": "IT",
+"a3": "ITA",
+"name": {
+"en": "Italy",
+"sv": "Italien"
+},
+"official": {
+"en": "Italian Republic",
+"sv": "Republiken Italien"
+},
+"capital": {
+"en": "Rome",
+"sv": "Rom"
+},
+"continent": "Europe",
+"subregion": "Southern Europe",
+"regions": [
+"EU",
+"Alps",
+"Mediterranean"
+],
+"pop": 60297396,
+"areaKm2": 301336,
+"borders": [
+"AT",
+"CH",
+"FR",
+"SI",
+"SM"
+],
+"landlocked": false,
+"independent": true,
+"lat": 44.73,
+"lon": 11.08,
+"bbox": [
+6.63,
+36.69,
+18.49,
+47.08
+],
+"fame": 1,
+"capLat": 41.898,
+"capLon": 12.481
+},
+{
+"code": "JE",
+"a3": "JEY",
+"name": {
+"en": "Jersey",
+"sv": "Jersey"
+},
+"official": {
+"en": "Bailiwick of Jersey",
+"sv": "Jersey"
+},
+"capital": {
+"en": "Saint Helier",
+"sv": "Saint Helier"
+},
+"continent": "Europe",
+"subregion": "Northern Europe",
+"regions": [],
+"pop": 107800,
+"areaKm2": 116,
+"borders": [],
+"landlocked": false,
+"independent": false,
+"lat": 49.22,
+"lon": -2.09,
+"bbox": [
+-2.24,
+49.17,
+-2.01,
+49.27
+],
+"fame": 3
+},
+{
+"code": "JM",
+"a3": "JAM",
+"name": {
+"en": "Jamaica",
+"sv": "Jamaica"
+},
+"official": {
+"en": "Jamaica",
+"sv": "Jamaica"
+},
+"capital": {
+"en": "Kingston",
+"sv": "Kingston"
+},
+"continent": "North America",
+"subregion": "Caribbean",
+"regions": [
+"Caribbean"
+],
+"pop": 2948279,
+"areaKm2": 10991,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": 18.14,
+"lon": -77.32,
+"bbox": [
+-78.34,
+17.71,
+-76.21,
+18.52
+],
+"fame": 1,
+"capLat": 17.977,
+"capLon": -76.767
+},
+{
+"code": "JO",
+"a3": "JOR",
+"name": {
+"en": "Jordan",
+"sv": "Jordanien"
+},
+"official": {
+"en": "Hashemite Kingdom of Jordan",
+"sv": "Hashimitiska kungadömet Jordanien"
+},
+"capital": {
+"en": "Amman",
+"sv": "Amman"
+},
+"continent": "Asia",
+"subregion": "Western Asia",
+"regions": [
+"Middle East"
+],
+"pop": 10101694,
+"areaKm2": 89342,
+"borders": [
+"IL",
+"IQ",
+"PS",
+"SA",
+"SY"
+],
+"landlocked": false,
+"independent": true,
+"lat": 30.81,
+"lon": 36.38,
+"bbox": [
+34.95,
+29.19,
+39.29,
+33.37
+],
+"fame": 2,
+"capLat": 31.952,
+"capLon": 35.931
+},
+{
+"code": "JP",
+"a3": "JPN",
+"name": {
+"en": "Japan",
+"sv": "Japan"
+},
+"official": {
+"en": "Japan",
+"sv": "Japan"
+},
+"capital": {
+"en": "Tokyo",
+"sv": "Tokyo prefektur"
+},
+"continent": "Asia",
+"subregion": "Eastern Asia",
+"regions": [],
+"pop": 126264931,
+"areaKm2": 377930,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": 36.14,
+"lon": 138.44,
+"bbox": [
+129.58,
+31.02,
+145.83,
+45.51
+],
+"fame": 1,
+"capLat": 35.687,
+"capLon": 139.749
+},
+{
+"code": "KE",
+"a3": "KEN",
+"name": {
+"en": "Kenya",
+"sv": "Kenya"
+},
+"official": {
+"en": "Republic of Kenya",
+"sv": "Republiken Kenya"
+},
+"capital": {
+"en": "Nairobi",
+"sv": "Nairobi"
+},
+"continent": "Africa",
+"subregion": "Eastern Africa",
+"regions": [],
+"pop": 52573973,
+"areaKm2": 580367,
+"borders": [
+"ET",
+"SO",
+"SS",
+"TZ",
+"UG"
+],
+"landlocked": false,
+"independent": true,
+"lat": 0.55,
+"lon": 37.91,
+"bbox": [
+33.9,
+-4.68,
+41.88,
+5.49
+],
+"fame": 1,
+"capLat": -1.281,
+"capLon": 36.815
+},
+{
+"code": "KG",
+"a3": "KGZ",
+"name": {
+"en": "Kyrgyzstan",
+"sv": "Kirgizistan"
+},
+"official": {
+"en": "Kyrgyz Republic",
+"sv": "Republiken Kirgizistan"
+},
+"capital": {
+"en": "Bishkek",
+"sv": "Bisjkek"
+},
+"continent": "Asia",
+"subregion": "Central Asia",
+"regions": [
+"Central Asia"
+],
+"pop": 6456900,
+"areaKm2": 199951,
+"borders": [
+"CN",
+"KZ",
+"TJ",
+"UZ"
+],
+"landlocked": true,
+"independent": true,
+"lat": 41.67,
+"lon": 74.53,
+"bbox": [
+69.23,
+39.22,
+80.25,
+43.24
+],
+"fame": 2,
+"capLat": 42.875,
+"capLon": 74.583
+},
+{
+"code": "KH",
+"a3": "KHM",
+"name": {
+"en": "Cambodia",
+"sv": "Kambodja"
+},
+"official": {
+"en": "Kingdom of Cambodia",
+"sv": "Konungariket Kambodja"
+},
+"capital": {
+"en": "Phnom Penh",
+"sv": "Phnom Penh"
+},
+"continent": "Asia",
+"subregion": "South-Eastern Asia",
+"regions": [
+"Southeast Asia"
+],
+"pop": 16486542,
+"areaKm2": 181035,
+"borders": [
+"LA",
+"TH",
+"VN"
+],
+"landlocked": false,
+"independent": true,
+"lat": 12.65,
+"lon": 104.5,
+"bbox": [
+102.32,
+10.41,
+107.61,
+14.71
+],
+"fame": 2,
+"capLat": 11.552,
+"capLon": 104.915
+},
+{
+"code": "KI",
+"a3": "KIR",
+"name": {
+"en": "Kiribati",
+"sv": "Kiribati"
+},
+"official": {
+"en": "Independent and Sovereign Republic of Kiribati",
+"sv": "Republiken Kiribati"
+},
+"capital": {
+"en": "South Tarawa",
+"sv": "South Tarawa"
+},
+"continent": "Oceania",
+"subregion": "Micronesia",
+"regions": [
+"Pacific"
+],
+"pop": 117606,
+"areaKm2": 811,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": 1.82,
+"lon": -157.38,
+"bbox": [
+-159.41,
+1.73,
+-157.18,
+3.92
+],
+"fame": 3,
+"capLat": 1.338,
+"capLon": 173.018
+},
+{
+"code": "KM",
+"a3": "COM",
+"name": {
+"en": "Comoros",
+"sv": "Komorerna"
+},
+"official": {
+"en": "Union of the Comoros",
+"sv": "Unionen Komorerna"
+},
+"capital": {
+"en": "Moroni",
+"sv": "Moroni"
+},
+"continent": "Africa",
+"subregion": "Eastern Africa",
+"regions": [],
+"pop": 850886,
+"areaKm2": 1862,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": -11.73,
+"lon": 43.32,
+"bbox": [
+43.23,
+-12.37,
+44.53,
+-11.37
+],
+"fame": 3,
+"capLat": -11.704,
+"capLon": 43.24
+},
+{
+"code": "KN",
+"a3": "KNA",
+"name": {
+"en": "Saint Kitts and Nevis",
+"sv": "Saint Kitts och Nevis"
+},
+"official": {
+"en": "Federation of Saint Christopher and Nevis",
+"sv": "Federationen Saint Kitts och Nevis"
+},
+"capital": {
+"en": "Basseterre",
+"sv": "Basseterre"
+},
+"continent": "North America",
+"subregion": "Caribbean",
+"regions": [
+"Caribbean"
+],
+"pop": 52834,
+"areaKm2": 261,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": 17.34,
+"lon": -62.76,
+"bbox": [
+-62.84,
+17.1,
+-62.53,
+17.4
+],
+"fame": 3,
+"capLat": 17.302,
+"capLon": -62.717
+},
+{
+"code": "KP",
+"a3": "PRK",
+"name": {
+"en": "North Korea",
+"sv": "Nordkorea"
+},
+"official": {
+"en": "Democratic People's Republic of Korea",
+"sv": "Demokratiska Folkrepubliken Korea"
+},
+"capital": {
+"en": "Pyongyang",
+"sv": "Pyongyang"
+},
+"continent": "Asia",
+"subregion": "Eastern Asia",
+"regions": [],
+"pop": 25666161,
+"areaKm2": 120538,
+"borders": [
+"CN",
+"KR",
+"RU"
+],
+"landlocked": false,
+"independent": true,
+"lat": 39.89,
+"lon": 126.44,
+"bbox": [
+124.35,
+37.72,
+130.69,
+43.0
+],
+"fame": 2,
+"capLat": 39.021,
+"capLon": 125.753
+},
+{
+"code": "KR",
+"a3": "KOR",
+"name": {
+"en": "South Korea",
+"sv": "Sydkorea"
+},
+"official": {
+"en": "Republic of Korea",
+"sv": "Republiken Korea"
+},
+"capital": {
+"en": "Seoul",
+"sv": "Seoul"
+},
+"continent": "Asia",
+"subregion": "Eastern Asia",
+"regions": [],
+"pop": 51709098,
+"areaKm2": 100210,
+"borders": [
+"KP"
+],
+"landlocked": false,
+"independent": true,
+"lat": 36.38,
+"lon": 128.13,
+"bbox": [
+126.16,
+34.31,
+129.57,
+38.61
+],
+"fame": 1,
+"capLat": 37.568,
+"capLon": 126.998
+},
+{
+"code": "KW",
+"a3": "KWT",
+"name": {
+"en": "Kuwait",
+"sv": "Kuwait"
+},
+"official": {
+"en": "State of Kuwait",
+"sv": "Staten Kuwait"
+},
+"capital": {
+"en": "Kuwait City",
+"sv": "Kuwait"
+},
+"continent": "Asia",
+"subregion": "Western Asia",
+"regions": [
+"Middle East"
+],
+"pop": 4207083,
+"areaKm2": 17818,
+"borders": [
+"IQ",
+"SA"
+],
+"landlocked": false,
+"independent": true,
+"lat": 29.41,
+"lon": 47.31,
+"bbox": [
+46.53,
+28.53,
+48.44,
+30.1
+],
+"fame": 3,
+"capLat": 29.372,
+"capLon": 47.976
+},
+{
+"code": "KZ",
+"a3": "KAZ",
+"name": {
+"en": "Kazakhstan",
+"sv": "Kazakstan"
+},
+"official": {
+"en": "Republic of Kazakhstan",
+"sv": "Republiken Kazakstan"
+},
+"capital": {
+"en": "Astana",
+"sv": "Nur-Sultan"
+},
+"continent": "Asia",
+"subregion": "Central Asia",
+"regions": [
+"Central Asia"
+],
+"pop": 18513930,
+"areaKm2": 2724900,
+"borders": [
+"CN",
+"KG",
+"RU",
+"TM",
+"UZ"
+],
+"landlocked": true,
+"independent": true,
+"lat": 49.05,
+"lon": 68.69,
+"bbox": [
+46.61,
+40.61,
+87.32,
+55.39
+],
+"fame": 2,
+"capLat": 51.181,
+"capLon": 71.428
+},
+{
+"code": "LA",
+"a3": "LAO",
+"name": {
+"en": "Laos",
+"sv": "Laos"
+},
+"official": {
+"en": "Lao People's Democratic Republic",
+"sv": "Demokratiska folkrepubliken Laos"
+},
+"capital": {
+"en": "Vientiane",
+"sv": "Vientiane"
+},
+"continent": "Asia",
+"subregion": "South-Eastern Asia",
+"regions": [
+"Southeast Asia"
+],
+"pop": 7169455,
+"areaKm2": 236800,
+"borders": [
+"CN",
+"KH",
+"MM",
+"TH",
+"VN"
+],
+"landlocked": true,
+"independent": true,
+"lat": 19.43,
+"lon": 102.53,
+"bbox": [
+100.11,
+13.92,
+107.65,
+22.5
+],
+"fame": 2,
+"capLat": 17.967,
+"capLon": 102.6
+},
+{
+"code": "LB",
+"a3": "LBN",
+"name": {
+"en": "Lebanon",
+"sv": "Libanon"
+},
+"official": {
+"en": "Lebanese Republic",
+"sv": "Republiken Libanon"
+},
+"capital": {
+"en": "Beirut",
+"sv": "Beirut"
+},
+"continent": "Asia",
+"subregion": "Western Asia",
+"regions": [
+"Mediterranean",
+"Middle East"
+],
+"pop": 6855713,
+"areaKm2": 10452,
+"borders": [
+"IL",
+"SY"
+],
+"landlocked": false,
+"independent": true,
+"lat": 34.13,
+"lon": 35.99,
+"bbox": [
+35.11,
+33.08,
+36.58,
+34.68
+],
+"fame": 3,
+"capLat": 33.874,
+"capLon": 35.508
+},
+{
+"code": "LC",
+"a3": "LCA",
+"name": {
+"en": "Saint Lucia",
+"sv": "Saint Lucia"
+},
+"official": {
+"en": "Saint Lucia",
+"sv": "Saint Lucia"
+},
+"capital": {
+"en": "Castries",
+"sv": "Castries"
+},
+"continent": "North America",
+"subregion": "Caribbean",
+"regions": [
+"Caribbean"
+],
+"pop": 182790,
+"areaKm2": 616,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": 13.89,
+"lon": -60.98,
+"bbox": [
+-61.07,
+13.72,
+-60.89,
+14.09
+],
+"fame": 3,
+"capLat": 14.002,
+"capLon": -61.0
+},
+{
+"code": "LI",
+"a3": "LIE",
+"name": {
+"en": "Liechtenstein",
+"sv": "Liechtenstein"
+},
+"official": {
+"en": "Principality of Liechtenstein",
+"sv": "Furstendömet Liechtenstein"
+},
+"capital": {
+"en": "Vaduz",
+"sv": "Vaduz"
+},
+"continent": "Europe",
+"subregion": "Western Europe",
+"regions": [
+"Alps"
+],
+"pop": 38019,
+"areaKm2": 160,
+"borders": [
+"AT",
+"CH"
+],
+"landlocked": true,
+"independent": true,
+"lat": 47.11,
+"lon": 9.56,
+"bbox": [
+9.48,
+47.06,
+9.6,
+47.27
+],
+"fame": 3,
+"capLat": 47.134,
+"capLon": 9.517
+},
+{
+"code": "LK",
+"a3": "LKA",
+"name": {
+"en": "Sri Lanka",
+"sv": "Sri Lanka"
+},
+"official": {
+"en": "Democratic Socialist Republic of Sri Lanka",
+"sv": "Demokratiska socialistiska republiken Sri Lanka"
+},
+"capital": {
+"en": "Colombo",
+"sv": "Colombo"
+},
+"continent": "Asia",
+"subregion": "Southern Asia",
+"regions": [],
+"pop": 21803000,
+"areaKm2": 65610,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": 7.58,
+"lon": 80.7,
+"bbox": [
+79.71,
+5.95,
+81.88,
+9.81
+],
+"fame": 2,
+"capLat": 6.932,
+"capLon": 79.858
+},
+{
+"code": "LR",
+"a3": "LBR",
+"name": {
+"en": "Liberia",
+"sv": "Liberia"
+},
+"official": {
+"en": "Republic of Liberia",
+"sv": "Republiken Liberia"
+},
+"capital": {
+"en": "Monrovia",
+"sv": "Monrovia"
+},
+"continent": "Africa",
+"subregion": "Western Africa",
+"regions": [],
+"pop": 4937374,
+"areaKm2": 111369,
+"borders": [
+"CI",
+"GN",
+"SL"
+],
+"landlocked": false,
+"independent": true,
+"lat": 6.45,
+"lon": -9.46,
+"bbox": [
+-11.51,
+4.35,
+-7.4,
+8.54
+],
+"fame": 2,
+"capLat": 6.315,
+"capLon": -10.8
+},
+{
+"code": "LS",
+"a3": "LSO",
+"name": {
+"en": "Lesotho",
+"sv": "Lesotho"
+},
+"official": {
+"en": "Kingdom of Lesotho",
+"sv": "Konungariket Lesotho"
+},
+"capital": {
+"en": "Maseru",
+"sv": "Maseru"
+},
+"continent": "Africa",
+"subregion": "Southern Africa",
+"regions": [],
+"pop": 2125268,
+"areaKm2": 30355,
+"borders": [
+"ZA"
+],
+"landlocked": true,
+"independent": true,
+"lat": -29.48,
+"lon": 28.25,
+"bbox": [
+27.05,
+-30.64,
+29.39,
+-28.58
+],
+"fame": 3,
+"capLat": -29.317,
+"capLon": 27.483
+},
+{
+"code": "LT",
+"a3": "LTU",
+"name": {
+"en": "Lithuania",
+"sv": "Litauen"
+},
+"official": {
+"en": "Republic of Lithuania",
+"sv": "Republiken Litauen"
+},
+"capital": {
+"en": "Vilnius",
+"sv": "Vilnius"
+},
+"continent": "Europe",
+"subregion": "Northern Europe",
+"regions": [
+"EU",
+"Baltics"
+],
+"pop": 2786844,
+"areaKm2": 65300,
+"borders": [
+"BY",
+"LV",
+"PL",
+"RU"
+],
+"landlocked": false,
+"independent": true,
+"lat": 55.1,
+"lon": 24.09,
+"bbox": [
+21.05,
+53.89,
+26.76,
+56.41
+],
+"fame": 2,
+"capLat": 54.683,
+"capLon": 25.317
+},
+{
+"code": "LU",
+"a3": "LUX",
+"name": {
+"en": "Luxembourg",
+"sv": "Luxemburg"
+},
+"official": {
+"en": "Grand Duchy of Luxembourg",
+"sv": "Storhertigdömet Luxemburg"
+},
+"capital": {
+"en": "Luxembourg",
+"sv": "Luxemburg"
+},
+"continent": "Europe",
+"subregion": "Western Europe",
+"regions": [
+"EU",
+"Benelux"
+],
+"pop": 619896,
+"areaKm2": 2586,
+"borders": [
+"BE",
+"DE",
+"FR"
+],
+"landlocked": true,
+"independent": true,
+"lat": 49.73,
+"lon": 6.08,
+"bbox": [
+5.72,
+49.45,
+6.49,
+50.17
+],
+"fame": 2,
+"capLat": 49.612,
+"capLon": 6.13
+},
+{
+"code": "LV",
+"a3": "LVA",
+"name": {
+"en": "Latvia",
+"sv": "Lettland"
+},
+"official": {
+"en": "Republic of Latvia",
+"sv": "Republiken Lettland"
+},
+"capital": {
+"en": "Riga",
+"sv": "Riga"
+},
+"continent": "Europe",
+"subregion": "Northern Europe",
+"regions": [
+"EU",
+"Baltics"
+],
+"pop": 1912789,
+"areaKm2": 64559,
+"borders": [
+"BY",
+"EE",
+"LT",
+"RU"
+],
+"landlocked": false,
+"independent": true,
+"lat": 57.07,
+"lon": 25.46,
+"bbox": [
+21.01,
+55.67,
+28.2,
+58.06
+],
+"fame": 2,
+"capLat": 56.95,
+"capLon": 24.1
+},
+{
+"code": "LY",
+"a3": "LBY",
+"name": {
+"en": "Libya",
+"sv": "Libyen"
+},
+"official": {
+"en": "State of Libya",
+"sv": "Staten Libyen"
+},
+"capital": {
+"en": "Tripoli",
+"sv": "Tripoli"
+},
+"continent": "Africa",
+"subregion": "Northern Africa",
+"regions": [
+"Mediterranean"
+],
+"pop": 6777452,
+"areaKm2": 1759540,
+"borders": [
+"DZ",
+"EG",
+"NE",
+"SD",
+"TD",
+"TN"
+],
+"landlocked": false,
+"independent": true,
+"lat": 26.64,
+"lon": 18.01,
+"bbox": [
+9.31,
+19.5,
+25.15,
+33.16
+],
+"fame": 2,
+"capLat": 32.892,
+"capLon": 13.18
+},
+{
+"code": "MA",
+"a3": "MAR",
+"name": {
+"en": "Morocco",
+"sv": "Marocko"
+},
+"official": {
+"en": "Kingdom of Morocco",
+"sv": "Konungariket Marocko"
+},
+"capital": {
+"en": "Rabat",
+"sv": "Rabat"
+},
+"continent": "Africa",
+"subregion": "Northern Africa",
+"regions": [
+"Mediterranean"
+],
+"pop": 36471769,
+"areaKm2": 446550,
+"borders": [
+"DZ",
+"EH",
+"ES"
+],
+"landlocked": false,
+"independent": true,
+"lat": 31.65,
+"lon": -7.19,
+"bbox": [
+-17.0,
+21.42,
+-1.07,
+35.93
+],
+"fame": 1,
+"capLat": 34.025,
+"capLon": -6.836
+},
+{
+"code": "MC",
+"a3": "MCO",
+"name": {
+"en": "Monaco",
+"sv": "Monaco"
+},
+"official": {
+"en": "Principality of Monaco",
+"sv": "Furstendömet Monaco"
+},
+"capital": {
+"en": "Monaco",
+"sv": "Monaco"
+},
+"continent": "Europe",
+"subregion": "Western Europe",
+"regions": [
+"Alps",
+"Mediterranean"
+],
+"pop": 38964,
+"areaKm2": 2,
+"borders": [
+"FR"
+],
+"landlocked": false,
+"independent": true,
+"lat": 43.74,
+"lon": 7.4,
+"bbox": [
+7.38,
+43.73,
+7.44,
+43.77
+],
+"fame": 3,
+"capLat": 43.74,
+"capLon": 7.407
+},
+{
+"code": "MD",
+"a3": "MDA",
+"name": {
+"en": "Moldova",
+"sv": "Moldavien"
+},
+"official": {
+"en": "Republic of Moldova",
+"sv": "Republiken Moldavien"
+},
+"capital": {
+"en": "Chișinău",
+"sv": "Chișinău"
+},
+"continent": "Europe",
+"subregion": "Eastern Europe",
+"regions": [],
+"pop": 2657637,
+"areaKm2": 33846,
+"borders": [
+"RO",
+"UA"
+],
+"landlocked": true,
+"independent": true,
+"lat": 47.43,
+"lon": 28.49,
+"bbox": [
+26.62,
+45.45,
+30.13,
+48.48
+],
+"fame": 3,
+"capLat": 47.005,
+"capLon": 28.858
+},
+{
+"code": "ME",
+"a3": "MNE",
+"name": {
+"en": "Montenegro",
+"sv": "Montenegro"
+},
+"official": {
+"en": "Montenegro",
+"sv": "Montenegro"
+},
+"capital": {
+"en": "Podgorica",
+"sv": "Podgorica"
+},
+"continent": "Europe",
+"subregion": "Southern Europe",
+"regions": [
+"Balkans",
+"Mediterranean"
+],
+"pop": 622137,
+"areaKm2": 13812,
+"borders": [
+"AL",
+"BA",
+"HR",
+"RS",
+"XK"
+],
+"landlocked": false,
+"independent": true,
+"lat": 42.8,
+"lon": 19.14,
+"bbox": [
+18.44,
+41.87,
+20.35,
+43.54
+],
+"fame": 3,
+"capLat": 42.466,
+"capLon": 19.266
+},
+{
+"code": "MG",
+"a3": "MDG",
+"name": {
+"en": "Madagascar",
+"sv": "Madagaskar"
+},
+"official": {
+"en": "Republic of Madagascar",
+"sv": "Republiken Madagaskar"
+},
+"capital": {
+"en": "Antananarivo",
+"sv": "Antananarivo"
+},
+"continent": "Africa",
+"subregion": "Eastern Africa",
+"regions": [],
+"pop": 26969307,
+"areaKm2": 587041,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": -18.63,
+"lon": 46.7,
+"bbox": [
+43.26,
+-25.57,
+50.48,
+-12.08
+],
+"fame": 2,
+"capLat": -18.915,
+"capLon": 47.515
+},
+{
+"code": "MH",
+"a3": "MHL",
+"name": {
+"en": "Marshall Islands",
+"sv": "Marshallöarna"
+},
+"official": {
+"en": "Republic of the Marshall Islands",
+"sv": "Republiken Marshallöarna"
+},
+"capital": {
+"en": "Majuro",
+"sv": "Majuro"
+},
+"continent": "Oceania",
+"subregion": "Micronesia",
+"regions": [
+"Pacific"
+],
+"pop": 58791,
+"areaKm2": 181,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": 7.08,
+"lon": 171.19,
+"bbox": [
+168.68,
+5.8,
+171.76,
+7.32
+],
+"fame": 3,
+"capLat": 7.103,
+"capLon": 171.38
+},
+{
+"code": "MK",
+"a3": "MKD",
+"name": {
+"en": "North Macedonia",
+"sv": "Nordmakedonien"
+},
+"official": {
+"en": "Republic of North Macedonia",
+"sv": "Republiken Nordmakedonien"
+},
+"capital": {
+"en": "Skopje",
+"sv": "Skopje"
+},
+"continent": "Europe",
+"subregion": "Southern Europe",
+"regions": [
+"Balkans"
+],
+"pop": 2083459,
+"areaKm2": 25713,
+"borders": [
+"AL",
+"BG",
+"GR",
+"RS",
+"XK"
+],
+"landlocked": true,
+"independent": true,
+"lat": 41.56,
+"lon": 21.56,
+"bbox": [
+20.45,
+40.85,
+23.01,
+42.36
+],
+"fame": 3,
+"capLat": 42.0,
+"capLon": 21.433
+},
+{
+"code": "ML",
+"a3": "MLI",
+"name": {
+"en": "Mali",
+"sv": "Mali"
+},
+"official": {
+"en": "Republic of Mali",
+"sv": "Republiken Mali"
+},
+"capital": {
+"en": "Bamako",
+"sv": "Bamako"
+},
+"continent": "Africa",
+"subregion": "Western Africa",
+"regions": [
+"Sahel"
+],
+"pop": 19658031,
+"areaKm2": 1240192,
+"borders": [
+"BF",
+"CI",
+"DZ",
+"GN",
+"MR",
+"NE",
+"SN"
+],
+"landlocked": true,
+"independent": true,
+"lat": 18.69,
+"lon": -2.04,
+"bbox": [
+-12.28,
+10.14,
+4.23,
+25.0
+],
+"fame": 2,
+"capLat": 12.652,
+"capLon": -8.002
+},
+{
+"code": "MM",
+"a3": "MMR",
+"name": {
+"en": "Myanmar",
+"sv": "Myanmar"
+},
+"official": {
+"en": "Republic of the Union of Myanmar",
+"sv": "Republiken Unionen Myanmar"
+},
+"capital": {
+"en": "Naypyidaw",
+"sv": "Naypyidaw"
+},
+"continent": "Asia",
+"subregion": "South-Eastern Asia",
+"regions": [
+"Southeast Asia"
+],
+"pop": 54045420,
+"areaKm2": 676578,
+"borders": [
+"BD",
+"CN",
+"IN",
+"LA",
+"TH"
+],
+"landlocked": false,
+"independent": true,
+"lat": 21.57,
+"lon": 95.8,
+"bbox": [
+92.18,
+10.03,
+101.15,
+28.52
+],
+"fame": 2,
+"capLat": 19.769,
+"capLon": 96.117
+},
+{
+"code": "MN",
+"a3": "MNG",
+"name": {
+"en": "Mongolia",
+"sv": "Mongoliet"
+},
+"official": {
+"en": "Mongolia",
+"sv": "Mongoliet"
+},
+"capital": {
+"en": "Ulan Bator",
+"sv": "Ulan Bator"
+},
+"continent": "Asia",
+"subregion": "Eastern Asia",
+"regions": [
+"Central Asia"
+],
+"pop": 3225167,
+"areaKm2": 1564110,
+"borders": [
+"CN",
+"RU"
+],
+"landlocked": true,
+"independent": true,
+"lat": 46.0,
+"lon": 104.15,
+"bbox": [
+87.74,
+41.6,
+119.9,
+52.12
+],
+"fame": 2,
+"capLat": 47.919,
+"capLon": 106.915
+},
+{
+"code": "MO",
+"a3": "MAC",
+"name": {
+"en": "Macau",
+"sv": "Macao"
+},
+"official": {
+"en": "Macao Special Administrative Region of the People's Republic of China",
+"sv": "Macao"
+},
+"capital": null,
+"continent": "Asia",
+"subregion": "Eastern Asia",
+"regions": [],
+"pop": 640445,
+"areaKm2": 30,
+"borders": [
+"CN"
+],
+"landlocked": false,
+"independent": false,
+"lat": 22.13,
+"lon": 113.56,
+"bbox": [
+113.48,
+22.2,
+113.55,
+22.25
+],
+"fame": 2
+},
+{
+"code": "MR",
+"a3": "MRT",
+"name": {
+"en": "Mauritania",
+"sv": "Mauretanien"
+},
+"official": {
+"en": "Islamic Republic of Mauritania",
+"sv": "Islamiska republiken Mauretanien"
+},
+"capital": {
+"en": "Nouakchott",
+"sv": "Nouakchott"
+},
+"continent": "Africa",
+"subregion": "Western Africa",
+"regions": [
+"Sahel"
+],
+"pop": 4525696,
+"areaKm2": 1030700,
+"borders": [
+"DZ",
+"EH",
+"ML",
+"SN"
+],
+"landlocked": false,
+"independent": true,
+"lat": 19.59,
+"lon": -9.74,
+"bbox": [
+-17.06,
+14.77,
+-4.82,
+27.29
+],
+"fame": 2,
+"capLat": 18.086,
+"capLon": -15.975
+},
+{
+"code": "MT",
+"a3": "MLT",
+"name": {
+"en": "Malta",
+"sv": "Malta"
+},
+"official": {
+"en": "Republic of Malta",
+"sv": "Republiken Malta"
+},
+"capital": {
+"en": "Valletta",
+"sv": "Valletta"
+},
+"continent": "Europe",
+"subregion": "Southern Europe",
+"regions": [
+"EU",
+"Mediterranean"
+],
+"pop": 502653,
+"areaKm2": 316,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": 35.89,
+"lon": 14.43,
+"bbox": [
+14.19,
+35.82,
+14.57,
+36.08
+],
+"fame": 2,
+"capLat": 35.9,
+"capLon": 14.515
+},
+{
+"code": "MU",
+"a3": "MUS",
+"name": {
+"en": "Mauritius",
+"sv": "Mauritius"
+},
+"official": {
+"en": "Republic of Mauritius",
+"sv": "Republiken Mauritius"
+},
+"capital": {
+"en": "Port Louis",
+"sv": "Port Louis"
+},
+"continent": "Africa",
+"subregion": "Eastern Africa",
+"regions": [],
+"pop": 1265711,
+"areaKm2": 2040,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": -20.3,
+"lon": 57.57,
+"bbox": [
+57.33,
+-20.51,
+57.79,
+-19.99
+],
+"fame": 3,
+"capLat": -20.167,
+"capLon": 57.5
+},
+{
+"code": "MV",
+"a3": "MDV",
+"name": {
+"en": "Maldives",
+"sv": "Maldiverna"
+},
+"official": {
+"en": "Republic of the Maldives",
+"sv": "Republiken Maldiverna"
+},
+"capital": {
+"en": "Malé",
+"sv": "Malé"
+},
+"continent": "Africa",
+"subregion": "Southern Asia",
+"regions": [],
+"pop": 530953,
+"areaKm2": 300,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": 4.17,
+"lon": 73.51,
+"bbox": [
+73.38,
+3.23,
+73.52,
+4.25
+],
+"fame": 3,
+"capLat": 4.167,
+"capLon": 73.5
+},
+{
+"code": "MW",
+"a3": "MWI",
+"name": {
+"en": "Malawi",
+"sv": "Malawi"
+},
+"official": {
+"en": "Republic of Malawi",
+"sv": "Republiken Malawi"
+},
+"capital": {
+"en": "Lilongwe",
+"sv": "Lilongwe"
+},
+"continent": "Africa",
+"subregion": "Eastern Africa",
+"regions": [],
+"pop": 18628747,
+"areaKm2": 118484,
+"borders": [
+"MZ",
+"TZ",
+"ZM"
+],
+"landlocked": true,
+"independent": true,
+"lat": -13.39,
+"lon": 33.61,
+"bbox": [
+32.67,
+-17.13,
+35.89,
+-9.4
+],
+"fame": 2,
+"capLat": -13.983,
+"capLon": 33.783
+},
+{
+"code": "MX",
+"a3": "MEX",
+"name": {
+"en": "Mexico",
+"sv": "Mexiko"
+},
+"official": {
+"en": "United Mexican States",
+"sv": "Mexikos förenta stater"
+},
+"capital": {
+"en": "Mexico City",
+"sv": "Mexico City"
+},
+"continent": "North America",
+"subregion": "Central America",
+"regions": [
+"Central America"
+],
+"pop": 127575529,
+"areaKm2": 1964375,
+"borders": [
+"BZ",
+"GT",
+"US"
+],
+"landlocked": false,
+"independent": true,
+"lat": 23.92,
+"lon": -102.29,
+"bbox": [
+-117.13,
+14.55,
+-86.77,
+32.72
+],
+"fame": 1,
+"capLat": 19.444,
+"capLon": -99.133
+},
+{
+"code": "MY",
+"a3": "MYS",
+"name": {
+"en": "Malaysia",
+"sv": "Malaysia"
+},
+"official": {
+"en": "Malaysia",
+"sv": "Malaysia"
+},
+"capital": {
+"en": "Kuala Lumpur",
+"sv": "Kuala Lumpur"
+},
+"continent": "Asia",
+"subregion": "South-Eastern Asia",
+"regions": [
+"Southeast Asia"
+],
+"pop": 31949777,
+"areaKm2": 330803,
+"borders": [
+"BN",
+"ID",
+"TH"
+],
+"landlocked": false,
+"independent": true,
+"lat": 2.53,
+"lon": 113.84,
+"bbox": [
+100.12,
+0.86,
+119.27,
+6.99
+],
+"fame": 2,
+"capLat": 3.169,
+"capLon": 101.698
+},
+{
+"code": "MZ",
+"a3": "MOZ",
+"name": {
+"en": "Mozambique",
+"sv": "Moçambique"
+},
+"official": {
+"en": "Republic of Mozambique",
+"sv": "Republiken Moçambique"
+},
+"capital": {
+"en": "Maputo",
+"sv": "Maputo"
+},
+"continent": "Africa",
+"subregion": "Eastern Africa",
+"regions": [],
+"pop": 30366036,
+"areaKm2": 801590,
+"borders": [
+"MW",
+"SZ",
+"TZ",
+"ZA",
+"ZM",
+"ZW"
+],
+"landlocked": false,
+"independent": true,
+"lat": -13.94,
+"lon": 37.84,
+"bbox": [
+30.22,
+-26.86,
+40.84,
+-10.46
+],
+"fame": 2,
+"capLat": -25.953,
+"capLon": 32.587
+},
+{
+"code": "NA",
+"a3": "NAM",
+"name": {
+"en": "Namibia",
+"sv": "Namibia"
+},
+"official": {
+"en": "Republic of Namibia",
+"sv": "Republiken Namibia"
+},
+"capital": {
+"en": "Windhoek",
+"sv": "Windhoek"
+},
+"continent": "Africa",
+"subregion": "Southern Africa",
+"regions": [],
+"pop": 2494530,
+"areaKm2": 825615,
+"borders": [
+"AO",
+"BW",
+"ZA",
+"ZM"
+],
+"landlocked": false,
+"independent": true,
+"lat": -20.58,
+"lon": 17.11,
+"bbox": [
+11.72,
+-28.94,
+25.26,
+-16.97
+],
+"fame": 2,
+"capLat": -22.57,
+"capLon": 17.084
+},
+{
+"code": "NC",
+"a3": "NCL",
+"name": {
+"en": "New Caledonia",
+"sv": "Nya Kaledonien"
+},
+"official": {
+"en": "New Caledonia",
+"sv": "Nya Kaledonien"
+},
+"capital": {
+"en": "Nouméa",
+"sv": "Nouméa"
+},
+"continent": "Oceania",
+"subregion": "Melanesia",
+"regions": [],
+"pop": 287800,
+"areaKm2": 18575,
+"borders": [],
+"landlocked": false,
+"independent": false,
+"lat": -21.06,
+"lon": 165.08,
+"bbox": [
+164.04,
+-22.38,
+167.0,
+-20.14
+],
+"fame": 2,
+"capLat": -22.263,
+"capLon": 166.444
+},
+{
+"code": "NE",
+"a3": "NER",
+"name": {
+"en": "Niger",
+"sv": "Niger"
+},
+"official": {
+"en": "Republic of Niger",
+"sv": "Republiken Niger"
+},
+"capital": {
+"en": "Niamey",
+"sv": "Niamey"
+},
+"continent": "Africa",
+"subregion": "Western Africa",
+"regions": [
+"Sahel"
+],
+"pop": 23310715,
+"areaKm2": 1267000,
+"borders": [
+"BF",
+"BJ",
+"DZ",
+"LY",
+"ML",
+"NG",
+"TD"
+],
+"landlocked": true,
+"independent": true,
+"lat": 17.45,
+"lon": 9.5,
+"bbox": [
+0.16,
+11.7,
+15.96,
+23.52
+],
+"fame": 2,
+"capLat": 13.519,
+"capLon": 2.115
+},
+{
+"code": "NG",
+"a3": "NGA",
+"name": {
+"en": "Nigeria",
+"sv": "Nigeria"
+},
+"official": {
+"en": "Federal Republic of Nigeria",
+"sv": "Förbundsrepubliken Nigeria"
+},
+"capital": {
+"en": "Abuja",
+"sv": "Abuja"
+},
+"continent": "Africa",
+"subregion": "Western Africa",
+"regions": [],
+"pop": 200963599,
+"areaKm2": 923768,
+"borders": [
+"BJ",
+"CM",
+"NE",
+"TD"
+],
+"landlocked": false,
+"independent": true,
+"lat": 9.44,
+"lon": 7.5,
+"bbox": [
+2.69,
+4.28,
+14.63,
+13.87
+],
+"fame": 1,
+"capLat": 9.085,
+"capLon": 7.531
+},
+{
+"code": "NI",
+"a3": "NIC",
+"name": {
+"en": "Nicaragua",
+"sv": "Nicaragua"
+},
+"official": {
+"en": "Republic of Nicaragua",
+"sv": "Republiken Nicaragua"
+},
+"capital": {
+"en": "Managua",
+"sv": "Managua"
+},
+"continent": "North America",
+"subregion": "Central America",
+"regions": [
+"Central America"
+],
+"pop": 6545502,
+"areaKm2": 130373,
+"borders": [
+"CR",
+"HN"
+],
+"landlocked": false,
+"independent": true,
+"lat": 12.67,
+"lon": -85.07,
+"bbox": [
+-87.67,
+10.74,
+-83.16,
+15.01
+],
+"fame": 3,
+"capLat": 12.155,
+"capLon": -86.27
+},
+{
+"code": "NL",
+"a3": "NLD",
+"name": {
+"en": "Netherlands",
+"sv": "Nederländerna"
+},
+"official": {
+"en": "Kingdom of the Netherlands",
+"sv": "Nederländerna"
+},
+"capital": {
+"en": "Amsterdam",
+"sv": "Amsterdam"
+},
+"continent": "Europe",
+"subregion": "Western Europe",
+"regions": [
+"EU",
+"Benelux"
+],
+"pop": 17332850,
+"areaKm2": 41850,
+"borders": [
+"BE",
+"DE"
+],
+"landlocked": false,
+"independent": true,
+"lat": 52.42,
+"lon": 5.61,
+"bbox": [
+3.45,
+50.75,
+7.2,
+53.44
+],
+"fame": 1,
+"capLat": 52.352,
+"capLon": 4.915
+},
+{
+"code": "NO",
+"a3": "NOR",
+"name": {
+"en": "Norway",
+"sv": "Norge"
+},
+"official": {
+"en": "Kingdom of Norway",
+"sv": "Konungariket Norge"
+},
+"capital": {
+"en": "Oslo",
+"sv": "Oslo"
+},
+"continent": "Europe",
+"subregion": "Northern Europe",
+"regions": [
+"Nordic",
+"Scandinavia",
+"Arctic"
+],
+"pop": 5347896,
+"areaKm2": 323802,
+"borders": [
+"FI",
+"RU",
+"SE"
+],
+"landlocked": false,
+"independent": true,
+"lat": 61.36,
+"lon": 9.68,
+"bbox": [
+4.91,
+58.02,
+30.96,
+80.48
+],
+"fame": 1,
+"capLat": 59.919,
+"capLon": 10.748
+},
+{
+"code": "NP",
+"a3": "NPL",
+"name": {
+"en": "Nepal",
+"sv": "Nepal"
+},
+"official": {
+"en": "Federal Democratic Republic of Nepal",
+"sv": "Demokratiska förbundsrepubliken Nepal"
+},
+"capital": {
+"en": "Kathmandu",
+"sv": "Katmandu"
+},
+"continent": "Asia",
+"subregion": "Southern Asia",
+"regions": [],
+"pop": 28608710,
+"areaKm2": 147181,
+"borders": [
+"CN",
+"IN"
+],
+"landlocked": true,
+"independent": true,
+"lat": 28.3,
+"lon": 83.64,
+"bbox": [
+80.05,
+26.36,
+88.16,
+30.39
+],
+"fame": 2,
+"capLat": 27.719,
+"capLon": 85.315
+},
+{
+"code": "NR",
+"a3": "NRU",
+"name": {
+"en": "Nauru",
+"sv": "Nauru"
+},
+"official": {
+"en": "Republic of Nauru",
+"sv": "Republiken Nauru"
+},
+"capital": {
+"en": "Yaren",
+"sv": "Yaren"
+},
+"continent": "Oceania",
+"subregion": "Micronesia",
+"regions": [
+"Pacific"
+],
+"pop": 12581,
+"areaKm2": 21,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": -0.52,
+"lon": 166.93,
+"bbox": [
+166.91,
+-0.55,
+166.96,
+-0.49
+],
+"fame": 3
+},
+{
+"code": "NZ",
+"a3": "NZL",
+"name": {
+"en": "New Zealand",
+"sv": "Nya Zeeland"
+},
+"official": {
+"en": "New Zealand",
+"sv": "Nya Zeeland"
+},
+"capital": {
+"en": "Wellington",
+"sv": "Wellington"
+},
+"continent": "Oceania",
+"subregion": "Australia and New Zealand",
+"regions": [
+"Pacific"
+],
+"pop": 4917000,
+"areaKm2": 270467,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": -39.76,
+"lon": 172.79,
+"bbox": [
+166.48,
+-46.63,
+178.54,
+-34.43
+],
+"fame": 1,
+"capLat": -41.3,
+"capLon": 174.783
+},
+{
+"code": "OM",
+"a3": "OMN",
+"name": {
+"en": "Oman",
+"sv": "Oman"
+},
+"official": {
+"en": "Sultanate of Oman",
+"sv": "Sultanatet Oman"
+},
+"capital": {
+"en": "Muscat",
+"sv": "Muskat"
+},
+"continent": "Asia",
+"subregion": "Western Asia",
+"regions": [
+"Middle East"
+],
+"pop": 4974986,
+"areaKm2": 309500,
+"borders": [
+"AE",
+"SA",
+"YE"
+],
+"landlocked": false,
+"independent": true,
+"lat": 22.12,
+"lon": 57.34,
+"bbox": [
+51.98,
+16.65,
+59.84,
+24.98
+],
+"fame": 2,
+"capLat": 23.613,
+"capLon": 58.593
+},
+{
+"code": "PA",
+"a3": "PAN",
+"name": {
+"en": "Panama",
+"sv": "Panama"
+},
+"official": {
+"en": "Republic of Panama",
+"sv": "Republiken Panama"
+},
+"capital": {
+"en": "Panama City",
+"sv": "Panama City"
+},
+"continent": "North America",
+"subregion": "Central America",
+"regions": [
+"Central America"
+],
+"pop": 4246439,
+"areaKm2": 75417,
+"borders": [
+"CO",
+"CR"
+],
+"landlocked": false,
+"independent": true,
+"lat": 8.72,
+"lon": -80.35,
+"bbox": [
+-83.02,
+7.22,
+-77.2,
+9.6
+],
+"fame": 2,
+"capLat": 8.97,
+"capLon": -79.535
+},
+{
+"code": "PE",
+"a3": "PER",
+"name": {
+"en": "Peru",
+"sv": "Peru"
+},
+"official": {
+"en": "Republic of Peru",
+"sv": "Republiken Peru"
+},
+"capital": {
+"en": "Lima",
+"sv": "Lima"
+},
+"continent": "South America",
+"subregion": "South America",
+"regions": [],
+"pop": 32510453,
+"areaKm2": 1285216,
+"borders": [
+"BO",
+"BR",
+"CL",
+"CO",
+"EC"
+],
+"landlocked": false,
+"independent": true,
+"lat": -12.98,
+"lon": -72.9,
+"bbox": [
+-81.34,
+-18.35,
+-68.69,
+-0.04
+],
+"fame": 1,
+"capLat": -12.046,
+"capLon": -77.052
+},
+{
+"code": "PF",
+"a3": "PYF",
+"name": {
+"en": "French Polynesia",
+"sv": "Franska Polynesien"
+},
+"official": {
+"en": "French Polynesia",
+"sv": "Franska Polynesien"
+},
+"capital": {
+"en": "Papeetē",
+"sv": "Papeetē"
+},
+"continent": "Oceania",
+"subregion": "Polynesia",
+"regions": [],
+"pop": 279287,
+"areaKm2": 4167,
+"borders": [],
+"landlocked": false,
+"independent": false,
+"lat": -17.63,
+"lon": -149.46,
+"bbox": [
+-151.49,
+-17.86,
+-138.83,
+-8.78
+],
+"fame": 2
+},
+{
+"code": "PG",
+"a3": "PNG",
+"name": {
+"en": "Papua New Guinea",
+"sv": "Papua Nya Guinea"
+},
+"official": {
+"en": "Independent State of Papua New Guinea",
+"sv": "Den oberoende staten Papua Nya Guinea"
+},
+"capital": {
+"en": "Port Moresby",
+"sv": "Port Moresby"
+},
+"continent": "Oceania",
+"subregion": "Melanesia",
+"regions": [
+"Pacific"
+],
+"pop": 8776109,
+"areaKm2": 462840,
+"borders": [
+"ID"
+],
+"landlocked": false,
+"independent": true,
+"lat": -5.7,
+"lon": 143.91,
+"bbox": [
+140.86,
+-10.65,
+152.41,
+-2.61
+],
+"fame": 2,
+"capLat": -9.465,
+"capLon": 147.193
+},
+{
+"code": "PH",
+"a3": "PHL",
+"name": {
+"en": "Philippines",
+"sv": "Filippinerna"
+},
+"official": {
+"en": "Republic of the Philippines",
+"sv": "Republiken Filippinerna"
+},
+"capital": {
+"en": "Manila",
+"sv": "Manila"
+},
+"continent": "Asia",
+"subregion": "South-Eastern Asia",
+"regions": [
+"Southeast Asia"
+],
+"pop": 108116615,
+"areaKm2": 342353,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": 11.2,
+"lon": 122.47,
+"bbox": [
+117.22,
+5.6,
+126.59,
+18.62
+],
+"fame": 1,
+"capLat": 14.606,
+"capLon": 120.98
+},
+{
+"code": "PK",
+"a3": "PAK",
+"name": {
+"en": "Pakistan",
+"sv": "Pakistan"
+},
+"official": {
+"en": "Islamic Republic of Pakistan",
+"sv": "Islamiska republiken Pakistan"
+},
+"capital": {
+"en": "Islamabad",
+"sv": "Islamabad"
+},
+"continent": "Asia",
+"subregion": "Southern Asia",
+"regions": [],
+"pop": 216565318,
+"areaKm2": 881912,
+"borders": [
+"AF",
+"CN",
+"IN",
+"IR"
+],
+"landlocked": false,
+"independent": true,
+"lat": 29.33,
+"lon": 68.55,
+"bbox": [
+60.84,
+23.75,
+77.05,
+37.04
+],
+"fame": 1,
+"capLat": 33.702,
+"capLon": 73.165
+},
+{
+"code": "PL",
+"a3": "POL",
+"name": {
+"en": "Poland",
+"sv": "Polen"
+},
+"official": {
+"en": "Republic of Poland",
+"sv": "Republiken Polen"
+},
+"capital": {
+"en": "Warsaw",
+"sv": "Warszawa"
+},
+"continent": "Europe",
+"subregion": "Eastern Europe",
+"regions": [
+"EU"
+],
+"pop": 37970874,
+"areaKm2": 312679,
+"borders": [
+"BY",
+"CZ",
+"DE",
+"LT",
+"RU",
+"SK",
+"UA"
+],
+"landlocked": false,
+"independent": true,
+"lat": 51.99,
+"lon": 19.49,
+"bbox": [
+14.13,
+49.02,
+24.1,
+54.84
+],
+"fame": 1,
+"capLat": 52.252,
+"capLon": 20.998
+},
+{
+"code": "PR",
+"a3": "PRI",
+"name": {
+"en": "Puerto Rico",
+"sv": "Puerto Rico"
+},
+"official": {
+"en": "Commonwealth of Puerto Rico",
+"sv": "Puerto Rico"
+},
+"capital": {
+"en": "San Juan",
+"sv": "San Juan"
+},
+"continent": "North America",
+"subregion": "Caribbean",
+"regions": [
+"Caribbean"
+],
+"pop": 3193694,
+"areaKm2": 8870,
+"borders": [],
+"landlocked": false,
+"independent": false,
+"lat": 18.23,
+"lon": -66.48,
+"bbox": [
+-67.26,
+17.95,
+-65.62,
+18.52
+],
+"fame": 3,
+"capLat": 18.44,
+"capLon": -66.13
+},
+{
+"code": "PS",
+"a3": "PSE",
+"name": {
+"en": "Palestine",
+"sv": "Palestina"
+},
+"official": {
+"en": "State of Palestine",
+"sv": "Palestina"
+},
+"capital": {
+"en": "Ramallah",
+"sv": "Ramallah"
+},
+"continent": "Asia",
+"subregion": "Western Asia",
+"regions": [
+"Mediterranean",
+"Middle East"
+],
+"pop": 4685306,
+"areaKm2": 6220,
+"borders": [
+"EG",
+"IL",
+"JO"
+],
+"landlocked": false,
+"independent": false,
+"lat": 32.05,
+"lon": 35.29,
+"bbox": [
+34.87,
+31.35,
+35.57,
+32.53
+],
+"fame": 3,
+"capLat": 31.903,
+"capLon": 35.206
+},
+{
+"code": "PT",
+"a3": "PRT",
+"name": {
+"en": "Portugal",
+"sv": "Portugal"
+},
+"official": {
+"en": "Portuguese Republic",
+"sv": "Republiken Portugal"
+},
+"capital": {
+"en": "Lisbon",
+"sv": "Lissabon"
+},
+"continent": "Europe",
+"subregion": "Southern Europe",
+"regions": [
+"EU",
+"Iberia"
+],
+"pop": 10269417,
+"areaKm2": 92090,
+"borders": [
+"ES"
+],
+"landlocked": false,
+"independent": true,
+"lat": 39.61,
+"lon": -8.27,
+"bbox": [
+-9.48,
+37.01,
+-6.21,
+42.14
+],
+"fame": 1,
+"capLat": 38.725,
+"capLon": -9.147
+},
+{
+"code": "PW",
+"a3": "PLW",
+"name": {
+"en": "Palau",
+"sv": "Palau"
+},
+"official": {
+"en": "Republic of Palau",
+"sv": "Republiken Palau"
+},
+"capital": {
+"en": "Ngerulmud",
+"sv": "Ngerulmud"
+},
+"continent": "Oceania",
+"subregion": "Micronesia",
+"regions": [
+"Pacific"
+],
+"pop": 18008,
+"areaKm2": 459,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": 7.52,
+"lon": 134.58,
+"bbox": [
+134.51,
+7.36,
+134.66,
+7.71
+],
+"fame": 3,
+"capLat": 7.487,
+"capLon": 134.627
+},
+{
+"code": "PY",
+"a3": "PRY",
+"name": {
+"en": "Paraguay",
+"sv": "Paraguay"
+},
+"official": {
+"en": "Republic of Paraguay",
+"sv": "Republiken Paraguay"
+},
+"capital": {
+"en": "Asunción",
+"sv": "Asunción"
+},
+"continent": "South America",
+"subregion": "South America",
+"regions": [],
+"pop": 7044636,
+"areaKm2": 406752,
+"borders": [
+"AR",
+"BO",
+"BR"
+],
+"landlocked": true,
+"independent": true,
+"lat": -21.67,
+"lon": -60.15,
+"bbox": [
+-62.65,
+-27.55,
+-54.24,
+-19.29
+],
+"fame": 2,
+"capLat": -25.294,
+"capLon": -57.643
+},
+{
+"code": "QA",
+"a3": "QAT",
+"name": {
+"en": "Qatar",
+"sv": "Qatar"
+},
+"official": {
+"en": "State of Qatar",
+"sv": "Staten Qatar"
+},
+"capital": {
+"en": "Doha",
+"sv": "Doha"
+},
+"continent": "Asia",
+"subregion": "Western Asia",
+"regions": [
+"Middle East"
+],
+"pop": 2832067,
+"areaKm2": 11586,
+"borders": [
+"SA"
+],
+"landlocked": false,
+"independent": true,
+"lat": 25.24,
+"lon": 51.14,
+"bbox": [
+50.75,
+24.56,
+51.61,
+26.15
+],
+"fame": 3,
+"capLat": 25.287,
+"capLon": 51.533
+},
+{
+"code": "RO",
+"a3": "ROU",
+"name": {
+"en": "Romania",
+"sv": "Rumänien"
+},
+"official": {
+"en": "Romania",
+"sv": "Rumänien"
+},
+"capital": {
+"en": "Bucharest",
+"sv": "Bukarest"
+},
+"continent": "Europe",
+"subregion": "Eastern Europe",
+"regions": [
+"EU",
+"Balkans"
+],
+"pop": 19356544,
+"areaKm2": 238391,
+"borders": [
+"BG",
+"HU",
+"MD",
+"RS",
+"UA"
+],
+"landlocked": false,
+"independent": true,
+"lat": 45.73,
+"lon": 24.97,
+"bbox": [
+20.24,
+43.67,
+29.71,
+48.26
+],
+"fame": 2,
+"capLat": 44.435,
+"capLon": 26.098
+},
+{
+"code": "RS",
+"a3": "SRB",
+"name": {
+"en": "Serbia",
+"sv": "Serbien"
+},
+"official": {
+"en": "Republic of Serbia",
+"sv": "Republiken Serbien"
+},
+"capital": {
+"en": "Belgrade",
+"sv": "Belgrad"
+},
+"continent": "Europe",
+"subregion": "Southern Europe",
+"regions": [
+"Balkans"
+],
+"pop": 6944975,
+"areaKm2": 88361,
+"borders": [
+"BA",
+"BG",
+"HR",
+"HU",
+"ME",
+"MK",
+"RO",
+"XK"
+],
+"landlocked": true,
+"independent": true,
+"lat": 44.19,
+"lon": 20.79,
+"bbox": [
+18.84,
+42.24,
+22.98,
+46.17
+],
+"fame": 3,
+"capLat": 44.821,
+"capLon": 20.466
+},
+{
+"code": "RU",
+"a3": "RUS",
+"name": {
+"en": "Russia",
+"sv": "Ryssland"
+},
+"official": {
+"en": "Russian Federation",
+"sv": "Ryska federationen"
+},
+"capital": {
+"en": "Moscow",
+"sv": "Moskva"
+},
+"continent": "Europe",
+"subregion": "Eastern Europe",
+"regions": [
+"Arctic"
+],
+"pop": 144373535,
+"areaKm2": 17098242,
+"borders": [
+"AZ",
+"BY",
+"CN",
+"EE",
+"FI",
+"GE",
+"KP",
+"KZ",
+"LT",
+"LV",
+"MN",
+"NO",
+"PL",
+"UA"
+],
+"landlocked": false,
+"independent": true,
+"lat": 58.25,
+"lon": 44.69,
+"bbox": [
+27.35,
+41.2,
+180,
+77.73
+],
+"fame": 1,
+"capLat": 55.754,
+"capLon": 37.614
+},
+{
+"code": "RW",
+"a3": "RWA",
+"name": {
+"en": "Rwanda",
+"sv": "Rwanda"
+},
+"official": {
+"en": "Republic of Rwanda",
+"sv": "Republiken Rwanda"
+},
+"capital": {
+"en": "Kigali",
+"sv": "Kigali"
+},
+"continent": "Africa",
+"subregion": "Eastern Africa",
+"regions": [],
+"pop": 12626950,
+"areaKm2": 26338,
+"borders": [
+"BI",
+"CD",
+"TZ",
+"UG"
+],
+"landlocked": true,
+"independent": true,
+"lat": -1.9,
+"lon": 30.1,
+"bbox": [
+28.86,
+-2.81,
+30.88,
+-1.06
+],
+"fame": 2,
+"capLat": -1.952,
+"capLon": 30.059
+},
+{
+"code": "SA",
+"a3": "SAU",
+"name": {
+"en": "Saudi Arabia",
+"sv": "Saudiarabien"
+},
+"official": {
+"en": "Kingdom of Saudi Arabia",
+"sv": "Kungadömet Saudiarabien"
+},
+"capital": {
+"en": "Riyadh",
+"sv": "Riyadh"
+},
+"continent": "Asia",
+"subregion": "Western Asia",
+"regions": [
+"Middle East"
+],
+"pop": 34268528,
+"areaKm2": 2149690,
+"borders": [
+"AE",
+"IQ",
+"JO",
+"KW",
+"OM",
+"QA",
+"YE"
+],
+"landlocked": false,
+"independent": true,
+"lat": 23.81,
+"lon": 44.7,
+"bbox": [
+34.62,
+16.37,
+55.64,
+32.12
+],
+"fame": 1,
+"capLat": 24.643,
+"capLon": 46.771
+},
+{
+"code": "SB",
+"a3": "SLB",
+"name": {
+"en": "Solomon Islands",
+"sv": "Salomonöarna"
+},
+"official": {
+"en": "Solomon Islands",
+"sv": "Salomonöarna"
+},
+"capital": {
+"en": "Honiara",
+"sv": "Honiara"
+},
+"continent": "Oceania",
+"subregion": "Melanesia",
+"regions": [
+"Pacific"
+],
+"pop": 669823,
+"areaKm2": 28896,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": -8.03,
+"lon": 159.17,
+"bbox": [
+156.45,
+-11.83,
+166.16,
+-6.61
+],
+"fame": 2,
+"capLat": -9.438,
+"capLon": 159.95
+},
+{
+"code": "SC",
+"a3": "SYC",
+"name": {
+"en": "Seychelles",
+"sv": "Seychellerna"
+},
+"official": {
+"en": "Republic of Seychelles",
+"sv": "Republiken Seychellerna"
+},
+"capital": {
+"en": "Victoria",
+"sv": "Victoria"
+},
+"continent": "Africa",
+"subregion": "Eastern Africa",
+"regions": [],
+"pop": 97625,
+"areaKm2": 452,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": -4.68,
+"lon": 55.48,
+"bbox": [
+55.38,
+-4.79,
+55.54,
+-4.56
+],
+"fame": 3,
+"capLat": -4.617,
+"capLon": 55.45
+},
+{
+"code": "SD",
+"a3": "SDN",
+"name": {
+"en": "Sudan",
+"sv": "Sudan"
+},
+"official": {
+"en": "Republic of the Sudan",
+"sv": "Republiken Sudan"
+},
+"capital": {
+"en": "Khartoum",
+"sv": "Khartoum"
+},
+"continent": "Africa",
+"subregion": "Northern Africa",
+"regions": [
+"Sahel"
+],
+"pop": 42813238,
+"areaKm2": 1886068,
+"borders": [
+"CF",
+"EG",
+"ER",
+"ET",
+"LY",
+"SS",
+"TD"
+],
+"landlocked": false,
+"independent": true,
+"lat": 16.33,
+"lon": 29.26,
+"bbox": [
+21.83,
+8.67,
+38.61,
+22.2
+],
+"fame": 2,
+"capLat": 15.59,
+"capLon": 32.532
+},
+{
+"code": "SE",
+"a3": "SWE",
+"name": {
+"en": "Sweden",
+"sv": "Sverige"
+},
+"official": {
+"en": "Kingdom of Sweden",
+"sv": "Konungariket Sverige"
+},
+"capital": {
+"en": "Stockholm",
+"sv": "Stockholm"
+},
+"continent": "Europe",
+"subregion": "Northern Europe",
+"regions": [
+"EU",
+"Nordic",
+"Scandinavia",
+"Arctic"
+],
+"pop": 10285453,
+"areaKm2": 450295,
+"borders": [
+"FI",
+"NO"
+],
+"landlocked": false,
+"independent": true,
+"lat": 65.86,
+"lon": 19.02,
+"bbox": [
+11.15,
+55.35,
+24.16,
+69.04
+],
+"fame": 1,
+"capLat": 59.353,
+"capLon": 18.095
+},
+{
+"code": "SG",
+"a3": "SGP",
+"name": {
+"en": "Singapore",
+"sv": "Singapore"
+},
+"official": {
+"en": "Republic of Singapore",
+"sv": "Republiken Singapore"
+},
+"capital": {
+"en": "Singapore",
+"sv": "Singapore"
+},
+"continent": "Asia",
+"subregion": "South-Eastern Asia",
+"regions": [
+"Southeast Asia"
+],
+"pop": 5703569,
+"areaKm2": 710,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": 1.37,
+"lon": 103.82,
+"bbox": [
+103.65,
+1.27,
+104.0,
+1.45
+],
+"fame": 3,
+"capLat": 1.295,
+"capLon": 103.854
+},
+{
+"code": "SI",
+"a3": "SVN",
+"name": {
+"en": "Slovenia",
+"sv": "Slovenien"
+},
+"official": {
+"en": "Republic of Slovenia",
+"sv": "Republiken Slovenien"
+},
+"capital": {
+"en": "Ljubljana",
+"sv": "Ljubljana"
+},
+"continent": "Europe",
+"subregion": "Southern Europe",
+"regions": [
+"EU",
+"Balkans",
+"Alps",
+"Mediterranean"
+],
+"pop": 2087946,
+"areaKm2": 20273,
+"borders": [
+"AT",
+"HR",
+"HU",
+"IT"
+],
+"landlocked": false,
+"independent": true,
+"lat": 46.06,
+"lon": 14.92,
+"bbox": [
+13.38,
+45.43,
+16.52,
+46.86
+],
+"fame": 2,
+"capLat": 46.055,
+"capLon": 14.515
+},
+{
+"code": "SK",
+"a3": "SVK",
+"name": {
+"en": "Slovakia",
+"sv": "Slovakien"
+},
+"official": {
+"en": "Slovak Republic",
+"sv": "Republiken Slovakien"
+},
+"capital": {
+"en": "Bratislava",
+"sv": "Bratislava"
+},
+"continent": "Europe",
+"subregion": "Eastern Europe",
+"regions": [
+"EU"
+],
+"pop": 5454073,
+"areaKm2": 49037,
+"borders": [
+"AT",
+"CZ",
+"HU",
+"PL",
+"UA"
+],
+"landlocked": true,
+"independent": true,
+"lat": 48.73,
+"lon": 19.05,
+"bbox": [
+16.86,
+47.76,
+22.54,
+49.6
+],
+"fame": 2,
+"capLat": 48.15,
+"capLon": 17.117
+},
+{
+"code": "SL",
+"a3": "SLE",
+"name": {
+"en": "Sierra Leone",
+"sv": "Sierra Leone"
+},
+"official": {
+"en": "Republic of Sierra Leone",
+"sv": "Republiken Sierra Leone"
+},
+"capital": {
+"en": "Freetown",
+"sv": "Freetown"
+},
+"continent": "Africa",
+"subregion": "Western Africa",
+"regions": [],
+"pop": 7813215,
+"areaKm2": 71740,
+"borders": [
+"GN",
+"LR"
+],
+"landlocked": false,
+"independent": true,
+"lat": 8.62,
+"lon": -11.76,
+"bbox": [
+-13.29,
+6.91,
+-10.28,
+10.0
+],
+"fame": 2,
+"capLat": 8.472,
+"capLon": -13.236
+},
+{
+"code": "SM",
+"a3": "SMR",
+"name": {
+"en": "San Marino",
+"sv": "San Marino"
+},
+"official": {
+"en": "Most Serene Republic of San Marino",
+"sv": "Republiken San Marino"
+},
+"capital": {
+"en": "City of San Marino",
+"sv": "City of San Marino"
+},
+"continent": "Europe",
+"subregion": "Southern Europe",
+"regions": [],
+"pop": 33860,
+"areaKm2": 61,
+"borders": [
+"IT"
+],
+"landlocked": true,
+"independent": true,
+"lat": 43.93,
+"lon": 12.44,
+"bbox": [
+12.4,
+43.89,
+12.51,
+43.99
+],
+"fame": 3,
+"capLat": 43.936,
+"capLon": 12.442
+},
+{
+"code": "SN",
+"a3": "SEN",
+"name": {
+"en": "Senegal",
+"sv": "Senegal"
+},
+"official": {
+"en": "Republic of Senegal",
+"sv": "Republiken Senegal"
+},
+"capital": {
+"en": "Dakar",
+"sv": "Dakar"
+},
+"continent": "Africa",
+"subregion": "Western Africa",
+"regions": [
+"Sahel"
+],
+"pop": 16296364,
+"areaKm2": 196722,
+"borders": [
+"GM",
+"GN",
+"GW",
+"ML",
+"MR"
+],
+"landlocked": false,
+"independent": true,
+"lat": 15.14,
+"lon": -14.78,
+"bbox": [
+-17.54,
+12.33,
+-11.38,
+16.68
+],
+"fame": 2,
+"capLat": 14.718,
+"capLon": -17.475
+},
+{
+"code": "SO",
+"a3": "SOM",
+"name": {
+"en": "Somalia",
+"sv": "Somalia"
+},
+"official": {
+"en": "Federal Republic of Somalia",
+"sv": "Förbundsrepubliken Somalia"
+},
+"capital": {
+"en": "Mogadishu",
+"sv": "Mogadishu"
+},
+"continent": "Africa",
+"subregion": "Eastern Africa",
+"regions": [
+"Horn of Africa"
+],
+"pop": 10192317,
+"areaKm2": 637657,
+"borders": [
+"DJ",
+"ET",
+"KE"
+],
+"landlocked": false,
+"independent": true,
+"lat": 3.57,
+"lon": 45.19,
+"bbox": [
+40.96,
+-1.7,
+51.39,
+11.98
+],
+"fame": 2,
+"capLat": 2.069,
+"capLon": 45.365
+},
+{
+"code": "SR",
+"a3": "SUR",
+"name": {
+"en": "Suriname",
+"sv": "Surinam"
+},
+"official": {
+"en": "Republic of Suriname",
+"sv": "Republiken Surinam"
+},
+"capital": {
+"en": "Paramaribo",
+"sv": "Paramaribo"
+},
+"continent": "South America",
+"subregion": "South America",
+"regions": [],
+"pop": 581363,
+"areaKm2": 163820,
+"borders": [
+"BR",
+"GY"
+],
+"landlocked": false,
+"independent": true,
+"lat": 4.14,
+"lon": -55.91,
+"bbox": [
+-58.05,
+1.84,
+-53.99,
+5.99
+],
+"fame": 2,
+"capLat": 5.835,
+"capLon": -55.167
+},
+{
+"code": "SS",
+"a3": "SSD",
+"name": {
+"en": "South Sudan",
+"sv": "Sydsudan"
+},
+"official": {
+"en": "Republic of South Sudan",
+"sv": "Republiken Sydsudan"
+},
+"capital": {
+"en": "Juba",
+"sv": "Juba"
+},
+"continent": "Africa",
+"subregion": "Eastern Africa",
+"regions": [],
+"pop": 11062113,
+"areaKm2": 619745,
+"borders": [
+"CD",
+"CF",
+"ET",
+"KE",
+"SD",
+"UG"
+],
+"landlocked": true,
+"independent": true,
+"lat": 7.23,
+"lon": 30.39,
+"bbox": [
+24.15,
+3.49,
+35.27,
+12.22
+],
+"fame": 2,
+"capLat": 4.83,
+"capLon": 31.58
+},
+{
+"code": "ST",
+"a3": "STP",
+"name": {
+"en": "São Tomé and Príncipe",
+"sv": "São Tomé och Príncipe"
+},
+"official": {
+"en": "Democratic Republic of São Tomé and Príncipe",
+"sv": "Demokratiska republiken São Tomé och Príncipe"
+},
+"capital": {
+"en": "São Tomé",
+"sv": "São Tomé"
+},
+"continent": "Africa",
+"subregion": "Middle Africa",
+"regions": [],
+"pop": 215056,
+"areaKm2": 964,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": 0.97,
+"lon": 7.02,
+"bbox": [
+6.47,
+0.05,
+7.45,
+1.7
+],
+"fame": 3,
+"capLat": 0.333,
+"capLon": 6.733
+},
+{
+"code": "SV",
+"a3": "SLV",
+"name": {
+"en": "El Salvador",
+"sv": "El Salvador"
+},
+"official": {
+"en": "Republic of El Salvador",
+"sv": "Republiken El Salvador"
+},
+"capital": {
+"en": "San Salvador",
+"sv": "San Salvador"
+},
+"continent": "North America",
+"subregion": "Central America",
+"regions": [
+"Central America"
+],
+"pop": 6453553,
+"areaKm2": 21041,
+"borders": [
+"GT",
+"HN"
+],
+"landlocked": false,
+"independent": true,
+"lat": 13.69,
+"lon": -88.89,
+"bbox": [
+-90.11,
+13.16,
+-87.72,
+14.43
+],
+"fame": 3,
+"capLat": 13.712,
+"capLon": -89.205
+},
+{
+"code": "SX",
+"a3": "SXM",
+"name": {
+"en": "Sint Maarten",
+"sv": "Sint Maarten"
+},
+"official": {
+"en": "Sint Maarten",
+"sv": "Sint Maarten"
+},
+"capital": {
+"en": "Philipsburg",
+"sv": "Philipsburg"
+},
+"continent": "North America",
+"subregion": "Caribbean",
+"regions": [],
+"pop": 40733,
+"areaKm2": 34,
+"borders": [],
+"landlocked": false,
+"independent": false,
+"lat": 18.04,
+"lon": -63.07,
+"bbox": [
+-63.12,
+18.02,
+-63.01,
+18.07
+],
+"fame": 3
+},
+{
+"code": "SY",
+"a3": "SYR",
+"name": {
+"en": "Syria",
+"sv": "Syrien"
+},
+"official": {
+"en": "Syrian Arab Republic",
+"sv": "Syriska arabiska republiken"
+},
+"capital": {
+"en": "Damascus",
+"sv": "Damaskus"
+},
+"continent": "Asia",
+"subregion": "Western Asia",
+"regions": [
+"Mediterranean",
+"Middle East"
+],
+"pop": 17070135,
+"areaKm2": 185180,
+"borders": [
+"IL",
+"IQ",
+"JO",
+"LB",
+"TR"
+],
+"landlocked": false,
+"independent": true,
+"lat": 35.01,
+"lon": 38.28,
+"bbox": [
+35.76,
+32.32,
+42.36,
+37.29
+],
+"fame": 2,
+"capLat": 33.502,
+"capLon": 36.298
+},
+{
+"code": "SZ",
+"a3": "SWZ",
+"name": {
+"en": "Eswatini",
+"sv": "Eswatini"
+},
+"official": {
+"en": "Kingdom of Eswatini",
+"sv": "Konungariket Eswatini"
+},
+"capital": {
+"en": "Lobamba",
+"sv": "Lobamba"
+},
+"continent": "Africa",
+"subregion": "Southern Africa",
+"regions": [],
+"pop": 1148130,
+"areaKm2": 17364,
+"borders": [
+"MZ",
+"ZA"
+],
+"landlocked": true,
+"independent": true,
+"lat": -26.53,
+"lon": 31.47,
+"bbox": [
+30.79,
+-27.31,
+32.11,
+-25.74
+],
+"fame": 2,
+"capLat": -26.467,
+"capLon": 31.2
+},
+{
+"code": "TD",
+"a3": "TCD",
+"name": {
+"en": "Chad",
+"sv": "Tchad"
+},
+"official": {
+"en": "Republic of Chad",
+"sv": "Republiken Tchad"
+},
+"capital": {
+"en": "N'Djamena",
+"sv": "N'Djamena"
+},
+"continent": "Africa",
+"subregion": "Middle Africa",
+"regions": [
+"Sahel"
+],
+"pop": 15946876,
+"areaKm2": 1284000,
+"borders": [
+"CF",
+"CM",
+"LY",
+"NE",
+"NG",
+"SD"
+],
+"landlocked": true,
+"independent": true,
+"lat": 15.14,
+"lon": 18.65,
+"bbox": [
+13.45,
+7.48,
+23.98,
+23.45
+],
+"fame": 2,
+"capLat": 12.115,
+"capLon": 15.047
+},
+{
+"code": "TG",
+"a3": "TGO",
+"name": {
+"en": "Togo",
+"sv": "Togo"
+},
+"official": {
+"en": "Togolese Republic",
+"sv": "Republiken Togo"
+},
+"capital": {
+"en": "Lomé",
+"sv": "Lomé"
+},
+"continent": "Africa",
+"subregion": "Western Africa",
+"regions": [],
+"pop": 8082366,
+"areaKm2": 56785,
+"borders": [
+"BF",
+"BJ",
+"GH"
+],
+"landlocked": false,
+"independent": true,
+"lat": 8.81,
+"lon": 1.06,
+"bbox": [
+-0.09,
+6.09,
+1.78,
+11.12
+],
+"fame": 2,
+"capLat": 6.134,
+"capLon": 1.221
+},
+{
+"code": "TH",
+"a3": "THA",
+"name": {
+"en": "Thailand",
+"sv": "Thailand"
+},
+"official": {
+"en": "Kingdom of Thailand",
+"sv": "Konungariket Thailand"
+},
+"capital": {
+"en": "Bangkok",
+"sv": "Bangkok"
+},
+"continent": "Asia",
+"subregion": "South-Eastern Asia",
+"regions": [
+"Southeast Asia"
+],
+"pop": 69625582,
+"areaKm2": 513120,
+"borders": [
+"KH",
+"LA",
+"MM",
+"MY"
+],
+"landlocked": false,
+"independent": true,
+"lat": 15.46,
+"lon": 101.07,
+"bbox": [
+97.38,
+5.64,
+105.64,
+20.42
+],
+"fame": 1,
+"capLat": 13.752,
+"capLon": 100.515
+},
+{
+"code": "TJ",
+"a3": "TJK",
+"name": {
+"en": "Tajikistan",
+"sv": "Tadzjikistan"
+},
+"official": {
+"en": "Republic of Tajikistan",
+"sv": "Republiken Tadzjikistan"
+},
+"capital": {
+"en": "Dushanbe",
+"sv": "Dusjanbe"
+},
+"continent": "Asia",
+"subregion": "Central Asia",
+"regions": [
+"Central Asia"
+],
+"pop": 9321018,
+"areaKm2": 143100,
+"borders": [
+"AF",
+"CN",
+"KG",
+"UZ"
+],
+"landlocked": true,
+"independent": true,
+"lat": 38.2,
+"lon": 72.59,
+"bbox": [
+67.36,
+36.68,
+75.12,
+41.03
+],
+"fame": 2,
+"capLat": 38.56,
+"capLon": 68.774
+},
+{
+"code": "TL",
+"a3": "TLS",
+"name": {
+"en": "East Timor",
+"sv": "Östtimor"
+},
+"official": {
+"en": "Democratic Republic of Timor-Leste",
+"sv": "Demokratiska republiken Östtimor"
+},
+"capital": {
+"en": "Dili",
+"sv": "Dili"
+},
+"continent": "Asia",
+"subregion": "South-Eastern Asia",
+"regions": [
+"Southeast Asia"
+],
+"pop": 1293119,
+"areaKm2": 14874,
+"borders": [
+"ID"
+],
+"landlocked": false,
+"independent": true,
+"lat": -8.8,
+"lon": 125.85,
+"bbox": [
+124.92,
+-9.51,
+127.3,
+-8.32
+],
+"fame": 3,
+"capLat": -8.559,
+"capLon": 125.579
+},
+{
+"code": "TM",
+"a3": "TKM",
+"name": {
+"en": "Turkmenistan",
+"sv": "Turkmenistan"
+},
+"official": {
+"en": "Turkmenistan",
+"sv": "Turkmenistan"
+},
+"capital": {
+"en": "Ashgabat",
+"sv": "Asjchabad"
+},
+"continent": "Asia",
+"subregion": "Central Asia",
+"regions": [
+"Central Asia"
+],
+"pop": 5942089,
+"areaKm2": 488100,
+"borders": [
+"AF",
+"IR",
+"KZ",
+"UZ"
+],
+"landlocked": true,
+"independent": true,
+"lat": 39.86,
+"lon": 58.68,
+"bbox": [
+52.49,
+35.17,
+66.63,
+42.78
+],
+"fame": 2,
+"capLat": 37.95,
+"capLon": 58.383
+},
+{
+"code": "TN",
+"a3": "TUN",
+"name": {
+"en": "Tunisia",
+"sv": "Tunisien"
+},
+"official": {
+"en": "Tunisian Republic",
+"sv": "Republiken Tunisien"
+},
+"capital": {
+"en": "Tunis",
+"sv": "Tunis"
+},
+"continent": "Africa",
+"subregion": "Northern Africa",
+"regions": [
+"Mediterranean"
+],
+"pop": 11694719,
+"areaKm2": 163610,
+"borders": [
+"DZ",
+"LY"
+],
+"landlocked": false,
+"independent": true,
+"lat": 33.69,
+"lon": 9.01,
+"bbox": [
+7.5,
+30.23,
+11.54,
+37.34
+],
+"fame": 2,
+"capLat": 36.803,
+"capLon": 10.18
+},
+{
+"code": "TO",
+"a3": "TON",
+"name": {
+"en": "Tonga",
+"sv": "Tonga"
+},
+"official": {
+"en": "Kingdom of Tonga",
+"sv": "Konungariket Tonga"
+},
+"capital": {
+"en": "Nuku'alofa",
+"sv": "Nuku'alofa"
+},
+"continent": "Oceania",
+"subregion": "Polynesia",
+"regions": [
+"Pacific"
+],
+"pop": 104494,
+"areaKm2": 747,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": -21.21,
+"lon": -175.16,
+"bbox": [
+-175.36,
+-21.45,
+-173.92,
+-18.57
+],
+"fame": 2,
+"capLat": -21.139,
+"capLon": -175.221
+},
+{
+"code": "TR",
+"a3": "TUR",
+"name": {
+"en": "Turkey",
+"sv": "Turkiet"
+},
+"official": {
+"en": "Republic of Türkiye",
+"sv": "Republiken Turkiet"
+},
+"capital": {
+"en": "Ankara",
+"sv": "Ankara"
+},
+"continent": "Asia",
+"subregion": "Western Asia",
+"regions": [
+"Mediterranean",
+"Middle East"
+],
+"pop": 83429615,
+"areaKm2": 783562,
+"borders": [
+"AM",
+"AZ",
+"BG",
+"GE",
+"GR",
+"IQ",
+"IR",
+"SY"
+],
+"landlocked": false,
+"independent": true,
+"lat": 39.35,
+"lon": 34.51,
+"bbox": [
+26.1,
+35.83,
+44.82,
+42.06
+],
+"fame": 1,
+"capLat": 39.929,
+"capLon": 32.862
+},
+{
+"code": "TT",
+"a3": "TTO",
+"name": {
+"en": "Trinidad and Tobago",
+"sv": "Trinidad och Tobago"
+},
+"official": {
+"en": "Republic of Trinidad and Tobago",
+"sv": "Republiken Trinidad och Tobago"
+},
+"capital": {
+"en": "Port of Spain",
+"sv": "Port of Spain"
+},
+"continent": "North America",
+"subregion": "Caribbean",
+"regions": [
+"Caribbean"
+],
+"pop": 1394973,
+"areaKm2": 5130,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": 11.0,
+"lon": -60.92,
+"bbox": [
+-61.91,
+10.06,
+-60.92,
+10.84
+],
+"fame": 3,
+"capLat": 10.652,
+"capLon": -61.517
+},
+{
+"code": "TW",
+"a3": "TWN",
+"name": {
+"en": "Taiwan",
+"sv": "Taiwan"
+},
+"official": {
+"en": "Republic of China (Taiwan)",
+"sv": "Republiken Kina"
+},
+"capital": {
+"en": "Taipei",
+"sv": "Taipei"
+},
+"continent": "Asia",
+"subregion": "Eastern Asia",
+"regions": [],
+"pop": 23568378,
+"areaKm2": 36193,
+"borders": [],
+"landlocked": false,
+"independent": false,
+"lat": 23.65,
+"lon": 120.87,
+"bbox": [
+120.07,
+21.93,
+121.93,
+25.28
+],
+"fame": 2,
+"capLat": 25.036,
+"capLon": 121.568
+},
+{
+"code": "TZ",
+"a3": "TZA",
+"name": {
+"en": "Tanzania",
+"sv": "Tanzania"
+},
+"official": {
+"en": "United Republic of Tanzania",
+"sv": "Förenade republiken Tanzania"
+},
+"capital": {
+"en": "Dodoma",
+"sv": "Dodoma"
+},
+"continent": "Africa",
+"subregion": "Eastern Africa",
+"regions": [],
+"pop": 58005463,
+"areaKm2": 945087,
+"borders": [
+"BI",
+"CD",
+"KE",
+"MW",
+"MZ",
+"RW",
+"UG",
+"ZM"
+],
+"landlocked": false,
+"independent": true,
+"lat": -6.05,
+"lon": 34.96,
+"bbox": [
+29.32,
+-11.72,
+40.45,
+-0.99
+],
+"fame": 2,
+"capLat": -6.183,
+"capLon": 35.75
+},
+{
+"code": "UA",
+"a3": "UKR",
+"name": {
+"en": "Ukraine",
+"sv": "Ukraina"
+},
+"official": {
+"en": "Ukraine",
+"sv": "Ukraina"
+},
+"capital": {
+"en": "Kyiv",
+"sv": "Kiev"
+},
+"continent": "Europe",
+"subregion": "Eastern Europe",
+"regions": [],
+"pop": 44385155,
+"areaKm2": 603500,
+"borders": [
+"BY",
+"HU",
+"MD",
+"PL",
+"RO",
+"RU",
+"SK"
+],
+"landlocked": false,
+"independent": true,
+"lat": 49.72,
+"lon": 32.14,
+"bbox": [
+22.13,
+45.23,
+40.13,
+52.35
+],
+"fame": 1,
+"capLat": 50.435,
+"capLon": 30.515
+},
+{
+"code": "UG",
+"a3": "UGA",
+"name": {
+"en": "Uganda",
+"sv": "Uganda"
+},
+"official": {
+"en": "Republic of Uganda",
+"sv": "Republiken Uganda"
+},
+"capital": {
+"en": "Kampala",
+"sv": "Kampala"
+},
+"continent": "Africa",
+"subregion": "Eastern Africa",
+"regions": [],
+"pop": 44269594,
+"areaKm2": 241550,
+"borders": [
+"CD",
+"KE",
+"RW",
+"SS",
+"TZ"
+],
+"landlocked": true,
+"independent": true,
+"lat": 1.97,
+"lon": 32.95,
+"bbox": [
+29.56,
+-1.47,
+34.98,
+4.22
+],
+"fame": 2,
+"capLat": 0.319,
+"capLon": 32.581
+},
+{
+"code": "US",
+"a3": "USA",
+"name": {
+"en": "United States",
+"sv": "USA"
+},
+"official": {
+"en": "United States of America",
+"sv": "Amerikas förenta stater"
+},
+"capital": {
+"en": "Washington D.C.",
+"sv": "Washington D.C."
+},
+"continent": "North America",
+"subregion": "Northern America",
+"regions": [
+"Arctic"
+],
+"pop": 328239523,
+"areaKm2": 9372610,
+"borders": [
+"CA",
+"MX"
+],
+"landlocked": false,
+"independent": true,
+"lat": 39.54,
+"lon": -97.48,
+"bbox": [
+-124.71,
+25.13,
+-66.99,
+49.37
+],
+"fame": 1,
+"capLat": 38.901,
+"capLon": -77.011
+},
+{
+"code": "UY",
+"a3": "URY",
+"name": {
+"en": "Uruguay",
+"sv": "Uruguay"
+},
+"official": {
+"en": "Oriental Republic of Uruguay",
+"sv": "Republiken Uruguay"
+},
+"capital": {
+"en": "Montevideo",
+"sv": "Montevideo"
+},
+"continent": "South America",
+"subregion": "South America",
+"regions": [],
+"pop": 3461734,
+"areaKm2": 181034,
+"borders": [
+"AR",
+"BR"
+],
+"landlocked": false,
+"independent": true,
+"lat": -32.96,
+"lon": -55.97,
+"bbox": [
+-58.44,
+-34.93,
+-53.13,
+-30.1
+],
+"fame": 2,
+"capLat": -34.856,
+"capLon": -56.173
+},
+{
+"code": "UZ",
+"a3": "UZB",
+"name": {
+"en": "Uzbekistan",
+"sv": "Uzbekistan"
+},
+"official": {
+"en": "Republic of Uzbekistan",
+"sv": "Republiken Uzbekistan"
+},
+"capital": {
+"en": "Tashkent",
+"sv": "Tasjkent"
+},
+"continent": "Asia",
+"subregion": "Central Asia",
+"regions": [
+"Central Asia"
+],
+"pop": 33580650,
+"areaKm2": 447400,
+"borders": [
+"AF",
+"KG",
+"KZ",
+"TJ",
+"TM"
+],
+"landlocked": true,
+"independent": true,
+"lat": 41.69,
+"lon": 64.01,
+"bbox": [
+55.98,
+37.17,
+73.13,
+45.56
+],
+"fame": 2,
+"capLat": 41.314,
+"capLon": 69.293
+},
+{
+"code": "VC",
+"a3": "VCT",
+"name": {
+"en": "Saint Vincent and the Grenadines",
+"sv": "Saint Vincent och Grenadinerna"
+},
+"official": {
+"en": "Saint Vincent and the Grenadines",
+"sv": "Saint Vincent och Grenadinerna"
+},
+"capital": {
+"en": "Kingstown",
+"sv": "Kingstown"
+},
+"continent": "North America",
+"subregion": "Caribbean",
+"regions": [
+"Caribbean"
+],
+"pop": 110589,
+"areaKm2": 389,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": 13.09,
+"lon": -61.34,
+"bbox": [
+-61.28,
+13.14,
+-61.12,
+13.36
+],
+"fame": 3,
+"capLat": 13.148,
+"capLon": -61.212
+},
+{
+"code": "VE",
+"a3": "VEN",
+"name": {
+"en": "Venezuela",
+"sv": "Venezuela"
+},
+"official": {
+"en": "Bolivarian Republic of Venezuela",
+"sv": "Bolivarianska republiken Venezuela"
+},
+"capital": {
+"en": "Caracas",
+"sv": "Caracas"
+},
+"continent": "South America",
+"subregion": "South America",
+"regions": [],
+"pop": 28515829,
+"areaKm2": 916445,
+"borders": [
+"BR",
+"CO",
+"GY"
+],
+"landlocked": false,
+"independent": true,
+"lat": 7.18,
+"lon": -64.6,
+"bbox": [
+-73.37,
+0.69,
+-59.83,
+12.18
+],
+"fame": 2,
+"capLat": 10.503,
+"capLon": -66.919
+},
+{
+"code": "VN",
+"a3": "VNM",
+"name": {
+"en": "Vietnam",
+"sv": "Vietnam"
+},
+"official": {
+"en": "Socialist Republic of Vietnam",
+"sv": "Socialistiska republiken Vietnam"
+},
+"capital": {
+"en": "Hanoi",
+"sv": "Hanoi"
+},
+"continent": "Asia",
+"subregion": "South-Eastern Asia",
+"regions": [
+"Southeast Asia"
+],
+"pop": 96462106,
+"areaKm2": 331212,
+"borders": [
+"CN",
+"KH",
+"LA"
+],
+"landlocked": false,
+"independent": true,
+"lat": 21.72,
+"lon": 105.39,
+"bbox": [
+102.13,
+8.58,
+109.44,
+23.35
+],
+"fame": 1,
+"capLat": 21.035,
+"capLon": 105.848
+},
+{
+"code": "VU",
+"a3": "VUT",
+"name": {
+"en": "Vanuatu",
+"sv": "Vanuatu"
+},
+"official": {
+"en": "Republic of Vanuatu",
+"sv": "Republiken Vanuatu"
+},
+"capital": {
+"en": "Port Vila",
+"sv": "Port Vila"
+},
+"continent": "Oceania",
+"subregion": "Melanesia",
+"regions": [
+"Pacific"
+],
+"pop": 299882,
+"areaKm2": 12189,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": -15.37,
+"lon": 166.91,
+"bbox": [
+166.53,
+-19.65,
+169.49,
+-14.64
+],
+"fame": 2,
+"capLat": -17.733,
+"capLon": 168.317
+},
+{
+"code": "WS",
+"a3": "WSM",
+"name": {
+"en": "Samoa",
+"sv": "Samoa"
+},
+"official": {
+"en": "Independent State of Samoa",
+"sv": "Självständiga staten Samoa"
+},
+"capital": {
+"en": "Apia",
+"sv": "Apia"
+},
+"continent": "Oceania",
+"subregion": "Polynesia",
+"regions": [
+"Pacific"
+],
+"pop": 197097,
+"areaKm2": 2842,
+"borders": [],
+"landlocked": false,
+"independent": true,
+"lat": -13.64,
+"lon": -172.44,
+"bbox": [
+-172.78,
+-14.05,
+-171.45,
+-13.47
+],
+"fame": 2,
+"capLat": -13.842,
+"capLon": -171.739
+},
+{
+"code": "XK",
+"a3": "UNK",
+"name": {
+"en": "Kosovo",
+"sv": "Kosovo"
+},
+"official": {
+"en": "Republic of Kosovo",
+"sv": "Republiken Kosovo"
+},
+"capital": {
+"en": "Pristina",
+"sv": "Pristina"
+},
+"continent": "Europe",
+"subregion": "Southern Europe",
+"regions": [
+"Balkans"
+],
+"pop": 1794248,
+"areaKm2": 10908,
+"borders": [
+"AL",
+"ME",
+"MK",
+"RS"
+],
+"landlocked": true,
+"independent": false,
+"lat": 42.59,
+"lon": 20.86,
+"bbox": [
+20.03,
+41.85,
+21.75,
+43.26
+],
+"fame": 3
+},
+{
+"code": "YE",
+"a3": "YEM",
+"name": {
+"en": "Yemen",
+"sv": "Jemen"
+},
+"official": {
+"en": "Republic of Yemen",
+"sv": "Republiken Jemen"
+},
+"capital": {
+"en": "Sana'a",
+"sv": "Sana'a"
+},
+"continent": "Asia",
+"subregion": "Western Asia",
+"regions": [
+"Middle East"
+],
+"pop": 29161922,
+"areaKm2": 527968,
+"borders": [
+"OM",
+"SA"
+],
+"landlocked": false,
+"independent": true,
+"lat": 15.33,
+"lon": 45.87,
+"bbox": [
+42.66,
+12.61,
+53.09,
+19.0
+],
+"fame": 2,
+"capLat": 15.357,
+"capLon": 44.205
+},
+{
+"code": "ZA",
+"a3": "ZAF",
+"name": {
+"en": "South Africa",
+"sv": "Sydafrika"
+},
+"official": {
+"en": "Republic of South Africa",
+"sv": "Republiken Sydafrika"
+},
+"capital": {
+"en": "Pretoria",
+"sv": "Pretoria"
+},
+"continent": "Africa",
+"subregion": "Southern Africa",
+"regions": [],
+"pop": 58558270,
+"areaKm2": 1221037,
+"borders": [
+"BW",
+"LS",
+"MZ",
+"NA",
+"SZ",
+"ZW"
+],
+"landlocked": false,
+"independent": true,
+"lat": -29.71,
+"lon": 23.67,
+"bbox": [
+16.45,
+-34.79,
+32.89,
+-22.15
+],
+"fame": 1,
+"capLat": -25.705,
+"capLon": 28.227
+},
+{
+"code": "ZM",
+"a3": "ZMB",
+"name": {
+"en": "Zambia",
+"sv": "Zambia"
+},
+"official": {
+"en": "Republic of Zambia",
+"sv": "Republiken Zambia"
+},
+"capital": {
+"en": "Lusaka",
+"sv": "Lusaka"
+},
+"continent": "Africa",
+"subregion": "Eastern Africa",
+"regions": [],
+"pop": 17861030,
+"areaKm2": 752612,
+"borders": [
+"AO",
+"BW",
+"CD",
+"MW",
+"MZ",
+"NA",
+"TZ",
+"ZW"
+],
+"landlocked": true,
+"independent": true,
+"lat": -14.66,
+"lon": 26.4,
+"bbox": [
+21.98,
+-18.04,
+33.66,
+-8.19
+],
+"fame": 2,
+"capLat": -15.415,
+"capLon": 28.281
+},
+{
+"code": "ZW",
+"a3": "ZWE",
+"name": {
+"en": "Zimbabwe",
+"sv": "Zimbabwe"
+},
+"official": {
+"en": "Republic of Zimbabwe",
+"sv": "Republiken Zimbabwe"
+},
+"capital": {
+"en": "Harare",
+"sv": "Harare"
+},
+"continent": "Africa",
+"subregion": "Eastern Africa",
+"regions": [],
+"pop": 14645468,
+"areaKm2": 390757,
+"borders": [
+"BW",
+"MZ",
+"ZA",
+"ZM"
+],
+"landlocked": true,
+"independent": true,
+"lat": -18.91,
+"lon": 29.93,
+"bbox": [
+25.22,
+-22.4,
+33.01,
+-15.64
+],
+"fame": 2,
+"capLat": -17.816,
+"capLon": 31.043
+}
+]

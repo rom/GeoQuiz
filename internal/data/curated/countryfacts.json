@@ -1,0 +1,6056 @@
+{
+  "AD": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "EUR",
+      "name": {
+        "en": "euro",
+        "sv": "euro"
+      }
+    },
+    "languages": [
+      {
+        "en": "Catalan",
+        "sv": "katalanska"
+      }
+    ],
+    "callingCode": "+376",
+    "tld": ".ad",
+    "nationalDay": "09-08",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Coma Pedrosa",
+      "sv": "Coma Pedrosa"
+    },
+    "highestPointM": 2942,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": {
+      "en": "Virtue united is stronger",
+      "sv": "Förenad dygd är starkare"
+    },
+    "funFact": {
+      "en": "It is ruled jointly by two princes: the President of France and a Spanish bishop.",
+      "sv": "Landet styrs gemensamt av två furstar: Frankrikes president och en spansk biskop."
+    }
+  },
+  "AE": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "AED",
+      "name": {
+        "en": "UAE dirham",
+        "sv": "emiratisk dirham"
+      }
+    },
+    "languages": [
+      {
+        "en": "Arabic",
+        "sv": "arabiska"
+      }
+    ],
+    "callingCode": "+971",
+    "tld": ".ae",
+    "nationalDay": "12-02",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Jebel Jais",
+      "sv": "Jebel Jais"
+    },
+    "highestPointM": 1934,
+    "railKm": 900,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "It is home to the tallest building in the world, 828 metres high.",
+      "sv": "Här står världens högsta byggnad, 828 meter hög."
+    }
+  },
+  "AF": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "AFN",
+      "name": {
+        "en": "Afghan afghani",
+        "sv": "afghansk afghani"
+      }
+    },
+    "languages": [
+      {
+        "en": "Pashto",
+        "sv": "pashto"
+      },
+      {
+        "en": "Dari",
+        "sv": "dari"
+      }
+    ],
+    "callingCode": "+93",
+    "tld": ".af",
+    "nationalDay": "08-19",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Noshaq",
+      "sv": "Noshaq"
+    },
+    "highestPointM": 7492,
+    "railKm": null,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Its national sport, buzkashi, is like polo played with a goat carcass instead of a ball.",
+      "sv": "Nationalsporten buzkashi liknar polo men spelas med en getkropp i stället för en boll."
+    }
+  },
+  "AL": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "ALL",
+      "name": {
+        "en": "Albanian lek",
+        "sv": "albansk lek"
+      }
+    },
+    "languages": [
+      {
+        "en": "Albanian",
+        "sv": "albanska"
+      }
+    ],
+    "callingCode": "+355",
+    "tld": ".al",
+    "nationalDay": "11-28",
+    "highestPointId": "korab",
+    "highestPoint": {
+      "en": "Korab",
+      "sv": "Korab"
+    },
+    "highestPointM": 2764,
+    "railKm": 680,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Hundreds of thousands of concrete bunkers from the Cold War still dot the countryside.",
+      "sv": "Hundratusentals betongbunkrar från kalla kriget finns fortfarande utspridda över landsbygden."
+    }
+  },
+  "AM": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "AMD",
+      "name": {
+        "en": "Armenian dram",
+        "sv": "armenisk dram"
+      }
+    },
+    "languages": [
+      {
+        "en": "Armenian",
+        "sv": "armeniska"
+      }
+    ],
+    "callingCode": "+374",
+    "tld": ".am",
+    "nationalDay": "09-21",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mount Aragats",
+      "sv": "Aragats"
+    },
+    "highestPointM": 4090,
+    "railKm": 700,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Around 301 it became the first country to adopt Christianity as its state religion.",
+      "sv": "Omkring år 301 blev det första landet att anta kristendomen som statsreligion."
+    }
+  },
+  "AO": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "AOA",
+      "name": {
+        "en": "Angolan kwanza",
+        "sv": "angolansk kwanza"
+      }
+    },
+    "languages": [
+      {
+        "en": "Portuguese",
+        "sv": "portugisiska"
+      }
+    ],
+    "callingCode": "+244",
+    "tld": ".ao",
+    "nationalDay": "11-11",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Morro do Moco",
+      "sv": "Morro do Moco"
+    },
+    "highestPointM": 2620,
+    "railKm": 2800,
+    "timezones": 1,
+    "motto": {
+      "en": "Virtue united is stronger",
+      "sv": "Förenad dygd är starkare"
+    },
+    "funFact": {
+      "en": "Its exclave Cabinda is cut off from the rest of the country by a strip of its neighbour's territory.",
+      "sv": "Exklaven Cabinda skiljs från resten av landet av en remsa av grannlandets territorium."
+    }
+  },
+  "AR": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "ARS",
+      "name": {
+        "en": "Argentine peso",
+        "sv": "argentinsk peso"
+      }
+    },
+    "languages": [
+      {
+        "en": "Spanish",
+        "sv": "spanska"
+      }
+    ],
+    "callingCode": "+54",
+    "tld": ".ar",
+    "nationalDay": "05-25",
+    "highestPointId": "aconcagua",
+    "highestPoint": {
+      "en": "Aconcagua",
+      "sv": "Aconcagua"
+    },
+    "highestPointM": 6961,
+    "railKm": 36900,
+    "timezones": 1,
+    "motto": {
+      "en": "In Union and Liberty",
+      "sv": "I enighet och frihet"
+    },
+    "funFact": {
+      "en": "The world's first animated feature film, 'El Apóstol', premiered here in 1917.",
+      "sv": "Världens första animerade långfilm, 'El Apóstol', hade premiär här 1917."
+    }
+  },
+  "AT": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "EUR",
+      "name": {
+        "en": "euro",
+        "sv": "euro"
+      }
+    },
+    "languages": [
+      {
+        "en": "German",
+        "sv": "tyska"
+      }
+    ],
+    "callingCode": "+43",
+    "tld": ".at",
+    "nationalDay": "10-26",
+    "highestPointId": "grossglockner",
+    "highestPoint": {
+      "en": "Grossglockner",
+      "sv": "Grossglockner"
+    },
+    "highestPointM": 3798,
+    "railKm": 5600,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "The world's oldest zoo still in operation opened here in 1752.",
+      "sv": "Världens äldsta fortfarande öppna djurpark öppnade här 1752."
+    }
+  },
+  "AU": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "AUD",
+      "name": {
+        "en": "Australian dollar",
+        "sv": "australisk dollar"
+      }
+    },
+    "languages": [
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+61",
+    "tld": ".au",
+    "nationalDay": "01-26",
+    "highestPointId": "kosciuszko",
+    "highestPoint": {
+      "en": "Mount Kosciuszko",
+      "sv": "Kosciuszko"
+    },
+    "highestPointM": 2228,
+    "railKm": 33000,
+    "timezones": 9,
+    "motto": null,
+    "funFact": {
+      "en": "It has more than 10,000 beaches — you could visit a new one every day for over 27 years.",
+      "sv": "Landet har över 10 000 stränder – man kan besöka en ny varje dag i mer än 27 år."
+    }
+  },
+  "AZ": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "AZN",
+      "name": {
+        "en": "Azerbaijani manat",
+        "sv": "azerbajdzjansk manat"
+      }
+    },
+    "languages": [
+      {
+        "en": "Azerbaijani",
+        "sv": "azerbajdzjanska"
+      }
+    ],
+    "callingCode": "+994",
+    "tld": ".az",
+    "nationalDay": "05-28",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Bazardüzü",
+      "sv": "Bazardüzü"
+    },
+    "highestPointM": 4466,
+    "railKm": 2100,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "It is nicknamed the 'Land of Fire' because natural gas fires have burned on a hillside here for decades.",
+      "sv": "Landet kallas 'eldens land' eftersom naturgas har brunnit på en bergssluttning här i årtionden."
+    }
+  },
+  "BA": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "BAM",
+      "name": {
+        "en": "convertible mark",
+        "sv": "konvertibel mark"
+      }
+    },
+    "languages": [
+      {
+        "en": "Bosnian",
+        "sv": "bosniska"
+      },
+      {
+        "en": "Croatian",
+        "sv": "kroatiska"
+      },
+      {
+        "en": "Serbian",
+        "sv": "serbiska"
+      }
+    ],
+    "callingCode": "+387",
+    "tld": ".ba",
+    "nationalDay": "03-01",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Maglić",
+      "sv": "Maglić"
+    },
+    "highestPointM": 2386,
+    "railKm": 1000,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Its coastline is only about 20 km long, squeezed between two stretches of its neighbour's coast.",
+      "sv": "Kusten är bara cirka 20 km lång, inklämd mellan två delar av grannlandets kust."
+    }
+  },
+  "BB": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "BBD",
+      "name": {
+        "en": "Barbadian dollar",
+        "sv": "barbadisk dollar"
+      }
+    },
+    "languages": [
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+1",
+    "tld": ".bb",
+    "nationalDay": "11-30",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mount Hillaby",
+      "sv": "Mount Hillaby"
+    },
+    "highestPointM": 340,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": {
+      "en": "Pride and Industry",
+      "sv": "Stolthet och flit"
+    },
+    "funFact": {
+      "en": "In 2021 it removed the British monarch as head of state and became a republic.",
+      "sv": "År 2021 avsatte landet den brittiska monarken som statschef och blev republik."
+    }
+  },
+  "BD": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "BDT",
+      "name": {
+        "en": "Bangladeshi taka",
+        "sv": "bangladeshisk taka"
+      }
+    },
+    "languages": [
+      {
+        "en": "Bengali",
+        "sv": "bengali"
+      }
+    ],
+    "callingCode": "+880",
+    "tld": ".bd",
+    "nationalDay": "03-26",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Saka Haphong",
+      "sv": "Saka Haphong"
+    },
+    "highestPointM": 1052,
+    "railKm": 3000,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "It shares the Sundarbans, the world's largest mangrove forest and a home of Bengal tigers.",
+      "sv": "Landet delar på Sundarbans, världens största mangroveskog och ett hem för bengaliska tigrar."
+    }
+  },
+  "BE": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "EUR",
+      "name": {
+        "en": "euro",
+        "sv": "euro"
+      }
+    },
+    "languages": [
+      {
+        "en": "Dutch",
+        "sv": "nederländska"
+      },
+      {
+        "en": "French",
+        "sv": "franska"
+      },
+      {
+        "en": "German",
+        "sv": "tyska"
+      }
+    ],
+    "callingCode": "+32",
+    "tld": ".be",
+    "nationalDay": "07-21",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Signal de Botrange",
+      "sv": "Signal de Botrange"
+    },
+    "highestPointM": 694,
+    "railKm": 3600,
+    "timezones": 1,
+    "motto": {
+      "en": "Unity makes strength",
+      "sv": "Enighet ger styrka"
+    },
+    "funFact": {
+      "en": "In 2010–2011 it went 541 days without a newly formed government, a world record at the time.",
+      "sv": "Åren 2010–2011 gick landet 541 dagar utan en nybildad regering – dåtidens världsrekord."
+    }
+  },
+  "BF": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "XOF",
+      "name": {
+        "en": "West African CFA franc",
+        "sv": "västafrikansk CFA-franc"
+      }
+    },
+    "languages": [
+      {
+        "en": "Mooré",
+        "sv": "mooré"
+      }
+    ],
+    "callingCode": "+226",
+    "tld": ".bf",
+    "nationalDay": "12-11",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mount Tenakourou",
+      "sv": "Tenakourou"
+    },
+    "highestPointM": 749,
+    "railKm": 620,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Its name means 'land of upright people'.",
+      "sv": "Namnet betyder 'de hederliga människornas land'."
+    }
+  },
+  "BG": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "EUR",
+      "name": {
+        "en": "euro",
+        "sv": "euro"
+      }
+    },
+    "languages": [
+      {
+        "en": "Bulgarian",
+        "sv": "bulgariska"
+      }
+    ],
+    "callingCode": "+359",
+    "tld": ".bg",
+    "nationalDay": "03-03",
+    "highestPointId": "musala",
+    "highestPoint": {
+      "en": "Musala",
+      "sv": "Musala"
+    },
+    "highestPointM": 2925,
+    "railKm": 4000,
+    "timezones": 1,
+    "motto": {
+      "en": "Unity makes strength",
+      "sv": "Enighet ger styrka"
+    },
+    "funFact": {
+      "en": "Nodding the head means 'no' here, and shaking it means 'yes'.",
+      "sv": "Här betyder en nick 'nej' och en huvudskakning 'ja'."
+    }
+  },
+  "BH": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "BHD",
+      "name": {
+        "en": "Bahraini dinar",
+        "sv": "bahrainsk dinar"
+      }
+    },
+    "languages": [
+      {
+        "en": "Arabic",
+        "sv": "arabiska"
+      }
+    ],
+    "callingCode": "+973",
+    "tld": ".bh",
+    "nationalDay": "12-16",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mountain of Smoke",
+      "sv": "Rökberget (Jabal ad-Dukhan)"
+    },
+    "highestPointM": 134,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "It is linked to the mainland by a causeway about 25 km long.",
+      "sv": "Landet är förbundet med fastlandet via en cirka 25 km lång vägbank."
+    }
+  },
+  "BJ": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "XOF",
+      "name": {
+        "en": "West African CFA franc",
+        "sv": "västafrikansk CFA-franc"
+      }
+    },
+    "languages": [
+      {
+        "en": "French",
+        "sv": "franska"
+      }
+    ],
+    "callingCode": "+229",
+    "tld": ".bj",
+    "nationalDay": "08-01",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mont Sokbaro",
+      "sv": "Sokbaro"
+    },
+    "highestPointM": 658,
+    "railKm": 580,
+    "timezones": 1,
+    "motto": {
+      "en": "Fraternity, Justice, Labour",
+      "sv": "Broderskap, rättvisa, arbete"
+    },
+    "funFact": {
+      "en": "Vodun (voodoo) is an officially recognised religion here, celebrated with a national holiday in January.",
+      "sv": "Vodun (voodoo) är en officiellt erkänd religion här och firas med en nationell helgdag i januari."
+    }
+  },
+  "BN": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "BND",
+      "name": {
+        "en": "Brunei dollar",
+        "sv": "bruneisk dollar"
+      }
+    },
+    "languages": [
+      {
+        "en": "Malay",
+        "sv": "malajiska"
+      }
+    ],
+    "callingCode": "+673",
+    "tld": ".bn",
+    "nationalDay": "02-23",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Bukit Pagon",
+      "sv": "Bukit Pagon"
+    },
+    "highestPointM": 1850,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Its sultan's palace, with about 1,788 rooms, is the largest residential palace in the world.",
+      "sv": "Sultanens palats med omkring 1 788 rum är världens största bostadspalats."
+    }
+  },
+  "BO": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "BOB",
+      "name": {
+        "en": "boliviano",
+        "sv": "boliviano"
+      }
+    },
+    "languages": [
+      {
+        "en": "Spanish",
+        "sv": "spanska"
+      },
+      {
+        "en": "Quechua",
+        "sv": "quechua"
+      },
+      {
+        "en": "Aymara",
+        "sv": "aymara"
+      },
+      {
+        "en": "Guaraní",
+        "sv": "guaraní"
+      }
+    ],
+    "callingCode": "+591",
+    "tld": ".bo",
+    "nationalDay": "08-06",
+    "highestPointId": "sajama",
+    "highestPoint": {
+      "en": "Nevado Sajama",
+      "sv": "Nevado Sajama"
+    },
+    "highestPointM": 6542,
+    "railKm": 3500,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "It has a navy even though it has no coastline.",
+      "sv": "Landet har en flotta trots att det saknar kust."
+    }
+  },
+  "BR": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "BRL",
+      "name": {
+        "en": "Brazilian real",
+        "sv": "brasiliansk real"
+      }
+    },
+    "languages": [
+      {
+        "en": "Portuguese",
+        "sv": "portugisiska"
+      }
+    ],
+    "callingCode": "+55",
+    "tld": ".br",
+    "nationalDay": "09-07",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Pico da Neblina",
+      "sv": "Pico da Neblina"
+    },
+    "highestPointM": 2995,
+    "railKm": 29800,
+    "timezones": 4,
+    "motto": {
+      "en": "Order and Progress",
+      "sv": "Ordning och framsteg"
+    },
+    "funFact": {
+      "en": "It has won the FIFA World Cup five times, more than any other country.",
+      "sv": "Landet har vunnit fotbolls-VM fem gånger – fler än något annat land."
+    }
+  },
+  "BS": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "BSD",
+      "name": {
+        "en": "Bahamian dollar",
+        "sv": "bahamansk dollar"
+      }
+    },
+    "languages": [
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+1",
+    "tld": ".bs",
+    "nationalDay": "07-10",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mount Alvernia",
+      "sv": "Mount Alvernia"
+    },
+    "highestPointM": 63,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": {
+      "en": "Forward, Upward, Onward, Together",
+      "sv": "Framåt, uppåt, vidare, tillsammans"
+    },
+    "funFact": {
+      "en": "One of its uninhabited islands is famous for pigs that swim out to greet boats.",
+      "sv": "En av de obebodda öarna är känd för grisar som simmar ut och hälsar på båtarna."
+    }
+  },
+  "BT": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "BTN",
+      "name": {
+        "en": "Bhutanese ngultrum",
+        "sv": "bhutanesisk ngultrum"
+      }
+    },
+    "languages": [
+      {
+        "en": "Dzongkha",
+        "sv": "dzongkha"
+      }
+    ],
+    "callingCode": "+975",
+    "tld": ".bt",
+    "nationalDay": "12-17",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Gangkhar Puensum",
+      "sv": "Gangkhar Puensum"
+    },
+    "highestPointM": 7570,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "It measures progress in 'Gross National Happiness', and its highest peak may be the tallest unclimbed mountain on Earth.",
+      "sv": "Landet mäter framsteg i 'bruttonationallycka', och dess högsta topp är kanske världens högsta obestigna berg."
+    }
+  },
+  "BW": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "BWP",
+      "name": {
+        "en": "Botswana pula",
+        "sv": "botswansk pula"
+      }
+    },
+    "languages": [
+      {
+        "en": "English",
+        "sv": "engelska"
+      },
+      {
+        "en": "Setswana",
+        "sv": "setswana"
+      }
+    ],
+    "callingCode": "+267",
+    "tld": ".bw",
+    "nationalDay": "09-30",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Otse Hill",
+      "sv": "Otsekullen"
+    },
+    "highestPointM": 1491,
+    "railKm": 890,
+    "timezones": 1,
+    "motto": {
+      "en": "Rain",
+      "sv": "Regn"
+    },
+    "funFact": {
+      "en": "Its currency, the pula, means 'rain' — that's how precious water is here.",
+      "sv": "Valutan pula betyder 'regn' – så värdefullt är vatten här."
+    }
+  },
+  "BY": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "BYN",
+      "name": {
+        "en": "Belarusian ruble",
+        "sv": "belarusisk rubel"
+      }
+    },
+    "languages": [
+      {
+        "en": "Belarusian",
+        "sv": "belarusiska"
+      },
+      {
+        "en": "Russian",
+        "sv": "ryska"
+      }
+    ],
+    "callingCode": "+375",
+    "tld": ".by",
+    "nationalDay": "07-03",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Dzyarzhynskaya Hara",
+      "sv": "Dzerzjinskajaberget"
+    },
+    "highestPointM": 345,
+    "railKm": 5500,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Its highest point is only 345 metres above sea level.",
+      "sv": "Landets högsta punkt ligger bara 345 meter över havet."
+    }
+  },
+  "BZ": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "BZD",
+      "name": {
+        "en": "Belize dollar",
+        "sv": "beliziansk dollar"
+      }
+    },
+    "languages": [
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+501",
+    "tld": ".bz",
+    "nationalDay": "09-21",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Doyle's Delight",
+      "sv": "Doyle's Delight"
+    },
+    "highestPointM": 1124,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "It is the only Central American country where English is the official language.",
+      "sv": "Det är det enda landet i Centralamerika där engelska är officiellt språk."
+    }
+  },
+  "CA": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "CAD",
+      "name": {
+        "en": "Canadian dollar",
+        "sv": "kanadensisk dollar"
+      }
+    },
+    "languages": [
+      {
+        "en": "English",
+        "sv": "engelska"
+      },
+      {
+        "en": "French",
+        "sv": "franska"
+      }
+    ],
+    "callingCode": "+1",
+    "tld": ".ca",
+    "nationalDay": "07-01",
+    "highestPointId": "logan",
+    "highestPoint": {
+      "en": "Mount Logan",
+      "sv": "Mount Logan"
+    },
+    "highestPointM": 5959,
+    "railKm": 49400,
+    "timezones": 6,
+    "motto": {
+      "en": "From sea to sea",
+      "sv": "Från hav till hav"
+    },
+    "funFact": {
+      "en": "It has the longest coastline of any country in the world.",
+      "sv": "Landet har världens längsta kustlinje."
+    }
+  },
+  "CD": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "CDF",
+      "name": {
+        "en": "Congolese franc",
+        "sv": "kongolesisk franc"
+      }
+    },
+    "languages": [
+      {
+        "en": "French",
+        "sv": "franska"
+      }
+    ],
+    "callingCode": "+243",
+    "tld": ".cd",
+    "nationalDay": "06-30",
+    "highestPointId": "mount_stanley",
+    "highestPoint": {
+      "en": "Mount Stanley",
+      "sv": "Mount Stanley"
+    },
+    "highestPointM": 5109,
+    "railKm": 4000,
+    "timezones": 2,
+    "motto": {
+      "en": "Justice, Peace, Work",
+      "sv": "Rättvisa, fred, arbete"
+    },
+    "funFact": {
+      "en": "The river that shares its name is the deepest in the world, over 220 metres deep in places.",
+      "sv": "Floden som delar landets namn är världens djupaste, på sina ställen över 220 meter djup."
+    }
+  },
+  "CG": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "XAF",
+      "name": {
+        "en": "Central African CFA franc",
+        "sv": "centralafrikansk CFA-franc"
+      }
+    },
+    "languages": [
+      {
+        "en": "French",
+        "sv": "franska"
+      }
+    ],
+    "callingCode": "+242",
+    "tld": ".cg",
+    "nationalDay": "08-15",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mount Nabemba",
+      "sv": "Nabemba"
+    },
+    "highestPointM": 1020,
+    "railKm": 900,
+    "timezones": 1,
+    "motto": {
+      "en": "Unity, Work, Progress",
+      "sv": "Enighet, arbete, framsteg"
+    },
+    "funFact": {
+      "en": "Its capital and its neighbour's capital face each other across a river — the closest pair of capitals apart from Rome and the Vatican.",
+      "sv": "Huvudstaden och grannlandets huvudstad ligger mitt emot varandra vid en flod – de närmaste huvudstäderna efter Rom och Vatikanen."
+    }
+  },
+  "CH": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "CHF",
+      "name": {
+        "en": "Swiss franc",
+        "sv": "schweizisk franc"
+      }
+    },
+    "languages": [
+      {
+        "en": "German",
+        "sv": "tyska"
+      },
+      {
+        "en": "French",
+        "sv": "franska"
+      },
+      {
+        "en": "Italian",
+        "sv": "italienska"
+      },
+      {
+        "en": "Romansh",
+        "sv": "rätoromanska"
+      }
+    ],
+    "callingCode": "+41",
+    "tld": ".ch",
+    "nationalDay": "08-01",
+    "highestPointId": "dufourspitze",
+    "highestPoint": {
+      "en": "Dufourspitze (Monte Rosa)",
+      "sv": "Dufourspitze (Monte Rosa)"
+    },
+    "highestPointM": 4634,
+    "railKm": 5300,
+    "timezones": 1,
+    "motto": {
+      "en": "One for all, all for one",
+      "sv": "En för alla, alla för en"
+    },
+    "funFact": {
+      "en": "It has enough nuclear shelters to protect its entire population.",
+      "sv": "Landet har tillräckligt med skyddsrum för att skydda hela befolkningen."
+    }
+  },
+  "CI": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "XOF",
+      "name": {
+        "en": "West African CFA franc",
+        "sv": "västafrikansk CFA-franc"
+      }
+    },
+    "languages": [
+      {
+        "en": "French",
+        "sv": "franska"
+      }
+    ],
+    "callingCode": "+225",
+    "tld": ".ci",
+    "nationalDay": "08-07",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mount Nimba",
+      "sv": "Nimbaberget"
+    },
+    "highestPointM": 1752,
+    "railKm": 660,
+    "timezones": 1,
+    "motto": {
+      "en": "Union, Discipline, Work",
+      "sv": "Enighet, disciplin, arbete"
+    },
+    "funFact": {
+      "en": "It is the world's largest producer of cocoa beans.",
+      "sv": "Landet är världens största producent av kakaobönor."
+    }
+  },
+  "CL": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "CLP",
+      "name": {
+        "en": "Chilean peso",
+        "sv": "chilensk peso"
+      }
+    },
+    "languages": [
+      {
+        "en": "Spanish",
+        "sv": "spanska"
+      }
+    ],
+    "callingCode": "+56",
+    "tld": ".cl",
+    "nationalDay": "09-18",
+    "highestPointId": "ojos_del_salado",
+    "highestPoint": {
+      "en": "Ojos del Salado",
+      "sv": "Ojos del Salado"
+    },
+    "highestPointM": 6893,
+    "railKm": 7300,
+    "timezones": 3,
+    "motto": {
+      "en": "By reason or by force",
+      "sv": "Med förnuft eller med våld"
+    },
+    "funFact": {
+      "en": "It is about 4,300 km long but on average only around 175 km wide.",
+      "sv": "Landet är cirka 4 300 km långt men i genomsnitt bara omkring 175 km brett."
+    }
+  },
+  "CM": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "XAF",
+      "name": {
+        "en": "Central African CFA franc",
+        "sv": "centralafrikansk CFA-franc"
+      }
+    },
+    "languages": [
+      {
+        "en": "French",
+        "sv": "franska"
+      },
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+237",
+    "tld": ".cm",
+    "nationalDay": "05-20",
+    "highestPointId": "mount_cameroon",
+    "highestPoint": {
+      "en": "Mount Cameroon",
+      "sv": "Kamerunberget"
+    },
+    "highestPointM": 4040,
+    "railKm": 1000,
+    "timezones": 1,
+    "motto": {
+      "en": "Peace, Work, Fatherland",
+      "sv": "Fred, arbete, fosterland"
+    },
+    "funFact": {
+      "en": "It is nicknamed 'Africa in miniature' because it has almost every African landscape.",
+      "sv": "Landet kallas 'Afrika i miniatyr' eftersom det har nästan alla Afrikas landskapstyper."
+    }
+  },
+  "CN": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "CNY",
+      "name": {
+        "en": "renminbi (yuan)",
+        "sv": "renminbi (yuan)"
+      }
+    },
+    "languages": [
+      {
+        "en": "Standard Chinese",
+        "sv": "standardkinesiska"
+      }
+    ],
+    "callingCode": "+86",
+    "tld": ".cn",
+    "nationalDay": "10-01",
+    "highestPointId": "everest",
+    "highestPoint": {
+      "en": "Mount Everest",
+      "sv": "Mount Everest"
+    },
+    "highestPointM": 8849,
+    "railKm": 159000,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Although it spans about five geographical time zones, the whole country runs on a single clock time.",
+      "sv": "Trots att landet sträcker sig över ungefär fem geografiska tidszoner har hela landet samma klocktid."
+    }
+  },
+  "CO": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "COP",
+      "name": {
+        "en": "Colombian peso",
+        "sv": "colombiansk peso"
+      }
+    },
+    "languages": [
+      {
+        "en": "Spanish",
+        "sv": "spanska"
+      }
+    ],
+    "callingCode": "+57",
+    "tld": ".co",
+    "nationalDay": "07-20",
+    "highestPointId": "cristobal_colon",
+    "highestPoint": {
+      "en": "Pico Cristóbal Colón",
+      "sv": "Pico Cristóbal Colón"
+    },
+    "highestPointM": 5730,
+    "railKm": null,
+    "timezones": 1,
+    "motto": {
+      "en": "Liberty and Order",
+      "sv": "Frihet och ordning"
+    },
+    "funFact": {
+      "en": "It has more bird species than any other country.",
+      "sv": "Landet har fler fågelarter än något annat land."
+    }
+  },
+  "CR": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "CRC",
+      "name": {
+        "en": "Costa Rican colón",
+        "sv": "costaricansk colón"
+      }
+    },
+    "languages": [
+      {
+        "en": "Spanish",
+        "sv": "spanska"
+      }
+    ],
+    "callingCode": "+506",
+    "tld": ".cr",
+    "nationalDay": "09-15",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Cerro Chirripó",
+      "sv": "Cerro Chirripó"
+    },
+    "highestPointM": 3820,
+    "railKm": null,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "It abolished its army in 1948.",
+      "sv": "Landet avskaffade sin armé 1948."
+    }
+  },
+  "CU": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "CUP",
+      "name": {
+        "en": "Cuban peso",
+        "sv": "kubansk peso"
+      }
+    },
+    "languages": [
+      {
+        "en": "Spanish",
+        "sv": "spanska"
+      }
+    ],
+    "callingCode": "+53",
+    "tld": ".cu",
+    "nationalDay": "01-01",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Pico Turquino",
+      "sv": "Pico Turquino"
+    },
+    "highestPointM": 1974,
+    "railKm": 4200,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "American cars from the 1950s are still a common sight on its streets.",
+      "sv": "Amerikanska bilar från 1950-talet är fortfarande en vanlig syn på gatorna."
+    }
+  },
+  "CV": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "CVE",
+      "name": {
+        "en": "Cape Verdean escudo",
+        "sv": "kapverdisk escudo"
+      }
+    },
+    "languages": [
+      {
+        "en": "Portuguese",
+        "sv": "portugisiska"
+      }
+    ],
+    "callingCode": "+238",
+    "tld": ".cv",
+    "nationalDay": "07-05",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mount Fogo",
+      "sv": "Pico do Fogo"
+    },
+    "highestPointM": 2829,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": {
+      "en": "Unity, Work, Progress",
+      "sv": "Enighet, arbete, framsteg"
+    },
+    "funFact": {
+      "en": "One of its islands is called 'Fogo', meaning 'fire', after its active volcano.",
+      "sv": "En av öarna heter 'Fogo', som betyder 'eld', efter sin aktiva vulkan."
+    }
+  },
+  "CY": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "EUR",
+      "name": {
+        "en": "euro",
+        "sv": "euro"
+      }
+    },
+    "languages": [
+      {
+        "en": "Greek",
+        "sv": "grekiska"
+      },
+      {
+        "en": "Turkish",
+        "sv": "turkiska"
+      }
+    ],
+    "callingCode": "+357",
+    "tld": ".cy",
+    "nationalDay": "10-01",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mount Olympus (Troodos)",
+      "sv": "Olympos (Troodos)"
+    },
+    "highestPointM": 1952,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Cats have been kept here for at least 9,500 years — the oldest known human–cat burial was found on the island.",
+      "sv": "Katter har hållits här i minst 9 500 år – den äldsta kända gemensamma graven för människa och katt hittades på ön."
+    }
+  },
+  "CZ": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "CZK",
+      "name": {
+        "en": "Czech koruna",
+        "sv": "tjeckisk krona"
+      }
+    },
+    "languages": [
+      {
+        "en": "Czech",
+        "sv": "tjeckiska"
+      }
+    ],
+    "callingCode": "+420",
+    "tld": ".cz",
+    "nationalDay": "10-28",
+    "highestPointId": "snezka",
+    "highestPoint": {
+      "en": "Sněžka",
+      "sv": "Sněžka (Snöklockan)"
+    },
+    "highestPointM": 1603,
+    "railKm": 9500,
+    "timezones": 1,
+    "motto": {
+      "en": "Truth prevails",
+      "sv": "Sanningen segrar"
+    },
+    "funFact": {
+      "en": "People here drink more beer per person than anywhere else in the world.",
+      "sv": "Invånarna dricker mer öl per person än någon annanstans i världen."
+    }
+  },
+  "DE": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "EUR",
+      "name": {
+        "en": "euro",
+        "sv": "euro"
+      }
+    },
+    "languages": [
+      {
+        "en": "German",
+        "sv": "tyska"
+      }
+    ],
+    "callingCode": "+49",
+    "tld": ".de",
+    "nationalDay": "10-03",
+    "highestPointId": "zugspitze",
+    "highestPoint": {
+      "en": "Zugspitze",
+      "sv": "Zugspitze"
+    },
+    "highestPointM": 2962,
+    "railKm": 33400,
+    "timezones": 1,
+    "motto": {
+      "en": "Unity and Justice and Freedom",
+      "sv": "Enighet och rätt och frihet"
+    },
+    "funFact": {
+      "en": "It has around 1,500 breweries and more than 3,000 officially registered kinds of bread.",
+      "sv": "Här finns omkring 1 500 bryggerier och över 3 000 officiellt registrerade sorters bröd."
+    }
+  },
+  "DJ": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "DJF",
+      "name": {
+        "en": "Djiboutian franc",
+        "sv": "djiboutisk franc"
+      }
+    },
+    "languages": [
+      {
+        "en": "French",
+        "sv": "franska"
+      },
+      {
+        "en": "Arabic",
+        "sv": "arabiska"
+      }
+    ],
+    "callingCode": "+253",
+    "tld": ".dj",
+    "nationalDay": "06-27",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Moussa Ali",
+      "sv": "Moussa Ali"
+    },
+    "highestPointM": 2028,
+    "railKm": 100,
+    "timezones": 1,
+    "motto": {
+      "en": "Unity, Equality, Peace",
+      "sv": "Enighet, jämlikhet, fred"
+    },
+    "funFact": {
+      "en": "Its Lake Assal lies about 155 metres below sea level — the lowest point in Africa.",
+      "sv": "Assalsjön ligger cirka 155 meter under havsytan – Afrikas lägsta punkt."
+    }
+  },
+  "DK": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "DKK",
+      "name": {
+        "en": "Danish krone",
+        "sv": "dansk krona"
+      }
+    },
+    "languages": [
+      {
+        "en": "Danish",
+        "sv": "danska"
+      }
+    ],
+    "callingCode": "+45",
+    "tld": ".dk",
+    "nationalDay": "06-05",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Møllehøj",
+      "sv": "Møllehøj"
+    },
+    "highestPointM": 171,
+    "railKm": 2600,
+    "timezones": 5,
+    "motto": null,
+    "funFact": {
+      "en": "Its red-and-white flag is the oldest national flag still in continuous use.",
+      "sv": "Den röd-vita flaggan är den äldsta nationsflagga som fortfarande används."
+    }
+  },
+  "DO": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "DOP",
+      "name": {
+        "en": "Dominican peso",
+        "sv": "dominikansk peso"
+      }
+    },
+    "languages": [
+      {
+        "en": "Spanish",
+        "sv": "spanska"
+      }
+    ],
+    "callingCode": "+1",
+    "tld": ".do",
+    "nationalDay": "02-27",
+    "highestPointId": "pico_duarte",
+    "highestPoint": {
+      "en": "Pico Duarte",
+      "sv": "Pico Duarte"
+    },
+    "highestPointM": 3098,
+    "railKm": null,
+    "timezones": 1,
+    "motto": {
+      "en": "God, Homeland, Liberty",
+      "sv": "Gud, fosterland, frihet"
+    },
+    "funFact": {
+      "en": "It is the only country with a Bible pictured on its national flag.",
+      "sv": "Det är det enda landet med en bibel avbildad på flaggan."
+    }
+  },
+  "DZ": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "DZD",
+      "name": {
+        "en": "Algerian dinar",
+        "sv": "algerisk dinar"
+      }
+    },
+    "languages": [
+      {
+        "en": "Arabic",
+        "sv": "arabiska"
+      },
+      {
+        "en": "Tamazight (Berber)",
+        "sv": "tamazight (berberspråk)"
+      }
+    ],
+    "callingCode": "+213",
+    "tld": ".dz",
+    "nationalDay": "11-01",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mount Tahat",
+      "sv": "Tahat"
+    },
+    "highestPointM": 2908,
+    "railKm": 4200,
+    "timezones": 1,
+    "motto": {
+      "en": "By the people and for the people",
+      "sv": "Av folket och för folket"
+    },
+    "funFact": {
+      "en": "It is the largest country in Africa.",
+      "sv": "Det är Afrikas till ytan största land."
+    }
+  },
+  "EC": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "USD",
+      "name": {
+        "en": "US dollar",
+        "sv": "amerikansk dollar"
+      }
+    },
+    "languages": [
+      {
+        "en": "Spanish",
+        "sv": "spanska"
+      }
+    ],
+    "callingCode": "+593",
+    "tld": ".ec",
+    "nationalDay": "08-10",
+    "highestPointId": "chimborazo",
+    "highestPoint": {
+      "en": "Chimborazo",
+      "sv": "Chimborazo"
+    },
+    "highestPointM": 6263,
+    "railKm": null,
+    "timezones": 2,
+    "motto": null,
+    "funFact": {
+      "en": "Thanks to the equatorial bulge, the top of its highest peak is the point on Earth farthest from the planet's centre.",
+      "sv": "Tack vare jordens utbuktning vid ekvatorn är toppen på landets högsta berg den punkt som ligger längst från jordens mittpunkt."
+    }
+  },
+  "EE": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "EUR",
+      "name": {
+        "en": "euro",
+        "sv": "euro"
+      }
+    },
+    "languages": [
+      {
+        "en": "Estonian",
+        "sv": "estniska"
+      }
+    ],
+    "callingCode": "+372",
+    "tld": ".ee",
+    "nationalDay": "02-24",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Suur Munamägi",
+      "sv": "Suur Munamägi"
+    },
+    "highestPointM": 318,
+    "railKm": 1200,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Citizens have been able to vote online in elections since 2005.",
+      "sv": "Medborgarna har kunnat rösta via internet i val sedan 2005."
+    }
+  },
+  "EG": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "EGP",
+      "name": {
+        "en": "Egyptian pound",
+        "sv": "egyptiskt pund"
+      }
+    },
+    "languages": [
+      {
+        "en": "Arabic",
+        "sv": "arabiska"
+      }
+    ],
+    "callingCode": "+20",
+    "tld": ".eg",
+    "nationalDay": "07-23",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mount Catherine",
+      "sv": "Katarinaberget"
+    },
+    "highestPointM": 2629,
+    "railKm": 5100,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "About 95% of the population lives close to a single river.",
+      "sv": "Omkring 95 % av befolkningen bor nära en och samma flod."
+    }
+  },
+  "ER": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "ERN",
+      "name": {
+        "en": "Eritrean nakfa",
+        "sv": "eritreansk nakfa"
+      }
+    },
+    "languages": [
+      {
+        "en": "Tigrinya",
+        "sv": "tigrinja"
+      },
+      {
+        "en": "Arabic",
+        "sv": "arabiska"
+      },
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+291",
+    "tld": ".er",
+    "nationalDay": "05-24",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Emba Soira",
+      "sv": "Emba Soira"
+    },
+    "highestPointM": 3018,
+    "railKm": 120,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Its capital is famous for its Italian-era modernist and Art Deco buildings.",
+      "sv": "Huvudstaden är känd för sina modernistiska och art déco-byggnader från den italienska tiden."
+    }
+  },
+  "ES": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "EUR",
+      "name": {
+        "en": "euro",
+        "sv": "euro"
+      }
+    },
+    "languages": [
+      {
+        "en": "Spanish",
+        "sv": "spanska"
+      }
+    ],
+    "callingCode": "+34",
+    "tld": ".es",
+    "nationalDay": "10-12",
+    "highestPointId": "teide",
+    "highestPoint": {
+      "en": "Teide",
+      "sv": "Teide"
+    },
+    "highestPointM": 3715,
+    "railKm": 16000,
+    "timezones": 2,
+    "motto": {
+      "en": "Further Beyond",
+      "sv": "Ännu längre"
+    },
+    "funFact": {
+      "en": "It has the longest high-speed rail network in Europe.",
+      "sv": "Landet har Europas längsta nät för höghastighetståg."
+    }
+  },
+  "ET": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "ETB",
+      "name": {
+        "en": "Ethiopian birr",
+        "sv": "etiopisk birr"
+      }
+    },
+    "languages": [
+      {
+        "en": "Amharic",
+        "sv": "amhariska"
+      },
+      {
+        "en": "Oromo",
+        "sv": "oromo"
+      }
+    ],
+    "callingCode": "+251",
+    "tld": ".et",
+    "nationalDay": "05-28",
+    "highestPointId": "ras_dashen",
+    "highestPoint": {
+      "en": "Ras Dashen",
+      "sv": "Ras Dashen"
+    },
+    "highestPointM": 4550,
+    "railKm": 750,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Its calendar has 13 months and runs about seven to eight years behind the Gregorian one.",
+      "sv": "Kalendern har 13 månader och ligger ungefär sju–åtta år efter den gregorianska."
+    }
+  },
+  "FI": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "EUR",
+      "name": {
+        "en": "euro",
+        "sv": "euro"
+      }
+    },
+    "languages": [
+      {
+        "en": "Finnish",
+        "sv": "finska"
+      },
+      {
+        "en": "Swedish",
+        "sv": "svenska"
+      }
+    ],
+    "callingCode": "+358",
+    "tld": ".fi",
+    "nationalDay": "12-06",
+    "highestPointId": "halti",
+    "highestPoint": {
+      "en": "Halti (Haltitunturi)",
+      "sv": "Halti (Haltitunturi)"
+    },
+    "highestPointM": 1324,
+    "railKm": 5900,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "There are roughly three million saunas for about 5.6 million people.",
+      "sv": "Det finns ungefär tre miljoner bastur på cirka 5,6 miljoner invånare."
+    }
+  },
+  "FJ": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "FJD",
+      "name": {
+        "en": "Fijian dollar",
+        "sv": "fijiansk dollar"
+      }
+    },
+    "languages": [
+      {
+        "en": "English",
+        "sv": "engelska"
+      },
+      {
+        "en": "Fijian",
+        "sv": "fijianska"
+      },
+      {
+        "en": "Fiji Hindi",
+        "sv": "fijihindi"
+      }
+    ],
+    "callingCode": "+679",
+    "tld": ".fj",
+    "nationalDay": "10-10",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mount Tomanivi",
+      "sv": "Tomanivi"
+    },
+    "highestPointM": 1324,
+    "railKm": 600,
+    "timezones": 1,
+    "motto": {
+      "en": "Fear God and honour the King",
+      "sv": "Frukta Gud och ära kungen"
+    },
+    "funFact": {
+      "en": "The 180° meridian runs through it, but the date line bends so the whole nation shares one date.",
+      "sv": "180:e längdgraden går genom landet, men datumgränsen böjer av så att hela nationen har samma datum."
+    }
+  },
+  "FR": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "EUR",
+      "name": {
+        "en": "euro",
+        "sv": "euro"
+      }
+    },
+    "languages": [
+      {
+        "en": "French",
+        "sv": "franska"
+      }
+    ],
+    "callingCode": "+33",
+    "tld": ".fr",
+    "nationalDay": "07-14",
+    "highestPointId": "mont_blanc",
+    "highestPoint": {
+      "en": "Mont Blanc",
+      "sv": "Mont Blanc"
+    },
+    "highestPointM": 4806,
+    "railKm": 28000,
+    "timezones": 12,
+    "motto": {
+      "en": "Liberty, Equality, Fraternity",
+      "sv": "Frihet, jämlikhet, broderskap"
+    },
+    "funFact": {
+      "en": "Thanks to its overseas territories it spans more time zones than any other country.",
+      "sv": "Tack vare sina utomeuropeiska territorier spänner landet över fler tidszoner än något annat land."
+    }
+  },
+  "GA": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "XAF",
+      "name": {
+        "en": "Central African CFA franc",
+        "sv": "centralafrikansk CFA-franc"
+      }
+    },
+    "languages": [
+      {
+        "en": "French",
+        "sv": "franska"
+      }
+    ],
+    "callingCode": "+241",
+    "tld": ".ga",
+    "nationalDay": "08-17",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mont Bengoué",
+      "sv": "Bengoué"
+    },
+    "highestPointM": 1070,
+    "railKm": 650,
+    "timezones": 1,
+    "motto": {
+      "en": "Union, Work, Justice",
+      "sv": "Enighet, arbete, rättvisa"
+    },
+    "funFact": {
+      "en": "Close to 90% of it is rainforest, and forest elephants sometimes stroll along its beaches.",
+      "sv": "Nästan 90 % av landet är regnskog, och skogselefanter promenerar ibland på stränderna."
+    }
+  },
+  "GB": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "GBP",
+      "name": {
+        "en": "pound sterling",
+        "sv": "brittiskt pund"
+      }
+    },
+    "languages": [
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+44",
+    "tld": ".uk",
+    "nationalDay": null,
+    "highestPointId": "ben_nevis",
+    "highestPoint": {
+      "en": "Ben Nevis",
+      "sv": "Ben Nevis"
+    },
+    "highestPointM": 1345,
+    "railKm": 16000,
+    "timezones": 9,
+    "motto": {
+      "en": "God and my right",
+      "sv": "Gud och min rätt"
+    },
+    "funFact": {
+      "en": "It is the only country whose postage stamps don't show its name — just the monarch's head.",
+      "sv": "Det är det enda land vars frimärken inte visar landets namn – bara monarkens huvud."
+    }
+  },
+  "GE": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "GEL",
+      "name": {
+        "en": "Georgian lari",
+        "sv": "georgisk lari"
+      }
+    },
+    "languages": [
+      {
+        "en": "Georgian",
+        "sv": "georgiska"
+      }
+    ],
+    "callingCode": "+995",
+    "tld": ".ge",
+    "nationalDay": "05-26",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Shkhara",
+      "sv": "Sjchara"
+    },
+    "highestPointM": 5193,
+    "railKm": 1400,
+    "timezones": 1,
+    "motto": {
+      "en": "Strength is in Unity",
+      "sv": "Styrka i enighet"
+    },
+    "funFact": {
+      "en": "Archaeologists have found traces of winemaking here that are about 8,000 years old.",
+      "sv": "Arkeologer har hittat spår av vintillverkning här som är cirka 8 000 år gamla."
+    }
+  },
+  "GH": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "GHS",
+      "name": {
+        "en": "Ghanaian cedi",
+        "sv": "ghanansk cedi"
+      }
+    },
+    "languages": [
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+233",
+    "tld": ".gh",
+    "nationalDay": "03-06",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mount Afadja",
+      "sv": "Afadjato"
+    },
+    "highestPointM": 885,
+    "railKm": 950,
+    "timezones": 1,
+    "motto": {
+      "en": "Freedom and Justice",
+      "sv": "Frihet och rättvisa"
+    },
+    "funFact": {
+      "en": "Lake Volta, the largest artificial lake in the world by surface area, is here.",
+      "sv": "Här ligger Voltasjön, världens till ytan största konstgjorda sjö."
+    }
+  },
+  "GN": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "GNF",
+      "name": {
+        "en": "Guinean franc",
+        "sv": "guineansk franc"
+      }
+    },
+    "languages": [
+      {
+        "en": "French",
+        "sv": "franska"
+      }
+    ],
+    "callingCode": "+224",
+    "tld": ".gn",
+    "nationalDay": "10-02",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mount Nimba",
+      "sv": "Nimbaberget"
+    },
+    "highestPointM": 1752,
+    "railKm": null,
+    "timezones": 1,
+    "motto": {
+      "en": "Work, Justice, Solidarity",
+      "sv": "Arbete, rättvisa, solidaritet"
+    },
+    "funFact": {
+      "en": "It holds about a quarter of the world's known bauxite, the ore used to make aluminium.",
+      "sv": "Landet har ungefär en fjärdedel av världens kända bauxit, malmen som aluminium tillverkas av."
+    }
+  },
+  "GR": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "EUR",
+      "name": {
+        "en": "euro",
+        "sv": "euro"
+      }
+    },
+    "languages": [
+      {
+        "en": "Greek",
+        "sv": "grekiska"
+      }
+    ],
+    "callingCode": "+30",
+    "tld": ".gr",
+    "nationalDay": "03-25",
+    "highestPointId": "olympus",
+    "highestPoint": {
+      "en": "Mount Olympus",
+      "sv": "Olympen"
+    },
+    "highestPointM": 2918,
+    "railKm": 2500,
+    "timezones": 1,
+    "motto": {
+      "en": "Freedom or Death",
+      "sv": "Frihet eller döden"
+    },
+    "funFact": {
+      "en": "It has around 6,000 islands and islets, but only a couple of hundred are inhabited.",
+      "sv": "Landet har omkring 6 000 öar och skär, men bara ett par hundra är bebodda."
+    }
+  },
+  "GT": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "GTQ",
+      "name": {
+        "en": "Guatemalan quetzal",
+        "sv": "guatemalansk quetzal"
+      }
+    },
+    "languages": [
+      {
+        "en": "Spanish",
+        "sv": "spanska"
+      }
+    ],
+    "callingCode": "+502",
+    "tld": ".gt",
+    "nationalDay": "09-15",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Tajumulco",
+      "sv": "Tajumulco"
+    },
+    "highestPointM": 4220,
+    "railKm": null,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Its currency is named after a shimmering green bird.",
+      "sv": "Valutan är uppkallad efter en skimrande grön fågel."
+    }
+  },
+  "GY": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "GYD",
+      "name": {
+        "en": "Guyanese dollar",
+        "sv": "guyansk dollar"
+      }
+    },
+    "languages": [
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+592",
+    "tld": ".gy",
+    "nationalDay": "05-26",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mount Roraima",
+      "sv": "Roraima"
+    },
+    "highestPointM": 2810,
+    "railKm": null,
+    "timezones": 1,
+    "motto": {
+      "en": "One People, One Nation, One Destiny",
+      "sv": "Ett folk, en nation, ett öde"
+    },
+    "funFact": {
+      "en": "It is the only South American country with English as its official language.",
+      "sv": "Det är det enda landet i Sydamerika med engelska som officiellt språk."
+    }
+  },
+  "HN": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "HNL",
+      "name": {
+        "en": "Honduran lempira",
+        "sv": "honduransk lempira"
+      }
+    },
+    "languages": [
+      {
+        "en": "Spanish",
+        "sv": "spanska"
+      }
+    ],
+    "callingCode": "+504",
+    "tld": ".hn",
+    "nationalDay": "09-15",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Cerro Las Minas",
+      "sv": "Cerro Las Minas"
+    },
+    "highestPointM": 2870,
+    "railKm": null,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "In one of its towns, locals say it 'rains fish' almost every summer.",
+      "sv": "I en av landets städer säger invånarna att det 'regnar fisk' nästan varje sommar."
+    }
+  },
+  "HR": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "EUR",
+      "name": {
+        "en": "euro",
+        "sv": "euro"
+      }
+    },
+    "languages": [
+      {
+        "en": "Croatian",
+        "sv": "kroatiska"
+      }
+    ],
+    "callingCode": "+385",
+    "tld": ".hr",
+    "nationalDay": "05-30",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Dinara",
+      "sv": "Dinara"
+    },
+    "highestPointM": 1831,
+    "railKm": 2600,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "The necktie became fashionable in 17th-century Paris thanks to soldiers from here — the word 'cravat' comes from their name.",
+      "sv": "Slipsen blev modern i 1600-talets Paris tack vare soldater härifrån – ordet 'kravatt' kommer från deras namn."
+    }
+  },
+  "HT": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "HTG",
+      "name": {
+        "en": "Haitian gourde",
+        "sv": "haitisk gourde"
+      }
+    },
+    "languages": [
+      {
+        "en": "French",
+        "sv": "franska"
+      },
+      {
+        "en": "Haitian Creole",
+        "sv": "haitisk kreol"
+      }
+    ],
+    "callingCode": "+509",
+    "tld": ".ht",
+    "nationalDay": "01-01",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Pic la Selle",
+      "sv": "Pic la Selle"
+    },
+    "highestPointM": 2680,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": {
+      "en": "Unity makes strength",
+      "sv": "Enighet ger styrka"
+    },
+    "funFact": {
+      "en": "In 1804 it became the first country founded by formerly enslaved people.",
+      "sv": "År 1804 blev det första landet som grundades av tidigare förslavade människor."
+    }
+  },
+  "HU": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "HUF",
+      "name": {
+        "en": "Hungarian forint",
+        "sv": "ungersk forint"
+      }
+    },
+    "languages": [
+      {
+        "en": "Hungarian",
+        "sv": "ungerska"
+      }
+    ],
+    "callingCode": "+36",
+    "tld": ".hu",
+    "nationalDay": "08-20",
+    "highestPointId": "kekes",
+    "highestPoint": {
+      "en": "Kékes",
+      "sv": "Kékes"
+    },
+    "highestPointM": 1014,
+    "railKm": 7600,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "The Rubik's Cube and the modern ballpoint pen were both invented by people from here.",
+      "sv": "Både Rubiks kub och den moderna kulspetspennan uppfanns av människor härifrån."
+    }
+  },
+  "ID": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "IDR",
+      "name": {
+        "en": "Indonesian rupiah",
+        "sv": "indonesisk rupiah"
+      }
+    },
+    "languages": [
+      {
+        "en": "Indonesian",
+        "sv": "indonesiska"
+      }
+    ],
+    "callingCode": "+62",
+    "tld": ".id",
+    "nationalDay": "08-17",
+    "highestPointId": "puncak_jaya",
+    "highestPoint": {
+      "en": "Puncak Jaya",
+      "sv": "Puncak Jaya"
+    },
+    "highestPointM": 4884,
+    "railKm": 6400,
+    "timezones": 3,
+    "motto": {
+      "en": "Unity in Diversity",
+      "sv": "Enhet i mångfald"
+    },
+    "funFact": {
+      "en": "It is made up of more than 17,000 islands.",
+      "sv": "Landet består av över 17 000 öar."
+    }
+  },
+  "IE": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "EUR",
+      "name": {
+        "en": "euro",
+        "sv": "euro"
+      }
+    },
+    "languages": [
+      {
+        "en": "Irish",
+        "sv": "iriska"
+      },
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+353",
+    "tld": ".ie",
+    "nationalDay": "03-17",
+    "highestPointId": "carrauntoohil",
+    "highestPoint": {
+      "en": "Carrauntoohil",
+      "sv": "Carrauntoohil"
+    },
+    "highestPointM": 1038,
+    "railKm": 2400,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Its official national symbol is a harp, not a shamrock.",
+      "sv": "Den officiella nationalsymbolen är en harpa, inte ett klöverblad."
+    }
+  },
+  "IL": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "ILS",
+      "name": {
+        "en": "Israeli new shekel",
+        "sv": "israelisk ny shekel"
+      }
+    },
+    "languages": [
+      {
+        "en": "Hebrew",
+        "sv": "hebreiska"
+      }
+    ],
+    "callingCode": "+972",
+    "tld": ".il",
+    "nationalDay": null,
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mount Meron",
+      "sv": "Meron"
+    },
+    "highestPointM": 1208,
+    "railKm": 1500,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "The salty lake on its eastern edge lets you float without even trying.",
+      "sv": "I den salta sjön vid den östra gränsen flyter man utan att ens försöka."
+    }
+  },
+  "IN": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "INR",
+      "name": {
+        "en": "Indian rupee",
+        "sv": "indisk rupie"
+      }
+    },
+    "languages": [
+      {
+        "en": "Hindi",
+        "sv": "hindi"
+      },
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+91",
+    "tld": ".in",
+    "nationalDay": "01-26",
+    "highestPointId": "kangchenjunga",
+    "highestPoint": {
+      "en": "Kangchenjunga",
+      "sv": "Kangchenjunga"
+    },
+    "highestPointM": 8586,
+    "railKm": 68600,
+    "timezones": 1,
+    "motto": {
+      "en": "Truth alone triumphs",
+      "sv": "Endast sanningen segrar"
+    },
+    "funFact": {
+      "en": "Its railways employ well over a million people.",
+      "sv": "Järnvägen har långt över en miljon anställda."
+    }
+  },
+  "IQ": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "IQD",
+      "name": {
+        "en": "Iraqi dinar",
+        "sv": "irakisk dinar"
+      }
+    },
+    "languages": [
+      {
+        "en": "Arabic",
+        "sv": "arabiska"
+      },
+      {
+        "en": "Kurdish",
+        "sv": "kurdiska"
+      }
+    ],
+    "callingCode": "+964",
+    "tld": ".iq",
+    "nationalDay": "10-03",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Cheekha Dar",
+      "sv": "Cheekha Dar"
+    },
+    "highestPointM": 3611,
+    "railKm": 2300,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Writing and some of the first cities appeared in the land between its two great rivers.",
+      "sv": "Skriften och några av de första städerna uppstod i landet mellan dess två stora floder."
+    }
+  },
+  "IR": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "IRR",
+      "name": {
+        "en": "Iranian rial",
+        "sv": "iransk rial"
+      }
+    },
+    "languages": [
+      {
+        "en": "Persian",
+        "sv": "persiska"
+      }
+    ],
+    "callingCode": "+98",
+    "tld": ".ir",
+    "nationalDay": "02-11",
+    "highestPointId": "damavand",
+    "highestPoint": {
+      "en": "Mount Damavand",
+      "sv": "Damavand"
+    },
+    "highestPointM": 5609,
+    "railKm": null,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Its new year, Nowruz, begins exactly at the spring equinox.",
+      "sv": "Det nya året, nowruz, börjar precis vid vårdagjämningen."
+    }
+  },
+  "IS": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "ISK",
+      "name": {
+        "en": "Icelandic króna",
+        "sv": "isländsk krona"
+      }
+    },
+    "languages": [
+      {
+        "en": "Icelandic",
+        "sv": "isländska"
+      }
+    ],
+    "callingCode": "+354",
+    "tld": ".is",
+    "nationalDay": "06-17",
+    "highestPointId": "hvannadalshnukur",
+    "highestPoint": {
+      "en": "Hvannadalshnúkur",
+      "sv": "Hvannadalshnúkur"
+    },
+    "highestPointM": 2110,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "It has no army and no railways, and its parliament, founded in 930, is one of the oldest in the world.",
+      "sv": "Landet har ingen armé och inga järnvägar, och parlamentet från år 930 är ett av världens äldsta."
+    }
+  },
+  "IT": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "EUR",
+      "name": {
+        "en": "euro",
+        "sv": "euro"
+      }
+    },
+    "languages": [
+      {
+        "en": "Italian",
+        "sv": "italienska"
+      }
+    ],
+    "callingCode": "+39",
+    "tld": ".it",
+    "nationalDay": "06-02",
+    "highestPointId": "mont_blanc",
+    "highestPoint": {
+      "en": "Mont Blanc",
+      "sv": "Mont Blanc"
+    },
+    "highestPointM": 4806,
+    "railKm": 16800,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Two independent countries lie completely inside its borders.",
+      "sv": "Två självständiga länder ligger helt och hållet inom landets gränser."
+    }
+  },
+  "JM": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "JMD",
+      "name": {
+        "en": "Jamaican dollar",
+        "sv": "jamaicansk dollar"
+      }
+    },
+    "languages": [
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+1",
+    "tld": ".jm",
+    "nationalDay": "08-06",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Blue Mountain Peak",
+      "sv": "Blue Mountain Peak"
+    },
+    "highestPointM": 2256,
+    "railKm": null,
+    "timezones": 1,
+    "motto": {
+      "en": "Out of Many, One People",
+      "sv": "Av många, ett folk"
+    },
+    "funFact": {
+      "en": "Despite its tropical climate, it famously sent a bobsleigh team to the 1988 Winter Olympics.",
+      "sv": "Trots det tropiska klimatet skickade landet ett berömt boblag till vinter-OS 1988."
+    }
+  },
+  "JO": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "JOD",
+      "name": {
+        "en": "Jordanian dinar",
+        "sv": "jordansk dinar"
+      }
+    },
+    "languages": [
+      {
+        "en": "Arabic",
+        "sv": "arabiska"
+      }
+    ],
+    "callingCode": "+962",
+    "tld": ".jo",
+    "nationalDay": "05-25",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Jabal Umm al Dami",
+      "sv": "Jabal Umm al Dami"
+    },
+    "highestPointM": 1854,
+    "railKm": 500,
+    "timezones": 1,
+    "motto": {
+      "en": "God, Homeland, King",
+      "sv": "Gud, fosterland, kung"
+    },
+    "funFact": {
+      "en": "The lowest dry land on Earth, the shore of the Dead Sea, lies on its border.",
+      "sv": "Jordens lägsta torra land, Döda havets strand, ligger vid landets gräns."
+    }
+  },
+  "JP": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "JPY",
+      "name": {
+        "en": "Japanese yen",
+        "sv": "japansk yen"
+      }
+    },
+    "languages": [
+      {
+        "en": "Japanese",
+        "sv": "japanska"
+      }
+    ],
+    "callingCode": "+81",
+    "tld": ".jp",
+    "nationalDay": "02-11",
+    "highestPointId": "fuji",
+    "highestPoint": {
+      "en": "Mount Fuji",
+      "sv": "Fuji"
+    },
+    "highestPointM": 3776,
+    "railKm": 27300,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Its bullet trains are so punctual that average delays are measured in seconds.",
+      "sv": "Höghastighetstågen är så punktliga att de genomsnittliga förseningarna mäts i sekunder."
+    }
+  },
+  "KE": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "KES",
+      "name": {
+        "en": "Kenyan shilling",
+        "sv": "kenyansk shilling"
+      }
+    },
+    "languages": [
+      {
+        "en": "Swahili",
+        "sv": "swahili"
+      },
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+254",
+    "tld": ".ke",
+    "nationalDay": "12-12",
+    "highestPointId": "mount_kenya",
+    "highestPoint": {
+      "en": "Mount Kenya",
+      "sv": "Mount Kenya"
+    },
+    "highestPointM": 5199,
+    "railKm": 3400,
+    "timezones": 1,
+    "motto": {
+      "en": "Let us all pull together",
+      "sv": "Låt oss alla dra åt samma håll"
+    },
+    "funFact": {
+      "en": "Its long-distance runners have dominated world marathon running for decades.",
+      "sv": "Landets långdistanslöpare har dominerat världens maratonlopp i årtionden."
+    }
+  },
+  "KG": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "KGS",
+      "name": {
+        "en": "Kyrgyz som",
+        "sv": "kirgizisk som"
+      }
+    },
+    "languages": [
+      {
+        "en": "Kyrgyz",
+        "sv": "kirgiziska"
+      },
+      {
+        "en": "Russian",
+        "sv": "ryska"
+      }
+    ],
+    "callingCode": "+996",
+    "tld": ".kg",
+    "nationalDay": "08-31",
+    "highestPointId": "jengish_chokusu",
+    "highestPoint": {
+      "en": "Jengish Chokusu (Victory Peak)",
+      "sv": "Jengish Chokusu (Pik Pobeda)"
+    },
+    "highestPointM": 7439,
+    "railKm": 420,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "More than 90% of the country is covered by mountains.",
+      "sv": "Över 90 % av landet täcks av berg."
+    }
+  },
+  "KH": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "KHR",
+      "name": {
+        "en": "Cambodian riel",
+        "sv": "kambodjansk riel"
+      }
+    },
+    "languages": [
+      {
+        "en": "Khmer",
+        "sv": "khmer"
+      }
+    ],
+    "callingCode": "+855",
+    "tld": ".kh",
+    "nationalDay": "11-09",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Phnom Aural",
+      "sv": "Phnom Aural"
+    },
+    "highestPointM": 1810,
+    "railKm": 650,
+    "timezones": 1,
+    "motto": {
+      "en": "Nation, Religion, King",
+      "sv": "Nation, religion, kung"
+    },
+    "funFact": {
+      "en": "Its national flag features a temple: Angkor Wat.",
+      "sv": "Nationsflaggan pryds av ett tempel: Angkor Wat."
+    }
+  },
+  "KP": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "KPW",
+      "name": {
+        "en": "North Korean won",
+        "sv": "nordkoreansk won"
+      }
+    },
+    "languages": [
+      {
+        "en": "Korean",
+        "sv": "koreanska"
+      }
+    ],
+    "callingCode": "+850",
+    "tld": ".kp",
+    "nationalDay": "09-09",
+    "highestPointId": "paektu",
+    "highestPoint": {
+      "en": "Paektu Mountain",
+      "sv": "Paektusan"
+    },
+    "highestPointM": 2744,
+    "railKm": 5200,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "For decades it used its own calendar counting years from its founder's birth in 1912.",
+      "sv": "I årtionden använde landet en egen kalender som räknade åren från grundarens födelse 1912."
+    }
+  },
+  "KR": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "KRW",
+      "name": {
+        "en": "South Korean won",
+        "sv": "sydkoreansk won"
+      }
+    },
+    "languages": [
+      {
+        "en": "Korean",
+        "sv": "koreanska"
+      }
+    ],
+    "callingCode": "+82",
+    "tld": ".kr",
+    "nationalDay": "10-03",
+    "highestPointId": "hallasan",
+    "highestPoint": {
+      "en": "Hallasan",
+      "sv": "Hallasan"
+    },
+    "highestPointM": 1947,
+    "railKm": 4100,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Until 2023, people traditionally counted themselves as one year old at birth.",
+      "sv": "Fram till 2023 räknade man traditionellt med att man var ett år gammal redan när man föddes."
+    }
+  },
+  "KW": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "KWD",
+      "name": {
+        "en": "Kuwaiti dinar",
+        "sv": "kuwaitisk dinar"
+      }
+    },
+    "languages": [
+      {
+        "en": "Arabic",
+        "sv": "arabiska"
+      }
+    ],
+    "callingCode": "+965",
+    "tld": ".kw",
+    "nationalDay": "02-25",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mutla Ridge",
+      "sv": "Mutlaåsen"
+    },
+    "highestPointM": 306,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Its dinar is the highest-valued currency unit in the world.",
+      "sv": "Dess dinar är världens mest värdefulla valutaenhet."
+    }
+  },
+  "KZ": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "KZT",
+      "name": {
+        "en": "Kazakhstani tenge",
+        "sv": "kazakisk tenge"
+      }
+    },
+    "languages": [
+      {
+        "en": "Kazakh",
+        "sv": "kazakiska"
+      },
+      {
+        "en": "Russian",
+        "sv": "ryska"
+      }
+    ],
+    "callingCode": "+7",
+    "tld": ".kz",
+    "nationalDay": "10-25",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Khan Tengri",
+      "sv": "Khan Tengri"
+    },
+    "highestPointM": 7010,
+    "railKm": 16000,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "It is the largest landlocked country in the world.",
+      "sv": "Det är världens största land utan kust."
+    }
+  },
+  "LA": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "LAK",
+      "name": {
+        "en": "Lao kip",
+        "sv": "laotisk kip"
+      }
+    },
+    "languages": [
+      {
+        "en": "Lao",
+        "sv": "laotiska"
+      }
+    ],
+    "callingCode": "+856",
+    "tld": ".la",
+    "nationalDay": "12-02",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Phou Bia",
+      "sv": "Phou Bia"
+    },
+    "highestPointM": 2819,
+    "railKm": 420,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Per person, it is the most heavily bombed country in history.",
+      "sv": "Räknat per invånare är det det mest bombade landet i historien."
+    }
+  },
+  "LB": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "LBP",
+      "name": {
+        "en": "Lebanese pound",
+        "sv": "libanesiskt pund"
+      }
+    },
+    "languages": [
+      {
+        "en": "Arabic",
+        "sv": "arabiska"
+      }
+    ],
+    "callingCode": "+961",
+    "tld": ".lb",
+    "nationalDay": "11-22",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Qurnat as Sawda'",
+      "sv": "Qurnat as Sawda'"
+    },
+    "highestPointM": 3088,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "A cedar tree takes centre stage on its national flag.",
+      "sv": "Ett cederträ står i centrum på landets flagga."
+    }
+  },
+  "LI": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "CHF",
+      "name": {
+        "en": "Swiss franc",
+        "sv": "schweizisk franc"
+      }
+    },
+    "languages": [
+      {
+        "en": "German",
+        "sv": "tyska"
+      }
+    ],
+    "callingCode": "+423",
+    "tld": ".li",
+    "nationalDay": "08-15",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Grauspitz",
+      "sv": "Grauspitz"
+    },
+    "highestPointM": 2599,
+    "railKm": 9,
+    "timezones": 1,
+    "motto": {
+      "en": "For God, Prince and Fatherland",
+      "sv": "För Gud, furste och fosterland"
+    },
+    "funFact": {
+      "en": "It is one of the world's biggest makers of false teeth.",
+      "sv": "Landet är en av världens största tillverkare av löständer."
+    }
+  },
+  "LK": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "LKR",
+      "name": {
+        "en": "Sri Lankan rupee",
+        "sv": "lankesisk rupie"
+      }
+    },
+    "languages": [
+      {
+        "en": "Sinhala",
+        "sv": "singalesiska"
+      },
+      {
+        "en": "Tamil",
+        "sv": "tamil"
+      }
+    ],
+    "callingCode": "+94",
+    "tld": ".lk",
+    "nationalDay": "02-04",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Pidurutalagala",
+      "sv": "Pidurutalagala"
+    },
+    "highestPointM": 2524,
+    "railKm": 1500,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Its tea is still sold worldwide under the country's old colonial name, Ceylon.",
+      "sv": "Teet säljs fortfarande över hela världen under landets gamla kolonialnamn, Ceylon."
+    }
+  },
+  "LR": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "LRD",
+      "name": {
+        "en": "Liberian dollar",
+        "sv": "liberiansk dollar"
+      }
+    },
+    "languages": [
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+231",
+    "tld": ".lr",
+    "nationalDay": "07-26",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mount Wuteve",
+      "sv": "Wuteve"
+    },
+    "highestPointM": 1440,
+    "railKm": null,
+    "timezones": 1,
+    "motto": {
+      "en": "The love of liberty brought us here",
+      "sv": "Kärleken till friheten förde oss hit"
+    },
+    "funFact": {
+      "en": "It is one of only a handful of countries that has not officially adopted the metric system.",
+      "sv": "Det är ett av en handfull länder som inte officiellt har infört metersystemet."
+    }
+  },
+  "LS": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "LSL",
+      "name": {
+        "en": "Lesotho loti",
+        "sv": "lesothisk loti"
+      }
+    },
+    "languages": [
+      {
+        "en": "Sesotho",
+        "sv": "sesotho"
+      },
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+266",
+    "tld": ".ls",
+    "nationalDay": "10-04",
+    "highestPointId": "thabana_ntlenyana",
+    "highestPoint": {
+      "en": "Thabana Ntlenyana",
+      "sv": "Thabana Ntlenyana"
+    },
+    "highestPointM": 3482,
+    "railKm": 2,
+    "timezones": 1,
+    "motto": {
+      "en": "Peace, Rain, Prosperity",
+      "sv": "Fred, regn, välstånd"
+    },
+    "funFact": {
+      "en": "It is the only country whose entire territory lies above 1,000 metres.",
+      "sv": "Det är det enda land där hela territoriet ligger över 1 000 meter."
+    }
+  },
+  "LT": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "EUR",
+      "name": {
+        "en": "euro",
+        "sv": "euro"
+      }
+    },
+    "languages": [
+      {
+        "en": "Lithuanian",
+        "sv": "litauiska"
+      }
+    ],
+    "callingCode": "+370",
+    "tld": ".lt",
+    "nationalDay": "02-16",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Aukštojas Hill",
+      "sv": "Aukštojas"
+    },
+    "highestPointM": 294,
+    "railKm": 1900,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Basketball is so popular here that it is often called the second religion.",
+      "sv": "Basket är så populärt här att det ofta kallas den andra religionen."
+    }
+  },
+  "LU": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "EUR",
+      "name": {
+        "en": "euro",
+        "sv": "euro"
+      }
+    },
+    "languages": [
+      {
+        "en": "Luxembourgish",
+        "sv": "luxemburgiska"
+      },
+      {
+        "en": "French",
+        "sv": "franska"
+      },
+      {
+        "en": "German",
+        "sv": "tyska"
+      }
+    ],
+    "callingCode": "+352",
+    "tld": ".lu",
+    "nationalDay": "06-23",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Kneiff",
+      "sv": "Kneiff"
+    },
+    "highestPointM": 560,
+    "railKm": 275,
+    "timezones": 1,
+    "motto": {
+      "en": "We want to remain what we are",
+      "sv": "Vi vill förbli vad vi är"
+    },
+    "funFact": {
+      "en": "In 2020 it became the first country to make all public transport free.",
+      "sv": "År 2020 blev landet först i världen med helt gratis kollektivtrafik."
+    }
+  },
+  "LV": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "EUR",
+      "name": {
+        "en": "euro",
+        "sv": "euro"
+      }
+    },
+    "languages": [
+      {
+        "en": "Latvian",
+        "sv": "lettiska"
+      }
+    ],
+    "callingCode": "+371",
+    "tld": ".lv",
+    "nationalDay": "11-18",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Gaiziņkalns",
+      "sv": "Gaiziņkalns"
+    },
+    "highestPointM": 312,
+    "railKm": 1800,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Its capital claims the first decorated Christmas tree, back in 1510.",
+      "sv": "Huvudstaden gör anspråk på den första julgranen med pynt, redan år 1510."
+    }
+  },
+  "LY": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "LYD",
+      "name": {
+        "en": "Libyan dinar",
+        "sv": "libysk dinar"
+      }
+    },
+    "languages": [
+      {
+        "en": "Arabic",
+        "sv": "arabiska"
+      }
+    ],
+    "callingCode": "+218",
+    "tld": ".ly",
+    "nationalDay": "12-24",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Bikku Bitti",
+      "sv": "Bikku Bitti"
+    },
+    "highestPointM": 2267,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "More than 90% of the country is desert, and it has no permanent rivers.",
+      "sv": "Över 90 % av landet är öken, och det saknar permanenta floder."
+    }
+  },
+  "MA": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "MAD",
+      "name": {
+        "en": "Moroccan dirham",
+        "sv": "marockansk dirham"
+      }
+    },
+    "languages": [
+      {
+        "en": "Arabic",
+        "sv": "arabiska"
+      },
+      {
+        "en": "Tamazight (Berber)",
+        "sv": "tamazight (berberspråk)"
+      }
+    ],
+    "callingCode": "+212",
+    "tld": ".ma",
+    "nationalDay": "07-30",
+    "highestPointId": "toubkal",
+    "highestPoint": {
+      "en": "Toubkal",
+      "sv": "Toubkal"
+    },
+    "highestPointM": 4167,
+    "railKm": 2300,
+    "timezones": 1,
+    "motto": {
+      "en": "God, the Nation, the King",
+      "sv": "Gud, nationen, kungen"
+    },
+    "funFact": {
+      "en": "In 2018 it opened Africa's first high-speed railway.",
+      "sv": "År 2018 öppnade landet Afrikas första höghastighetsjärnväg."
+    }
+  },
+  "MC": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "EUR",
+      "name": {
+        "en": "euro",
+        "sv": "euro"
+      }
+    },
+    "languages": [
+      {
+        "en": "French",
+        "sv": "franska"
+      }
+    ],
+    "callingCode": "+377",
+    "tld": ".mc",
+    "nationalDay": "11-19",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Chemin des Révoires",
+      "sv": "Chemin des Révoires"
+    },
+    "highestPointM": 161,
+    "railKm": 2,
+    "timezones": 1,
+    "motto": {
+      "en": "With God's help",
+      "sv": "Med Guds hjälp"
+    },
+    "funFact": {
+      "en": "The whole country is smaller than Central Park in New York.",
+      "sv": "Hela landet är mindre än Central Park i New York."
+    }
+  },
+  "MD": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "MDL",
+      "name": {
+        "en": "Moldovan leu",
+        "sv": "moldavisk leu"
+      }
+    },
+    "languages": [
+      {
+        "en": "Romanian",
+        "sv": "rumänska"
+      }
+    ],
+    "callingCode": "+373",
+    "tld": ".md",
+    "nationalDay": "08-27",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Bălănești Hill",
+      "sv": "Bălăneștikullen"
+    },
+    "highestPointM": 430,
+    "railKm": 1150,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Its Mileștii Mici cellars hold the world's largest wine collection, with around 1.5 million bottles.",
+      "sv": "Vinkällarna i Mileștii Mici rymmer världens största vinsamling, med omkring 1,5 miljoner flaskor."
+    }
+  },
+  "ME": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "EUR",
+      "name": {
+        "en": "euro",
+        "sv": "euro"
+      }
+    },
+    "languages": [
+      {
+        "en": "Montenegrin",
+        "sv": "montenegrinska"
+      }
+    ],
+    "callingCode": "+382",
+    "tld": ".me",
+    "nationalDay": "07-13",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Zla Kolata",
+      "sv": "Zla Kolata"
+    },
+    "highestPointM": 2534,
+    "railKm": 250,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "It uses the euro even though it is neither in the EU nor in the eurozone.",
+      "sv": "Landet använder euro trots att det varken är med i EU eller i eurozonen."
+    }
+  },
+  "MG": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "MGA",
+      "name": {
+        "en": "Malagasy ariary",
+        "sv": "madagaskisk ariary"
+      }
+    },
+    "languages": [
+      {
+        "en": "Malagasy",
+        "sv": "malagassiska"
+      },
+      {
+        "en": "French",
+        "sv": "franska"
+      }
+    ],
+    "callingCode": "+261",
+    "tld": ".mg",
+    "nationalDay": "06-26",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Maromokotro",
+      "sv": "Maromokotro"
+    },
+    "highestPointM": 2876,
+    "railKm": 850,
+    "timezones": 1,
+    "motto": {
+      "en": "Love, Fatherland, Progress",
+      "sv": "Kärlek, fosterland, framsteg"
+    },
+    "funFact": {
+      "en": "Around 90% of its wildlife is found nowhere else on Earth.",
+      "sv": "Omkring 90 % av djurlivet finns ingen annanstans på jorden."
+    }
+  },
+  "MK": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "MKD",
+      "name": {
+        "en": "Macedonian denar",
+        "sv": "makedonisk denar"
+      }
+    },
+    "languages": [
+      {
+        "en": "Macedonian",
+        "sv": "makedonska"
+      },
+      {
+        "en": "Albanian",
+        "sv": "albanska"
+      }
+    ],
+    "callingCode": "+389",
+    "tld": ".mk",
+    "nationalDay": "09-08",
+    "highestPointId": "korab",
+    "highestPoint": {
+      "en": "Korab",
+      "sv": "Korab"
+    },
+    "highestPointM": 2764,
+    "railKm": 700,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Mother Teresa was born in its capital in 1910.",
+      "sv": "Moder Teresa föddes i landets huvudstad 1910."
+    }
+  },
+  "ML": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "XOF",
+      "name": {
+        "en": "West African CFA franc",
+        "sv": "västafrikansk CFA-franc"
+      }
+    },
+    "languages": [
+      {
+        "en": "Bambara",
+        "sv": "bambara"
+      }
+    ],
+    "callingCode": "+223",
+    "tld": ".ml",
+    "nationalDay": "09-22",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Hombori Tondo",
+      "sv": "Hombori Tondo"
+    },
+    "highestPointM": 1155,
+    "railKm": null,
+    "timezones": 1,
+    "motto": {
+      "en": "One People, One Goal, One Faith",
+      "sv": "Ett folk, ett mål, en tro"
+    },
+    "funFact": {
+      "en": "Timbuktu was once a great centre of learning, with hundreds of thousands of manuscripts.",
+      "sv": "Timbuktu var en gång ett stort lärdomscentrum med hundratusentals handskrifter."
+    }
+  },
+  "MM": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "MMK",
+      "name": {
+        "en": "Myanmar kyat",
+        "sv": "myanmarisk kyat"
+      }
+    },
+    "languages": [
+      {
+        "en": "Burmese",
+        "sv": "burmesiska"
+      }
+    ],
+    "callingCode": "+95",
+    "tld": ".mm",
+    "nationalDay": "01-04",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Hkakabo Razi",
+      "sv": "Hkakabo Razi"
+    },
+    "highestPointM": 5881,
+    "railKm": 6100,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Its clocks run 6 hours 30 minutes ahead of UTC, and in 2005 it moved its capital to a brand-new city.",
+      "sv": "Klockan går 6 timmar och 30 minuter före UTC, och 2005 flyttades huvudstaden till en helt ny stad."
+    }
+  },
+  "MN": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "MNT",
+      "name": {
+        "en": "Mongolian tögrög",
+        "sv": "mongolisk tugrik"
+      }
+    },
+    "languages": [
+      {
+        "en": "Mongolian",
+        "sv": "mongoliska"
+      }
+    ],
+    "callingCode": "+976",
+    "tld": ".mn",
+    "nationalDay": "07-11",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Khüiten Peak",
+      "sv": "Chüjtentoppen"
+    },
+    "highestPointM": 4374,
+    "railKm": 1800,
+    "timezones": 2,
+    "motto": null,
+    "funFact": {
+      "en": "It is the most sparsely populated country in the world, and horses outnumber people.",
+      "sv": "Det är världens glesast befolkade land, och hästarna är fler än människorna."
+    }
+  },
+  "MT": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "EUR",
+      "name": {
+        "en": "euro",
+        "sv": "euro"
+      }
+    },
+    "languages": [
+      {
+        "en": "Maltese",
+        "sv": "maltesiska"
+      },
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+356",
+    "tld": ".mt",
+    "nationalDay": "09-21",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Ta' Dmejrek",
+      "sv": "Ta' Dmejrek"
+    },
+    "highestPointM": 253,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Its language is the only Semitic language that is official in the EU, and it is written in Latin letters.",
+      "sv": "Språket är det enda semitiska språket som är officiellt i EU, och det skrivs med latinska bokstäver."
+    }
+  },
+  "MU": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "MUR",
+      "name": {
+        "en": "Mauritian rupee",
+        "sv": "mauritisk rupie"
+      }
+    },
+    "languages": [
+      {
+        "en": "English",
+        "sv": "engelska"
+      },
+      {
+        "en": "French",
+        "sv": "franska"
+      }
+    ],
+    "callingCode": "+230",
+    "tld": ".mu",
+    "nationalDay": "03-12",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Piton de la Petite Rivière Noire",
+      "sv": "Piton de la Petite Rivière Noire"
+    },
+    "highestPointM": 828,
+    "railKm": null,
+    "timezones": 1,
+    "motto": {
+      "en": "Star and Key of the Indian Ocean",
+      "sv": "Indiska oceanens stjärna och nyckel"
+    },
+    "funFact": {
+      "en": "The dodo lived only here and was extinct less than a century after humans arrived.",
+      "sv": "Dronten levde bara här och var utdöd mindre än hundra år efter att människan kom."
+    }
+  },
+  "MV": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "MVR",
+      "name": {
+        "en": "Maldivian rufiyaa",
+        "sv": "maldivisk rufiyah"
+      }
+    },
+    "languages": [
+      {
+        "en": "Dhivehi",
+        "sv": "divehi"
+      }
+    ],
+    "callingCode": "+960",
+    "tld": ".mv",
+    "nationalDay": "07-26",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mount Villingili",
+      "sv": "Villingili"
+    },
+    "highestPointM": 5,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "It is the world's lowest-lying country, with an average ground level of about 1.5 metres.",
+      "sv": "Det är världens lägst belägna land, med en genomsnittlig markhöjd på cirka 1,5 meter."
+    }
+  },
+  "MW": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "MWK",
+      "name": {
+        "en": "Malawian kwacha",
+        "sv": "malawisk kwacha"
+      }
+    },
+    "languages": [
+      {
+        "en": "English",
+        "sv": "engelska"
+      },
+      {
+        "en": "Chichewa",
+        "sv": "chichewa"
+      }
+    ],
+    "callingCode": "+265",
+    "tld": ".mw",
+    "nationalDay": "07-06",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Sapitwa (Mulanje Massif)",
+      "sv": "Sapitwa (Mulanjemassivet)"
+    },
+    "highestPointM": 3002,
+    "railKm": 800,
+    "timezones": 1,
+    "motto": {
+      "en": "Unity and Freedom",
+      "sv": "Enighet och frihet"
+    },
+    "funFact": {
+      "en": "Its great lake has more fish species than any other lake in the world.",
+      "sv": "Den stora sjön har fler fiskarter än någon annan sjö i världen."
+    }
+  },
+  "MX": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "MXN",
+      "name": {
+        "en": "Mexican peso",
+        "sv": "mexikansk peso"
+      }
+    },
+    "languages": [
+      {
+        "en": "Spanish",
+        "sv": "spanska"
+      }
+    ],
+    "callingCode": "+52",
+    "tld": ".mx",
+    "nationalDay": "09-16",
+    "highestPointId": "pico_de_orizaba",
+    "highestPoint": {
+      "en": "Pico de Orizaba",
+      "sv": "Pico de Orizaba"
+    },
+    "highestPointM": 5636,
+    "railKm": 20800,
+    "timezones": 4,
+    "motto": null,
+    "funFact": {
+      "en": "Its capital was built on a drained lake bed, and parts of it sink tens of centimetres every year.",
+      "sv": "Huvudstaden byggdes på en uttorkad sjöbotten, och delar av den sjunker flera decimeter varje år."
+    }
+  },
+  "MY": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "MYR",
+      "name": {
+        "en": "Malaysian ringgit",
+        "sv": "malaysisk ringgit"
+      }
+    },
+    "languages": [
+      {
+        "en": "Malay",
+        "sv": "malajiska"
+      }
+    ],
+    "callingCode": "+60",
+    "tld": ".my",
+    "nationalDay": "08-31",
+    "highestPointId": "kinabalu",
+    "highestPoint": {
+      "en": "Mount Kinabalu",
+      "sv": "Kinabalu"
+    },
+    "highestPointM": 4095,
+    "railKm": 2800,
+    "timezones": 1,
+    "motto": {
+      "en": "Unity is Strength",
+      "sv": "Enighet är styrka"
+    },
+    "funFact": {
+      "en": "Its king is chosen every five years from among nine hereditary rulers.",
+      "sv": "Kungen väljs vart femte år bland nio ärftliga härskare."
+    }
+  },
+  "MZ": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "MZN",
+      "name": {
+        "en": "Mozambican metical",
+        "sv": "moçambikisk metical"
+      }
+    },
+    "languages": [
+      {
+        "en": "Portuguese",
+        "sv": "portugisiska"
+      }
+    ],
+    "callingCode": "+258",
+    "tld": ".mz",
+    "nationalDay": "06-25",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Monte Binga",
+      "sv": "Binga"
+    },
+    "highestPointM": 2436,
+    "railKm": 3100,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Its flag is the only national flag that features a modern assault rifle.",
+      "sv": "Flaggan är den enda nationsflagga som visar ett modernt automatgevär."
+    }
+  },
+  "NA": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "NAD",
+      "name": {
+        "en": "Namibian dollar",
+        "sv": "namibisk dollar"
+      }
+    },
+    "languages": [
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+264",
+    "tld": ".na",
+    "nationalDay": "03-21",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Königstein (Brandberg)",
+      "sv": "Königstein (Brandberg)"
+    },
+    "highestPointM": 2573,
+    "railKm": 2600,
+    "timezones": 1,
+    "motto": {
+      "en": "Unity, Liberty, Justice",
+      "sv": "Enighet, frihet, rättvisa"
+    },
+    "funFact": {
+      "en": "It was one of the first countries to write protection of the environment into its constitution.",
+      "sv": "Det var ett av de första länderna som skrev in miljöskydd i grundlagen."
+    }
+  },
+  "NE": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "XOF",
+      "name": {
+        "en": "West African CFA franc",
+        "sv": "västafrikansk CFA-franc"
+      }
+    },
+    "languages": [
+      {
+        "en": "Hausa",
+        "sv": "hausa"
+      }
+    ],
+    "callingCode": "+227",
+    "tld": ".ne",
+    "nationalDay": "12-18",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mont Idoukal-n-Taghès",
+      "sv": "Idoukal-n-Taghès"
+    },
+    "highestPointM": 2022,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": {
+      "en": "Fraternity, Work, Progress",
+      "sv": "Broderskap, arbete, framsteg"
+    },
+    "funFact": {
+      "en": "It has the youngest population in the world, with a median age of around 15.",
+      "sv": "Landet har världens yngsta befolkning, med en medianålder kring 15 år."
+    }
+  },
+  "NG": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "NGN",
+      "name": {
+        "en": "Nigerian naira",
+        "sv": "nigeriansk naira"
+      }
+    },
+    "languages": [
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+234",
+    "tld": ".ng",
+    "nationalDay": "10-01",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Chappal Waddi",
+      "sv": "Chappal Waddi"
+    },
+    "highestPointM": 2419,
+    "railKm": 3800,
+    "timezones": 1,
+    "motto": {
+      "en": "Unity and Faith, Peace and Progress",
+      "sv": "Enhet och tro, fred och framsteg"
+    },
+    "funFact": {
+      "en": "Its film industry, 'Nollywood', releases more films each year than Hollywood.",
+      "sv": "Filmindustrin 'Nollywood' släpper fler filmer varje år än Hollywood."
+    }
+  },
+  "NI": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "NIO",
+      "name": {
+        "en": "Nicaraguan córdoba",
+        "sv": "nicaraguansk córdoba"
+      }
+    },
+    "languages": [
+      {
+        "en": "Spanish",
+        "sv": "spanska"
+      }
+    ],
+    "callingCode": "+505",
+    "tld": ".ni",
+    "nationalDay": "09-15",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mogotón",
+      "sv": "Mogotón"
+    },
+    "highestPointM": 2107,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Its largest lake is home to bull sharks that swim up the river from the sea.",
+      "sv": "I den största sjön lever tjurhajar som simmat dit uppför floden från havet."
+    }
+  },
+  "NL": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "EUR",
+      "name": {
+        "en": "euro",
+        "sv": "euro"
+      }
+    },
+    "languages": [
+      {
+        "en": "Dutch",
+        "sv": "nederländska"
+      }
+    ],
+    "callingCode": "+31",
+    "tld": ".nl",
+    "nationalDay": "04-27",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Vaalserberg (European part)",
+      "sv": "Vaalserberg (europeiska delen)"
+    },
+    "highestPointM": 322,
+    "railKm": 3200,
+    "timezones": 2,
+    "motto": {
+      "en": "I will maintain",
+      "sv": "Jag skall upprätthålla"
+    },
+    "funFact": {
+      "en": "There are more bicycles than people.",
+      "sv": "Det finns fler cyklar än invånare."
+    }
+  },
+  "NO": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "NOK",
+      "name": {
+        "en": "Norwegian krone",
+        "sv": "norsk krona"
+      }
+    },
+    "languages": [
+      {
+        "en": "Norwegian",
+        "sv": "norska"
+      },
+      {
+        "en": "Sami",
+        "sv": "samiska"
+      }
+    ],
+    "callingCode": "+47",
+    "tld": ".no",
+    "nationalDay": "05-17",
+    "highestPointId": "galdhopiggen",
+    "highestPoint": {
+      "en": "Galdhøpiggen",
+      "sv": "Galdhøpiggen"
+    },
+    "highestPointM": 2469,
+    "railKm": 4200,
+    "timezones": 1,
+    "motto": {
+      "en": "All for Norway",
+      "sv": "Allt för Norge"
+    },
+    "funFact": {
+      "en": "Salmon sushi became popular in Japan thanks to a marketing campaign from here in the 1980s.",
+      "sv": "Laxsushi blev populärt i Japan tack vare en marknadsföringskampanj härifrån på 1980-talet."
+    }
+  },
+  "NP": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "NPR",
+      "name": {
+        "en": "Nepalese rupee",
+        "sv": "nepalesisk rupie"
+      }
+    },
+    "languages": [
+      {
+        "en": "Nepali",
+        "sv": "nepali"
+      }
+    ],
+    "callingCode": "+977",
+    "tld": ".np",
+    "nationalDay": "09-20",
+    "highestPointId": "everest",
+    "highestPoint": {
+      "en": "Mount Everest",
+      "sv": "Mount Everest"
+    },
+    "highestPointM": 8849,
+    "railKm": 59,
+    "timezones": 1,
+    "motto": {
+      "en": "Mother and motherland are greater than heaven",
+      "sv": "Moder och fosterland är större än himlen"
+    },
+    "funFact": {
+      "en": "Its flag is the only non-rectangular national flag, and its clocks run 5 hours 45 minutes ahead of UTC.",
+      "sv": "Flaggan är den enda nationsflaggan som inte är rektangulär, och klockan går 5 timmar och 45 minuter före UTC."
+    }
+  },
+  "NZ": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "NZD",
+      "name": {
+        "en": "New Zealand dollar",
+        "sv": "nyzeeländsk dollar"
+      }
+    },
+    "languages": [
+      {
+        "en": "English",
+        "sv": "engelska"
+      },
+      {
+        "en": "Māori",
+        "sv": "maori"
+      },
+      {
+        "en": "New Zealand Sign Language",
+        "sv": "nyzeeländskt teckenspråk"
+      }
+    ],
+    "callingCode": "+64",
+    "tld": ".nz",
+    "nationalDay": "02-06",
+    "highestPointId": "aoraki",
+    "highestPoint": {
+      "en": "Aoraki / Mount Cook",
+      "sv": "Aoraki / Mount Cook"
+    },
+    "highestPointM": 3724,
+    "railKm": 4100,
+    "timezones": 5,
+    "motto": null,
+    "funFact": {
+      "en": "In 1893 it became the first self-governing country to give women the vote.",
+      "sv": "År 1893 blev det första självstyrande land som gav kvinnor rösträtt."
+    }
+  },
+  "OM": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "OMR",
+      "name": {
+        "en": "Omani rial",
+        "sv": "omansk rial"
+      }
+    },
+    "languages": [
+      {
+        "en": "Arabic",
+        "sv": "arabiska"
+      }
+    ],
+    "callingCode": "+968",
+    "tld": ".om",
+    "nationalDay": "11-20",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Jebel Shams",
+      "sv": "Jebel Shams"
+    },
+    "highestPointM": 3009,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Frankincense has been harvested from its trees for thousands of years.",
+      "sv": "Rökelse har skördats från landets träd i tusentals år."
+    }
+  },
+  "PA": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "PAB",
+      "name": {
+        "en": "Panamanian balboa",
+        "sv": "panamansk balboa"
+      }
+    },
+    "languages": [
+      {
+        "en": "Spanish",
+        "sv": "spanska"
+      }
+    ],
+    "callingCode": "+507",
+    "tld": ".pa",
+    "nationalDay": "11-03",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Volcán Barú",
+      "sv": "Volcán Barú"
+    },
+    "highestPointM": 3474,
+    "railKm": 77,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Because the land curves like an S, you can watch the sun rise over the Pacific here.",
+      "sv": "Eftersom landet böjer sig som ett S kan man här se solen gå upp över Stilla havet."
+    }
+  },
+  "PE": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "PEN",
+      "name": {
+        "en": "Peruvian sol",
+        "sv": "peruansk sol"
+      }
+    },
+    "languages": [
+      {
+        "en": "Spanish",
+        "sv": "spanska"
+      },
+      {
+        "en": "Quechua",
+        "sv": "quechua"
+      },
+      {
+        "en": "Aymara",
+        "sv": "aymara"
+      }
+    ],
+    "callingCode": "+51",
+    "tld": ".pe",
+    "nationalDay": "07-28",
+    "highestPointId": "huascaran",
+    "highestPoint": {
+      "en": "Huascarán",
+      "sv": "Huascarán"
+    },
+    "highestPointM": 6768,
+    "railKm": 1900,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "More than 3,000 varieties of potato grow here.",
+      "sv": "Över 3 000 potatissorter odlas här."
+    }
+  },
+  "PG": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "PGK",
+      "name": {
+        "en": "Papua New Guinean kina",
+        "sv": "papuansk kina"
+      }
+    },
+    "languages": [
+      {
+        "en": "English",
+        "sv": "engelska"
+      },
+      {
+        "en": "Tok Pisin",
+        "sv": "tok pisin"
+      },
+      {
+        "en": "Hiri Motu",
+        "sv": "hiri motu"
+      }
+    ],
+    "callingCode": "+675",
+    "tld": ".pg",
+    "nationalDay": "09-16",
+    "highestPointId": "mount_wilhelm",
+    "highestPoint": {
+      "en": "Mount Wilhelm",
+      "sv": "Mount Wilhelm"
+    },
+    "highestPointM": 4509,
+    "railKm": 0,
+    "timezones": 2,
+    "motto": {
+      "en": "Unity in Diversity",
+      "sv": "Enhet i mångfald"
+    },
+    "funFact": {
+      "en": "More than 800 languages are spoken here — more than in any other country.",
+      "sv": "Över 800 språk talas här – fler än i något annat land."
+    }
+  },
+  "PH": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "PHP",
+      "name": {
+        "en": "Philippine peso",
+        "sv": "filippinsk peso"
+      }
+    },
+    "languages": [
+      {
+        "en": "Filipino",
+        "sv": "filippinska"
+      },
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+63",
+    "tld": ".ph",
+    "nationalDay": "06-12",
+    "highestPointId": "mount_apo",
+    "highestPoint": {
+      "en": "Mount Apo",
+      "sv": "Apo"
+    },
+    "highestPointM": 2954,
+    "railKm": null,
+    "timezones": 1,
+    "motto": {
+      "en": "For God, People, Nature, and Country",
+      "sv": "För Gud, folket, naturen och landet"
+    },
+    "funFact": {
+      "en": "Its flag is flown upside down, red on top, in times of war.",
+      "sv": "Flaggan hissas upp och ner, med rött överst, i krigstid."
+    }
+  },
+  "PK": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "PKR",
+      "name": {
+        "en": "Pakistani rupee",
+        "sv": "pakistansk rupie"
+      }
+    },
+    "languages": [
+      {
+        "en": "Urdu",
+        "sv": "urdu"
+      },
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+92",
+    "tld": ".pk",
+    "nationalDay": "03-23",
+    "highestPointId": "k2",
+    "highestPoint": {
+      "en": "K2",
+      "sv": "K2"
+    },
+    "highestPointM": 8611,
+    "railKm": 7800,
+    "timezones": 1,
+    "motto": {
+      "en": "Faith, Unity, Discipline",
+      "sv": "Tro, enighet, disciplin"
+    },
+    "funFact": {
+      "en": "Five of the world's fourteen mountains over 8,000 metres are found here.",
+      "sv": "Fem av världens fjorton berg över 8 000 meter finns här."
+    }
+  },
+  "PL": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "PLN",
+      "name": {
+        "en": "Polish złoty",
+        "sv": "polsk złoty"
+      }
+    },
+    "languages": [
+      {
+        "en": "Polish",
+        "sv": "polska"
+      }
+    ],
+    "callingCode": "+48",
+    "tld": ".pl",
+    "nationalDay": "11-11",
+    "highestPointId": "rysy",
+    "highestPoint": {
+      "en": "Rysy",
+      "sv": "Rysy"
+    },
+    "highestPointM": 2499,
+    "railKm": 19400,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Marie Curie, the first person to win two Nobel Prizes, was born here.",
+      "sv": "Marie Curie, den första som fick två Nobelpris, föddes här."
+    }
+  },
+  "PT": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "EUR",
+      "name": {
+        "en": "euro",
+        "sv": "euro"
+      }
+    },
+    "languages": [
+      {
+        "en": "Portuguese",
+        "sv": "portugisiska"
+      }
+    ],
+    "callingCode": "+351",
+    "tld": ".pt",
+    "nationalDay": "06-10",
+    "highestPointId": "mount_pico",
+    "highestPoint": {
+      "en": "Mount Pico",
+      "sv": "Pico"
+    },
+    "highestPointM": 2351,
+    "railKm": 2500,
+    "timezones": 2,
+    "motto": null,
+    "funFact": {
+      "en": "Its alliance with England from 1373 is the oldest alliance still in force in the world.",
+      "sv": "Alliansen med England från 1373 är världens äldsta allians som fortfarande gäller."
+    }
+  },
+  "PY": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "PYG",
+      "name": {
+        "en": "Paraguayan guaraní",
+        "sv": "paraguayansk guaraní"
+      }
+    },
+    "languages": [
+      {
+        "en": "Spanish",
+        "sv": "spanska"
+      },
+      {
+        "en": "Guaraní",
+        "sv": "guaraní"
+      }
+    ],
+    "callingCode": "+595",
+    "tld": ".py",
+    "nationalDay": "05-15",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Cerro Tres Kandú",
+      "sv": "Cerro Tres Kandú"
+    },
+    "highestPointM": 842,
+    "railKm": null,
+    "timezones": 1,
+    "motto": {
+      "en": "Peace and Justice",
+      "sv": "Fred och rättvisa"
+    },
+    "funFact": {
+      "en": "Its flag has a different emblem on each side.",
+      "sv": "Flaggan har olika emblem på fram- och baksidan."
+    }
+  },
+  "QA": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "QAR",
+      "name": {
+        "en": "Qatari riyal",
+        "sv": "qatarisk rial"
+      }
+    },
+    "languages": [
+      {
+        "en": "Arabic",
+        "sv": "arabiska"
+      }
+    ],
+    "callingCode": "+974",
+    "tld": ".qa",
+    "nationalDay": "12-18",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Qurayn Abu al Bawl",
+      "sv": "Qurayn Abu al Bawl"
+    },
+    "highestPointM": 103,
+    "railKm": null,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "In 2022 it became the first Arab country to host the FIFA World Cup.",
+      "sv": "År 2022 blev landet det första arabiska land som arrangerade fotbolls-VM."
+    }
+  },
+  "RO": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "RON",
+      "name": {
+        "en": "Romanian leu",
+        "sv": "rumänsk leu"
+      }
+    },
+    "languages": [
+      {
+        "en": "Romanian",
+        "sv": "rumänska"
+      }
+    ],
+    "callingCode": "+40",
+    "tld": ".ro",
+    "nationalDay": "12-01",
+    "highestPointId": "moldoveanu",
+    "highestPoint": {
+      "en": "Moldoveanu",
+      "sv": "Moldoveanu"
+    },
+    "highestPointM": 2544,
+    "railKm": 10800,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Its Palace of the Parliament is one of the heaviest buildings in the world.",
+      "sv": "Parlamentspalatset är en av världens tyngsta byggnader."
+    }
+  },
+  "RS": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "RSD",
+      "name": {
+        "en": "Serbian dinar",
+        "sv": "serbisk dinar"
+      }
+    },
+    "languages": [
+      {
+        "en": "Serbian",
+        "sv": "serbiska"
+      }
+    ],
+    "callingCode": "+381",
+    "tld": ".rs",
+    "nationalDay": "02-15",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Midžor",
+      "sv": "Midžor"
+    },
+    "highestPointM": 2169,
+    "railKm": 3300,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "The word 'vampire' is believed to have spread to other languages from its language.",
+      "sv": "Ordet 'vampyr' tros ha spridits till andra språk från landets språk."
+    }
+  },
+  "RU": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "RUB",
+      "name": {
+        "en": "Russian ruble",
+        "sv": "rysk rubel"
+      }
+    },
+    "languages": [
+      {
+        "en": "Russian",
+        "sv": "ryska"
+      }
+    ],
+    "callingCode": "+7",
+    "tld": ".ru",
+    "nationalDay": "06-12",
+    "highestPointId": "elbrus",
+    "highestPoint": {
+      "en": "Elbrus",
+      "sv": "Elbrus"
+    },
+    "highestPointM": 5642,
+    "railKm": 85500,
+    "timezones": 11,
+    "motto": null,
+    "funFact": {
+      "en": "The Trans-Siberian Railway from its capital to Vladivostok passes through eight time zones.",
+      "sv": "Transsibiriska järnvägen från huvudstaden till Vladivostok passerar åtta tidszoner."
+    }
+  },
+  "RW": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "RWF",
+      "name": {
+        "en": "Rwandan franc",
+        "sv": "rwandisk franc"
+      }
+    },
+    "languages": [
+      {
+        "en": "Kinyarwanda",
+        "sv": "kinyarwanda"
+      },
+      {
+        "en": "French",
+        "sv": "franska"
+      },
+      {
+        "en": "English",
+        "sv": "engelska"
+      },
+      {
+        "en": "Swahili",
+        "sv": "swahili"
+      }
+    ],
+    "callingCode": "+250",
+    "tld": ".rw",
+    "nationalDay": "07-01",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mount Karisimbi",
+      "sv": "Karisimbi"
+    },
+    "highestPointM": 4507,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": {
+      "en": "Unity, Work, Patriotism",
+      "sv": "Enighet, arbete, patriotism"
+    },
+    "funFact": {
+      "en": "Plastic bags have been banned here since 2008, and once a month people join a nationwide clean-up day.",
+      "sv": "Plastpåsar har varit förbjudna här sedan 2008, och en gång i månaden hjälps alla åt med en nationell städdag."
+    }
+  },
+  "SA": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "SAR",
+      "name": {
+        "en": "Saudi riyal",
+        "sv": "saudisk riyal"
+      }
+    },
+    "languages": [
+      {
+        "en": "Arabic",
+        "sv": "arabiska"
+      }
+    ],
+    "callingCode": "+966",
+    "tld": ".sa",
+    "nationalDay": "09-23",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Jabal Sawda",
+      "sv": "Jabal Sawda"
+    },
+    "highestPointM": 3000,
+    "railKm": 5400,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "It is the largest country in the world without a single permanent river.",
+      "sv": "Det är världens största land helt utan permanenta floder."
+    }
+  },
+  "SC": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "SCR",
+      "name": {
+        "en": "Seychellois rupee",
+        "sv": "seychellisk rupie"
+      }
+    },
+    "languages": [
+      {
+        "en": "Seychellois Creole",
+        "sv": "seychellisk kreol"
+      },
+      {
+        "en": "English",
+        "sv": "engelska"
+      },
+      {
+        "en": "French",
+        "sv": "franska"
+      }
+    ],
+    "callingCode": "+248",
+    "tld": ".sc",
+    "nationalDay": "06-29",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Morne Seychellois",
+      "sv": "Morne Seychellois"
+    },
+    "highestPointM": 905,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": {
+      "en": "The end crowns the work",
+      "sv": "Slutet kröner verket"
+    },
+    "funFact": {
+      "en": "The coco de mer palm growing here has the largest seed of any plant.",
+      "sv": "Palmen coco de mer som växer här har världens största frö."
+    }
+  },
+  "SD": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "SDG",
+      "name": {
+        "en": "Sudanese pound",
+        "sv": "sudanesiskt pund"
+      }
+    },
+    "languages": [
+      {
+        "en": "Arabic",
+        "sv": "arabiska"
+      },
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+249",
+    "tld": ".sd",
+    "nationalDay": "01-01",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Deriba Caldera",
+      "sv": "Deribakalderan"
+    },
+    "highestPointM": 3042,
+    "railKm": null,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "It has more ancient pyramids than its famous northern neighbour.",
+      "sv": "Landet har fler forntida pyramider än sin berömda nordliga granne."
+    }
+  },
+  "SE": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "SEK",
+      "name": {
+        "en": "Swedish krona",
+        "sv": "svensk krona"
+      }
+    },
+    "languages": [
+      {
+        "en": "Swedish",
+        "sv": "svenska"
+      }
+    ],
+    "callingCode": "+46",
+    "tld": ".se",
+    "nationalDay": "06-06",
+    "highestPointId": "kebnekaise",
+    "highestPoint": {
+      "en": "Kebnekaise",
+      "sv": "Kebnekaise"
+    },
+    "highestPointM": 2097,
+    "railKm": 10900,
+    "timezones": 1,
+    "motto": {
+      "en": "For Sweden – With the Times",
+      "sv": "För Sverige – i tiden"
+    },
+    "funFact": {
+      "en": "It has around 267,000 islands, more than any other country.",
+      "sv": "Landet har omkring 267 000 öar – fler än något annat land."
+    }
+  },
+  "SG": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "SGD",
+      "name": {
+        "en": "Singapore dollar",
+        "sv": "singaporiansk dollar"
+      }
+    },
+    "languages": [
+      {
+        "en": "English",
+        "sv": "engelska"
+      },
+      {
+        "en": "Malay",
+        "sv": "malajiska"
+      },
+      {
+        "en": "Mandarin Chinese",
+        "sv": "mandarin"
+      },
+      {
+        "en": "Tamil",
+        "sv": "tamil"
+      }
+    ],
+    "callingCode": "+65",
+    "tld": ".sg",
+    "nationalDay": "08-09",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Bukit Timah Hill",
+      "sv": "Bukit Timah"
+    },
+    "highestPointM": 164,
+    "railKm": null,
+    "timezones": 1,
+    "motto": {
+      "en": "Onward Singapore",
+      "sv": "Framåt Singapore"
+    },
+    "funFact": {
+      "en": "Selling chewing gum has been banned here since 1992.",
+      "sv": "Det har varit förbjudet att sälja tuggummi här sedan 1992."
+    }
+  },
+  "SI": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "EUR",
+      "name": {
+        "en": "euro",
+        "sv": "euro"
+      }
+    },
+    "languages": [
+      {
+        "en": "Slovene",
+        "sv": "slovenska"
+      }
+    ],
+    "callingCode": "+386",
+    "tld": ".si",
+    "nationalDay": "06-25",
+    "highestPointId": "triglav",
+    "highestPoint": {
+      "en": "Triglav",
+      "sv": "Triglav"
+    },
+    "highestPointM": 2864,
+    "railKm": 1200,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Its highest mountain appears on its flag, and tradition says you must climb it to be a true citizen.",
+      "sv": "Det högsta berget finns på flaggan, och enligt traditionen måste man bestiga det för att bli en riktig medborgare."
+    }
+  },
+  "SK": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "EUR",
+      "name": {
+        "en": "euro",
+        "sv": "euro"
+      }
+    },
+    "languages": [
+      {
+        "en": "Slovak",
+        "sv": "slovakiska"
+      }
+    ],
+    "callingCode": "+421",
+    "tld": ".sk",
+    "nationalDay": "01-01",
+    "highestPointId": "gerlachovsky_stit",
+    "highestPoint": {
+      "en": "Gerlachovský štít",
+      "sv": "Gerlachovský štít"
+    },
+    "highestPointM": 2655,
+    "railKm": 3600,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "It makes more cars per person than any other country in the world.",
+      "sv": "Landet tillverkar fler bilar per invånare än något annat land i världen."
+    }
+  },
+  "SL": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "SLE",
+      "name": {
+        "en": "Sierra Leonean leone",
+        "sv": "sierraleonsk leone"
+      }
+    },
+    "languages": [
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+232",
+    "tld": ".sl",
+    "nationalDay": "04-27",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mount Bintumani",
+      "sv": "Bintumani"
+    },
+    "highestPointM": 1945,
+    "railKm": null,
+    "timezones": 1,
+    "motto": {
+      "en": "Unity, Freedom, Justice",
+      "sv": "Enighet, frihet, rättvisa"
+    },
+    "funFact": {
+      "en": "Its capital was founded in 1792 as a settlement for freed slaves.",
+      "sv": "Huvudstaden grundades 1792 som en bosättning för frigivna slavar."
+    }
+  },
+  "SM": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "EUR",
+      "name": {
+        "en": "euro",
+        "sv": "euro"
+      }
+    },
+    "languages": [
+      {
+        "en": "Italian",
+        "sv": "italienska"
+      }
+    ],
+    "callingCode": "+378",
+    "tld": ".sm",
+    "nationalDay": "09-03",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Monte Titano",
+      "sv": "Monte Titano"
+    },
+    "highestPointM": 739,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": {
+      "en": "Liberty",
+      "sv": "Frihet"
+    },
+    "funFact": {
+      "en": "Founded in 301, it claims to be the oldest surviving republic in the world.",
+      "sv": "Landet grundades år 301 och anses vara världens äldsta bestående republik."
+    }
+  },
+  "SN": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "XOF",
+      "name": {
+        "en": "West African CFA franc",
+        "sv": "västafrikansk CFA-franc"
+      }
+    },
+    "languages": [
+      {
+        "en": "French",
+        "sv": "franska"
+      }
+    ],
+    "callingCode": "+221",
+    "tld": ".sn",
+    "nationalDay": "04-04",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Unnamed point near Népen Diakha",
+      "sv": "Namnlös punkt nära Népen Diakha"
+    },
+    "highestPointM": 581,
+    "railKm": null,
+    "timezones": 1,
+    "motto": {
+      "en": "One People, One Goal, One Faith",
+      "sv": "Ett folk, ett mål, en tro"
+    },
+    "funFact": {
+      "en": "Lake Retba here is famous for its bubble-gum pink water.",
+      "sv": "Retbasjön här är känd för sitt tuggummirosa vatten."
+    }
+  },
+  "SO": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "SOS",
+      "name": {
+        "en": "Somali shilling",
+        "sv": "somalisk shilling"
+      }
+    },
+    "languages": [
+      {
+        "en": "Somali",
+        "sv": "somaliska"
+      },
+      {
+        "en": "Arabic",
+        "sv": "arabiska"
+      }
+    ],
+    "callingCode": "+252",
+    "tld": ".so",
+    "nationalDay": "07-01",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Shimbiris",
+      "sv": "Shimbiris"
+    },
+    "highestPointM": 2416,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "It has the longest coastline of any country on the African mainland.",
+      "sv": "Landet har den längsta kusten av alla länder på det afrikanska fastlandet."
+    }
+  },
+  "SR": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "SRD",
+      "name": {
+        "en": "Surinamese dollar",
+        "sv": "surinamesisk dollar"
+      }
+    },
+    "languages": [
+      {
+        "en": "Dutch",
+        "sv": "nederländska"
+      }
+    ],
+    "callingCode": "+597",
+    "tld": ".sr",
+    "nationalDay": "11-25",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Julianatop",
+      "sv": "Julianatop"
+    },
+    "highestPointM": 1280,
+    "railKm": null,
+    "timezones": 1,
+    "motto": {
+      "en": "Justice, Piety, Loyalty",
+      "sv": "Rättvisa, fromhet, trohet"
+    },
+    "funFact": {
+      "en": "It is the most forested country in the world, with more than 90% tree cover.",
+      "sv": "Det är världens mest skogbevuxna land, med över 90 % skog."
+    }
+  },
+  "SS": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "SSP",
+      "name": {
+        "en": "South Sudanese pound",
+        "sv": "sydsudanesiskt pund"
+      }
+    },
+    "languages": [
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+211",
+    "tld": ".ss",
+    "nationalDay": "07-09",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Kinyeti",
+      "sv": "Kinyeti"
+    },
+    "highestPointM": 3187,
+    "railKm": 250,
+    "timezones": 1,
+    "motto": {
+      "en": "Justice, Liberty, Prosperity",
+      "sv": "Rättvisa, frihet, välstånd"
+    },
+    "funFact": {
+      "en": "In 2011 it became the world's newest country.",
+      "sv": "År 2011 blev det världens nyaste land."
+    }
+  },
+  "SV": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "USD",
+      "name": {
+        "en": "US dollar",
+        "sv": "amerikansk dollar"
+      }
+    },
+    "languages": [
+      {
+        "en": "Spanish",
+        "sv": "spanska"
+      }
+    ],
+    "callingCode": "+503",
+    "tld": ".sv",
+    "nationalDay": "09-15",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Cerro El Pital",
+      "sv": "Cerro El Pital"
+    },
+    "highestPointM": 2730,
+    "railKm": null,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "In 2021 it became the first country to make Bitcoin legal tender.",
+      "sv": "År 2021 blev landet först i världen med att göra bitcoin till lagligt betalningsmedel."
+    }
+  },
+  "SY": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "SYP",
+      "name": {
+        "en": "Syrian pound",
+        "sv": "syriskt pund"
+      }
+    },
+    "languages": [
+      {
+        "en": "Arabic",
+        "sv": "arabiska"
+      }
+    ],
+    "callingCode": "+963",
+    "tld": ".sy",
+    "nationalDay": "04-17",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mount Hermon",
+      "sv": "Hermon"
+    },
+    "highestPointM": 2814,
+    "railKm": 2000,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Its capital is often called the oldest continuously inhabited capital city in the world.",
+      "sv": "Huvudstaden brukar kallas världens äldsta ständigt bebodda huvudstad."
+    }
+  },
+  "SZ": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "SZL",
+      "name": {
+        "en": "Swazi lilangeni",
+        "sv": "swaziländsk lilangeni"
+      }
+    },
+    "languages": [
+      {
+        "en": "Swazi",
+        "sv": "swazi"
+      },
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+268",
+    "tld": ".sz",
+    "nationalDay": "09-06",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Emlembe",
+      "sv": "Emlembe"
+    },
+    "highestPointM": 1862,
+    "railKm": 300,
+    "timezones": 1,
+    "motto": {
+      "en": "We are the fortress",
+      "sv": "Vi är fästningen"
+    },
+    "funFact": {
+      "en": "It is one of the last absolute monarchies in the world.",
+      "sv": "Det är en av världens sista absoluta monarkier."
+    }
+  },
+  "TD": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "XAF",
+      "name": {
+        "en": "Central African CFA franc",
+        "sv": "centralafrikansk CFA-franc"
+      }
+    },
+    "languages": [
+      {
+        "en": "French",
+        "sv": "franska"
+      },
+      {
+        "en": "Arabic",
+        "sv": "arabiska"
+      }
+    ],
+    "callingCode": "+235",
+    "tld": ".td",
+    "nationalDay": "08-11",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Emi Koussi",
+      "sv": "Emi Koussi"
+    },
+    "highestPointM": 3415,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": {
+      "en": "Unity, Work, Progress",
+      "sv": "Enighet, arbete, framsteg"
+    },
+    "funFact": {
+      "en": "Its flag is almost identical to Romania's.",
+      "sv": "Flaggan är nästan identisk med Rumäniens."
+    }
+  },
+  "TG": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "XOF",
+      "name": {
+        "en": "West African CFA franc",
+        "sv": "västafrikansk CFA-franc"
+      }
+    },
+    "languages": [
+      {
+        "en": "French",
+        "sv": "franska"
+      }
+    ],
+    "callingCode": "+228",
+    "tld": ".tg",
+    "nationalDay": "04-27",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mont Agou",
+      "sv": "Agou"
+    },
+    "highestPointM": 986,
+    "railKm": 570,
+    "timezones": 1,
+    "motto": {
+      "en": "Work, Liberty, Homeland",
+      "sv": "Arbete, frihet, fosterland"
+    },
+    "funFact": {
+      "en": "In places it is less than 70 km wide, yet it stretches over 500 km inland.",
+      "sv": "På sina ställen är landet mindre än 70 km brett, men det sträcker sig över 500 km inåt land."
+    }
+  },
+  "TH": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "THB",
+      "name": {
+        "en": "Thai baht",
+        "sv": "thailändsk baht"
+      }
+    },
+    "languages": [
+      {
+        "en": "Thai",
+        "sv": "thailändska"
+      }
+    ],
+    "callingCode": "+66",
+    "tld": ".th",
+    "nationalDay": "12-05",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Doi Inthanon",
+      "sv": "Doi Inthanon"
+    },
+    "highestPointM": 2565,
+    "railKm": 4000,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "It is the only Southeast Asian country that was never colonised by a European power.",
+      "sv": "Det är det enda landet i Sydostasien som aldrig koloniserades av en europeisk makt."
+    }
+  },
+  "TJ": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "TJS",
+      "name": {
+        "en": "Tajikistani somoni",
+        "sv": "tadzjikisk somoni"
+      }
+    },
+    "languages": [
+      {
+        "en": "Tajik",
+        "sv": "tadzjikiska"
+      }
+    ],
+    "callingCode": "+992",
+    "tld": ".tj",
+    "nationalDay": "09-09",
+    "highestPointId": "ismoil_somoni",
+    "highestPoint": {
+      "en": "Ismoil Somoni Peak",
+      "sv": "Ismoil Somonitoppen"
+    },
+    "highestPointM": 7495,
+    "railKm": 680,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Its highest peak has been named after Stalin, then Communism, and now a medieval ruler.",
+      "sv": "Den högsta toppen har fått heta efter Stalin, sedan kommunismen och nu efter en medeltida härskare."
+    }
+  },
+  "TL": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "USD",
+      "name": {
+        "en": "US dollar",
+        "sv": "amerikansk dollar"
+      }
+    },
+    "languages": [
+      {
+        "en": "Tetum",
+        "sv": "tetum"
+      },
+      {
+        "en": "Portuguese",
+        "sv": "portugisiska"
+      }
+    ],
+    "callingCode": "+670",
+    "tld": ".tl",
+    "nationalDay": "11-28",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mount Ramelau",
+      "sv": "Ramelau"
+    },
+    "highestPointM": 2986,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "In 2002 it became the first new sovereign state of the 21st century.",
+      "sv": "År 2002 blev det 2000-talets första nya självständiga stat."
+    }
+  },
+  "TM": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "TMT",
+      "name": {
+        "en": "Turkmenistan manat",
+        "sv": "turkmenisk manat"
+      }
+    },
+    "languages": [
+      {
+        "en": "Turkmen",
+        "sv": "turkmeniska"
+      }
+    ],
+    "callingCode": "+993",
+    "tld": ".tm",
+    "nationalDay": "09-27",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Aýrybaba",
+      "sv": "Ajrybaba"
+    },
+    "highestPointM": 3138,
+    "railKm": 5100,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "A gas crater nicknamed the 'Door to Hell' has been burning in its desert since 1971.",
+      "sv": "En gaskrater som kallas 'Helvetets port' har brunnit i öknen sedan 1971."
+    }
+  },
+  "TN": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "TND",
+      "name": {
+        "en": "Tunisian dinar",
+        "sv": "tunisisk dinar"
+      }
+    },
+    "languages": [
+      {
+        "en": "Arabic",
+        "sv": "arabiska"
+      }
+    ],
+    "callingCode": "+216",
+    "tld": ".tn",
+    "nationalDay": "03-20",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Jebel ech Chambi",
+      "sv": "Jebel ech Chambi"
+    },
+    "highestPointM": 1544,
+    "railKm": 2200,
+    "timezones": 1,
+    "motto": {
+      "en": "Freedom, Order, Justice",
+      "sv": "Frihet, ordning, rättvisa"
+    },
+    "funFact": {
+      "en": "Luke Skywalker's desert home, Tatooine, was filmed here and named after one of its towns.",
+      "sv": "Luke Skywalkers ökenhem Tatooine filmades här och fick sitt namn efter en av landets städer."
+    }
+  },
+  "TO": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "TOP",
+      "name": {
+        "en": "Tongan paʻanga",
+        "sv": "tongansk pa'anga"
+      }
+    },
+    "languages": [
+      {
+        "en": "Tongan",
+        "sv": "tonganska"
+      },
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+676",
+    "tld": ".to",
+    "nationalDay": "06-04",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Kao",
+      "sv": "Kao"
+    },
+    "highestPointM": 1033,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": {
+      "en": "God and Tonga are my inheritance",
+      "sv": "Gud och Tonga är mitt arv"
+    },
+    "funFact": {
+      "en": "It was never formally colonised and is the last monarchy among the Pacific island nations.",
+      "sv": "Landet koloniserades aldrig formellt och är den sista monarkin bland Stillahavets önationer."
+    }
+  },
+  "TR": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "TRY",
+      "name": {
+        "en": "Turkish lira",
+        "sv": "turkisk lira"
+      }
+    },
+    "languages": [
+      {
+        "en": "Turkish",
+        "sv": "turkiska"
+      }
+    ],
+    "callingCode": "+90",
+    "tld": ".tr",
+    "nationalDay": "10-29",
+    "highestPointId": "ararat",
+    "highestPoint": {
+      "en": "Mount Ararat",
+      "sv": "Ararat"
+    },
+    "highestPointM": 5137,
+    "railKm": 13900,
+    "timezones": 1,
+    "motto": {
+      "en": "Peace at home, peace in the world",
+      "sv": "Fred hemma, fred i världen"
+    },
+    "funFact": {
+      "en": "Its largest city lies on two continents, Europe and Asia.",
+      "sv": "Den största staden ligger på två kontinenter, Europa och Asien."
+    }
+  },
+  "TT": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "TTD",
+      "name": {
+        "en": "Trinidad and Tobago dollar",
+        "sv": "Trinidad och Tobago-dollar"
+      }
+    },
+    "languages": [
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+1",
+    "tld": ".tt",
+    "nationalDay": "08-31",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "El Cerro del Aripo",
+      "sv": "El Cerro del Aripo"
+    },
+    "highestPointM": 940,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": {
+      "en": "Together we aspire, together we achieve",
+      "sv": "Tillsammans strävar vi, tillsammans lyckas vi"
+    },
+    "funFact": {
+      "en": "The steelpan, made from old oil drums, was invented here in the 20th century.",
+      "sv": "Steelpanen, gjord av gamla oljefat, uppfanns här under 1900-talet."
+    }
+  },
+  "TW": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "TWD",
+      "name": {
+        "en": "New Taiwan dollar",
+        "sv": "taiwanesisk dollar"
+      }
+    },
+    "languages": [
+      {
+        "en": "Mandarin Chinese",
+        "sv": "mandarin"
+      }
+    ],
+    "callingCode": "+886",
+    "tld": ".tw",
+    "nationalDay": "10-10",
+    "highestPointId": "yushan",
+    "highestPoint": {
+      "en": "Yushan (Jade Mountain)",
+      "sv": "Yushan (Jadeberget)"
+    },
+    "highestPointM": 3952,
+    "railKm": 1500,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "Bubble tea was invented here in the 1980s.",
+      "sv": "Bubbelte uppfanns här på 1980-talet."
+    }
+  },
+  "TZ": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "TZS",
+      "name": {
+        "en": "Tanzanian shilling",
+        "sv": "tanzanisk shilling"
+      }
+    },
+    "languages": [
+      {
+        "en": "Swahili",
+        "sv": "swahili"
+      },
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+255",
+    "tld": ".tz",
+    "nationalDay": "04-26",
+    "highestPointId": "kilimanjaro",
+    "highestPoint": {
+      "en": "Kilimanjaro",
+      "sv": "Kilimanjaro"
+    },
+    "highestPointM": 5895,
+    "railKm": null,
+    "timezones": 1,
+    "motto": {
+      "en": "Freedom and Unity",
+      "sv": "Frihet och enhet"
+    },
+    "funFact": {
+      "en": "It is home to both Africa's highest mountain and the Serengeti.",
+      "sv": "Här finns både Afrikas högsta berg och Serengeti."
+    }
+  },
+  "UA": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "UAH",
+      "name": {
+        "en": "Ukrainian hryvnia",
+        "sv": "ukrainsk hryvnia"
+      }
+    },
+    "languages": [
+      {
+        "en": "Ukrainian",
+        "sv": "ukrainska"
+      }
+    ],
+    "callingCode": "+380",
+    "tld": ".ua",
+    "nationalDay": "08-24",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Hoverla",
+      "sv": "Hoverla"
+    },
+    "highestPointM": 2061,
+    "railKm": 19800,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "The world's largest cargo plane, the Antonov An-225 'Mriya', was built here.",
+      "sv": "Världens största fraktflygplan, Antonov An-225 'Mrija', byggdes här."
+    }
+  },
+  "UG": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "UGX",
+      "name": {
+        "en": "Ugandan shilling",
+        "sv": "ugandisk shilling"
+      }
+    },
+    "languages": [
+      {
+        "en": "English",
+        "sv": "engelska"
+      },
+      {
+        "en": "Swahili",
+        "sv": "swahili"
+      }
+    ],
+    "callingCode": "+256",
+    "tld": ".ug",
+    "nationalDay": "10-09",
+    "highestPointId": "mount_stanley",
+    "highestPoint": {
+      "en": "Mount Stanley",
+      "sv": "Mount Stanley"
+    },
+    "highestPointM": 5109,
+    "railKm": 1250,
+    "timezones": 1,
+    "motto": {
+      "en": "For God and My Country",
+      "sv": "För Gud och mitt land"
+    },
+    "funFact": {
+      "en": "About half of the world's remaining mountain gorillas live here.",
+      "sv": "Ungefär hälften av världens kvarvarande bergsgorillor lever här."
+    }
+  },
+  "US": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "USD",
+      "name": {
+        "en": "US dollar",
+        "sv": "amerikansk dollar"
+      }
+    },
+    "languages": [
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+1",
+    "tld": ".us",
+    "nationalDay": "07-04",
+    "highestPointId": "denali",
+    "highestPoint": {
+      "en": "Denali",
+      "sv": "Denali"
+    },
+    "highestPointM": 6190,
+    "railKm": 220000,
+    "timezones": 11,
+    "motto": {
+      "en": "In God We Trust",
+      "sv": "Vi litar på Gud"
+    },
+    "funFact": {
+      "en": "It bought Alaska from Russia in 1867 for just 7.2 million dollars.",
+      "sv": "Landet köpte Alaska av Ryssland 1867 för bara 7,2 miljoner dollar."
+    }
+  },
+  "UY": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "UYU",
+      "name": {
+        "en": "Uruguayan peso",
+        "sv": "uruguayansk peso"
+      }
+    },
+    "languages": [
+      {
+        "en": "Spanish",
+        "sv": "spanska"
+      }
+    ],
+    "callingCode": "+598",
+    "tld": ".uy",
+    "nationalDay": "08-25",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Cerro Catedral",
+      "sv": "Cerro Catedral"
+    },
+    "highestPointM": 514,
+    "railKm": 1600,
+    "timezones": 1,
+    "motto": {
+      "en": "Liberty or Death",
+      "sv": "Frihet eller döden"
+    },
+    "funFact": {
+      "en": "It hosted and won the very first FIFA World Cup in 1930.",
+      "sv": "Landet arrangerade och vann det allra första fotbolls-VM 1930."
+    }
+  },
+  "UZ": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "UZS",
+      "name": {
+        "en": "Uzbek soʻm",
+        "sv": "uzbekisk sum"
+      }
+    },
+    "languages": [
+      {
+        "en": "Uzbek",
+        "sv": "uzbekiska"
+      }
+    ],
+    "callingCode": "+998",
+    "tld": ".uz",
+    "nationalDay": "09-01",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Khazret Sultan",
+      "sv": "Khazret Sultan"
+    },
+    "highestPointM": 4643,
+    "railKm": 4700,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "It is one of only two doubly landlocked countries — you must cross two borders to reach the sea.",
+      "sv": "Det är ett av bara två dubbelt inlandsliggande länder – man måste korsa två gränser för att nå havet."
+    }
+  },
+  "VE": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "VES",
+      "name": {
+        "en": "Venezuelan bolívar",
+        "sv": "venezuelansk bolívar"
+      }
+    },
+    "languages": [
+      {
+        "en": "Spanish",
+        "sv": "spanska"
+      }
+    ],
+    "callingCode": "+58",
+    "tld": ".ve",
+    "nationalDay": "07-05",
+    "highestPointId": "pico_bolivar",
+    "highestPoint": {
+      "en": "Pico Bolívar",
+      "sv": "Pico Bolívar"
+    },
+    "highestPointM": 4978,
+    "railKm": 450,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "The world's highest uninterrupted waterfall plunges 979 metres here.",
+      "sv": "Världens högsta obrutna vattenfall störtar 979 meter här."
+    }
+  },
+  "VN": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "VND",
+      "name": {
+        "en": "Vietnamese đồng",
+        "sv": "vietnamesisk dong"
+      }
+    },
+    "languages": [
+      {
+        "en": "Vietnamese",
+        "sv": "vietnamesiska"
+      }
+    ],
+    "callingCode": "+84",
+    "tld": ".vn",
+    "nationalDay": "09-02",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Fansipan",
+      "sv": "Fansipan"
+    },
+    "highestPointM": 3143,
+    "railKm": 2600,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "It is the world's second-largest coffee exporter.",
+      "sv": "Landet är världens näst största kaffeexportör."
+    }
+  },
+  "WS": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "WST",
+      "name": {
+        "en": "Samoan tālā",
+        "sv": "samoansk tala"
+      }
+    },
+    "languages": [
+      {
+        "en": "Samoan",
+        "sv": "samoanska"
+      },
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+685",
+    "tld": ".ws",
+    "nationalDay": "06-01",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mount Silisili",
+      "sv": "Silisili"
+    },
+    "highestPointM": 1858,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": {
+      "en": "God be the Foundation of Samoa",
+      "sv": "Gud är Samoas grundval"
+    },
+    "funFact": {
+      "en": "In 2009 it switched to driving on the left, and in 2011 it skipped 30 December entirely by hopping across the date line.",
+      "sv": "År 2009 bytte landet till vänstertrafik, och 2011 hoppade det över 30 december helt genom att byta sida om datumgränsen."
+    }
+  },
+  "YE": {
+    "drivesLeft": false,
+    "currency": {
+      "code": "YER",
+      "name": {
+        "en": "Yemeni rial",
+        "sv": "jemenitisk rial"
+      }
+    },
+    "languages": [
+      {
+        "en": "Arabic",
+        "sv": "arabiska"
+      }
+    ],
+    "callingCode": "+967",
+    "tld": ".ye",
+    "nationalDay": "05-22",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Jabal an-Nabi Shu'ayb",
+      "sv": "Jabal an-Nabi Shu'ayb"
+    },
+    "highestPointM": 3666,
+    "railKm": 0,
+    "timezones": 1,
+    "motto": null,
+    "funFact": {
+      "en": "One of its old towns has mud-brick high-rises from the 1500s and is nicknamed the 'Manhattan of the Desert'.",
+      "sv": "En av de gamla städerna har höghus av lertegel från 1500-talet och kallas 'öknens Manhattan'."
+    }
+  },
+  "ZA": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "ZAR",
+      "name": {
+        "en": "South African rand",
+        "sv": "sydafrikansk rand"
+      }
+    },
+    "languages": [
+      {
+        "en": "Zulu",
+        "sv": "zulu"
+      },
+      {
+        "en": "Xhosa",
+        "sv": "xhosa"
+      },
+      {
+        "en": "Afrikaans",
+        "sv": "afrikaans"
+      },
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+27",
+    "tld": ".za",
+    "nationalDay": "04-27",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mafadi",
+      "sv": "Mafadi"
+    },
+    "highestPointM": 3450,
+    "railKm": 21000,
+    "timezones": 1,
+    "motto": {
+      "en": "Diverse people unite",
+      "sv": "Olika folk förenas"
+    },
+    "funFact": {
+      "en": "It has three capital cities: one each for the government, parliament and the courts.",
+      "sv": "Landet har tre huvudstäder: en för regeringen, en för parlamentet och en för domstolarna."
+    }
+  },
+  "ZM": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "ZMW",
+      "name": {
+        "en": "Zambian kwacha",
+        "sv": "zambisk kwacha"
+      }
+    },
+    "languages": [
+      {
+        "en": "English",
+        "sv": "engelska"
+      }
+    ],
+    "callingCode": "+260",
+    "tld": ".zm",
+    "nationalDay": "10-24",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mafinga Central",
+      "sv": "Mafinga Central"
+    },
+    "highestPointM": 2339,
+    "railKm": 2200,
+    "timezones": 1,
+    "motto": {
+      "en": "One Zambia, One Nation",
+      "sv": "Ett Zambia, en nation"
+    },
+    "funFact": {
+      "en": "It shares Victoria Falls, known locally as 'The Smoke That Thunders'.",
+      "sv": "Landet delar på Victoriafallen, som lokalt kallas 'Röken som dånar'."
+    }
+  },
+  "ZW": {
+    "drivesLeft": true,
+    "currency": {
+      "code": "ZWG",
+      "name": {
+        "en": "Zimbabwe Gold",
+        "sv": "zimbabwisk guld (ZiG)"
+      }
+    },
+    "languages": [
+      {
+        "en": "English",
+        "sv": "engelska"
+      },
+      {
+        "en": "Shona",
+        "sv": "shona"
+      },
+      {
+        "en": "Ndebele",
+        "sv": "ndebele"
+      }
+    ],
+    "callingCode": "+263",
+    "tld": ".zw",
+    "nationalDay": "04-18",
+    "highestPointId": null,
+    "highestPoint": {
+      "en": "Mount Nyangani",
+      "sv": "Nyangani"
+    },
+    "highestPointM": 2592,
+    "railKm": 3400,
+    "timezones": 1,
+    "motto": {
+      "en": "Unity, Freedom, Work",
+      "sv": "Enighet, frihet, arbete"
+    },
+    "funFact": {
+      "en": "It recognises 16 official languages, among the most of any country.",
+      "sv": "Landet har 16 officiella språk, bland de flesta i världen."
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "GeoQuiz",
+  "short_name": "GeoQuiz",
+  "description": "The quirky geography quiz",
+  "start_url": "/",
+  "display": "fullscreen",
+  "background_color": "#f4e7c8",
+  "theme_color": "#e8743b",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

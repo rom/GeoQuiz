@@ -1,0 +1,2774 @@
+[
+  {
+    "id": "stockholm_city_hall",
+    "name": {
+      "en": "Stockholm City Hall",
+      "sv": "Stockholms stadshus"
+    },
+    "city": {
+      "en": "Stockholm",
+      "sv": "Stockholm"
+    },
+    "country": "SE",
+    "lat": 59.3275,
+    "lon": 18.0543,
+    "wiki": "Stockholm City Hall",
+    "fame": 1,
+    "built": 1923,
+    "heightM": 106,
+    "fact": {
+      "en": "Its famous 'Blue Hall' isn't blue at all — the architect liked the red brick so much that he skipped the blue plaster.",
+      "sv": "Den berömda Blå hallen är inte alls blå – arkitekten gillade det röda teglet så mycket att han hoppade över den blå putsen."
+    }
+  },
+  {
+    "id": "vasa_museum",
+    "name": {
+      "en": "Vasa Museum",
+      "sv": "Vasamuseet"
+    },
+    "city": {
+      "en": "Stockholm",
+      "sv": "Stockholm"
+    },
+    "country": "SE",
+    "lat": 59.328,
+    "lon": 18.0914,
+    "wiki": "Vasa Museum",
+    "fame": 1,
+    "built": 1990,
+    "heightM": null,
+    "fact": {
+      "en": "Its star is a warship that sank in 1628 after sailing only about 1,300 metres on its maiden voyage.",
+      "sv": "Stjärnan är ett krigsskepp som sjönk 1628 efter att ha seglat bara cirka 1 300 meter på jungfruresan."
+    }
+  },
+  {
+    "id": "gamla_stan",
+    "name": {
+      "en": "Gamla stan",
+      "sv": "Gamla stan"
+    },
+    "city": {
+      "en": "Stockholm",
+      "sv": "Stockholm"
+    },
+    "country": "SE",
+    "lat": 59.3251,
+    "lon": 18.0711,
+    "wiki": "Gamla stan",
+    "fame": 1,
+    "built": 1252,
+    "heightM": null,
+    "fact": {
+      "en": "Its narrowest alley, Mårten Trotzigs gränd, is only about 90 centimetres wide at its tightest point.",
+      "sv": "Den smalaste gränden, Mårten Trotzigs gränd, är bara cirka 90 centimeter bred där den är som smalast."
+    }
+  },
+  {
+    "id": "avicii_arena",
+    "name": {
+      "en": "Avicii Arena (Globen)",
+      "sv": "Avicii Arena (Globen)"
+    },
+    "city": {
+      "en": "Stockholm",
+      "sv": "Stockholm"
+    },
+    "country": "SE",
+    "lat": 59.2936,
+    "lon": 18.0831,
+    "wiki": "Avicii Arena",
+    "fame": 2,
+    "built": 1989,
+    "heightM": 85,
+    "fact": {
+      "en": "The world's largest hemispherical building plays the Sun in the world's largest scale model of the Solar System.",
+      "sv": "Världens största halvsfäriska byggnad spelar solen i världens största skalmodell av solsystemet."
+    }
+  },
+  {
+    "id": "skansen",
+    "name": {
+      "en": "Skansen",
+      "sv": "Skansen"
+    },
+    "city": {
+      "en": "Stockholm",
+      "sv": "Stockholm"
+    },
+    "country": "SE",
+    "lat": 59.3264,
+    "lon": 18.1036,
+    "wiki": "Skansen",
+    "fame": 2,
+    "built": 1891,
+    "heightM": null,
+    "fact": {
+      "en": "Opened in 1891, it was the world's first open-air museum, with whole farmhouses moved in from all over the country.",
+      "sv": "Det öppnade 1891 som världens första friluftsmuseum, med hela gårdar flyttade dit från hela landet."
+    }
+  },
+  {
+    "id": "drottningholm",
+    "name": {
+      "en": "Drottningholm Palace",
+      "sv": "Drottningholms slott"
+    },
+    "city": {
+      "en": "Stockholm (Ekerö)",
+      "sv": "Stockholm (Ekerö)"
+    },
+    "country": "SE",
+    "lat": 59.3217,
+    "lon": 17.8864,
+    "wiki": "Drottningholm Palace",
+    "fame": 2,
+    "built": 1686,
+    "heightM": null,
+    "fact": {
+      "en": "The royal family lives here, and its 1766 palace theatre still uses its original wooden stage machinery.",
+      "sv": "Kungafamiljen bor här, och slottsteatern från 1766 använder fortfarande sitt ursprungliga scenmaskineri i trä."
+    }
+  },
+  {
+    "id": "turning_torso",
+    "name": {
+      "en": "Turning Torso",
+      "sv": "Turning Torso"
+    },
+    "city": {
+      "en": "Malmö",
+      "sv": "Malmö"
+    },
+    "country": "SE",
+    "lat": 55.6131,
+    "lon": 12.9764,
+    "wiki": "Turning Torso",
+    "fame": 2,
+    "built": 2005,
+    "heightM": 190,
+    "fact": {
+      "en": "The skyscraper twists a full 90 degrees from bottom to top, inspired by a sculpture of a twisting human body.",
+      "sv": "Skyskrapan vrider sig hela 90 grader från botten till toppen, inspirerad av en skulptur av en vriden människokropp."
+    }
+  },
+  {
+    "id": "oresund_bridge",
+    "name": {
+      "en": "Øresund Bridge",
+      "sv": "Öresundsbron"
+    },
+    "city": {
+      "en": "Malmö–Copenhagen",
+      "sv": "Malmö–Köpenhamn"
+    },
+    "country": "SE",
+    "lat": 55.575,
+    "lon": 12.8256,
+    "wiki": "Øresund Bridge",
+    "fame": 2,
+    "built": 2000,
+    "heightM": 204,
+    "fact": {
+      "en": "Halfway across it dives onto an artificial island and turns into a tunnel, so ships and planes can pass.",
+      "sv": "Halvvägs landar den på en konstgjord ö och blir en tunnel, så att fartyg och flygplan kan passera."
+    }
+  },
+  {
+    "id": "icehotel",
+    "name": {
+      "en": "Icehotel",
+      "sv": "Ishotellet"
+    },
+    "city": {
+      "en": "Jukkasjärvi (Kiruna)",
+      "sv": "Jukkasjärvi (Kiruna)"
+    },
+    "country": "SE",
+    "lat": 67.8486,
+    "lon": 20.5944,
+    "wiki": "Icehotel (Jukkasjärvi)",
+    "fame": 2,
+    "built": 1989,
+    "heightM": null,
+    "fact": {
+      "en": "It melts back into the river every spring and is rebuilt from fresh river ice every winter.",
+      "sv": "Det smälter tillbaka ner i älven varje vår och byggs upp igen av ny älvis varje vinter."
+    }
+  },
+  {
+    "id": "kalmar_castle",
+    "name": {
+      "en": "Kalmar Castle",
+      "sv": "Kalmar slott"
+    },
+    "city": {
+      "en": "Kalmar",
+      "sv": "Kalmar"
+    },
+    "country": "SE",
+    "lat": 56.6575,
+    "lon": 16.3561,
+    "wiki": "Kalmar Castle",
+    "fame": 2,
+    "built": null,
+    "heightM": null,
+    "fact": {
+      "en": "In 1397 a union putting Denmark, Norway and Sweden under one crown was proclaimed here.",
+      "sv": "År 1397 utropades här en union som samlade Danmark, Norge och Sverige under en och samma krona."
+    }
+  },
+  {
+    "id": "uppsala_cathedral",
+    "name": {
+      "en": "Uppsala Cathedral",
+      "sv": "Uppsala domkyrka"
+    },
+    "city": {
+      "en": "Uppsala",
+      "sv": "Uppsala"
+    },
+    "country": "SE",
+    "lat": 59.8581,
+    "lon": 17.6339,
+    "wiki": "Uppsala Cathedral",
+    "fame": 3,
+    "built": 1435,
+    "heightM": 119,
+    "fact": {
+      "en": "At about 119 metres it is the tallest church in the Nordic countries, and its towers are exactly as tall as the church is long.",
+      "sv": "Med sina cirka 119 meter är den Nordens högsta kyrka, och tornen är exakt lika höga som kyrkan är lång."
+    }
+  },
+  {
+    "id": "little_mermaid",
+    "name": {
+      "en": "The Little Mermaid",
+      "sv": "Den lilla sjöjungfrun"
+    },
+    "city": {
+      "en": "Copenhagen",
+      "sv": "Köpenhamn"
+    },
+    "country": "DK",
+    "lat": 55.6929,
+    "lon": 12.5993,
+    "wiki": "The Little Mermaid (statue)",
+    "fame": 1,
+    "built": 1913,
+    "heightM": 1.25,
+    "fact": {
+      "en": "She is only 1.25 metres tall and has lost her head to vandals twice.",
+      "sv": "Hon är bara 1,25 meter hög och har blivit av med huvudet två gånger genom vandalism."
+    }
+  },
+  {
+    "id": "nyhavn",
+    "name": {
+      "en": "Nyhavn",
+      "sv": "Nyhavn"
+    },
+    "city": {
+      "en": "Copenhagen",
+      "sv": "Köpenhamn"
+    },
+    "country": "DK",
+    "lat": 55.6798,
+    "lon": 12.5907,
+    "wiki": "Nyhavn",
+    "fame": 2,
+    "built": 1673,
+    "heightM": null,
+    "fact": {
+      "en": "Hans Christian Andersen lived in three different houses along this colourful canal.",
+      "sv": "H.C. Andersen bodde i tre olika hus längs den här färgglada kanalen."
+    }
+  },
+  {
+    "id": "tivoli_gardens",
+    "name": {
+      "en": "Tivoli Gardens",
+      "sv": "Tivoli"
+    },
+    "city": {
+      "en": "Copenhagen",
+      "sv": "Köpenhamn"
+    },
+    "country": "DK",
+    "lat": 55.6737,
+    "lon": 12.5681,
+    "wiki": "Tivoli Gardens",
+    "fame": 2,
+    "built": 1843,
+    "heightM": null,
+    "fact": {
+      "en": "Opened in 1843, it is one of the world's oldest amusement parks still running, and it charmed a visiting Walt Disney.",
+      "sv": "Den öppnade 1843 och är en av världens äldsta nöjesparker som fortfarande är i drift – Walt Disney blev förtjust när han besökte den."
+    }
+  },
+  {
+    "id": "kronborg",
+    "name": {
+      "en": "Kronborg Castle",
+      "sv": "Kronborgs slott"
+    },
+    "city": {
+      "en": "Helsingør",
+      "sv": "Helsingör"
+    },
+    "country": "DK",
+    "lat": 56.039,
+    "lon": 12.6211,
+    "wiki": "Kronborg",
+    "fame": 2,
+    "built": 1585,
+    "heightM": null,
+    "fact": {
+      "en": "Shakespeare used this castle as the setting for Hamlet.",
+      "sv": "Shakespeare lät Hamlet utspela sig på det här slottet."
+    }
+  },
+  {
+    "id": "oslo_opera_house",
+    "name": {
+      "en": "Oslo Opera House",
+      "sv": "Operahuset i Oslo"
+    },
+    "city": {
+      "en": "Oslo",
+      "sv": "Oslo"
+    },
+    "country": "NO",
+    "lat": 59.9075,
+    "lon": 10.7531,
+    "wiki": "Oslo Opera House",
+    "fame": 2,
+    "built": 2008,
+    "heightM": null,
+    "fact": {
+      "en": "Visitors are allowed to walk right up its sloping white roof, which rises straight out of the fjord.",
+      "sv": "Besökare får promenera ända upp på det sluttande vita taket, som reser sig direkt ur fjorden."
+    }
+  },
+  {
+    "id": "holmenkollen",
+    "name": {
+      "en": "Holmenkollen ski jump",
+      "sv": "Holmenkollbacken"
+    },
+    "city": {
+      "en": "Oslo",
+      "sv": "Oslo"
+    },
+    "country": "NO",
+    "lat": 59.9636,
+    "lon": 10.6672,
+    "wiki": "Holmenkollbakken",
+    "fame": 2,
+    "built": 1892,
+    "heightM": null,
+    "fact": {
+      "en": "Ski jumpers have been flying off this hill since 1892 — and today you can ride a zipline down from the top.",
+      "sv": "Skidhoppare har flugit från den här backen sedan 1892 – och i dag kan man åka zipline ner från toppen."
+    }
+  },
+  {
+    "id": "bryggen",
+    "name": {
+      "en": "Bryggen",
+      "sv": "Bryggen"
+    },
+    "city": {
+      "en": "Bergen",
+      "sv": "Bergen"
+    },
+    "country": "NO",
+    "lat": 60.3975,
+    "lon": 5.3245,
+    "wiki": "Bryggen",
+    "fame": 2,
+    "built": null,
+    "heightM": null,
+    "fact": {
+      "en": "These crooked, colourful wooden wharf houses were once the offices of the Hanseatic League's German merchants.",
+      "sv": "De sneda, färgglada träbryggorna var en gång kontor för Hansans tyska köpmän."
+    }
+  },
+  {
+    "id": "nidaros_cathedral",
+    "name": {
+      "en": "Nidaros Cathedral",
+      "sv": "Nidarosdomen"
+    },
+    "city": {
+      "en": "Trondheim",
+      "sv": "Trondheim"
+    },
+    "country": "NO",
+    "lat": 63.4269,
+    "lon": 10.3969,
+    "wiki": "Nidaros Cathedral",
+    "fame": 3,
+    "built": 1300,
+    "heightM": null,
+    "fact": {
+      "en": "The world's northernmost medieval cathedral was built over the grave of a Viking king who became a saint.",
+      "sv": "Världens nordligaste medeltida katedral byggdes över graven efter en vikingakung som blev helgon."
+    }
+  },
+  {
+    "id": "hallgrimskirkja",
+    "name": {
+      "en": "Hallgrímskirkja",
+      "sv": "Hallgrímskirkja"
+    },
+    "city": {
+      "en": "Reykjavík",
+      "sv": "Reykjavík"
+    },
+    "country": "IS",
+    "lat": 64.1417,
+    "lon": -21.9266,
+    "wiki": "Hallgrímskirkja",
+    "fame": 2,
+    "built": 1986,
+    "heightM": 74.5,
+    "fact": {
+      "en": "Its shape was inspired by the hexagonal basalt columns that form when lava cools.",
+      "sv": "Formen är inspirerad av de sexkantiga basaltpelare som bildas när lava svalnar."
+    }
+  },
+  {
+    "id": "sun_voyager",
+    "name": {
+      "en": "Sun Voyager",
+      "sv": "Solfar"
+    },
+    "city": {
+      "en": "Reykjavík",
+      "sv": "Reykjavík"
+    },
+    "country": "IS",
+    "lat": 64.1476,
+    "lon": -21.9223,
+    "wiki": "Sun Voyager",
+    "fame": 3,
+    "built": 1990,
+    "heightM": null,
+    "fact": {
+      "en": "It looks like a Viking ship, but the artist meant it as a dream boat and an ode to the Sun.",
+      "sv": "Den ser ut som ett vikingaskepp, men konstnären menade den som en drömbåt och en hyllning till solen."
+    }
+  },
+  {
+    "id": "blue_lagoon",
+    "name": {
+      "en": "Blue Lagoon",
+      "sv": "Blå lagunen"
+    },
+    "city": {
+      "en": "Grindavík",
+      "sv": "Grindavík"
+    },
+    "country": "IS",
+    "lat": 63.8804,
+    "lon": -22.4495,
+    "wiki": "Blue Lagoon (geothermal spa)",
+    "fame": 2,
+    "built": 1976,
+    "heightM": null,
+    "fact": {
+      "en": "Its milky-blue bathing water is runoff from the geothermal power plant next door.",
+      "sv": "Det mjölkblå badvattnet är överskottsvatten från det geotermiska kraftverket bredvid."
+    }
+  },
+  {
+    "id": "helsinki_cathedral",
+    "name": {
+      "en": "Helsinki Cathedral",
+      "sv": "Helsingfors domkyrka"
+    },
+    "city": {
+      "en": "Helsinki",
+      "sv": "Helsingfors"
+    },
+    "country": "FI",
+    "lat": 60.1703,
+    "lon": 24.9522,
+    "wiki": "Helsinki Cathedral",
+    "fame": 2,
+    "built": 1852,
+    "heightM": 62,
+    "fact": {
+      "en": "Twelve zinc apostles stand guard on its roof — the world's largest collection of zinc statues.",
+      "sv": "Tolv apostlar i zink står vakt på taket – världens största samling zinkstatyer."
+    }
+  },
+  {
+    "id": "suomenlinna",
+    "name": {
+      "en": "Suomenlinna",
+      "sv": "Sveaborg"
+    },
+    "city": {
+      "en": "Helsinki",
+      "sv": "Helsingfors"
+    },
+    "country": "FI",
+    "lat": 60.1454,
+    "lon": 24.9881,
+    "wiki": "Suomenlinna",
+    "fame": 2,
+    "built": 1748,
+    "heightM": null,
+    "fact": {
+      "en": "This island sea fortress was built by Sweden, and its original name meant 'Swedish Castle'.",
+      "sv": "Sjöfästningen byggdes av Sverige, och originalnamnet betydde just 'svenska borgen'."
+    }
+  },
+  {
+    "id": "temppeliaukio",
+    "name": {
+      "en": "Temppeliaukio Church",
+      "sv": "Tempelplatsens kyrka"
+    },
+    "city": {
+      "en": "Helsinki",
+      "sv": "Helsingfors"
+    },
+    "country": "FI",
+    "lat": 60.173,
+    "lon": 24.925,
+    "wiki": "Temppeliaukio Church",
+    "fame": 3,
+    "built": 1969,
+    "heightM": null,
+    "fact": {
+      "en": "This church was blasted straight into solid rock, and the raw stone walls give it superb concert acoustics.",
+      "sv": "Kyrkan sprängdes rakt in i berget, och de råa stenväggarna ger den fantastisk konsertakustik."
+    }
+  },
+  {
+    "id": "eiffel_tower",
+    "name": {
+      "en": "Eiffel Tower",
+      "sv": "Eiffeltornet"
+    },
+    "city": {
+      "en": "Paris",
+      "sv": "Paris"
+    },
+    "country": "FR",
+    "lat": 48.8584,
+    "lon": 2.2945,
+    "wiki": "Eiffel Tower",
+    "fame": 1,
+    "built": 1889,
+    "heightM": 330,
+    "fact": {
+      "en": "On hot summer days the iron expands and the tower grows up to 15 centimetres taller.",
+      "sv": "Varma sommardagar utvidgas järnet och tornet blir upp till 15 centimeter högre."
+    }
+  },
+  {
+    "id": "louvre_pyramid",
+    "name": {
+      "en": "Louvre Pyramid",
+      "sv": "Louvrens pyramid"
+    },
+    "city": {
+      "en": "Paris",
+      "sv": "Paris"
+    },
+    "country": "FR",
+    "lat": 48.861,
+    "lon": 2.3358,
+    "wiki": "Louvre Pyramid",
+    "fame": 1,
+    "built": 1989,
+    "heightM": 21.6,
+    "fact": {
+      "en": "A stubborn myth says it has 666 glass panes, but the real count is 673.",
+      "sv": "En seglivad myt säger att den har 666 glasrutor, men det verkliga antalet är 673."
+    }
+  },
+  {
+    "id": "arc_de_triomphe",
+    "name": {
+      "en": "Arc de Triomphe",
+      "sv": "Triumfbågen"
+    },
+    "city": {
+      "en": "Paris",
+      "sv": "Paris"
+    },
+    "country": "FR",
+    "lat": 48.8738,
+    "lon": 2.295,
+    "wiki": "Arc de Triomphe",
+    "fame": 1,
+    "built": 1836,
+    "heightM": 50,
+    "fact": {
+      "en": "In 1919 a daredevil pilot flew a biplane straight through its arch.",
+      "sv": "År 1919 flög en våghalsig pilot ett biplan rakt igenom valvet."
+    }
+  },
+  {
+    "id": "notre_dame",
+    "name": {
+      "en": "Notre-Dame Cathedral",
+      "sv": "Notre-Dame"
+    },
+    "city": {
+      "en": "Paris",
+      "sv": "Paris"
+    },
+    "country": "FR",
+    "lat": 48.853,
+    "lon": 2.3499,
+    "wiki": "Notre-Dame de Paris",
+    "fame": 1,
+    "built": 1345,
+    "heightM": 96,
+    "fact": {
+      "en": "Its famous gargoyles are really rain gutters, spouting water away from the walls.",
+      "sv": "De berömda gargoylerna är egentligen stuprännor som sprutar bort regnvatten från väggarna."
+    }
+  },
+  {
+    "id": "sacre_coeur",
+    "name": {
+      "en": "Sacré-Cœur Basilica",
+      "sv": "Sacré-Cœur"
+    },
+    "city": {
+      "en": "Paris",
+      "sv": "Paris"
+    },
+    "country": "FR",
+    "lat": 48.8867,
+    "lon": 2.3431,
+    "wiki": "Sacré-Cœur, Paris",
+    "fame": 2,
+    "built": 1914,
+    "heightM": 83,
+    "fact": {
+      "en": "Its stone releases calcite when it rains, so the basilica actually gets whiter in bad weather.",
+      "sv": "Stenen avger kalcit när det regnar, så basilikan blir faktiskt vitare i dåligt väder."
+    }
+  },
+  {
+    "id": "mont_saint_michel",
+    "name": {
+      "en": "Mont-Saint-Michel",
+      "sv": "Mont-Saint-Michel"
+    },
+    "city": {
+      "en": "Normandy",
+      "sv": "Normandie"
+    },
+    "country": "FR",
+    "lat": 48.6361,
+    "lon": -1.5115,
+    "wiki": "Mont-Saint-Michel",
+    "fame": 2,
+    "built": null,
+    "heightM": null,
+    "fact": {
+      "en": "At high tide some of Europe's strongest tides can turn this abbey-topped rock into an island.",
+      "sv": "Vid högvatten kan några av Europas kraftigaste tidvatten förvandla den klosterkrönta klippan till en ö."
+    }
+  },
+  {
+    "id": "big_ben",
+    "name": {
+      "en": "Big Ben",
+      "sv": "Big Ben"
+    },
+    "city": {
+      "en": "London",
+      "sv": "London"
+    },
+    "country": "GB",
+    "lat": 51.5007,
+    "lon": -0.1246,
+    "wiki": "Big Ben",
+    "fame": 1,
+    "built": 1859,
+    "heightM": 96,
+    "fact": {
+      "en": "'Big Ben' is really the nickname of the giant bell inside, not of the tower itself.",
+      "sv": "'Big Ben' är egentligen smeknamnet på den stora klockan inuti, inte på själva tornet."
+    }
+  },
+  {
+    "id": "tower_bridge",
+    "name": {
+      "en": "Tower Bridge",
+      "sv": "Tower Bridge"
+    },
+    "city": {
+      "en": "London",
+      "sv": "London"
+    },
+    "country": "GB",
+    "lat": 51.5055,
+    "lon": -0.0754,
+    "wiki": "Tower Bridge",
+    "fame": 1,
+    "built": 1894,
+    "heightM": 65,
+    "fact": {
+      "en": "In 1952 a double-decker bus had to jump the gap when the bridge started opening beneath it.",
+      "sv": "År 1952 fick en dubbeldäckare hoppa över glipan när bron började öppnas under den."
+    }
+  },
+  {
+    "id": "buckingham_palace",
+    "name": {
+      "en": "Buckingham Palace",
+      "sv": "Buckingham Palace"
+    },
+    "city": {
+      "en": "London",
+      "sv": "London"
+    },
+    "country": "GB",
+    "lat": 51.5014,
+    "lon": -0.1419,
+    "wiki": "Buckingham Palace",
+    "fame": 1,
+    "built": 1703,
+    "heightM": null,
+    "fact": {
+      "en": "It has 775 rooms, including 78 bathrooms.",
+      "sv": "Det har 775 rum, varav 78 badrum."
+    }
+  },
+  {
+    "id": "london_eye",
+    "name": {
+      "en": "London Eye",
+      "sv": "London Eye"
+    },
+    "city": {
+      "en": "London",
+      "sv": "London"
+    },
+    "country": "GB",
+    "lat": 51.5033,
+    "lon": -0.1196,
+    "wiki": "London Eye",
+    "fame": 1,
+    "built": 2000,
+    "heightM": 135,
+    "fact": {
+      "en": "One full turn takes about 30 minutes — so slow that it doesn't need to stop to let people on.",
+      "sv": "Ett varv tar ungefär 30 minuter – så långsamt att hjulet inte behöver stanna för att folk ska kliva på."
+    }
+  },
+  {
+    "id": "stonehenge",
+    "name": {
+      "en": "Stonehenge",
+      "sv": "Stonehenge"
+    },
+    "city": {
+      "en": "Wiltshire",
+      "sv": "Wiltshire"
+    },
+    "country": "GB",
+    "lat": 51.1789,
+    "lon": -1.8262,
+    "wiki": "Stonehenge",
+    "fame": 1,
+    "built": -2500,
+    "heightM": null,
+    "fact": {
+      "en": "Some of its smaller 'bluestones' were hauled roughly 225 km from Wales — without wheels.",
+      "sv": "En del av de mindre 'blåstenarna' släpades cirka 225 km från Wales – utan hjul."
+    }
+  },
+  {
+    "id": "edinburgh_castle",
+    "name": {
+      "en": "Edinburgh Castle",
+      "sv": "Edinburghs slott"
+    },
+    "city": {
+      "en": "Edinburgh",
+      "sv": "Edinburgh"
+    },
+    "country": "GB",
+    "lat": 55.9486,
+    "lon": -3.1999,
+    "wiki": "Edinburgh Castle",
+    "fame": 2,
+    "built": null,
+    "heightM": null,
+    "fact": {
+      "en": "It sits on an extinct volcano, and a cannon is fired from it every day at 1 pm except Sundays.",
+      "sv": "Det ligger på en utdöd vulkan, och en kanon avfyras därifrån klockan 13 varje dag utom söndagar."
+    }
+  },
+  {
+    "id": "colosseum",
+    "name": {
+      "en": "Colosseum",
+      "sv": "Colosseum"
+    },
+    "city": {
+      "en": "Rome",
+      "sv": "Rom"
+    },
+    "country": "IT",
+    "lat": 41.8902,
+    "lon": 12.4922,
+    "wiki": "Colosseum",
+    "fame": 1,
+    "built": 80,
+    "heightM": 48,
+    "fact": {
+      "en": "Roman writers claimed its arena could be flooded to stage mock naval battles.",
+      "sv": "Romerska författare påstod att arenan kunde fyllas med vatten för låtsade sjöslag."
+    }
+  },
+  {
+    "id": "trevi_fountain",
+    "name": {
+      "en": "Trevi Fountain",
+      "sv": "Fontana di Trevi"
+    },
+    "city": {
+      "en": "Rome",
+      "sv": "Rom"
+    },
+    "country": "IT",
+    "lat": 41.9009,
+    "lon": 12.4833,
+    "wiki": "Trevi Fountain",
+    "fame": 1,
+    "built": 1762,
+    "heightM": 26,
+    "fact": {
+      "en": "Visitors toss in roughly 3,000 euros in coins every day, which is collected and given to charity.",
+      "sv": "Besökare kastar i ungefär 3 000 euro i mynt varje dag, som samlas in och skänks till välgörenhet."
+    }
+  },
+  {
+    "id": "pantheon",
+    "name": {
+      "en": "Pantheon",
+      "sv": "Pantheon"
+    },
+    "city": {
+      "en": "Rome",
+      "sv": "Rom"
+    },
+    "country": "IT",
+    "lat": 41.8986,
+    "lon": 12.4769,
+    "wiki": "Pantheon, Rome",
+    "fame": 2,
+    "built": 125,
+    "heightM": 43,
+    "fact": {
+      "en": "Nearly 2,000 years on, its dome is still the world's largest unreinforced concrete dome.",
+      "sv": "Nästan 2 000 år senare är kupolen fortfarande världens största av oarmerad betong."
+    }
+  },
+  {
+    "id": "leaning_tower_of_pisa",
+    "name": {
+      "en": "Leaning Tower of Pisa",
+      "sv": "Lutande tornet i Pisa"
+    },
+    "city": {
+      "en": "Pisa",
+      "sv": "Pisa"
+    },
+    "country": "IT",
+    "lat": 43.723,
+    "lon": 10.3966,
+    "wiki": "Leaning Tower of Pisa",
+    "fame": 1,
+    "built": 1372,
+    "heightM": 56,
+    "fact": {
+      "en": "It started leaning during construction in the 1170s because the ground beneath is too soft.",
+      "sv": "Det började luta redan under bygget på 1170-talet eftersom marken under är för mjuk."
+    }
+  },
+  {
+    "id": "rialto_bridge",
+    "name": {
+      "en": "Rialto Bridge",
+      "sv": "Rialtobron"
+    },
+    "city": {
+      "en": "Venice",
+      "sv": "Venedig"
+    },
+    "country": "IT",
+    "lat": 45.438,
+    "lon": 12.3358,
+    "wiki": "Rialto Bridge",
+    "fame": 2,
+    "built": 1591,
+    "heightM": null,
+    "fact": {
+      "en": "For centuries it was the only way to cross the Grand Canal on foot.",
+      "sv": "Under flera hundra år var den enda sättet att ta sig över Canal Grande till fots."
+    }
+  },
+  {
+    "id": "milan_cathedral",
+    "name": {
+      "en": "Milan Cathedral",
+      "sv": "Milanokatedralen"
+    },
+    "city": {
+      "en": "Milan",
+      "sv": "Milano"
+    },
+    "country": "IT",
+    "lat": 45.4642,
+    "lon": 9.1916,
+    "wiki": "Milan Cathedral",
+    "fame": 2,
+    "built": 1965,
+    "heightM": 108.5,
+    "fact": {
+      "en": "It took almost six centuries to finish, and its roof is crowded with thousands of statues.",
+      "sv": "Det tog nästan sex sekler att bygga klart den, och taket myllrar av tusentals statyer."
+    }
+  },
+  {
+    "id": "sagrada_familia",
+    "name": {
+      "en": "Sagrada Família",
+      "sv": "Sagrada Família"
+    },
+    "city": {
+      "en": "Barcelona",
+      "sv": "Barcelona"
+    },
+    "country": "ES",
+    "lat": 41.4036,
+    "lon": 2.1744,
+    "wiki": "Sagrada Família",
+    "fame": 1,
+    "built": null,
+    "heightM": 172.5,
+    "fact": {
+      "en": "Construction began in 1882 and has gone on for well over a century; its architect Gaudí is buried in the crypt.",
+      "sv": "Bygget började 1882 och har pågått i långt över hundra år; arkitekten Gaudí ligger begravd i kryptan."
+    }
+  },
+  {
+    "id": "alhambra",
+    "name": {
+      "en": "Alhambra",
+      "sv": "Alhambra"
+    },
+    "city": {
+      "en": "Granada",
+      "sv": "Granada"
+    },
+    "country": "ES",
+    "lat": 37.1761,
+    "lon": -3.5881,
+    "wiki": "Alhambra",
+    "fame": 2,
+    "built": null,
+    "heightM": null,
+    "fact": {
+      "en": "Its name means 'the red one' in Arabic, after the colour of its walls.",
+      "sv": "Namnet betyder 'den röda' på arabiska, efter murarnas färg."
+    }
+  },
+  {
+    "id": "guggenheim_bilbao",
+    "name": {
+      "en": "Guggenheim Museum Bilbao",
+      "sv": "Guggenheimmuseet i Bilbao"
+    },
+    "city": {
+      "en": "Bilbao",
+      "sv": "Bilbao"
+    },
+    "country": "ES",
+    "lat": 43.2687,
+    "lon": -2.934,
+    "wiki": "Guggenheim Museum Bilbao",
+    "fame": 2,
+    "built": 1997,
+    "heightM": 50,
+    "fact": {
+      "en": "Its swooping walls are covered in about 33,000 paper-thin titanium tiles.",
+      "sv": "De böljande väggarna är klädda med omkring 33 000 papperstunna titanplattor."
+    }
+  },
+  {
+    "id": "belem_tower",
+    "name": {
+      "en": "Belém Tower",
+      "sv": "Belémtornet"
+    },
+    "city": {
+      "en": "Lisbon",
+      "sv": "Lissabon"
+    },
+    "country": "PT",
+    "lat": 38.6916,
+    "lon": -9.216,
+    "wiki": "Belém Tower",
+    "fame": 2,
+    "built": 1519,
+    "heightM": 30,
+    "fact": {
+      "en": "Its stonework includes a carved rhinoceros, one of the first ever depicted in Europe.",
+      "sv": "Bland stenhuggerierna finns en noshörning, en av de första som avbildats i Europa."
+    }
+  },
+  {
+    "id": "pena_palace",
+    "name": {
+      "en": "Pena Palace",
+      "sv": "Penapalatset"
+    },
+    "city": {
+      "en": "Sintra",
+      "sv": "Sintra"
+    },
+    "country": "PT",
+    "lat": 38.7876,
+    "lon": -9.3906,
+    "wiki": "Pena Palace",
+    "fame": 2,
+    "built": 1854,
+    "heightM": null,
+    "fact": {
+      "en": "This candy-coloured hilltop palace in red, yellow and purple looks like it escaped from a fairy tale.",
+      "sv": "Det godisfärgade palatset i rött, gult och lila på bergstoppen ser ut att ha rymt ur en saga."
+    }
+  },
+  {
+    "id": "brandenburg_gate",
+    "name": {
+      "en": "Brandenburg Gate",
+      "sv": "Brandenburger Tor"
+    },
+    "city": {
+      "en": "Berlin",
+      "sv": "Berlin"
+    },
+    "country": "DE",
+    "lat": 52.5163,
+    "lon": 13.3777,
+    "wiki": "Brandenburg Gate",
+    "fame": 1,
+    "built": 1791,
+    "heightM": 26,
+    "fact": {
+      "en": "Napoleon carried off the four-horse chariot from its top in 1806; it was brought back eight years later.",
+      "sv": "Napoleon förde bort fyrspannet från toppen 1806; det kom tillbaka åtta år senare."
+    }
+  },
+  {
+    "id": "reichstag",
+    "name": {
+      "en": "Reichstag Building",
+      "sv": "Riksdagshuset (Reichstag)"
+    },
+    "city": {
+      "en": "Berlin",
+      "sv": "Berlin"
+    },
+    "country": "DE",
+    "lat": 52.5186,
+    "lon": 13.3762,
+    "wiki": "Reichstag building",
+    "fame": 2,
+    "built": 1894,
+    "heightM": 47,
+    "fact": {
+      "en": "Its glass dome lets visitors literally look down on the parliament at work.",
+      "sv": "Glaskupolen gör att besökare bokstavligen kan se ner på parlamentet när det arbetar."
+    }
+  },
+  {
+    "id": "neuschwanstein",
+    "name": {
+      "en": "Neuschwanstein Castle",
+      "sv": "Neuschwanstein"
+    },
+    "city": {
+      "en": "Schwangau",
+      "sv": "Schwangau"
+    },
+    "country": "DE",
+    "lat": 47.5576,
+    "lon": 10.7498,
+    "wiki": "Neuschwanstein Castle",
+    "fame": 1,
+    "built": 1886,
+    "heightM": 65,
+    "fact": {
+      "en": "It inspired Disney's Sleeping Beauty Castle, yet the king who built it lived there for only about six months.",
+      "sv": "Det inspirerade Disneys Törnrosaslott, men kungen som byggde det bodde där bara i ungefär ett halvår."
+    }
+  },
+  {
+    "id": "cologne_cathedral",
+    "name": {
+      "en": "Cologne Cathedral",
+      "sv": "Kölnerdomen"
+    },
+    "city": {
+      "en": "Cologne",
+      "sv": "Köln"
+    },
+    "country": "DE",
+    "lat": 50.9413,
+    "lon": 6.9583,
+    "wiki": "Cologne Cathedral",
+    "fame": 2,
+    "built": 1880,
+    "heightM": 157,
+    "fact": {
+      "en": "Begun in 1248 and finished in 1880, it was briefly the tallest building in the world.",
+      "sv": "Den påbörjades 1248, blev klar 1880 och var då en kort tid världens högsta byggnad."
+    }
+  },
+  {
+    "id": "atomium",
+    "name": {
+      "en": "Atomium",
+      "sv": "Atomium"
+    },
+    "city": {
+      "en": "Brussels",
+      "sv": "Bryssel"
+    },
+    "country": "BE",
+    "lat": 50.8949,
+    "lon": 4.3415,
+    "wiki": "Atomium",
+    "fame": 2,
+    "built": 1958,
+    "heightM": 102,
+    "fact": {
+      "en": "It shows an iron crystal magnified 165 billion times.",
+      "sv": "Den föreställer en järnkristall förstorad 165 miljarder gånger."
+    }
+  },
+  {
+    "id": "manneken_pis",
+    "name": {
+      "en": "Manneken Pis",
+      "sv": "Manneken Pis"
+    },
+    "city": {
+      "en": "Brussels",
+      "sv": "Bryssel"
+    },
+    "country": "BE",
+    "lat": 50.845,
+    "lon": 4.35,
+    "wiki": "Manneken Pis",
+    "fame": 2,
+    "built": 1619,
+    "heightM": 0.61,
+    "fact": {
+      "en": "This tiny peeing boy owns more than 1,000 costumes.",
+      "sv": "Den lilla kissande pojken äger över 1 000 kostymer."
+    }
+  },
+  {
+    "id": "rijksmuseum",
+    "name": {
+      "en": "Rijksmuseum",
+      "sv": "Rijksmuseum"
+    },
+    "city": {
+      "en": "Amsterdam",
+      "sv": "Amsterdam"
+    },
+    "country": "NL",
+    "lat": 52.36,
+    "lon": 4.8852,
+    "wiki": "Rijksmuseum",
+    "fame": 2,
+    "built": 1885,
+    "heightM": null,
+    "fact": {
+      "en": "A public bicycle path runs straight through the middle of the building.",
+      "sv": "En allmän cykelbana går rakt igenom mitten av byggnaden."
+    }
+  },
+  {
+    "id": "kinderdijk",
+    "name": {
+      "en": "Kinderdijk windmills",
+      "sv": "Väderkvarnarna i Kinderdijk"
+    },
+    "city": {
+      "en": "Kinderdijk",
+      "sv": "Kinderdijk"
+    },
+    "country": "NL",
+    "lat": 51.8835,
+    "lon": 4.64,
+    "wiki": "Kinderdijk",
+    "fame": 2,
+    "built": 1740,
+    "heightM": null,
+    "fact": {
+      "en": "Nineteen windmills here were built to pump water and keep the land below sea level dry.",
+      "sv": "Nitton väderkvarnar byggdes här för att pumpa vatten och hålla landet under havsytan torrt."
+    }
+  },
+  {
+    "id": "charles_bridge",
+    "name": {
+      "en": "Charles Bridge",
+      "sv": "Karlsbron"
+    },
+    "city": {
+      "en": "Prague",
+      "sv": "Prag"
+    },
+    "country": "CZ",
+    "lat": 50.0865,
+    "lon": 14.4114,
+    "wiki": "Charles Bridge",
+    "fame": 2,
+    "built": 1402,
+    "heightM": null,
+    "fact": {
+      "en": "Legend says egg yolks were mixed into its mortar to make it stronger.",
+      "sv": "Enligt legenden blandades äggulor i murbruket för att göra bron starkare."
+    }
+  },
+  {
+    "id": "prague_astronomical_clock",
+    "name": {
+      "en": "Prague Astronomical Clock",
+      "sv": "Astronomiska uret i Prag"
+    },
+    "city": {
+      "en": "Prague",
+      "sv": "Prag"
+    },
+    "country": "CZ",
+    "lat": 50.087,
+    "lon": 14.4207,
+    "wiki": "Prague astronomical clock",
+    "fame": 2,
+    "built": 1410,
+    "heightM": null,
+    "fact": {
+      "en": "Installed in 1410, it is the oldest astronomical clock in the world that still works.",
+      "sv": "Det installerades 1410 och är världens äldsta astronomiska ur som fortfarande går."
+    }
+  },
+  {
+    "id": "schonbrunn_palace",
+    "name": {
+      "en": "Schönbrunn Palace",
+      "sv": "Schönbrunns slott"
+    },
+    "city": {
+      "en": "Vienna",
+      "sv": "Wien"
+    },
+    "country": "AT",
+    "lat": 48.1845,
+    "lon": 16.3122,
+    "wiki": "Schönbrunn Palace",
+    "fame": 2,
+    "built": null,
+    "heightM": null,
+    "fact": {
+      "en": "Its gardens hold the world's oldest zoo still in operation, founded in 1752.",
+      "sv": "I parken finns världens äldsta fortfarande öppna djurpark, grundad 1752."
+    }
+  },
+  {
+    "id": "hungarian_parliament",
+    "name": {
+      "en": "Hungarian Parliament Building",
+      "sv": "Ungerska parlamentsbyggnaden"
+    },
+    "city": {
+      "en": "Budapest",
+      "sv": "Budapest"
+    },
+    "country": "HU",
+    "lat": 47.5071,
+    "lon": 19.0457,
+    "wiki": "Hungarian Parliament Building",
+    "fame": 2,
+    "built": 1904,
+    "heightM": 96,
+    "fact": {
+      "en": "Its height of 96 metres nods to the year 896, when the Magyars settled the land.",
+      "sv": "Höjden på 96 meter anspelar på år 896, då magyarerna slog sig ner i landet."
+    }
+  },
+  {
+    "id": "parthenon",
+    "name": {
+      "en": "Parthenon",
+      "sv": "Parthenon"
+    },
+    "city": {
+      "en": "Athens",
+      "sv": "Aten"
+    },
+    "country": "GR",
+    "lat": 37.9715,
+    "lon": 23.7267,
+    "wiki": "Parthenon",
+    "fame": 1,
+    "built": -432,
+    "heightM": null,
+    "fact": {
+      "en": "It has almost no straight lines — its columns bulge slightly so that they look perfectly straight from afar.",
+      "sv": "Det har nästan inga raka linjer – pelarna buktar svagt för att se helt raka ut på håll."
+    }
+  },
+  {
+    "id": "hagia_sophia",
+    "name": {
+      "en": "Hagia Sophia",
+      "sv": "Hagia Sofia"
+    },
+    "city": {
+      "en": "Istanbul",
+      "sv": "Istanbul"
+    },
+    "country": "TR",
+    "lat": 41.0086,
+    "lon": 28.9802,
+    "wiki": "Hagia Sophia",
+    "fame": 1,
+    "built": 537,
+    "heightM": 55,
+    "fact": {
+      "en": "For nearly a thousand years it was the largest cathedral in the world.",
+      "sv": "I nästan tusen år var den världens största katedral."
+    }
+  },
+  {
+    "id": "st_basils_cathedral",
+    "name": {
+      "en": "Saint Basil's Cathedral",
+      "sv": "Vasilijkatedralen"
+    },
+    "city": {
+      "en": "Moscow",
+      "sv": "Moskva"
+    },
+    "country": "RU",
+    "lat": 55.7525,
+    "lon": 37.6231,
+    "wiki": "Saint Basil's Cathedral",
+    "fame": 1,
+    "built": 1561,
+    "heightM": 47.5,
+    "fact": {
+      "en": "A legend claims Ivan the Terrible had its architects blinded so they could never build anything as beautiful again.",
+      "sv": "Enligt en legend lät Ivan den förskräcklige blända arkitekterna så att de aldrig skulle kunna bygga något lika vackert igen."
+    }
+  },
+  {
+    "id": "winter_palace",
+    "name": {
+      "en": "Winter Palace",
+      "sv": "Vinterpalatset"
+    },
+    "city": {
+      "en": "Saint Petersburg",
+      "sv": "Sankt Petersburg"
+    },
+    "country": "RU",
+    "lat": 59.9404,
+    "lon": 30.3139,
+    "wiki": "Winter Palace",
+    "fame": 2,
+    "built": 1762,
+    "heightM": null,
+    "fact": {
+      "en": "The museum inside keeps a team of cats that hunt mice in its basements.",
+      "sv": "Museet där inne har en grupp katter som jagar möss i källarna."
+    }
+  },
+  {
+    "id": "dubrovnik_walls",
+    "name": {
+      "en": "Walls of Dubrovnik",
+      "sv": "Dubrovniks stadsmurar"
+    },
+    "city": {
+      "en": "Dubrovnik",
+      "sv": "Dubrovnik"
+    },
+    "country": "HR",
+    "lat": 42.641,
+    "lon": 18.108,
+    "wiki": "Walls of Dubrovnik",
+    "fame": 2,
+    "built": null,
+    "heightM": null,
+    "fact": {
+      "en": "These medieval walls doubled as King's Landing in Game of Thrones.",
+      "sv": "De medeltida murarna fick spela King's Landing i Game of Thrones."
+    }
+  },
+  {
+    "id": "wawel_castle",
+    "name": {
+      "en": "Wawel Castle",
+      "sv": "Wawelslottet"
+    },
+    "city": {
+      "en": "Kraków",
+      "sv": "Kraków"
+    },
+    "country": "PL",
+    "lat": 50.054,
+    "lon": 19.9354,
+    "wiki": "Wawel Castle",
+    "fame": 2,
+    "built": null,
+    "heightM": null,
+    "fact": {
+      "en": "Legend says a fire-breathing dragon lived in a cave beneath its hill — and a bronze one breathes real fire there today.",
+      "sv": "Enligt legenden bodde en eldsprutande drake i en grotta under kullen – och i dag sprutar en bronsdrake riktig eld där."
+    }
+  },
+  {
+    "id": "wieliczka_salt_mine",
+    "name": {
+      "en": "Wieliczka Salt Mine",
+      "sv": "Saltgruvan i Wieliczka"
+    },
+    "city": {
+      "en": "Wieliczka",
+      "sv": "Wieliczka"
+    },
+    "country": "PL",
+    "lat": 49.983,
+    "lon": 20.0547,
+    "wiki": "Wieliczka Salt Mine",
+    "fame": 2,
+    "built": null,
+    "heightM": null,
+    "fact": {
+      "en": "Deep underground there is a chapel where even the chandeliers are carved from salt.",
+      "sv": "Djupt under jord finns ett kapell där till och med ljuskronorna är huggna i salt."
+    }
+  },
+  {
+    "id": "chillon_castle",
+    "name": {
+      "en": "Chillon Castle",
+      "sv": "Slottet Chillon"
+    },
+    "city": {
+      "en": "Veytaux (Montreux)",
+      "sv": "Veytaux (Montreux)"
+    },
+    "country": "CH",
+    "lat": 46.4142,
+    "lon": 6.9275,
+    "wiki": "Chillon Castle",
+    "fame": 3,
+    "built": null,
+    "heightM": null,
+    "fact": {
+      "en": "Lord Byron carved his name into one of the pillars of its dungeon.",
+      "sv": "Lord Byron ristade in sitt namn i en av pelarna i fängelsehålan."
+    }
+  },
+  {
+    "id": "jet_deau",
+    "name": {
+      "en": "Jet d'Eau",
+      "sv": "Jet d'Eau"
+    },
+    "city": {
+      "en": "Geneva",
+      "sv": "Genève"
+    },
+    "country": "CH",
+    "lat": 46.2074,
+    "lon": 6.1559,
+    "wiki": "Jet d'Eau",
+    "fame": 2,
+    "built": 1891,
+    "heightM": 140,
+    "fact": {
+      "en": "This fountain blasts water 140 metres into the air at about 200 km/h.",
+      "sv": "Fontänen skjuter upp vatten 140 meter i luften i cirka 200 km/h."
+    }
+  },
+  {
+    "id": "kapellbrucke",
+    "name": {
+      "en": "Chapel Bridge",
+      "sv": "Kapellbrücke"
+    },
+    "city": {
+      "en": "Lucerne",
+      "sv": "Luzern"
+    },
+    "country": "CH",
+    "lat": 47.0517,
+    "lon": 8.3074,
+    "wiki": "Kapellbrücke",
+    "fame": 2,
+    "built": 1333,
+    "heightM": null,
+    "fact": {
+      "en": "It is one of the oldest covered wooden bridges in Europe, decorated with painted panels under its roof.",
+      "sv": "Den är en av Europas äldsta täckta träbroar och har målade tavlor under taket."
+    }
+  },
+  {
+    "id": "statue_of_liberty",
+    "name": {
+      "en": "Statue of Liberty",
+      "sv": "Frihetsgudinnan"
+    },
+    "city": {
+      "en": "New York",
+      "sv": "New York"
+    },
+    "country": "US",
+    "lat": 40.6892,
+    "lon": -74.0445,
+    "wiki": "Statue of Liberty",
+    "fame": 1,
+    "built": 1886,
+    "heightM": 93,
+    "fact": {
+      "en": "Her copper skin is only about 2.4 mm thick, and she was shiny brown before weathering turned her green.",
+      "sv": "Kopparhöljet är bara cirka 2,4 mm tjockt, och statyn var blank och brun innan vädret gjorde den grön."
+    }
+  },
+  {
+    "id": "empire_state_building",
+    "name": {
+      "en": "Empire State Building",
+      "sv": "Empire State Building"
+    },
+    "city": {
+      "en": "New York",
+      "sv": "New York"
+    },
+    "country": "US",
+    "lat": 40.7484,
+    "lon": -73.9857,
+    "wiki": "Empire State Building",
+    "fame": 1,
+    "built": 1931,
+    "heightM": 443,
+    "fact": {
+      "en": "It was built in just 410 days during the Great Depression.",
+      "sv": "Den byggdes på bara 410 dagar under den stora depressionen."
+    }
+  },
+  {
+    "id": "white_house",
+    "name": {
+      "en": "White House",
+      "sv": "Vita huset"
+    },
+    "city": {
+      "en": "Washington, D.C.",
+      "sv": "Washington D.C."
+    },
+    "country": "US",
+    "lat": 38.8977,
+    "lon": -77.0365,
+    "wiki": "White House",
+    "fame": 1,
+    "built": 1800,
+    "heightM": null,
+    "fact": {
+      "en": "It takes more than 2,000 litres of white paint to cover its outside walls.",
+      "sv": "Det går åt mer än 2 000 liter vit färg för att måla ytterväggarna."
+    }
+  },
+  {
+    "id": "golden_gate_bridge",
+    "name": {
+      "en": "Golden Gate Bridge",
+      "sv": "Golden Gate-bron"
+    },
+    "city": {
+      "en": "San Francisco",
+      "sv": "San Francisco"
+    },
+    "country": "US",
+    "lat": 37.8199,
+    "lon": -122.4783,
+    "wiki": "Golden Gate Bridge",
+    "fame": 1,
+    "built": 1937,
+    "heightM": 227,
+    "fact": {
+      "en": "Its colour is called 'International Orange' and was chosen to stand out in the fog.",
+      "sv": "Färgen heter 'International Orange' och valdes för att synas i dimman."
+    }
+  },
+  {
+    "id": "hollywood_sign",
+    "name": {
+      "en": "Hollywood Sign",
+      "sv": "Hollywoodskylten"
+    },
+    "city": {
+      "en": "Los Angeles",
+      "sv": "Los Angeles"
+    },
+    "country": "US",
+    "lat": 34.1341,
+    "lon": -118.3215,
+    "wiki": "Hollywood Sign",
+    "fame": 1,
+    "built": 1923,
+    "heightM": 14,
+    "fact": {
+      "en": "It originally read 'HOLLYWOODLAND' and was an advert for a housing development.",
+      "sv": "Från början stod det 'HOLLYWOODLAND', och skylten var reklam för ett bostadsområde."
+    }
+  },
+  {
+    "id": "mount_rushmore",
+    "name": {
+      "en": "Mount Rushmore",
+      "sv": "Mount Rushmore"
+    },
+    "city": {
+      "en": "Keystone, South Dakota",
+      "sv": "Keystone, South Dakota"
+    },
+    "country": "US",
+    "lat": 43.8791,
+    "lon": -103.4591,
+    "wiki": "Mount Rushmore",
+    "fame": 1,
+    "built": 1941,
+    "heightM": 18,
+    "fact": {
+      "en": "Each presidential face is about 18 metres tall — as high as a six-storey building.",
+      "sv": "Varje presidentansikte är cirka 18 meter högt – lika högt som ett sexvåningshus."
+    }
+  },
+  {
+    "id": "gateway_arch",
+    "name": {
+      "en": "Gateway Arch",
+      "sv": "Gateway Arch"
+    },
+    "city": {
+      "en": "St. Louis",
+      "sv": "S:t Louis"
+    },
+    "country": "US",
+    "lat": 38.6247,
+    "lon": -90.1848,
+    "wiki": "Gateway Arch",
+    "fame": 2,
+    "built": 1965,
+    "heightM": 192,
+    "fact": {
+      "en": "It is exactly as wide as it is tall: 192 metres.",
+      "sv": "Den är exakt lika bred som den är hög: 192 meter."
+    }
+  },
+  {
+    "id": "space_needle",
+    "name": {
+      "en": "Space Needle",
+      "sv": "Space Needle"
+    },
+    "city": {
+      "en": "Seattle",
+      "sv": "Seattle"
+    },
+    "country": "US",
+    "lat": 47.6205,
+    "lon": -122.3493,
+    "wiki": "Space Needle",
+    "fame": 2,
+    "built": 1962,
+    "heightM": 184,
+    "fact": {
+      "en": "It was built for a World's Fair in about 400 days.",
+      "sv": "Den byggdes till en världsutställning på ungefär 400 dagar."
+    }
+  },
+  {
+    "id": "cn_tower",
+    "name": {
+      "en": "CN Tower",
+      "sv": "CN Tower"
+    },
+    "city": {
+      "en": "Toronto",
+      "sv": "Toronto"
+    },
+    "country": "CA",
+    "lat": 43.6426,
+    "lon": -79.3871,
+    "wiki": "CN Tower",
+    "fame": 2,
+    "built": 1976,
+    "heightM": 553,
+    "fact": {
+      "en": "Thrill-seekers can walk around the outside of it 356 metres up, held only by a harness.",
+      "sv": "Den som vill ha en kick kan gå runt utsidan 356 meter upp, fastsäkrad bara med en sele."
+    }
+  },
+  {
+    "id": "chateau_frontenac",
+    "name": {
+      "en": "Château Frontenac",
+      "sv": "Château Frontenac"
+    },
+    "city": {
+      "en": "Quebec City",
+      "sv": "Québec"
+    },
+    "country": "CA",
+    "lat": 46.8118,
+    "lon": -71.205,
+    "wiki": "Château Frontenac",
+    "fame": 3,
+    "built": 1893,
+    "heightM": 80,
+    "fact": {
+      "en": "It is often called the most photographed hotel in the world.",
+      "sv": "Det brukar kallas världens mest fotograferade hotell."
+    }
+  },
+  {
+    "id": "chichen_itza",
+    "name": {
+      "en": "Chichén Itzá",
+      "sv": "Chichén Itzá"
+    },
+    "city": {
+      "en": "Yucatán",
+      "sv": "Yucatán"
+    },
+    "country": "MX",
+    "lat": 20.6843,
+    "lon": -88.5678,
+    "wiki": "Chichen Itza",
+    "fame": 1,
+    "built": null,
+    "heightM": 30,
+    "fact": {
+      "en": "At the equinoxes, shadows form a serpent that seems to slither down the pyramid's steps.",
+      "sv": "Vid dagjämningarna bildar skuggorna en orm som tycks slingra sig nerför pyramidens trappor."
+    }
+  },
+  {
+    "id": "pyramid_of_the_sun",
+    "name": {
+      "en": "Pyramid of the Sun",
+      "sv": "Solpyramiden"
+    },
+    "city": {
+      "en": "Teotihuacán",
+      "sv": "Teotihuacán"
+    },
+    "country": "MX",
+    "lat": 19.6925,
+    "lon": -98.8438,
+    "wiki": "Pyramid of the Sun",
+    "fame": 2,
+    "built": 200,
+    "heightM": 65,
+    "fact": {
+      "en": "Built nearly 2,000 years ago, it is one of the largest pyramids in the world.",
+      "sv": "Den byggdes för nästan 2 000 år sedan och är en av världens största pyramider."
+    }
+  },
+  {
+    "id": "christ_the_redeemer",
+    "name": {
+      "en": "Christ the Redeemer",
+      "sv": "Kristusstatyn"
+    },
+    "city": {
+      "en": "Rio de Janeiro",
+      "sv": "Rio de Janeiro"
+    },
+    "country": "BR",
+    "lat": -22.9519,
+    "lon": -43.2105,
+    "wiki": "Christ the Redeemer (statue)",
+    "fame": 1,
+    "built": 1931,
+    "heightM": 30,
+    "fact": {
+      "en": "The statue is struck by lightning several times every year.",
+      "sv": "Statyn träffas av blixten flera gånger varje år."
+    }
+  },
+  {
+    "id": "machu_picchu",
+    "name": {
+      "en": "Machu Picchu",
+      "sv": "Machu Picchu"
+    },
+    "city": {
+      "en": "Cusco Region",
+      "sv": "Cuscoregionen"
+    },
+    "country": "PE",
+    "lat": -13.1631,
+    "lon": -72.545,
+    "wiki": "Machu Picchu",
+    "fame": 1,
+    "built": 1450,
+    "heightM": null,
+    "fact": {
+      "en": "Its stones fit so tightly without mortar that you can't slip a knife blade between them.",
+      "sv": "Stenarna passar så tätt utan murbruk att man inte ens får in ett knivblad mellan dem."
+    }
+  },
+  {
+    "id": "moai",
+    "name": {
+      "en": "Moai statues",
+      "sv": "Moaistatyerna"
+    },
+    "city": {
+      "en": "Easter Island",
+      "sv": "Påskön"
+    },
+    "country": "CL",
+    "lat": -27.1258,
+    "lon": -109.2766,
+    "wiki": "Moai",
+    "fame": 1,
+    "built": null,
+    "heightM": null,
+    "fact": {
+      "en": "Many of these giant 'heads' actually have full bodies buried underground.",
+      "sv": "Många av de jättelika 'huvudena' har faktiskt hela kroppar begravda under marken."
+    }
+  },
+  {
+    "id": "obelisco_buenos_aires",
+    "name": {
+      "en": "Obelisk of Buenos Aires",
+      "sv": "Obelisken i Buenos Aires"
+    },
+    "city": {
+      "en": "Buenos Aires",
+      "sv": "Buenos Aires"
+    },
+    "country": "AR",
+    "lat": -34.6037,
+    "lon": -58.3816,
+    "wiki": "Obelisco de Buenos Aires",
+    "fame": 2,
+    "built": 1936,
+    "heightM": 67.5,
+    "fact": {
+      "en": "This 67-metre obelisk was built in just 31 days.",
+      "sv": "Den 67 meter höga obelisken byggdes på bara 31 dagar."
+    }
+  },
+  {
+    "id": "panama_canal",
+    "name": {
+      "en": "Panama Canal",
+      "sv": "Panamakanalen"
+    },
+    "city": {
+      "en": "Panama City / Colón",
+      "sv": "Panama City / Colón"
+    },
+    "country": "PA",
+    "lat": 9.08,
+    "lon": -79.68,
+    "wiki": "Panama Canal",
+    "fame": 1,
+    "built": 1914,
+    "heightM": null,
+    "fact": {
+      "en": "Locks lift ships 26 metres up to cross the country between two oceans.",
+      "sv": "Slussar lyfter fartygen 26 meter för att ta sig mellan två hav tvärs genom landet."
+    }
+  },
+  {
+    "id": "great_wall",
+    "name": {
+      "en": "Great Wall of China",
+      "sv": "Kinesiska muren"
+    },
+    "city": {
+      "en": "Beijing (Badaling)",
+      "sv": "Peking (Badaling)"
+    },
+    "country": "CN",
+    "lat": 40.3597,
+    "lon": 116.02,
+    "wiki": "Great Wall of China",
+    "fame": 1,
+    "built": null,
+    "heightM": null,
+    "fact": {
+      "en": "Contrary to popular belief, it cannot be seen with the naked eye from the Moon.",
+      "sv": "Tvärtemot vad många tror går den inte att se med blotta ögat från månen."
+    }
+  },
+  {
+    "id": "forbidden_city",
+    "name": {
+      "en": "Forbidden City",
+      "sv": "Förbjudna staden"
+    },
+    "city": {
+      "en": "Beijing",
+      "sv": "Peking"
+    },
+    "country": "CN",
+    "lat": 39.9163,
+    "lon": 116.3972,
+    "wiki": "Forbidden City",
+    "fame": 1,
+    "built": 1420,
+    "heightM": null,
+    "fact": {
+      "en": "Legend says it has 9,999½ rooms, because only heaven was allowed 10,000.",
+      "sv": "Legenden säger att den har 9 999 och ett halvt rum, eftersom bara himlen fick ha 10 000."
+    }
+  },
+  {
+    "id": "terracotta_army",
+    "name": {
+      "en": "Terracotta Army",
+      "sv": "Terrakottaarmén"
+    },
+    "city": {
+      "en": "Xi'an",
+      "sv": "Xi'an"
+    },
+    "country": "CN",
+    "lat": 34.3853,
+    "lon": 109.2786,
+    "wiki": "Terracotta Army",
+    "fame": 1,
+    "built": -210,
+    "heightM": null,
+    "fact": {
+      "en": "No two of its roughly 8,000 clay soldiers have exactly the same face.",
+      "sv": "Inga två av de omkring 8 000 lersoldaterna har exakt samma ansikte."
+    }
+  },
+  {
+    "id": "oriental_pearl_tower",
+    "name": {
+      "en": "Oriental Pearl Tower",
+      "sv": "Oriental Pearl Tower"
+    },
+    "city": {
+      "en": "Shanghai",
+      "sv": "Shanghai"
+    },
+    "country": "CN",
+    "lat": 31.2397,
+    "lon": 121.4998,
+    "wiki": "Oriental Pearl Tower",
+    "fame": 2,
+    "built": 1994,
+    "heightM": 468,
+    "fact": {
+      "en": "Its pink spheres are meant to look like pearls dropping onto a jade plate, as in a classic Chinese poem.",
+      "sv": "De rosa kloten ska likna pärlor som faller ner på en jadetallrik, som i en klassisk kinesisk dikt."
+    }
+  },
+  {
+    "id": "shanghai_tower",
+    "name": {
+      "en": "Shanghai Tower",
+      "sv": "Shanghai Tower"
+    },
+    "city": {
+      "en": "Shanghai",
+      "sv": "Shanghai"
+    },
+    "country": "CN",
+    "lat": 31.2335,
+    "lon": 121.5056,
+    "wiki": "Shanghai Tower",
+    "fame": 2,
+    "built": 2015,
+    "heightM": 632,
+    "fact": {
+      "en": "Its lifts are among the fastest in the world, zooming up at about 20 metres per second.",
+      "sv": "Hissarna hör till världens snabbaste och susar upp i cirka 20 meter per sekund."
+    }
+  },
+  {
+    "id": "potala_palace",
+    "name": {
+      "en": "Potala Palace",
+      "sv": "Potalapalatset"
+    },
+    "city": {
+      "en": "Lhasa",
+      "sv": "Lhasa"
+    },
+    "country": "CN",
+    "lat": 29.6578,
+    "lon": 91.1169,
+    "wiki": "Potala Palace",
+    "fame": 2,
+    "built": 1649,
+    "heightM": 117,
+    "fact": {
+      "en": "Perched about 3,700 metres above sea level, it was the winter home of the Dalai Lamas.",
+      "sv": "Det ligger på cirka 3 700 meters höjd och var Dalai lamas vinterbostad."
+    }
+  },
+  {
+    "id": "taipei_101",
+    "name": {
+      "en": "Taipei 101",
+      "sv": "Taipei 101"
+    },
+    "city": {
+      "en": "Taipei",
+      "sv": "Taipei"
+    },
+    "country": "TW",
+    "lat": 25.034,
+    "lon": 121.5645,
+    "wiki": "Taipei 101",
+    "fame": 2,
+    "built": 2004,
+    "heightM": 508,
+    "fact": {
+      "en": "A 660-tonne steel ball hangs inside to stop the tower swaying in typhoons and earthquakes.",
+      "sv": "En 660 ton tung stålkula hänger inuti för att hindra tornet från att svaja vid tyfoner och jordbävningar."
+    }
+  },
+  {
+    "id": "senso_ji",
+    "name": {
+      "en": "Sensō-ji",
+      "sv": "Sensō-ji"
+    },
+    "city": {
+      "en": "Tokyo",
+      "sv": "Tokyo"
+    },
+    "country": "JP",
+    "lat": 35.7148,
+    "lon": 139.7967,
+    "wiki": "Sensō-ji",
+    "fame": 2,
+    "built": 645,
+    "heightM": null,
+    "fact": {
+      "en": "Its city's oldest temple was founded after two fishermen caught a golden statue in their net.",
+      "sv": "Stadens äldsta tempel grundades efter att två fiskare fått en gyllene staty i nätet."
+    }
+  },
+  {
+    "id": "fushimi_inari",
+    "name": {
+      "en": "Fushimi Inari Shrine",
+      "sv": "Fushimi Inari-helgedomen"
+    },
+    "city": {
+      "en": "Kyoto",
+      "sv": "Kyoto"
+    },
+    "country": "JP",
+    "lat": 34.9671,
+    "lon": 135.7727,
+    "wiki": "Fushimi Inari-taisha",
+    "fame": 2,
+    "built": 711,
+    "heightM": null,
+    "fact": {
+      "en": "Thousands of bright orange torii gates form tunnels winding up a mountain.",
+      "sv": "Tusentals klarorange toriiportar bildar tunnlar som slingrar sig uppför ett berg."
+    }
+  },
+  {
+    "id": "itsukushima_shrine",
+    "name": {
+      "en": "Itsukushima Shrine",
+      "sv": "Itsukushimahelgedomen"
+    },
+    "city": {
+      "en": "Hatsukaichi (Miyajima)",
+      "sv": "Hatsukaichi (Miyajima)"
+    },
+    "country": "JP",
+    "lat": 34.2959,
+    "lon": 132.3199,
+    "wiki": "Itsukushima Shrine",
+    "fame": 2,
+    "built": null,
+    "heightM": null,
+    "fact": {
+      "en": "At high tide its giant red torii gate seems to float on the sea.",
+      "sv": "Vid högvatten ser den jättelika röda toriiporten ut att flyta på havet."
+    }
+  },
+  {
+    "id": "gyeongbokgung",
+    "name": {
+      "en": "Gyeongbokgung Palace",
+      "sv": "Gyeongbokgungpalatset"
+    },
+    "city": {
+      "en": "Seoul",
+      "sv": "Seoul"
+    },
+    "country": "KR",
+    "lat": 37.5796,
+    "lon": 126.977,
+    "wiki": "Gyeongbokgung",
+    "fame": 2,
+    "built": 1395,
+    "heightM": null,
+    "fact": {
+      "en": "Visitors dressed in traditional hanbok clothing get in for free.",
+      "sv": "Besökare klädda i traditionell hanbok kommer in gratis."
+    }
+  },
+  {
+    "id": "taj_mahal",
+    "name": {
+      "en": "Taj Mahal",
+      "sv": "Taj Mahal"
+    },
+    "city": {
+      "en": "Agra",
+      "sv": "Agra"
+    },
+    "country": "IN",
+    "lat": 27.1751,
+    "lon": 78.0421,
+    "wiki": "Taj Mahal",
+    "fame": 1,
+    "built": 1653,
+    "heightM": 73,
+    "fact": {
+      "en": "An emperor built it as a tomb for his favourite wife, and its white marble seems to change colour during the day.",
+      "sv": "En kejsare byggde den som grav åt sin älsklingshustru, och den vita marmorn tycks skifta färg under dagen."
+    }
+  },
+  {
+    "id": "india_gate",
+    "name": {
+      "en": "India Gate",
+      "sv": "India Gate"
+    },
+    "city": {
+      "en": "New Delhi",
+      "sv": "New Delhi"
+    },
+    "country": "IN",
+    "lat": 28.6129,
+    "lon": 77.2295,
+    "wiki": "India Gate",
+    "fame": 2,
+    "built": 1931,
+    "heightM": 42,
+    "fact": {
+      "en": "The names of more than 13,000 soldiers are inscribed on its walls.",
+      "sv": "Namnen på över 13 000 soldater finns inristade på väggarna."
+    }
+  },
+  {
+    "id": "golden_temple",
+    "name": {
+      "en": "Golden Temple",
+      "sv": "Gyllene templet"
+    },
+    "city": {
+      "en": "Amritsar",
+      "sv": "Amritsar"
+    },
+    "country": "IN",
+    "lat": 31.62,
+    "lon": 74.8765,
+    "wiki": "Golden Temple",
+    "fame": 2,
+    "built": 1604,
+    "heightM": null,
+    "fact": {
+      "en": "Its free community kitchen serves meals to as many as 100,000 people a day.",
+      "sv": "Templets gratiskök serverar måltider till upp till 100 000 människor om dagen."
+    }
+  },
+  {
+    "id": "gateway_of_india",
+    "name": {
+      "en": "Gateway of India",
+      "sv": "Gateway of India"
+    },
+    "city": {
+      "en": "Mumbai",
+      "sv": "Mumbai"
+    },
+    "country": "IN",
+    "lat": 18.922,
+    "lon": 72.8347,
+    "wiki": "Gateway of India",
+    "fame": 2,
+    "built": 1924,
+    "heightM": 26,
+    "fact": {
+      "en": "The last British troops to leave the country in 1948 marched out through it.",
+      "sv": "De sista brittiska trupperna som lämnade landet 1948 marscherade ut genom den."
+    }
+  },
+  {
+    "id": "angkor_wat",
+    "name": {
+      "en": "Angkor Wat",
+      "sv": "Angkor Wat"
+    },
+    "city": {
+      "en": "Siem Reap",
+      "sv": "Siem Reap"
+    },
+    "country": "KH",
+    "lat": 13.4125,
+    "lon": 103.867,
+    "wiki": "Angkor Wat",
+    "fame": 1,
+    "built": 1150,
+    "heightM": 65,
+    "fact": {
+      "en": "It is the largest religious monument in the world and even appears on its country's flag.",
+      "sv": "Det är världens största religiösa monument och finns till och med på landets flagga."
+    }
+  },
+  {
+    "id": "petronas_towers",
+    "name": {
+      "en": "Petronas Towers",
+      "sv": "Petronas Towers"
+    },
+    "city": {
+      "en": "Kuala Lumpur",
+      "sv": "Kuala Lumpur"
+    },
+    "country": "MY",
+    "lat": 3.1579,
+    "lon": 101.7116,
+    "wiki": "Petronas Towers",
+    "fame": 1,
+    "built": 1998,
+    "heightM": 452,
+    "fact": {
+      "en": "A two-storey sky bridge links the twin towers 170 metres above the ground.",
+      "sv": "En gångbro i två våningar förbinder tvillingtornen 170 meter över marken."
+    }
+  },
+  {
+    "id": "marina_bay_sands",
+    "name": {
+      "en": "Marina Bay Sands",
+      "sv": "Marina Bay Sands"
+    },
+    "city": {
+      "en": "Singapore",
+      "sv": "Singapore"
+    },
+    "country": "SG",
+    "lat": 1.2834,
+    "lon": 103.8607,
+    "wiki": "Marina Bay Sands",
+    "fame": 1,
+    "built": 2010,
+    "heightM": 194,
+    "fact": {
+      "en": "A huge infinity pool sits on a 'surfboard' balanced on top of three hotel towers.",
+      "sv": "En enorm infinitypool ligger på en 'surfbräda' ovanpå tre hotelltorn."
+    }
+  },
+  {
+    "id": "grand_palace_bangkok",
+    "name": {
+      "en": "Grand Palace",
+      "sv": "Stora kungliga palatset"
+    },
+    "city": {
+      "en": "Bangkok",
+      "sv": "Bangkok"
+    },
+    "country": "TH",
+    "lat": 13.75,
+    "lon": 100.4913,
+    "wiki": "Grand Palace",
+    "fame": 2,
+    "built": 1782,
+    "heightM": null,
+    "fact": {
+      "en": "It houses the Emerald Buddha, whose golden costume is changed with the seasons in a royal ceremony.",
+      "sv": "Här finns Smaragdbuddhan, vars gyllene dräkt byts efter årstiderna vid en kunglig ceremoni."
+    }
+  },
+  {
+    "id": "borobudur",
+    "name": {
+      "en": "Borobudur",
+      "sv": "Borobudur"
+    },
+    "city": {
+      "en": "Magelang, Central Java",
+      "sv": "Magelang, Centraljava"
+    },
+    "country": "ID",
+    "lat": -7.6079,
+    "lon": 110.2038,
+    "wiki": "Borobudur",
+    "fame": 2,
+    "built": 825,
+    "heightM": 35,
+    "fact": {
+      "en": "It is the world's largest Buddhist temple, decorated with 504 Buddha statues.",
+      "sv": "Det är världens största buddhistiska tempel, prytt med 504 buddhastatyer."
+    }
+  },
+  {
+    "id": "shwedagon_pagoda",
+    "name": {
+      "en": "Shwedagon Pagoda",
+      "sv": "Shwedagonpagoden"
+    },
+    "city": {
+      "en": "Yangon",
+      "sv": "Yangon"
+    },
+    "country": "MM",
+    "lat": 16.7983,
+    "lon": 96.1497,
+    "wiki": "Shwedagon Pagoda",
+    "fame": 2,
+    "built": null,
+    "heightM": 99,
+    "fact": {
+      "en": "Its golden spire is tipped with thousands of diamonds, crowned by one of 76 carats.",
+      "sv": "Den gyllene spiran är besatt med tusentals diamanter och krönt av en på 76 karat."
+    }
+  },
+  {
+    "id": "registan",
+    "name": {
+      "en": "Registan",
+      "sv": "Registan"
+    },
+    "city": {
+      "en": "Samarkand",
+      "sv": "Samarkand"
+    },
+    "country": "UZ",
+    "lat": 39.6547,
+    "lon": 66.9758,
+    "wiki": "Registan",
+    "fame": 3,
+    "built": 1420,
+    "heightM": null,
+    "fact": {
+      "en": "Three grand madrasas covered in dazzling blue tiles face each other across this ancient square.",
+      "sv": "Tre storslagna madrasor täckta av bländande blått kakel står mitt emot varandra runt det gamla torget."
+    }
+  },
+  {
+    "id": "burj_khalifa",
+    "name": {
+      "en": "Burj Khalifa",
+      "sv": "Burj Khalifa"
+    },
+    "city": {
+      "en": "Dubai",
+      "sv": "Dubai"
+    },
+    "country": "AE",
+    "lat": 25.1972,
+    "lon": 55.2744,
+    "wiki": "Burj Khalifa",
+    "fame": 1,
+    "built": 2010,
+    "heightM": 828,
+    "fact": {
+      "en": "The world's tallest building is so high that the air at the top can be about 6 °C cooler than at its base.",
+      "sv": "Världens högsta byggnad är så hög att luften i toppen kan vara cirka 6 °C svalare än vid foten."
+    }
+  },
+  {
+    "id": "burj_al_arab",
+    "name": {
+      "en": "Burj Al Arab",
+      "sv": "Burj Al Arab"
+    },
+    "city": {
+      "en": "Dubai",
+      "sv": "Dubai"
+    },
+    "country": "AE",
+    "lat": 25.1412,
+    "lon": 55.1852,
+    "wiki": "Burj Al Arab",
+    "fame": 2,
+    "built": 1999,
+    "heightM": 321,
+    "fact": {
+      "en": "Shaped like a billowing sail, it stands on its own artificial island.",
+      "sv": "Det är format som ett segel i vinden och står på en egen konstgjord ö."
+    }
+  },
+  {
+    "id": "sheikh_zayed_mosque",
+    "name": {
+      "en": "Sheikh Zayed Grand Mosque",
+      "sv": "Sheikh Zayed-moskén"
+    },
+    "city": {
+      "en": "Abu Dhabi",
+      "sv": "Abu Dhabi"
+    },
+    "country": "AE",
+    "lat": 24.4128,
+    "lon": 54.475,
+    "wiki": "Sheikh Zayed Grand Mosque",
+    "fame": 2,
+    "built": 2007,
+    "heightM": 107,
+    "fact": {
+      "en": "Its main prayer hall is covered by one of the largest hand-knotted carpets in the world.",
+      "sv": "Den stora bönesalen täcks av en av världens största handknutna mattor."
+    }
+  },
+  {
+    "id": "petra",
+    "name": {
+      "en": "Petra",
+      "sv": "Petra"
+    },
+    "city": {
+      "en": "Wadi Musa",
+      "sv": "Wadi Musa"
+    },
+    "country": "JO",
+    "lat": 30.3285,
+    "lon": 35.4444,
+    "wiki": "Petra",
+    "fame": 1,
+    "built": null,
+    "heightM": null,
+    "fact": {
+      "en": "Its famous Treasury facade was carved straight out of a rose-red sandstone cliff.",
+      "sv": "Den berömda Skattkammarens fasad är uthuggen direkt ur en rosaröd sandstensklippa."
+    }
+  },
+  {
+    "id": "great_pyramid_of_giza",
+    "name": {
+      "en": "Great Pyramid of Giza",
+      "sv": "Cheopspyramiden"
+    },
+    "city": {
+      "en": "Giza",
+      "sv": "Giza"
+    },
+    "country": "EG",
+    "lat": 29.9792,
+    "lon": 31.1342,
+    "wiki": "Great Pyramid of Giza",
+    "fame": 1,
+    "built": -2560,
+    "heightM": 139,
+    "fact": {
+      "en": "For almost 4,000 years it was the tallest human-made structure on Earth.",
+      "sv": "I nästan 4 000 år var den det högsta byggnadsverket på jorden."
+    }
+  },
+  {
+    "id": "great_sphinx",
+    "name": {
+      "en": "Great Sphinx of Giza",
+      "sv": "Sfinxen i Giza"
+    },
+    "city": {
+      "en": "Giza",
+      "sv": "Giza"
+    },
+    "country": "EG",
+    "lat": 29.9753,
+    "lon": 31.1376,
+    "wiki": "Great Sphinx of Giza",
+    "fame": 1,
+    "built": -2500,
+    "heightM": 20,
+    "fact": {
+      "en": "Its nose has been missing for centuries — and no, Napoleon's soldiers did not shoot it off.",
+      "sv": "Näsan har saknats i århundraden – och nej, Napoleons soldater sköt inte bort den."
+    }
+  },
+  {
+    "id": "abu_simbel",
+    "name": {
+      "en": "Abu Simbel temples",
+      "sv": "Abu Simbel-templen"
+    },
+    "city": {
+      "en": "Abu Simbel",
+      "sv": "Abu Simbel"
+    },
+    "country": "EG",
+    "lat": 22.3372,
+    "lon": 31.6258,
+    "wiki": "Abu Simbel",
+    "fame": 2,
+    "built": -1244,
+    "heightM": null,
+    "fact": {
+      "en": "In the 1960s the entire temple was sawn into blocks and moved uphill to escape a rising reservoir.",
+      "sv": "På 1960-talet sågades hela templet upp i block och flyttades uppför för att undkomma en stigande damm."
+    }
+  },
+  {
+    "id": "hassan_ii_mosque",
+    "name": {
+      "en": "Hassan II Mosque",
+      "sv": "Hassan II-moskén"
+    },
+    "city": {
+      "en": "Casablanca",
+      "sv": "Casablanca"
+    },
+    "country": "MA",
+    "lat": 33.6084,
+    "lon": -7.6326,
+    "wiki": "Hassan II Mosque",
+    "fame": 2,
+    "built": 1993,
+    "heightM": 210,
+    "fact": {
+      "en": "Part of it is built out over the Atlantic, and its minaret is one of the tallest in the world.",
+      "sv": "En del av den är byggd ut över Atlanten, och minareten är en av världens högsta."
+    }
+  },
+  {
+    "id": "great_mosque_of_djenne",
+    "name": {
+      "en": "Great Mosque of Djenné",
+      "sv": "Stora moskén i Djenné"
+    },
+    "city": {
+      "en": "Djenné",
+      "sv": "Djenné"
+    },
+    "country": "ML",
+    "lat": 13.9053,
+    "lon": -4.5556,
+    "wiki": "Great Mosque of Djenné",
+    "fame": 2,
+    "built": 1907,
+    "heightM": 16,
+    "fact": {
+      "en": "It is the largest mud-brick building in the world, and the whole town helps re-plaster it every year.",
+      "sv": "Det är världens största byggnad av lertegel, och hela staden hjälps åt att putsa om den varje år."
+    }
+  },
+  {
+    "id": "robben_island",
+    "name": {
+      "en": "Robben Island",
+      "sv": "Robben Island"
+    },
+    "city": {
+      "en": "Cape Town",
+      "sv": "Kapstaden"
+    },
+    "country": "ZA",
+    "lat": -33.8067,
+    "lon": 18.3667,
+    "wiki": "Robben Island",
+    "fame": 2,
+    "built": null,
+    "heightM": null,
+    "fact": {
+      "en": "Nelson Mandela spent 18 of his 27 years in prison on this island.",
+      "sv": "Nelson Mandela tillbringade 18 av sina 27 år i fängelse på den här ön."
+    }
+  },
+  {
+    "id": "church_of_st_george_lalibela",
+    "name": {
+      "en": "Church of Saint George",
+      "sv": "Sankt Georgs kyrka"
+    },
+    "city": {
+      "en": "Lalibela",
+      "sv": "Lalibela"
+    },
+    "country": "ET",
+    "lat": 12.0317,
+    "lon": 39.0411,
+    "wiki": "Church of Saint George, Lalibela",
+    "fame": 3,
+    "built": null,
+    "heightM": null,
+    "fact": {
+      "en": "This cross-shaped church was carved downwards out of a single block of solid rock.",
+      "sv": "Den korsformade kyrkan höggs ut nedåt ur ett enda block av fast berg."
+    }
+  },
+  {
+    "id": "great_zimbabwe",
+    "name": {
+      "en": "Great Zimbabwe",
+      "sv": "Stora Zimbabwe"
+    },
+    "city": {
+      "en": "Masvingo",
+      "sv": "Masvingo"
+    },
+    "country": "ZW",
+    "lat": -20.2674,
+    "lon": 30.9338,
+    "wiki": "Great Zimbabwe",
+    "fame": 3,
+    "built": null,
+    "heightM": null,
+    "fact": {
+      "en": "Its massive stone walls were built without any mortar, and a whole nation later took its name from them.",
+      "sv": "De väldiga stenmurarna byggdes helt utan murbruk, och en hel nation fick senare sitt namn efter dem."
+    }
+  },
+  {
+    "id": "sydney_opera_house",
+    "name": {
+      "en": "Sydney Opera House",
+      "sv": "Operahuset i Sydney"
+    },
+    "city": {
+      "en": "Sydney",
+      "sv": "Sydney"
+    },
+    "country": "AU",
+    "lat": -33.8568,
+    "lon": 151.2153,
+    "wiki": "Sydney Opera House",
+    "fame": 1,
+    "built": 1973,
+    "heightM": 65,
+    "fact": {
+      "en": "Its roof is covered with more than a million self-cleaning tiles.",
+      "sv": "Taket är täckt av mer än en miljon självrengörande plattor."
+    }
+  },
+  {
+    "id": "sydney_harbour_bridge",
+    "name": {
+      "en": "Sydney Harbour Bridge",
+      "sv": "Sydney Harbour Bridge"
+    },
+    "city": {
+      "en": "Sydney",
+      "sv": "Sydney"
+    },
+    "country": "AU",
+    "lat": -33.8523,
+    "lon": 151.2108,
+    "wiki": "Sydney Harbour Bridge",
+    "fame": 1,
+    "built": 1932,
+    "heightM": 134,
+    "fact": {
+      "en": "Locals nicknamed it 'the Coathanger' because of the shape of its arch.",
+      "sv": "Lokalbefolkningen kallar den 'klädhängaren' på grund av bågens form."
+    }
+  },
+  {
+    "id": "uluru",
+    "name": {
+      "en": "Uluru",
+      "sv": "Uluru"
+    },
+    "city": {
+      "en": "Northern Territory (near Yulara)",
+      "sv": "Northern Territory (nära Yulara)"
+    },
+    "country": "AU",
+    "lat": -25.3444,
+    "lon": 131.0369,
+    "wiki": "Uluru",
+    "fame": 1,
+    "built": null,
+    "heightM": 348,
+    "fact": {
+      "en": "This giant sandstone rock seems to glow red at sunset and is sacred to the Aṉangu people.",
+      "sv": "Den jättelika sandstensklippan tycks glöda röd i solnedgången och är helig för anangufolket."
+    }
+  },
+  {
+    "id": "sky_tower_auckland",
+    "name": {
+      "en": "Sky Tower",
+      "sv": "Sky Tower"
+    },
+    "city": {
+      "en": "Auckland",
+      "sv": "Auckland"
+    },
+    "country": "NZ",
+    "lat": -36.8485,
+    "lon": 174.7622,
+    "wiki": "Sky Tower (Auckland)",
+    "fame": 2,
+    "built": 1997,
+    "heightM": 328,
+    "fact": {
+      "en": "Brave visitors can jump off it from 192 metres up on a guide wire.",
+      "sv": "Modiga besökare kan hoppa från 192 meters höjd fastspända i en styrlina."
+    }
+  },
+  {
+    "id": "hobbiton",
+    "name": {
+      "en": "Hobbiton Movie Set",
+      "sv": "Hobbitons filmkuliss"
+    },
+    "city": {
+      "en": "Matamata",
+      "sv": "Matamata"
+    },
+    "country": "NZ",
+    "lat": -37.8721,
+    "lon": 175.6829,
+    "wiki": "Hobbiton Movie Set",
+    "fame": 2,
+    "built": null,
+    "heightM": null,
+    "fact": {
+      "en": "The round hobbit holes from The Lord of the Rings still stand on a working sheep farm.",
+      "sv": "De runda hobbithålorna från Sagan om ringen står kvar på en fungerande fårfarm."
+    }
+  }
+]

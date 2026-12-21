@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GeoQuiz — audio preview (dev tool)</title>
+<style>
+  :root { color-scheme: dark; --bg:#0f1a2b; --card:#17263d; --acc:#ffb84d; --txt:#e8f0ff; --dim:#8fa3c0; }
+  * { box-sizing: border-box; }
+  body { margin:0; font: 14px/1.4 system-ui, sans-serif; background: var(--bg); color: var(--txt); }
+  header { position: sticky; top:0; z-index:2; background:#0b1422ee; padding:10px 16px; display:flex; flex-wrap:wrap; gap:14px; align-items:center; border-bottom:1px solid #26395a; }
+  h1 { font-size:18px; margin:0 12px 0 0; }
+  h2 { font-size:15px; margin:18px 0 8px; color: var(--acc); }
+  main { padding: 8px 16px 40px; }
+  button { background: var(--card); color: var(--txt); border:1px solid #2c4468; border-radius:8px; padding:6px 10px; cursor:pointer; font: inherit; }
+  button:hover { border-color: var(--acc); }
+  button.on { background: var(--acc); color:#1a1200; border-color: var(--acc); }
+  .grid { display:grid; grid-template-columns: repeat(10, minmax(0,1fr)); gap:6px; }
+  .grid button.boss { border-color:#c0504d; }
+  .row { display:flex; flex-wrap:wrap; gap:6px; }
+  .world { font-size:12px; color: var(--dim); margin:6px 0 2px; grid-column: 1 / -1; }
+  label { display:flex; gap:6px; align-items:center; color: var(--dim); }
+  #info { font-family: ui-monospace, monospace; font-size:12px; color: var(--dim); white-space: pre-wrap; min-height: 3em; }
+  #meter { width:160px; height:10px; background:#08101c; border-radius:5px; overflow:hidden; }
+  #meter > div { height:100%; width:0; background: linear-gradient(90deg,#3fd47c,#ffd24d,#ff5d5d); }
+  canvas { width:100%; height:80px; background:#08101c; border-radius:8px; display:block; margin-top:8px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🎵 GeoQuiz audio preview</h1>
+  <button id="unlock">▶ Unlock audio</button>
+  <button id="stop">■ Stop music</button>
+  <label>Music <input id="mv" type="range" min="0" max="1" step="0.01" value="0.7"></label>
+  <label>SFX <input id="sv" type="range" min="0" max="1" step="0.01" value="0.8"></label>
+  <label>Intensity <input id="iv" type="range" min="0" max="1" step="0.01" value="0"></label>
+  <label><input id="mute" type="checkbox"> mute</label>
+  <div id="meter" title="output RMS"><div></div></div>
+</header>
+<main>
+  <div id="info">Click “Unlock audio” (browsers need a user gesture), then pick a track.</div>
+  <canvas id="scope" width="1200" height="80"></canvas>
+  <h2>Themes</h2>
+  <div class="row" id="themes"></div>
+  <h2>Levels (red border = boss level, 100 = Kraken)</h2>
+  <div class="grid" id="levels"></div>
+  <h2>Sound effects</h2>
+  <div class="row" id="sfx"></div>
+</main>
+<script type="module">
+  import { AudioEngine, SFX_NAMES, SPECIAL_TRACKS, WORLD_NAMES } from '../web/js/audio.js';
+
+  const engine = new AudioEngine();
+  window.engine = engine;          // handy for the console and automated tests
+  window.SFX_NAMES = SFX_NAMES;
+  window.SPECIAL_TRACKS = SPECIAL_TRACKS;
+
+  const $ = (id) => document.getElementById(id);
+  const info = $('info');
+  const buttons = new Map();
+
+  function mark(track) {
+    for (const [k, b] of buttons) b.classList.toggle('on', k === String(track));
+  }
+  function play(track) {
+    engine.unlock();
+    engine.playMusic(track);
+    mark(track);
+    const d = engine.describe(track);
+    info.textContent = `${d.label}\nstyle: ${d.style} · key ${d.key} · ${d.bpm} bpm · ${d.meter} · ${d.bars} bars\n` +
+      `lead: ${d.instruments.lead} / ${d.instruments.lead2} · comp: ${d.instruments.comp} · bass: ${d.instruments.bass}` +
+      (d.instruments.pad ? ` · pad: ${d.instruments.pad}` : '') + (d.instruments.drone ? ` · drone: ${d.instruments.drone}` : '') +
+      `\ndrums: ${d.instruments.drums.join(', ') || '—'}`;
+  }
+
+  for (const t of SPECIAL_TRACKS) {
+    const b = document.createElement('button');
+    b.textContent = t; b.dataset.track = t;
+    b.onclick = () => play(t);
+    buttons.set(t, b);
+    $('themes').append(b);
+  }
+  for (let w = 0; w < 10; w++) {
+    const h = document.createElement('div');
+    h.className = 'world';
+    h.textContent = `World ${w + 1}: ${WORLD_NAMES[w]}`;
+    $('levels').append(h);
+    for (let i = 1; i <= 10; i++) {
+      const lvl = w * 10 + i;
+      const b = document.createElement('button');
+      b.textContent = lvl; b.dataset.track = lvl;
+      if (lvl % 10 === 0) b.className = 'boss';
+      b.onclick = () => play(lvl);
+      buttons.set(String(lvl), b);
+      $('levels').append(b);
+    }
+  }
+  for (const n of SFX_NAMES) {
+    const b = document.createElement('button');
+    b.textContent = n; b.dataset.sfx = n;
+    b.onclick = () => { engine.unlock(); engine.sfx(n); };
+    $('sfx').append(b);
+  }
+
+  $('unlock').onclick = () => { engine.unlock(); info.textContent = 'Audio unlocked — pick a track.'; };
+  $('stop').onclick = () => { engine.stopMusic(); mark(null); };
+  $('mv').oninput = (e) => engine.setMusicVolume(+e.target.value);
+  $('sv').oninput = (e) => engine.setSfxVolume(+e.target.value);
+  $('iv').oninput = (e) => engine.setIntensity(+e.target.value);
+  $('mute').onchange = (e) => engine.setMuted(e.target.checked);
+
+  // RMS meter + oscilloscope
+  const canvas = $('scope'), g = canvas.getContext('2d');
+  let buf = null;
+  window.measureRms = () => {
+    const a = engine.analyser;
+    if (!a) return 0;
+    if (!buf || buf.length !== a.fftSize) buf = new Float32Array(a.fftSize);
+    a.getFloatTimeDomainData(buf);
+    let s = 0;
+    for (let i = 0; i < buf.length; i++) s += buf[i] * buf[i];
+    return Math.sqrt(s / buf.length);
+  };
+  function draw() {
+    requestAnimationFrame(draw);
+    const a = engine.analyser;
+    if (!a) return;
+    const rms = window.measureRms();
+    $('meter').firstElementChild.style.width = Math.min(100, rms * 400) + '%';
+    g.clearRect(0, 0, canvas.width, canvas.height);
+    g.strokeStyle = '#ffb84d'; g.lineWidth = 2; g.beginPath();
+    for (let i = 0; i < buf.length; i += 2) {
+      const x = (i / buf.length) * canvas.width, y = canvas.height / 2 - buf[i] * canvas.height * 1.5;
+      i ? g.lineTo(x, y) : g.moveTo(x, y);
+    }
+    g.stroke();
+  }
+  draw();
+</script>
+</body>
+</html>

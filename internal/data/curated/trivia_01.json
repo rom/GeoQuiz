@@ -1,0 +1,5599 @@
+[
+ {
+  "id": "se_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the capital of Sweden?",
+   "sv": "Vilken är Sveriges huvudstad?"
+  },
+  "a": {
+   "en": [
+    "Stockholm",
+    "Gothenburg",
+    "Malmö",
+    "Uppsala"
+   ],
+   "sv": [
+    "Stockholm",
+    "Göteborg",
+    "Malmö",
+    "Uppsala"
+   ]
+  },
+  "fact": {
+   "en": "Stockholm sits where Lake Mälaren meets the Baltic Sea – a capital that is half water and half cinnamon bun.",
+   "sv": "Stockholm ligger där Mälaren möter Östersjön – en huvudstad som är hälften vatten och hälften kanelbulle."
+  },
+  "lat": 59.33,
+  "lon": 18.07
+ },
+ {
+  "id": "se_largest_lake",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is Sweden's largest lake?",
+   "sv": "Vilken är Sveriges största sjö?"
+  },
+  "a": {
+   "en": [
+    "Vänern",
+    "Vättern",
+    "Mälaren",
+    "Siljan"
+   ],
+   "sv": [
+    "Vänern",
+    "Vättern",
+    "Mälaren",
+    "Siljan"
+   ]
+  },
+  "fact": {
+   "en": "Vänern covers about {km2:5650} – the largest lake in the EU. If it were a country it would be bigger than Luxembourg twice over.",
+   "sv": "Vänern täcker cirka {km2:5650} – EU:s största sjö. Om den vore ett land skulle den vara mer än dubbelt så stor som Luxemburg."
+  },
+  "lat": 58.9,
+  "lon": 13.2
+ },
+ {
+  "id": "se_second_lake",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is Sweden's second largest lake?",
+   "sv": "Vilken är Sveriges näst största sjö?"
+  },
+  "a": {
+   "en": [
+    "Vättern",
+    "Vänern",
+    "Hjälmaren",
+    "Storsjön"
+   ],
+   "sv": [
+    "Vättern",
+    "Vänern",
+    "Hjälmaren",
+    "Storsjön"
+   ]
+  },
+  "fact": {
+   "en": "Vättern is long, narrow and so clear that you can often see more than {m:10} down. Jönköping sits at its southern tip.",
+   "sv": "Vättern är lång, smal och så klar att man ofta kan se mer än {m:10} ner. Jönköping ligger vid dess sydspets."
+  },
+  "lat": 58.3,
+  "lon": 14.5
+ },
+ {
+  "id": "se_largest_island",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is Sweden's largest island?",
+   "sv": "Vilken är Sveriges största ö?"
+  },
+  "a": {
+   "en": [
+    "Gotland",
+    "Öland",
+    "Orust",
+    "Hisingen"
+   ],
+   "sv": [
+    "Gotland",
+    "Öland",
+    "Orust",
+    "Hisingen"
+   ]
+  },
+  "fact": {
+   "en": "Gotland is about {km2:3000} of limestone, sheep, medieval churches and sea stacks called 'raukar'.",
+   "sv": "Gotland är cirka {km2:3000} kalksten, får, medeltida kyrkor och raukar."
+  },
+  "lat": 57.5,
+  "lon": 18.5
+ },
+ {
+  "id": "se_second_island",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is Sweden's second largest island?",
+   "sv": "Vilken är Sveriges näst största ö?"
+  },
+  "a": {
+   "en": [
+    "Öland",
+    "Orust",
+    "Tjörn",
+    "Värmdö"
+   ],
+   "sv": [
+    "Öland",
+    "Orust",
+    "Tjörn",
+    "Värmdö"
+   ]
+  },
+  "fact": {
+   "en": "Öland is long and thin, about {km:137} from tip to tip, and connected to Kalmar by a bridge of about {km:6}.",
+   "sv": "Öland är lång och smal, cirka {km:137} från spets till spets, och förbunden med Kalmar via en bro på cirka {km:6}."
+  },
+  "lat": 56.7,
+  "lon": 16.6
+ },
+ {
+  "id": "se_highest_mountain",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the highest mountain in Sweden?",
+   "sv": "Vilket är Sveriges högsta berg?"
+  },
+  "a": {
+   "en": [
+    "Kebnekaise",
+    "Sarektjåkkå",
+    "Åreskutan",
+    "Helags"
+   ],
+   "sv": [
+    "Kebnekaise",
+    "Sarektjåkkå",
+    "Åreskutan",
+    "Helags"
+   ]
+  },
+  "fact": {
+   "en": "Kebnekaise is about {m:2100} high. Its southern peak used to be the highest, but its glacier top has melted so much that the rocky northern peak now wins.",
+   "sv": "Kebnekaise är cirka {m:2100} högt. Sydtoppen var länge högst, men glaciären på toppen har smält så mycket att den steniga nordtoppen nu vinner."
+  },
+  "lat": 67.9,
+  "lon": 18.52
+ },
+ {
+  "id": "se_kebne_height",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Roughly how high is Kebnekaise, Sweden's highest mountain?",
+   "sv": "Ungefär hur högt är Kebnekaise, Sveriges högsta berg?"
+  },
+  "a": {
+   "en": [
+    "About {m:2100}",
+    "About {m:1500}",
+    "About {m:2900}",
+    "About {m:3500}"
+   ],
+   "sv": [
+    "Cirka {m:2100}",
+    "Cirka {m:1500}",
+    "Cirka {m:2900}",
+    "Cirka {m:3500}"
+   ]
+  },
+  "fact": {
+   "en": "About {m:2100} – modest by Alpine standards, but you still need a long hike from Nikkaluokta to get up there.",
+   "sv": "Cirka {m:2100} – blygsamt jämfört med Alperna, men det krävs ändå en lång vandring från Nikkaluokta."
+  },
+  "lat": 67.9,
+  "lon": 18.52,
+  "num": {
+   "value": 2097,
+   "unit": "m"
+  }
+ },
+ {
+  "id": "se_kiruna_famous",
+  "cat": "cities",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the town of Kiruna famous for?",
+   "sv": "Vad är Kiruna känt för?"
+  },
+  "a": {
+   "en": [
+    "Its huge iron ore mine",
+    "Its tulip fields",
+    "Its car factories",
+    "Its tropical beaches"
+   ],
+   "sv": [
+    "Sin enorma järnmalmsgruva",
+    "Sina tulpanfält",
+    "Sina bilfabriker",
+    "Sina tropiska stränder"
+   ]
+  },
+  "fact": {
+   "en": "Kiruna's iron mine is so big that the ground is cracking – so the whole town centre is being moved a few kilometres east, church and all!",
+   "sv": "Kirunas järnmalmsgruva är så stor att marken spricker – därför flyttas hela stadskärnan några kilometer österut, kyrkan inräknad!"
+  },
+  "lat": 67.85,
+  "lon": 20.22
+ },
+ {
+  "id": "se_malmbanan",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "SE",
+   "NO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "The Swedish ore railway Malmbanan runs from Luleå to which Norwegian port?",
+   "sv": "Malmbanan går från Luleå till vilken norsk hamnstad?"
+  },
+  "a": {
+   "en": [
+    "Narvik",
+    "Tromsø",
+    "Bodø",
+    "Bergen"
+   ],
+   "sv": [
+    "Narvik",
+    "Tromsø",
+    "Bodø",
+    "Bergen"
+   ]
+  },
+  "fact": {
+   "en": "Narvik's harbour stays ice-free thanks to the Gulf Stream, so iron ore from Kiruna and Malmberget rolls west on some of Europe's heaviest freight trains.",
+   "sv": "Narviks hamn är isfri tack vare Golfströmmen, så malmen från Kiruna och Malmberget rullar västerut på några av Europas tyngsta godståg."
+  },
+  "lat": 68.44,
+  "lon": 17.43
+ },
+ {
+  "id": "se_inlandsbanan",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Inlandsbanan, the railway through inland Sweden, has its northern end in which town?",
+   "sv": "Inlandsbanan, järnvägen genom Sveriges inland, har sin nordliga ändpunkt i vilken ort?"
+  },
+  "a": {
+   "en": [
+    "Gällivare",
+    "Haparanda",
+    "Abisko",
+    "Umeå"
+   ],
+   "sv": [
+    "Gällivare",
+    "Haparanda",
+    "Abisko",
+    "Umeå"
+   ]
+  },
+  "fact": {
+   "en": "As built it stretched roughly {km:1300} from Kristinehamn to Gällivare, crossing the Arctic Circle. Summer tourist trains stop so passengers can spot reindeer.",
+   "sv": "Som byggd sträckte den sig ungefär {km:1300} från Kristinehamn till Gällivare och korsar polcirkeln. Sommartågen stannar så att resenärerna kan titta på renar."
+  },
+  "lat": 67.13,
+  "lon": 20.66
+ },
+ {
+  "id": "se_oresund_bridge",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "SE",
+   "DK"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which two cities does the Öresund Bridge link?",
+   "sv": "Vilka två städer förbinder Öresundsbron?"
+  },
+  "a": {
+   "en": [
+    "Malmö and Copenhagen",
+    "Helsingborg and Helsingør",
+    "Gothenburg and Oslo",
+    "Stockholm and Helsinki"
+   ],
+   "sv": [
+    "Malmö och Köpenhamn",
+    "Helsingborg och Helsingør",
+    "Göteborg och Oslo",
+    "Stockholm och Helsingfors"
+   ]
+  },
+  "fact": {
+   "en": "The link is part bridge, part artificial island (Peberholm) and part tunnel – so ships can pass and planes at Copenhagen airport don't clip it.",
+   "sv": "Förbindelsen är delvis bro, delvis konstgjord ö (Pepparholm) och delvis tunnel – så att fartyg kan passera och flygplan vid Kastrup inte stöter i."
+  },
+  "lat": 55.58,
+  "lon": 12.83
+ },
+ {
+  "id": "se_oresund_year",
+  "cat": "infrastructure",
+  "strict": false,
+  "countries": [
+   "SE",
+   "DK"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "In which year did the Öresund Bridge open?",
+   "sv": "Vilket år öppnade Öresundsbron?"
+  },
+  "a": {
+   "en": [
+    "2000",
+    "1990",
+    "2008",
+    "1985"
+   ],
+   "sv": [
+    "2000",
+    "1990",
+    "2008",
+    "1985"
+   ]
+  },
+  "fact": {
+   "en": "It opened on 1 July 2000. Since then, commuting between Skåne and Copenhagen has become everyday life for thousands of people.",
+   "sv": "Den öppnade den 1 juli 2000. Sedan dess har pendling mellan Skåne och Köpenhamn blivit vardag för tusentals människor."
+  },
+  "lat": 55.58,
+  "lon": 12.83,
+  "num": {
+   "value": 2000,
+   "unit": "year"
+  }
+ },
+ {
+  "id": "se_allemansratt",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the Swedish 'allemansrätten'?",
+   "sv": "Vad är allemansrätten?"
+  },
+  "a": {
+   "en": [
+    "The right to roam freely in nature",
+    "A royal tax on herring",
+    "A law about saunas",
+    "A national dish"
+   ],
+   "sv": [
+    "Rätten att röra sig fritt i naturen",
+    "En kunglig skatt på sill",
+    "En lag om bastur",
+    "En nationalrätt"
+   ]
+  },
+  "fact": {
+   "en": "Allemansrätten lets you walk, camp a night and pick berries on most land – as long as you follow the rule 'don't disturb, don't destroy'.",
+   "sv": "Allemansrätten låter dig vandra, tälta en natt och plocka bär på det mesta av marken – så länge du följer regeln 'inte störa, inte förstöra'."
+  }
+ },
+ {
+  "id": "se_midsommar",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What do Swedes traditionally dance around at Midsummer?",
+   "sv": "Vad dansar svenskar traditionellt runt på midsommar?"
+  },
+  "a": {
+   "en": [
+    "A maypole",
+    "A bonfire",
+    "A Christmas tree",
+    "A moose"
+   ],
+   "sv": [
+    "En midsommarstång",
+    "En brasa",
+    "En julgran",
+    "En älg"
+   ]
+  },
+  "fact": {
+   "en": "They dance around the maypole singing 'Små grodorna' while hopping like little frogs. Yes, adults too.",
+   "sv": "Man dansar kring midsommarstången och sjunger 'Små grodorna' och hoppar som grodor. Ja, vuxna också."
+  }
+ },
+ {
+  "id": "se_vasaloppet",
+  "cat": "sport",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Vasaloppet, the world-famous ski race, ends in which town?",
+   "sv": "Vasaloppet, det världsberömda skidloppet, går i mål i vilken ort?"
+  },
+  "a": {
+   "en": [
+    "Mora",
+    "Sälen",
+    "Falun",
+    "Östersund"
+   ],
+   "sv": [
+    "Mora",
+    "Sälen",
+    "Falun",
+    "Östersund"
+   ]
+  },
+  "fact": {
+   "en": "The {km:90} race runs from Sälen to Mora, following (in reverse) the route Gustav Vasa supposedly skied in 1520–21 before becoming king.",
+   "sv": "Loppet på {km:90} går från Sälen till Mora och följer (baklänges) den väg Gustav Vasa enligt sägnen åkte 1520–21 innan han blev kung."
+  },
+  "lat": 61.0,
+  "lon": 14.54
+ },
+ {
+  "id": "se_vasaloppet_len",
+  "cat": "sport",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "How long is the classic Vasaloppet ski race?",
+   "sv": "Hur långt är det klassiska Vasaloppet?"
+  },
+  "a": {
+   "en": [
+    "{km:90}",
+    "{km:42}",
+    "{km:50}",
+    "{km:160}"
+   ],
+   "sv": [
+    "{km:90}",
+    "{km:42}",
+    "{km:50}",
+    "{km:160}"
+   ]
+  },
+  "fact": {
+   "en": "{km:90} on skis! Finishers often celebrate with blueberry soup, which is served at the food stations along the track.",
+   "sv": "{km:90} på skidor! Längs spåret serveras blåbärssoppa vid kontrollerna."
+  },
+  "num": {
+   "value": 90,
+   "unit": "km"
+  }
+ },
+ {
+  "id": "se_landskap_count",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "How many historical provinces (landskap) does Sweden have?",
+   "sv": "Hur många landskap har Sverige?"
+  },
+  "a": {
+   "en": [
+    "25",
+    "21",
+    "12",
+    "30"
+   ],
+   "sv": [
+    "25",
+    "21",
+    "12",
+    "30"
+   ]
+  },
+  "fact": {
+   "en": "Sweden has 25 landskap, from Skåne in the south to Lappland in the north. Each has its own flower and animal – Skåne's is the red deer.",
+   "sv": "Sverige har 25 landskap, från Skåne i söder till Lappland i norr. Alla har en egen landskapsblomma och ett landskapsdjur."
+  },
+  "num": {
+   "value": 25,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "se_lan_count",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "How many counties (län) is Sweden divided into today?",
+   "sv": "Hur många län är Sverige indelat i idag?"
+  },
+  "a": {
+   "en": [
+    "21",
+    "25",
+    "15",
+    "29"
+   ],
+   "sv": [
+    "21",
+    "25",
+    "15",
+    "29"
+   ]
+  },
+  "fact": {
+   "en": "Sweden has 21 counties – not to be confused with the 25 historical provinces. Västra Götaland was formed as late as 1998.",
+   "sv": "Sverige har 21 län – inte att förväxla med de 25 landskapen. Västra Götalands län bildades så sent som 1998."
+  },
+  "num": {
+   "value": 21,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "se_largest_landskap",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which is Sweden's largest province (landskap)?",
+   "sv": "Vilket är Sveriges största landskap?"
+  },
+  "a": {
+   "en": [
+    "Lappland",
+    "Jämtland",
+    "Norrbotten",
+    "Dalarna"
+   ],
+   "sv": [
+    "Lappland",
+    "Jämtland",
+    "Norrbotten",
+    "Dalarna"
+   ]
+  },
+  "fact": {
+   "en": "Lappland covers about a quarter of Sweden but has only a tiny share of the population – far more reindeer per person than Stockholm.",
+   "sv": "Lappland täcker ungefär en fjärdedel av Sverige men har bara en liten del av befolkningen – betydligt fler renar per person än Stockholm."
+  },
+  "lat": 67.0,
+  "lon": 18.0
+ },
+ {
+  "id": "se_smallest_landskap",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which is Sweden's smallest province (landskap)?",
+   "sv": "Vilket är Sveriges minsta landskap?"
+  },
+  "a": {
+   "en": [
+    "Öland",
+    "Blekinge",
+    "Gotland",
+    "Halland"
+   ],
+   "sv": [
+    "Öland",
+    "Blekinge",
+    "Gotland",
+    "Halland"
+   ]
+  },
+  "fact": {
+   "en": "Öland, at about {km2:1340}, is the smallest landskap – but it still fits a royal summer palace, Solliden, and countless windmills.",
+   "sv": "Öland, cirka {km2:1340}, är det minsta landskapet – men där ryms ändå kungliga sommarslottet Solliden och mängder av väderkvarnar."
+  },
+  "lat": 56.7,
+  "lon": 16.6
+ },
+ {
+  "id": "se_population",
+  "cat": "population",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "About how many people live in Sweden?",
+   "sv": "Ungefär hur många människor bor i Sverige?"
+  },
+  "a": {
+   "en": [
+    "About 10.5 million",
+    "About 3 million",
+    "About 25 million",
+    "About 50 million"
+   ],
+   "sv": [
+    "Cirka 10,5 miljoner",
+    "Cirka 3 miljoner",
+    "Cirka 25 miljoner",
+    "Cirka 50 miljoner"
+   ]
+  },
+  "fact": {
+   "en": "Around 10.5 million people – about as many as live in greater Paris, spread over a country twenty times larger.",
+   "sv": "Cirka 10,5 miljoner – ungefär lika många som bor i Parisområdet, fast utspridda på ett land som är mer än tjugo gånger större."
+  }
+ },
+ {
+  "id": "se_second_city",
+  "cat": "cities",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is Sweden's second largest city?",
+   "sv": "Vilken är Sveriges näst största stad?"
+  },
+  "a": {
+   "en": [
+    "Gothenburg",
+    "Malmö",
+    "Uppsala",
+    "Kiruna"
+   ],
+   "sv": [
+    "Göteborg",
+    "Malmö",
+    "Uppsala",
+    "Kiruna"
+   ]
+  },
+  "fact": {
+   "en": "Gothenburg is Scandinavia's biggest port and home of Volvo – and of Swedish humour's favourite: puns, known as 'Göteborgsvitsar'.",
+   "sv": "Göteborg är Skandinaviens största hamn och hem för Volvo – och för den svenska humorns favorit: göteborgsvitsen."
+  },
+  "lat": 57.71,
+  "lon": 11.97
+ },
+ {
+  "id": "se_third_city",
+  "cat": "cities",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is Sweden's third largest city?",
+   "sv": "Vilken är Sveriges tredje största stad?"
+  },
+  "a": {
+   "en": [
+    "Malmö",
+    "Uppsala",
+    "Västerås",
+    "Örebro"
+   ],
+   "sv": [
+    "Malmö",
+    "Uppsala",
+    "Västerås",
+    "Örebro"
+   ]
+  },
+  "fact": {
+   "en": "Malmö in Skåne is one of Sweden's most multicultural cities, with residents from more than 180 countries.",
+   "sv": "Malmö i Skåne är en av Sveriges mest mångkulturella städer, med invånare från fler än 180 länder."
+  },
+  "lat": 55.6,
+  "lon": 13.0
+ },
+ {
+  "id": "se_visby",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which town on Gotland is famous for its medieval ring wall?",
+   "sv": "Vilken stad på Gotland är känd för sin medeltida ringmur?"
+  },
+  "a": {
+   "en": [
+    "Visby",
+    "Slite",
+    "Hemse",
+    "Klintehamn"
+   ],
+   "sv": [
+    "Visby",
+    "Slite",
+    "Hemse",
+    "Klintehamn"
+   ]
+  },
+  "fact": {
+   "en": "Visby's wall is about {km:3.4} long and remarkably intact – it is a UNESCO World Heritage Site and hosts a medieval week each August.",
+   "sv": "Visby ringmur är cirka {km:3.4} lång och mycket välbevarad – staden är världsarv och firar medeltidsvecka varje augusti."
+  },
+  "lat": 57.64,
+  "lon": 18.3
+ },
+ {
+  "id": "se_treriksroset",
+  "cat": "borders",
+  "strict": true,
+  "countries": [
+   "SE",
+   "NO",
+   "FI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Treriksröset in the far north of Sweden marks the point where Sweden meets which two countries?",
+   "sv": "Treriksröset längst upp i Sverige markerar var Sverige möter vilka två länder?"
+  },
+  "a": {
+   "en": [
+    "Norway and Finland",
+    "Norway and Russia",
+    "Finland and Russia",
+    "Denmark and Norway"
+   ],
+   "sv": [
+    "Norge och Finland",
+    "Norge och Ryssland",
+    "Finland och Ryssland",
+    "Danmark och Norge"
+   ]
+  },
+  "fact": {
+   "en": "The yellow concrete cairn stands in a lake, so you can walk around three countries in a few seconds – in winter on the ice!",
+   "sv": "Det gula betongröset står i en sjö, så man kan gå runt tre länder på några sekunder – på vintern på isen!"
+  },
+  "lat": 69.06,
+  "lon": 20.55
+ },
+ {
+  "id": "se_smygehuk",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which place is known as Sweden's southernmost point?",
+   "sv": "Vilken plats är känd som Sveriges sydligaste udde?"
+  },
+  "a": {
+   "en": [
+    "Smygehuk",
+    "Falsterbo",
+    "Ystad",
+    "Kullaberg"
+   ],
+   "sv": [
+    "Smygehuk",
+    "Falsterbo",
+    "Ystad",
+    "Kullaberg"
+   ]
+  },
+  "fact": {
+   "en": "Smygehuk in Skåne is about {km:1570} in a straight line from Treriksröset in the north – Sweden is a long country!",
+   "sv": "Smygehuk i Skåne ligger cirka {km:1570} fågelvägen från Treriksröset i norr – Sverige är ett långt land!"
+  },
+  "lat": 55.34,
+  "lon": 13.36
+ },
+ {
+  "id": "se_no_border",
+  "cat": "borders",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which of these countries does NOT share a land border with Sweden?",
+   "sv": "Vilket av dessa länder har INTE landgräns mot Sverige?"
+  },
+  "a": {
+   "en": [
+    "Denmark",
+    "Norway",
+    "Finland",
+    "None – they all do"
+   ],
+   "sv": [
+    "Danmark",
+    "Norge",
+    "Finland",
+    "Inget – alla har det"
+   ]
+  },
+  "fact": {
+   "en": "Sweden only has land borders with Norway and Finland. Denmark is reached by bridge or ferry across Öresund.",
+   "sv": "Sverige har bara landgräns mot Norge och Finland. Till Danmark tar man sig via bro eller färja över Öresund."
+  }
+ },
+ {
+  "id": "se_longest_border",
+  "cat": "borders",
+  "strict": true,
+  "countries": [
+   "SE",
+   "NO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Sweden's longest land border is with which country?",
+   "sv": "Mot vilket land har Sverige sin längsta landgräns?"
+  },
+  "a": {
+   "en": [
+    "Norway",
+    "Finland",
+    "Denmark",
+    "Russia"
+   ],
+   "sv": [
+    "Norge",
+    "Finland",
+    "Danmark",
+    "Ryssland"
+   ]
+  },
+  "fact": {
+   "en": "The Swedish–Norwegian border runs for about {km:1600} through mountains and forests – one of the longest borders in Europe.",
+   "sv": "Gränsen mellan Sverige och Norge är cirka {km:1600} lång genom fjäll och skog – en av Europas längsta gränser."
+  }
+ },
+ {
+  "id": "se_gota_kanal",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "The Göta Canal links Sweden's two largest lakes. Which are they?",
+   "sv": "Göta kanal förbinder Sveriges två största sjöar. Vilka?"
+  },
+  "a": {
+   "en": [
+    "Vänern and Vättern",
+    "Mälaren and Hjälmaren",
+    "Siljan and Storsjön",
+    "Vättern and Mälaren"
+   ],
+   "sv": [
+    "Vänern och Vättern",
+    "Mälaren och Hjälmaren",
+    "Siljan och Storsjön",
+    "Vättern och Mälaren"
+   ]
+  },
+  "fact": {
+   "en": "Dug largely by hand in 1810–1832 by some 58,000 soldiers, it lets boats cross Sweden from the Baltic towards Gothenburg.",
+   "sv": "Kanalen grävdes till stor del för hand 1810–1832 av omkring 58 000 soldater och låter båtar korsa Sverige från Östersjön mot Göteborg."
+  },
+  "lat": 58.45,
+  "lon": 14.6
+ },
+ {
+  "id": "se_deepest_lake",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which is Sweden's deepest lake?",
+   "sv": "Vilken är Sveriges djupaste sjö?"
+  },
+  "a": {
+   "en": [
+    "Hornavan",
+    "Vättern",
+    "Vänern",
+    "Siljan"
+   ],
+   "sv": [
+    "Hornavan",
+    "Vättern",
+    "Vänern",
+    "Siljan"
+   ]
+  },
+  "fact": {
+   "en": "Hornavan near Arjeplog in Lappland is more than {m:200} deep – deeper than Vättern, which is only about {m:128} at most.",
+   "sv": "Hornavan vid Arjeplog i Lappland är mer än {m:200} djup – djupare än Vättern som är som mest cirka {m:128}."
+  },
+  "lat": 66.17,
+  "lon": 17.6
+ },
+ {
+  "id": "se_first_np",
+  "cat": "history",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "In which year did Sweden create its first national parks – the first in Europe?",
+   "sv": "Vilket år inrättade Sverige sina första nationalparker – de första i Europa?"
+  },
+  "a": {
+   "en": [
+    "1909",
+    "1872",
+    "1950",
+    "1932"
+   ],
+   "sv": [
+    "1909",
+    "1872",
+    "1950",
+    "1932"
+   ]
+  },
+  "fact": {
+   "en": "In 1909 Sweden founded nine national parks at once, including Sarek and Abisko. (The USA beat everyone with Yellowstone in 1872.)",
+   "sv": "1909 bildade Sverige nio nationalparker på en gång, bland annat Sarek och Abisko. (USA var först i världen med Yellowstone 1872.)"
+  },
+  "num": {
+   "value": 1909,
+   "unit": "year"
+  }
+ },
+ {
+  "id": "se_icehotel",
+  "cat": "landmarks",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "In which village is the famous Icehotel, rebuilt from river ice every winter?",
+   "sv": "I vilken by ligger det berömda Icehotel som byggs om av älvis varje vinter?"
+  },
+  "a": {
+   "en": [
+    "Jukkasjärvi",
+    "Abisko",
+    "Jokkmokk",
+    "Åre"
+   ],
+   "sv": [
+    "Jukkasjärvi",
+    "Abisko",
+    "Jokkmokk",
+    "Åre"
+   ]
+  },
+  "fact": {
+   "en": "Jukkasjärvi near Kiruna harvests ice from the Torne River. Guests sleep on reindeer hides at around {c:-5} – cosy!",
+   "sv": "Jukkasjärvi utanför Kiruna skördar is från Torne älv. Gästerna sover på renfällar i cirka {c:-5} – mysigt!"
+  },
+  "lat": 67.85,
+  "lon": 20.6
+ },
+ {
+  "id": "se_currency",
+  "cat": "currency",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the currency of Sweden?",
+   "sv": "Vilken valuta har Sverige?"
+  },
+  "a": {
+   "en": [
+    "Krona",
+    "Euro",
+    "Mark",
+    "Florin"
+   ],
+   "sv": [
+    "Krona",
+    "Euro",
+    "Mark",
+    "Floriner"
+   ]
+  },
+  "fact": {
+   "en": "The Swedish krona ('crown'). Sweden is an EU member but voted no to the euro in 2003 – and Swedes rarely use cash anyway.",
+   "sv": "Svenska kronan. Sverige är med i EU men röstade nej till euron 2003 – och svenskar använder sällan kontanter ändå."
+  }
+ },
+ {
+  "id": "se_nobel",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "SE",
+   "NO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Most Nobel Prizes are presented in Stockholm. Which prize is awarded in Oslo instead?",
+   "sv": "De flesta Nobelprisen delas ut i Stockholm. Vilket pris delas i stället ut i Oslo?"
+  },
+  "a": {
+   "en": [
+    "The Peace Prize",
+    "The Literature Prize",
+    "The Physics Prize",
+    "The Medicine Prize"
+   ],
+   "sv": [
+    "Fredspriset",
+    "Litteraturpriset",
+    "Fysikpriset",
+    "Medicinpriset"
+   ]
+  },
+  "fact": {
+   "en": "Alfred Nobel wanted a Norwegian committee to choose the Peace Prize – Sweden and Norway were in a union when he wrote his will in 1895.",
+   "sv": "Alfred Nobel ville att en norsk kommitté skulle välja fredspristagaren – Sverige och Norge var i union när han skrev sitt testamente 1895."
+  },
+  "lat": 59.91,
+  "lon": 10.75
+ },
+ {
+  "id": "se_vasa",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "The warship Vasa sank on its maiden voyage in Stockholm. In which year?",
+   "sv": "Regalskeppet Vasa sjönk på sin jungfrufärd i Stockholm. Vilket år?"
+  },
+  "a": {
+   "en": [
+    "1628",
+    "1528",
+    "1728",
+    "1828"
+   ],
+   "sv": [
+    "1628",
+    "1528",
+    "1728",
+    "1828"
+   ]
+  },
+  "fact": {
+   "en": "Vasa sank after about {km:1.3} in 1628 – too top-heavy. Raised in 1961, it is now the world's best preserved 17th-century ship.",
+   "sv": "Vasa sjönk efter cirka {km:1.3} år 1628 – för topptungt. Det bärgades 1961 och är i dag världens bäst bevarade 1600-talsskepp."
+  },
+  "lat": 59.33,
+  "lon": 18.09,
+  "num": {
+   "value": 1628,
+   "unit": "year"
+  }
+ },
+ {
+  "id": "se_stockholm_islands",
+  "cat": "cities",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Central Stockholm is said to be built on how many islands?",
+   "sv": "Centrala Stockholm sägs vara byggt på hur många öar?"
+  },
+  "a": {
+   "en": [
+    "14",
+    "3",
+    "40",
+    "100"
+   ],
+   "sv": [
+    "14",
+    "3",
+    "40",
+    "100"
+   ]
+  },
+  "fact": {
+   "en": "Fourteen islands joined by over 50 bridges – plus an archipelago of tens of thousands more islands outside the city.",
+   "sv": "Fjorton öar förbundna av över 50 broar – plus en skärgård med tiotusentals öar till utanför staden."
+  },
+  "lat": 59.33,
+  "lon": 18.07,
+  "num": {
+   "value": 14,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "se_sami",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "SE",
+   "NO",
+   "FI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which Indigenous people traditionally herd reindeer in northern Sweden, Norway and Finland?",
+   "sv": "Vilket urfolk bedriver traditionellt renskötsel i norra Sverige, Norge och Finland?"
+  },
+  "a": {
+   "en": [
+    "The Sami",
+    "The Inuit",
+    "The Basques",
+    "The Maori"
+   ],
+   "sv": [
+    "Samerna",
+    "Inuiterna",
+    "Baskerna",
+    "Maorierna"
+   ]
+  },
+  "fact": {
+   "en": "The Sami homeland, Sápmi, stretches across four countries (Russia too). Their national day is 6 February.",
+   "sv": "Samernas land, Sápmi, sträcker sig över fyra länder (även Ryssland). Samernas nationaldag är den 6 februari."
+  }
+ },
+ {
+  "id": "se_no_polarbear",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which of these animals does NOT live wild in Sweden?",
+   "sv": "Vilket av dessa djur lever INTE vilt i Sverige?"
+  },
+  "a": {
+   "en": [
+    "Polar bear",
+    "Brown bear",
+    "Lynx",
+    "Wolverine"
+   ],
+   "sv": [
+    "Isbjörn",
+    "Brunbjörn",
+    "Lodjur",
+    "Järv"
+   ]
+  },
+  "fact": {
+   "en": "Sweden has brown bears, lynx, wolves and wolverines – the 'big four' predators – but polar bears live far further north, e.g. on Svalbard.",
+   "sv": "Sverige har brunbjörn, lodjur, varg och järv – de fyra stora rovdjuren – men isbjörnar lever mycket längre norrut, till exempel på Svalbard."
+  }
+ },
+ {
+  "id": "se_national_day",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "On which date is Sweden's National Day?",
+   "sv": "Vilket datum firas Sveriges nationaldag?"
+  },
+  "a": {
+   "en": [
+    "6 June",
+    "17 May",
+    "24 June",
+    "13 December"
+   ],
+   "sv": [
+    "6 juni",
+    "17 maj",
+    "24 juni",
+    "13 december"
+   ]
+  },
+  "fact": {
+   "en": "6 June marks Gustav Vasa's election as king in 1523. (17 May is Norway's big day – with far more ice cream.)",
+   "sv": "6 juni firas till minne av att Gustav Vasa valdes till kung 1523. (17 maj är Norges stora dag – med betydligt mer glass.)"
+  }
+ },
+ {
+  "id": "se_coldest",
+  "cat": "climate",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the coldest temperature ever recorded in Sweden?",
+   "sv": "Vilken är den kallaste temperatur som någonsin uppmätts i Sverige?"
+  },
+  "a": {
+   "en": [
+    "{c:-52.6}",
+    "{c:-38.0}",
+    "{c:-44.5}",
+    "{c:-67.8}"
+   ],
+   "sv": [
+    "{c:-52.6}",
+    "{c:-38.0}",
+    "{c:-44.5}",
+    "{c:-67.8}"
+   ]
+  },
+  "fact": {
+   "en": "{c:-52.6} at Vuoggatjålme in Lappland on 2 February 1966. At that temperature boiling water thrown in the air turns to ice crystals.",
+   "sv": "{c:-52.6} i Vuoggatjålme i Lappland den 2 februari 1966. Vid den temperaturen blir kokande vatten som kastas upp i luften till iskristaller."
+  },
+  "lat": 66.58,
+  "lon": 16.37,
+  "num": {
+   "value": -52.6,
+   "unit": "c"
+  }
+ },
+ {
+  "id": "se_hottest",
+  "cat": "climate",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is Sweden's highest recorded temperature?",
+   "sv": "Vilken är den högsta temperatur som uppmätts i Sverige?"
+  },
+  "a": {
+   "en": [
+    "{c:38.0}",
+    "{c:32.5}",
+    "{c:44.0}",
+    "{c:41.2}"
+   ],
+   "sv": [
+    "{c:38.0}",
+    "{c:32.5}",
+    "{c:44.0}",
+    "{c:41.2}"
+   ]
+  },
+  "fact": {
+   "en": "{c:38.0} – recorded at Ultuna near Uppsala in 1933 and at Målilla in Småland in 1947. Målilla proudly calls itself Sweden's hottest place.",
+   "sv": "{c:38.0} – uppmätt i Ultuna utanför Uppsala 1933 och i Målilla i Småland 1947. Målilla kallar sig stolt Sveriges varmaste ort."
+  },
+  "lat": 57.39,
+  "lon": 15.8,
+  "num": {
+   "value": 38,
+   "unit": "c"
+  }
+ },
+ {
+  "id": "se_haparanda",
+  "cat": "borders",
+  "strict": true,
+  "countries": [
+   "SE",
+   "FI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "The Swedish town of Haparanda is a twin town with which Finnish town across the border?",
+   "sv": "Svenska Haparanda är tvillingstad med vilken finsk stad på andra sidan gränsen?"
+  },
+  "a": {
+   "en": [
+    "Tornio",
+    "Oulu",
+    "Rovaniemi",
+    "Kemi"
+   ],
+   "sv": [
+    "Torneå",
+    "Uleåborg",
+    "Rovaniemi",
+    "Kemi"
+   ]
+  },
+  "fact": {
+   "en": "The towns are so close that the golf course crosses the border – and because of the one-hour time difference, a long shot can land 'an hour later'.",
+   "sv": "Städerna ligger så nära att golfbanan korsar gränsen – och tack vare tidsskillnaden kan en lång bollträff landa 'en timme senare'."
+  },
+  "lat": 65.84,
+  "lon": 24.14
+ },
+ {
+  "id": "se_hoga_kusten",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Höga kusten (the High Coast) is a World Heritage Site mainly because of what?",
+   "sv": "Höga kusten är ett världsarv främst på grund av vad?"
+  },
+  "a": {
+   "en": [
+    "The land is still rising after the Ice Age",
+    "Its active volcanoes",
+    "Its coral reefs",
+    "Its desert dunes"
+   ],
+   "sv": [
+    "Landet höjer sig fortfarande efter istiden",
+    "Sina aktiva vulkaner",
+    "Sina korallrev",
+    "Sina sanddyner"
+   ]
+  },
+  "fact": {
+   "en": "Freed from the weight of the ice sheet, the land has risen about {m:286} – the highest such 'post-glacial rebound' in the world. It still rises about {m:0.008} a year.",
+   "sv": "Befriat från inlandsisens tyngd har landet höjt sig cirka {m:286} – den högsta landhöjningen i världen. Det stiger fortfarande cirka {m:0.008} per år."
+  },
+  "lat": 63.0,
+  "lon": 18.3
+ },
+ {
+  "id": "se_raukar",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What are the limestone pillars found along the coasts of Gotland and Fårö called?",
+   "sv": "Vad kallas kalkstenspelarna längs Gotlands och Fårös kuster?"
+  },
+  "a": {
+   "en": [
+    "Raukar",
+    "Fjäll",
+    "Åsar",
+    "Klintar"
+   ],
+   "sv": [
+    "Raukar",
+    "Fjäll",
+    "Åsar",
+    "Klintar"
+   ]
+  },
+  "fact": {
+   "en": "Raukar are old reef remains shaped by waves – some look like trolls, giants or even a dog's head.",
+   "sv": "Raukar är rester av gamla rev formade av vågor – en del liknar troll, jättar eller ett hundhuvud."
+  },
+  "lat": 57.95,
+  "lon": 19.2
+ },
+ {
+  "id": "se_bergman",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which famous Swedish film director lived and worked on the island of Fårö?",
+   "sv": "Vilken känd svensk filmregissör bodde och arbetade på Fårö?"
+  },
+  "a": {
+   "en": [
+    "Ingmar Bergman",
+    "Lasse Hallström",
+    "Ruben Östlund",
+    "Greta Garbo"
+   ],
+   "sv": [
+    "Ingmar Bergman",
+    "Lasse Hallström",
+    "Ruben Östlund",
+    "Greta Garbo"
+   ]
+  },
+  "fact": {
+   "en": "Ingmar Bergman filmed several classics on Fårö's stark landscape and is buried there.",
+   "sv": "Ingmar Bergman spelade in flera klassiker i Fårös karga landskap och ligger begravd där."
+  },
+  "lat": 57.93,
+  "lon": 19.13
+ },
+ {
+  "id": "se_surstromming",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is 'surströmming'?",
+   "sv": "Vad är surströmming?"
+  },
+  "a": {
+   "en": [
+    "Fermented Baltic herring",
+    "A sweet cinnamon bun",
+    "A reindeer stew",
+    "A type of cloudberry jam"
+   ],
+   "sv": [
+    "Fermenterad östersjösill",
+    "En söt kanelbulle",
+    "En rengryta",
+    "En sorts hjortronsylt"
+   ]
+  },
+  "fact": {
+   "en": "It is famously smelly – many people open the tins outdoors, or even under water. Traditionally from the High Coast region.",
+   "sv": "Den är ökänt illaluktande – många öppnar burkarna utomhus, eller till och med under vatten. Traditionellt från Höga kusten."
+  }
+ },
+ {
+  "id": "se_kanelbulle",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Sweden celebrates the cinnamon bun on its own day. Which date?",
+   "sv": "Sverige firar kanelbullen på en egen dag. Vilket datum?"
+  },
+  "a": {
+   "en": [
+    "4 October",
+    "1 April",
+    "6 June",
+    "13 December"
+   ],
+   "sv": [
+    "4 oktober",
+    "1 april",
+    "6 juni",
+    "13 december"
+   ]
+  },
+  "fact": {
+   "en": "Kanelbullens dag on 4 October was launched in 1999. On that day bakeries sell millions of buns.",
+   "sv": "Kanelbullens dag den 4 oktober startades 1999. Den dagen säljer bagerierna miljontals bullar."
+  }
+ },
+ {
+  "id": "se_semla",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "The 'semla', a cream-filled bun, is traditionally eaten on which day?",
+   "sv": "Semlan äts traditionellt på vilken dag?"
+  },
+  "a": {
+   "en": [
+    "Fat Tuesday (Shrove Tuesday)",
+    "Midsummer's Eve",
+    "New Year's Day",
+    "National Day"
+   ],
+   "sv": [
+    "Fettisdagen",
+    "Midsommarafton",
+    "Nyårsdagen",
+    "Nationaldagen"
+   ]
+  },
+  "fact": {
+   "en": "Fettisdagen – though Swedes now start eating semlor right after Christmas. King Adolf Fredrik reportedly died in 1771 after a huge meal finished with semlor.",
+   "sv": "Fettisdagen – fast numera börjar man äta semlor direkt efter jul. Kung Adolf Fredrik ska ha dött 1771 efter en stor måltid som avslutades med semlor."
+  }
+ },
+ {
+  "id": "se_lucia",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "On which date does Sweden celebrate Lucia with candles and songs?",
+   "sv": "Vilket datum firas Lucia i Sverige?"
+  },
+  "a": {
+   "en": [
+    "13 December",
+    "24 December",
+    "6 June",
+    "1 May"
+   ],
+   "sv": [
+    "13 december",
+    "24 december",
+    "6 juni",
+    "1 maj"
+   ]
+  },
+  "fact": {
+   "en": "13 December – Lucia wears a crown of candles and leads a procession, often at dawn in the darkest time of year.",
+   "sv": "13 december – Lucia bär ljuskrona och leder ett luciatåg, ofta i gryningen under årets mörkaste tid."
+  }
+ },
+ {
+  "id": "se_abba",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "With which song did ABBA win the Eurovision Song Contest in 1974?",
+   "sv": "Med vilken låt vann ABBA Eurovision Song Contest 1974?"
+  },
+  "a": {
+   "en": [
+    "Waterloo",
+    "Dancing Queen",
+    "Mamma Mia",
+    "Fernando"
+   ],
+   "sv": [
+    "Waterloo",
+    "Dancing Queen",
+    "Mamma Mia",
+    "Fernando"
+   ]
+  },
+  "fact": {
+   "en": "'Waterloo' won in Brighton, England – and kicked off one of the biggest pop careers ever.",
+   "sv": "'Waterloo' vann i Brighton i England – och startade en av poppens största karriärer någonsin."
+  }
+ },
+ {
+  "id": "se_eurovision_wins",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "SE",
+   "IE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic",
+   "British Isles"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Sweden shares the record for most Eurovision wins with which country?",
+   "sv": "Sverige delar rekordet i flest Eurovision-segrar med vilket land?"
+  },
+  "a": {
+   "en": [
+    "Ireland",
+    "United Kingdom",
+    "France",
+    "Norway"
+   ],
+   "sv": [
+    "Irland",
+    "Storbritannien",
+    "Frankrike",
+    "Norge"
+   ]
+  },
+  "fact": {
+   "en": "Both Sweden and Ireland have won seven times – Sweden's latest was Loreen with 'Tattoo' in 2023.",
+   "sv": "Både Sverige och Irland har vunnit sju gånger – Sveriges senaste var Loreen med 'Tattoo' 2023."
+  }
+ },
+ {
+  "id": "se_ikea",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "In which small town in Småland did IKEA open its first store?",
+   "sv": "I vilken liten ort i Småland öppnade IKEA sitt första varuhus?"
+  },
+  "a": {
+   "en": [
+    "Älmhult",
+    "Växjö",
+    "Jönköping",
+    "Vimmerby"
+   ],
+   "sv": [
+    "Älmhult",
+    "Växjö",
+    "Jönköping",
+    "Vimmerby"
+   ]
+  },
+  "fact": {
+   "en": "Ingvar Kamprad opened the first store in Älmhult in 1958. The name IKEA = Ingvar Kamprad, Elmtaryd (his farm), Agunnaryd (his village).",
+   "sv": "Ingvar Kamprad öppnade det första varuhuset i Älmhult 1958. IKEA = Ingvar Kamprad, Elmtaryd (gården), Agunnaryd (byn)."
+  },
+  "lat": 56.55,
+  "lon": 14.14
+ },
+ {
+  "id": "se_volvo_city",
+  "cat": "cities",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "In which city does Volvo Cars have its headquarters?",
+   "sv": "I vilken stad har Volvo Cars sitt huvudkontor?"
+  },
+  "a": {
+   "en": [
+    "Gothenburg",
+    "Stockholm",
+    "Trollhättan",
+    "Södertälje"
+   ],
+   "sv": [
+    "Göteborg",
+    "Stockholm",
+    "Trollhättan",
+    "Södertälje"
+   ]
+  },
+  "fact": {
+   "en": "Volvo started in Gothenburg in 1927. 'Volvo' is Latin for 'I roll'.",
+   "sv": "Volvo startade i Göteborg 1927. 'Volvo' betyder 'jag rullar' på latin."
+  },
+  "lat": 57.71,
+  "lon": 11.97
+ },
+ {
+  "id": "se_dalahast",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "The red wooden Dala horse comes from which Swedish province?",
+   "sv": "Den röda dalahästen kommer från vilket landskap?"
+  },
+  "a": {
+   "en": [
+    "Dalarna",
+    "Skåne",
+    "Gotland",
+    "Värmland"
+   ],
+   "sv": [
+    "Dalarna",
+    "Skåne",
+    "Gotland",
+    "Värmland"
+   ]
+  },
+  "fact": {
+   "en": "Dala horses were carved by forest workers on long winter evenings; today most are made in Nusnäs near Mora.",
+   "sv": "Dalahästar täljdes av skogsarbetare under långa vinterkvällar; i dag tillverkas de flesta i Nusnäs utanför Mora."
+  },
+  "lat": 60.96,
+  "lon": 14.63
+ },
+ {
+  "id": "se_falun",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "The famous red paint on Swedish cottages, 'Falu rödfärg', comes from which kind of mine in Falun?",
+   "sv": "Falu rödfärg kommer ursprungligen från vilken sorts gruva i Falun?"
+  },
+  "a": {
+   "en": [
+    "A copper mine",
+    "A gold mine",
+    "A coal mine",
+    "A salt mine"
+   ],
+   "sv": [
+    "En koppargruva",
+    "En guldgruva",
+    "En kolgruva",
+    "En saltgruva"
+   ]
+  },
+  "fact": {
+   "en": "The Falun copper mine once produced about two thirds of Europe's copper and is now a World Heritage Site. Leftover minerals make the red paint.",
+   "sv": "Falu koppargruva producerade en gång cirka två tredjedelar av Europas koppar och är i dag världsarv. Restmineralerna ger den röda färgen."
+  },
+  "lat": 60.6,
+  "lon": 15.61
+ },
+ {
+  "id": "se_uppsala_uni",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which is the oldest university in the Nordic countries, founded in 1477?",
+   "sv": "Vilket är Nordens äldsta universitet, grundat 1477?"
+  },
+  "a": {
+   "en": [
+    "Uppsala University",
+    "Lund University",
+    "University of Copenhagen",
+    "University of Oslo"
+   ],
+   "sv": [
+    "Uppsala universitet",
+    "Lunds universitet",
+    "Köpenhamns universitet",
+    "Oslo universitet"
+   ]
+  },
+  "fact": {
+   "en": "Uppsala beat Copenhagen by just two years (1479). Carl Linnaeus and Anders Celsius both worked there.",
+   "sv": "Uppsala hann före Köpenhamn med bara två år (1479). Både Carl von Linné och Anders Celsius verkade där."
+  },
+  "lat": 59.86,
+  "lon": 17.63
+ },
+ {
+  "id": "se_celsius",
+  "cat": "science",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Anders Celsius from Uppsala created a temperature scale. What was odd about his original version?",
+   "sv": "Anders Celsius från Uppsala skapade en temperaturskala. Vad var konstigt med hans ursprungliga version?"
+  },
+  "a": {
+   "en": [
+    "Water boiled at 0 and froze at 100",
+    "It had only 10 degrees",
+    "It started at 37 (body heat)",
+    "It used the moon as reference"
+   ],
+   "sv": [
+    "Vatten kokade vid 0 och frös vid 100",
+    "Den hade bara 10 grader",
+    "Den började vid 37 (kroppsvärme)",
+    "Den använde månen som referens"
+   ]
+  },
+  "fact": {
+   "en": "Celsius' scale was upside-down! It was flipped after his death in 1744 – possibly by Linnaeus.",
+   "sv": "Celsius skala var upp och ner! Den vändes efter hans död 1744 – möjligen av Linné."
+  }
+ },
+ {
+  "id": "se_umea",
+  "cat": "cities",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which is the largest city in Norrland?",
+   "sv": "Vilken är Norrlands största stad?"
+  },
+  "a": {
+   "en": [
+    "Umeå",
+    "Luleå",
+    "Kiruna",
+    "Östersund"
+   ],
+   "sv": [
+    "Umeå",
+    "Luleå",
+    "Kiruna",
+    "Östersund"
+   ]
+  },
+  "fact": {
+   "en": "Umeå, the 'City of Birch Trees', has a big university and was European Capital of Culture in 2014.",
+   "sv": "Umeå, 'björkarnas stad', har ett stort universitet och var Europas kulturhuvudstad 2014."
+  },
+  "lat": 63.83,
+  "lon": 20.26
+ },
+ {
+  "id": "se_norrland_share",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Roughly how much of Sweden's area does Norrland cover?",
+   "sv": "Ungefär hur stor del av Sveriges yta utgör Norrland?"
+  },
+  "a": {
+   "en": [
+    "About 60 %",
+    "About 20 %",
+    "About 40 %",
+    "About 85 %"
+   ],
+   "sv": [
+    "Cirka 60 %",
+    "Cirka 20 %",
+    "Cirka 40 %",
+    "Cirka 85 %"
+   ]
+  },
+  "fact": {
+   "en": "About three fifths of Sweden is Norrland – yet only around one in nine Swedes lives there.",
+   "sv": "Ungefär tre femtedelar av Sverige är Norrland – men bara omkring var nionde svensk bor där."
+  }
+ },
+ {
+  "id": "se_area",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Roughly how large is Sweden?",
+   "sv": "Ungefär hur stort är Sverige till ytan?"
+  },
+  "a": {
+   "en": [
+    "About {km2:450000}",
+    "About {km2:150000}",
+    "About {km2:900000}",
+    "About {km2:2000000}"
+   ],
+   "sv": [
+    "Cirka {km2:450000}",
+    "Cirka {km2:150000}",
+    "Cirka {km2:900000}",
+    "Cirka {km2:2000000}"
+   ]
+  },
+  "fact": {
+   "en": "About {km2:450000} – the fifth largest country in Europe and the third largest in the EU.",
+   "sv": "Cirka {km2:450000} – Europas femte största land och EU:s tredje största."
+  },
+  "num": {
+   "value": 450295,
+   "unit": "km2"
+  }
+ },
+ {
+  "id": "se_eu_rank",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "SE",
+   "FR",
+   "ES"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic",
+   "Iberia"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which is the third largest EU country by area, after France and Spain?",
+   "sv": "Vilket är EU:s tredje största land till ytan, efter Frankrike och Spanien?"
+  },
+  "a": {
+   "en": [
+    "Sweden",
+    "Germany",
+    "Finland",
+    "Poland"
+   ],
+   "sv": [
+    "Sverige",
+    "Tyskland",
+    "Finland",
+    "Polen"
+   ]
+  },
+  "fact": {
+   "en": "Sweden – Germany has eight times more people but is smaller in area.",
+   "sv": "Sverige – Tyskland har åtta gånger fler invånare men är mindre till ytan."
+  }
+ },
+ {
+  "id": "se_island_count",
+  "cat": "oddities",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "According to Statistics Sweden, roughly how many islands does Sweden have?",
+   "sv": "Ungefär hur många öar har Sverige enligt SCB?"
+  },
+  "a": {
+   "en": [
+    "About 267,000",
+    "About 2,700",
+    "About 27,000",
+    "About 2.7 million"
+   ],
+   "sv": [
+    "Cirka 267 000",
+    "Cirka 2 700",
+    "Cirka 27 000",
+    "Cirka 2,7 miljoner"
+   ]
+  },
+  "fact": {
+   "en": "A 2013 count found 267,570 islands – possibly more than any other country. Only about 1,000 are permanently inhabited.",
+   "sv": "En räkning 2013 kom fram till 267 570 öar – kanske fler än i något annat land. Bara omkring 1 000 är bebodda året runt."
+  },
+  "num": {
+   "value": 267570,
+   "unit": "none"
+  }
+ },
+ {
+  "id": "se_oland_bridge",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "The Öland Bridge connects the island of Öland with which mainland city?",
+   "sv": "Ölandsbron förbinder Öland med vilken stad på fastlandet?"
+  },
+  "a": {
+   "en": [
+    "Kalmar",
+    "Karlskrona",
+    "Västervik",
+    "Oskarshamn"
+   ],
+   "sv": [
+    "Kalmar",
+    "Karlskrona",
+    "Västervik",
+    "Oskarshamn"
+   ]
+  },
+  "fact": {
+   "en": "Opened in 1972 and about {km:6} long, it was for decades Europe's longest bridge. Kalmar Castle guards the mainland end.",
+   "sv": "Bron öppnade 1972 och är cirka {km:6} lång – i decennier Europas längsta bro. Kalmar slott vaktar fastlandssidan."
+  },
+  "lat": 56.68,
+  "lon": 16.4
+ },
+ {
+  "id": "se_kalmar_union",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "SE",
+   "DK",
+   "NO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "The Kalmar Union of 1397 united Sweden with which other countries?",
+   "sv": "Kalmarunionen 1397 förenade Sverige med vilka andra länder?"
+  },
+  "a": {
+   "en": [
+    "Denmark and Norway",
+    "Finland and Russia",
+    "Germany and Poland",
+    "England and Scotland"
+   ],
+   "sv": [
+    "Danmark och Norge",
+    "Finland och Ryssland",
+    "Tyskland och Polen",
+    "England och Skottland"
+   ]
+  },
+  "fact": {
+   "en": "Queen Margaret ruled all three Nordic kingdoms. Sweden finally broke away when Gustav Vasa became king in 1523.",
+   "sv": "Drottning Margareta styrde alla tre nordiska rikena. Sverige bröt sig slutligen loss när Gustav Vasa blev kung 1523."
+  },
+  "lat": 56.66,
+  "lon": 16.36
+ },
+ {
+  "id": "se_swedish_finland",
+  "cat": "language",
+  "strict": false,
+  "countries": [
+   "SE",
+   "FI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Swedish is an official language in Sweden and in which other country?",
+   "sv": "Svenska är officiellt språk i Sverige och i vilket annat land?"
+  },
+  "a": {
+   "en": [
+    "Finland",
+    "Norway",
+    "Denmark",
+    "Estonia"
+   ],
+   "sv": [
+    "Finland",
+    "Norge",
+    "Danmark",
+    "Estland"
+   ]
+  },
+  "fact": {
+   "en": "Finland has two official languages, Finnish and Swedish. About 5 % of Finns have Swedish as their mother tongue.",
+   "sv": "Finland har två officiella språk, finska och svenska. Cirka 5 % av finländarna har svenska som modersmål."
+  }
+ },
+ {
+  "id": "se_aland",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "FI",
+   "AX"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "The Swedish-speaking Åland Islands belong to which country?",
+   "sv": "De svenskspråkiga Ålandsöarna tillhör vilket land?"
+  },
+  "a": {
+   "en": [
+    "Finland",
+    "Sweden",
+    "Denmark",
+    "Estonia"
+   ],
+   "sv": [
+    "Finland",
+    "Sverige",
+    "Danmark",
+    "Estland"
+   ]
+  },
+  "fact": {
+   "en": "Åland is an autonomous, demilitarised part of Finland. Its only official language is Swedish, and it has its own flag and stamps.",
+   "sv": "Åland är ett självstyrt och demilitariserat landskap i Finland. Det enda officiella språket är svenska, och Åland har egen flagga och egna frimärken."
+  },
+  "lat": 60.1,
+  "lon": 19.93
+ },
+ {
+  "id": "se_aland_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "FI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "What is the capital of the Åland Islands?",
+   "sv": "Vilken är Ålands huvudort?"
+  },
+  "a": {
+   "en": [
+    "Mariehamn",
+    "Visby",
+    "Tórshavn",
+    "Turku"
+   ],
+   "sv": [
+    "Mariehamn",
+    "Visby",
+    "Torshamn",
+    "Åbo"
+   ]
+  },
+  "fact": {
+   "en": "Mariehamn is named after Russian Empress Maria Alexandrovna – Åland was under Russian rule when the town was founded in 1861.",
+   "sv": "Mariehamn är uppkallad efter den ryska kejsarinnan Maria Aleksandrovna – Åland lydde under Ryssland när staden grundades 1861."
+  },
+  "lat": 60.1,
+  "lon": 19.93
+ },
+ {
+  "id": "se_further_north_hki",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "SE",
+   "FI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which capital lies further north: Stockholm or Helsinki?",
+   "sv": "Vilken huvudstad ligger nordligast: Stockholm eller Helsingfors?"
+  },
+  "a": {
+   "en": [
+    "Helsinki",
+    "Stockholm",
+    "They are exactly on the same latitude",
+    "Impossible to say"
+   ],
+   "sv": [
+    "Helsingfors",
+    "Stockholm",
+    "De ligger på exakt samma breddgrad",
+    "Omöjligt att säga"
+   ]
+  },
+  "fact": {
+   "en": "Helsinki is at about 60.2°N, Stockholm about 59.3°N – Helsinki is roughly {km:90} further north.",
+   "sv": "Helsingfors ligger på cirka 60,2°N, Stockholm på cirka 59,3°N – Helsingfors ligger ungefär {km:90} längre norrut."
+  },
+  "lat": 60.17,
+  "lon": 24.94
+ },
+ {
+  "id": "se_further_north_oslo",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "SE",
+   "NO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which capital lies further north: Oslo or Stockholm?",
+   "sv": "Vilken huvudstad ligger nordligast: Oslo eller Stockholm?"
+  },
+  "a": {
+   "en": [
+    "Oslo",
+    "Stockholm",
+    "Same latitude",
+    "Neither – both are on the Arctic Circle"
+   ],
+   "sv": [
+    "Oslo",
+    "Stockholm",
+    "Samma breddgrad",
+    "Ingen – båda ligger på polcirkeln"
+   ]
+  },
+  "fact": {
+   "en": "Oslo (about 59.9°N) is slightly north of Stockholm (59.3°N). Both are far south of the Arctic Circle at 66.6°N.",
+   "sv": "Oslo (cirka 59,9°N) ligger något norr om Stockholm (59,3°N). Båda ligger långt söder om polcirkeln på 66,6°N."
+  },
+  "lat": 59.91,
+  "lon": 10.75
+ },
+ {
+  "id": "se_turning_torso",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "In which city is the twisting skyscraper 'Turning Torso'?",
+   "sv": "I vilken stad står den vridna skyskrapan Turning Torso?"
+  },
+  "a": {
+   "en": [
+    "Malmö",
+    "Stockholm",
+    "Gothenburg",
+    "Copenhagen"
+   ],
+   "sv": [
+    "Malmö",
+    "Stockholm",
+    "Göteborg",
+    "Köpenhamn"
+   ]
+  },
+  "fact": {
+   "en": "Designed by Santiago Calatrava, the {m:190} tower twists 90 degrees from bottom to top – inspired by a sculpture of a twisting human body.",
+   "sv": "Turning Torso, ritad av Santiago Calatrava, är {m:190} hög och vrider sig 90 grader från botten till toppen – inspirerad av en skulptur av en vriden människokropp."
+  },
+  "lat": 55.61,
+  "lon": 12.98
+ },
+ {
+  "id": "se_globen",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Stockholm's Avicii Arena (formerly Globen) holds which world record?",
+   "sv": "Vilket världsrekord har Avicii Arena (tidigare Globen) i Stockholm?"
+  },
+  "a": {
+   "en": [
+    "Largest spherical building",
+    "Tallest wooden tower",
+    "Oldest ice rink",
+    "Longest escalator"
+   ],
+   "sv": [
+    "Största sfäriska byggnaden",
+    "Högsta trätornet",
+    "Äldsta isbanan",
+    "Längsta rulltrappan"
+   ]
+  },
+  "fact": {
+   "en": "Globen is the world's largest spherical building. It also anchors the 'Sweden Solar System' – the world's largest scale model of our solar system, where Globen is the Sun.",
+   "sv": "Globen är världens största sfäriska byggnad. Den är också solen i 'Sweden Solar System' – världens största skalmodell av solsystemet."
+  },
+  "lat": 59.29,
+  "lon": 18.08
+ },
+ {
+  "id": "se_lowest_point",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Where is Sweden's lowest point, a few metres below sea level?",
+   "sv": "Var ligger Sveriges lägsta punkt, några meter under havsytan?"
+  },
+  "a": {
+   "en": [
+    "Near Kristianstad",
+    "In Stockholm's old town",
+    "On Gotland",
+    "Near Haparanda"
+   ],
+   "sv": [
+    "Vid Kristianstad",
+    "I Gamla stan i Stockholm",
+    "På Gotland",
+    "Vid Haparanda"
+   ]
+  },
+  "fact": {
+   "en": "By Lake Hammarsjön near Kristianstad the ground is about {m:-2.4} – protected by dikes, a little Dutch corner of Skåne.",
+   "sv": "Vid Hammarsjön nära Kristianstad ligger marken cirka {m:-2.4} – skyddad av vallar, ett litet holländskt hörn av Skåne."
+  },
+  "lat": 56.0,
+  "lon": 14.16
+ },
+ {
+  "id": "se_siljan",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Lake Siljan in Dalarna lies in a ring-shaped structure created by what?",
+   "sv": "Siljan i Dalarna ligger i en ringformad struktur som skapades av vad?"
+  },
+  "a": {
+   "en": [
+    "A meteorite impact",
+    "A volcano",
+    "A glacier only",
+    "An earthquake"
+   ],
+   "sv": [
+    "Ett meteoritnedslag",
+    "En vulkan",
+    "Enbart en glaciär",
+    "En jordbävning"
+   ]
+  },
+  "fact": {
+   "en": "About 377 million years ago a large meteorite struck here, creating the Siljan Ring – the largest known impact structure in Europe.",
+   "sv": "För cirka 377 miljoner år sedan slog en stor meteorit ner här och skapade Siljansringen – Europas största kända nedslagskrater."
+  },
+  "lat": 60.9,
+  "lon": 14.8
+ },
+ {
+  "id": "se_njupeskar",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Which is Sweden's highest waterfall?",
+   "sv": "Vilket är Sveriges högsta vattenfall?"
+  },
+  "a": {
+   "en": [
+    "Njupeskär",
+    "Tännforsen",
+    "Hällingsåfallet",
+    "Storforsen"
+   ],
+   "sv": [
+    "Njupeskär",
+    "Tännforsen",
+    "Hällingsåfallet",
+    "Storforsen"
+   ]
+  },
+  "fact": {
+   "en": "Njupeskär in Fulufjället National Park has a total drop of about {m:125}. In winter it freezes into a giant ice sculpture popular with ice climbers.",
+   "sv": "Njupeskär i Fulufjällets nationalpark har en total fallhöjd på cirka {m:125}. På vintern fryser det till en jätteisskulptur som lockar isklättrare."
+  },
+  "lat": 61.63,
+  "lon": 12.64
+ },
+ {
+  "id": "se_gamla_stan",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the name of Stockholm's medieval old town?",
+   "sv": "Vad heter Stockholms medeltida stadskärna?"
+  },
+  "a": {
+   "en": [
+    "Gamla stan",
+    "Södermalm",
+    "Djurgården",
+    "Östermalm"
+   ],
+   "sv": [
+    "Gamla stan",
+    "Södermalm",
+    "Djurgården",
+    "Östermalm"
+   ]
+  },
+  "fact": {
+   "en": "Gamla stan has narrow cobbled lanes; the narrowest, Mårten Trotzigs gränd, is only about {m:0.9} wide.",
+   "sv": "Gamla stan har smala kullerstensgränder; den smalaste, Mårten Trotzigs gränd, är bara cirka {m:0.9} bred."
+  },
+  "lat": 59.325,
+  "lon": 18.07
+ },
+ {
+  "id": "se_metro_art",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Stockholm's metro is often called 'the world's longest...' what?",
+   "sv": "Stockholms tunnelbana kallas ofta 'världens längsta...' vad?"
+  },
+  "a": {
+   "en": [
+    "Art gallery",
+    "Bowling alley",
+    "Ice rink",
+    "Library"
+   ],
+   "sv": [
+    "Konstutställning",
+    "Bowlinghall",
+    "Isbana",
+    "Bibliotek"
+   ]
+  },
+  "fact": {
+   "en": "Over 90 of its 100 stations are decorated with art – some look like painted caves blasted straight out of the bedrock.",
+   "sv": "Över 90 av de 100 stationerna är utsmyckade med konst – vissa ser ut som målade grottor sprängda direkt ur berget."
+  },
+  "lat": 59.33,
+  "lon": 18.06
+ },
+ {
+  "id": "se_dagen_h",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "In which year did Sweden switch from driving on the left to driving on the right?",
+   "sv": "Vilket år gick Sverige över från vänstertrafik till högertrafik?"
+  },
+  "a": {
+   "en": [
+    "1967",
+    "1945",
+    "1980",
+    "1923"
+   ],
+   "sv": [
+    "1967",
+    "1945",
+    "1980",
+    "1923"
+   ]
+  },
+  "fact": {
+   "en": "On 'Dagen H', 3 September 1967, all traffic stopped at 04:50, moved to the other side and restarted at 05:00.",
+   "sv": "På Dagen H, den 3 september 1967, stannade all trafik kl. 04.50, bytte sida och startade igen kl. 05.00."
+  },
+  "num": {
+   "value": 1967,
+   "unit": "year"
+  }
+ },
+ {
+  "id": "se_eu_join",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "In which year did Sweden join the European Union?",
+   "sv": "Vilket år gick Sverige med i EU?"
+  },
+  "a": {
+   "en": [
+    "1995",
+    "1973",
+    "2004",
+    "1986"
+   ],
+   "sv": [
+    "1995",
+    "1973",
+    "2004",
+    "1986"
+   ]
+  },
+  "fact": {
+   "en": "Sweden, Finland and Austria all joined on 1 January 1995.",
+   "sv": "Sverige, Finland och Österrike gick alla med den 1 januari 1995."
+  },
+  "num": {
+   "value": 1995,
+   "unit": "year"
+  }
+ },
+ {
+  "id": "se_nato",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "In which year did Sweden become a member of NATO?",
+   "sv": "Vilket år blev Sverige medlem i Nato?"
+  },
+  "a": {
+   "en": [
+    "2024",
+    "1949",
+    "1995",
+    "2009"
+   ],
+   "sv": [
+    "2024",
+    "1949",
+    "1995",
+    "2009"
+   ]
+  },
+  "fact": {
+   "en": "Sweden joined on 7 March 2024 after more than 200 years of military non-alignment – a year after Finland.",
+   "sv": "Sverige gick med den 7 mars 2024 efter mer än 200 år av militär alliansfrihet – ett år efter Finland."
+  },
+  "num": {
+   "value": 2024,
+   "unit": "year"
+  }
+ },
+ {
+  "id": "se_pippi",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which author created Pippi Longstocking?",
+   "sv": "Vilken författare skapade Pippi Långstrump?"
+  },
+  "a": {
+   "en": [
+    "Astrid Lindgren",
+    "Selma Lagerlöf",
+    "Tove Jansson",
+    "Hans Christian Andersen"
+   ],
+   "sv": [
+    "Astrid Lindgren",
+    "Selma Lagerlöf",
+    "Tove Jansson",
+    "Hans Christian Andersen"
+   ]
+  },
+  "fact": {
+   "en": "Astrid Lindgren grew up in Vimmerby, Småland – where you can now visit the theme park Astrid Lindgren's World.",
+   "sv": "Astrid Lindgren växte upp i Vimmerby i Småland – där man i dag kan besöka Astrid Lindgrens Värld."
+  },
+  "lat": 57.67,
+  "lon": 15.86
+ },
+ {
+  "id": "se_nils",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "In Selma Lagerlöf's famous book, Nils Holgersson travels across Sweden on the back of what?",
+   "sv": "I Selma Lagerlöfs berömda bok reser Nils Holgersson över Sverige på ryggen av vad?"
+  },
+  "a": {
+   "en": [
+    "A goose",
+    "A moose",
+    "An eagle",
+    "A reindeer"
+   ],
+   "sv": [
+    "En gås",
+    "En älg",
+    "En örn",
+    "En ren"
+   ]
+  },
+  "fact": {
+   "en": "The book was written as a geography textbook for schoolchildren! Lagerlöf became the first woman to win the Nobel Prize in Literature, in 1909.",
+   "sv": "Boken skrevs som en geografibok för skolbarn! Lagerlöf blev 1909 den första kvinnan att få Nobelpriset i litteratur."
+  }
+ },
+ {
+  "id": "se_nobel_dynamite",
+  "cat": "science",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Alfred Nobel, who founded the Nobel Prizes, invented what?",
+   "sv": "Alfred Nobel, som instiftade Nobelpriset, uppfann vad?"
+  },
+  "a": {
+   "en": [
+    "Dynamite",
+    "The telephone",
+    "The light bulb",
+    "The steam engine"
+   ],
+   "sv": [
+    "Dynamiten",
+    "Telefonen",
+    "Glödlampan",
+    "Ångmaskinen"
+   ]
+  },
+  "fact": {
+   "en": "Nobel patented dynamite in 1867. He held over 350 patents and left most of his fortune to the prizes.",
+   "sv": "Nobel patenterade dynamiten 1867. Han hade över 350 patent och testamenterade större delen av sin förmögenhet till prisen."
+  }
+ },
+ {
+  "id": "se_seatbelt",
+  "cat": "science",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which life-saving invention did Volvo engineer Nils Bohlin create in 1959?",
+   "sv": "Vilken livräddande uppfinning skapade Volvoingenjören Nils Bohlin 1959?"
+  },
+  "a": {
+   "en": [
+    "The three-point seat belt",
+    "The airbag",
+    "ABS brakes",
+    "The traffic light"
+   ],
+   "sv": [
+    "Trepunktsbältet",
+    "Krockkudden",
+    "ABS-bromsar",
+    "Trafikljuset"
+   ]
+  },
+  "fact": {
+   "en": "Volvo left the patent open so every carmaker could use it for free – it has saved over a million lives.",
+   "sv": "Volvo lät patentet vara fritt så att alla biltillverkare kunde använda det – det har räddat över en miljon liv."
+  }
+ },
+ {
+  "id": "se_wrench",
+  "cat": "science",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which everyday tool is credited to Swedish inventor Johan Petter Johansson?",
+   "sv": "Vilket vardagsverktyg tillskrivs den svenske uppfinnaren Johan Petter Johansson?"
+  },
+  "a": {
+   "en": [
+    "The adjustable spanner",
+    "The hammer",
+    "The screwdriver",
+    "The saw"
+   ],
+   "sv": [
+    "Skiftnyckeln",
+    "Hammaren",
+    "Skruvmejseln",
+    "Sågen"
+   ]
+  },
+  "fact": {
+   "en": "In many languages the adjustable spanner is still called 'the Swedish key'.",
+   "sv": "På många språk kallas skiftnyckeln fortfarande 'den svenska nyckeln'."
+  }
+ },
+ {
+  "id": "se_tetrapak",
+  "cat": "science",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which packaging invention, now used for milk and juice worldwide, comes from Lund in Sweden?",
+   "sv": "Vilken förpackningsuppfinning, som i dag används för mjölk och juice över hela världen, kommer från Lund?"
+  },
+  "a": {
+   "en": [
+    "Tetra Pak",
+    "The aluminium can",
+    "Bubble wrap",
+    "The plastic bottle"
+   ],
+   "sv": [
+    "Tetra Pak",
+    "Aluminiumburken",
+    "Bubbelplasten",
+    "Plastflaskan"
+   ]
+  },
+  "fact": {
+   "en": "Ruben Rausing and Erik Wallenberg's first Tetra Pak was a tetrahedron – a pyramid-shaped carton – launched in the 1950s.",
+   "sv": "Ruben Rausings och Erik Wallenbergs första Tetra Pak var en tetraeder – en pyramidformad förpackning – som lanserades på 1950-talet."
+  },
+  "lat": 55.7,
+  "lon": 13.19
+ },
+ {
+  "id": "se_spotify",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "In which city was the music streaming service Spotify founded?",
+   "sv": "I vilken stad grundades musiktjänsten Spotify?"
+  },
+  "a": {
+   "en": [
+    "Stockholm",
+    "London",
+    "San Francisco",
+    "Berlin"
+   ],
+   "sv": [
+    "Stockholm",
+    "London",
+    "San Francisco",
+    "Berlin"
+   ]
+  },
+  "fact": {
+   "en": "Spotify was founded in Stockholm in 2006. Sweden has produced a surprising number of pop hits per inhabitant.",
+   "sv": "Spotify grundades i Stockholm 2006. Sverige har producerat förvånansvärt många pophits per invånare."
+  }
+ },
+ {
+  "id": "se_stadshuset",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "The Nobel banquet is held in the 'Blue Hall' of which Stockholm building?",
+   "sv": "Nobelfesten hålls i Blå hallen i vilken byggnad i Stockholm?"
+  },
+  "a": {
+   "en": [
+    "Stockholm City Hall",
+    "The Royal Palace",
+    "The Concert Hall",
+    "The Riksdag building"
+   ],
+   "sv": [
+    "Stadshuset",
+    "Kungliga slottet",
+    "Konserthuset",
+    "Riksdagshuset"
+   ]
+  },
+  "fact": {
+   "en": "Fun twist: the Blue Hall isn't blue! The architect liked the red brick so much that he skipped the blue paint, but the name stuck.",
+   "sv": "Kul detalj: Blå hallen är inte blå! Arkitekten gillade det röda teglet så mycket att han hoppade över den blå putsen, men namnet levde kvar."
+  },
+  "lat": 59.327,
+  "lon": 18.054
+ },
+ {
+  "id": "se_drottningholm",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which royal palace near Stockholm, a World Heritage Site, is the Swedish royal family's home?",
+   "sv": "Vilket kungligt slott nära Stockholm, som är världsarv, är kungafamiljens bostad?"
+  },
+  "a": {
+   "en": [
+    "Drottningholm Palace",
+    "Gripsholm Castle",
+    "Kalmar Castle",
+    "Solliden"
+   ],
+   "sv": [
+    "Drottningholms slott",
+    "Gripsholms slott",
+    "Kalmar slott",
+    "Solliden"
+   ]
+  },
+  "fact": {
+   "en": "Drottningholm on Lovön in Lake Mälaren even has an 18th-century theatre whose original stage machinery still works.",
+   "sv": "Drottningholm på Lovön i Mälaren har till och med en slottsteater från 1700-talet där den ursprungliga scenmaskinerin fortfarande fungerar."
+  },
+  "lat": 59.32,
+  "lon": 17.89
+ },
+ {
+  "id": "se_kungsleden",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Kungsleden, 'the King's Trail', is a long hiking path in Lappland. Roughly how long is it?",
+   "sv": "Kungsleden är en lång vandringsled i Lappland. Ungefär hur lång är den?"
+  },
+  "a": {
+   "en": [
+    "About {km:440}",
+    "About {km:40}",
+    "About {km:1500}",
+    "About {km:5000}"
+   ],
+   "sv": [
+    "Cirka {km:440}",
+    "Cirka {km:40}",
+    "Cirka {km:1500}",
+    "Cirka {km:5000}"
+   ]
+  },
+  "fact": {
+   "en": "It runs about {km:440} between Abisko and Hemavan, passing close to Kebnekaise. Some lakes are crossed by rowing boat!",
+   "sv": "Den går cirka {km:440} mellan Abisko och Hemavan och passerar nära Kebnekaise. Vissa sjöar korsas med roddbåt!"
+  },
+  "lat": 68.35,
+  "lon": 18.8,
+  "num": {
+   "value": 440,
+   "unit": "km"
+  }
+ },
+ {
+  "id": "se_abisko",
+  "cat": "climate",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Abisko in northern Sweden is famous for being one of the best places to see what?",
+   "sv": "Abisko i norra Sverige är känt som en av de bästa platserna för att se vad?"
+  },
+  "a": {
+   "en": [
+    "The northern lights",
+    "Coral reefs",
+    "Volcanic eruptions",
+    "Sandstorms"
+   ],
+   "sv": [
+    "Norrsken",
+    "Korallrev",
+    "Vulkanutbrott",
+    "Sandstormar"
+   ]
+  },
+  "fact": {
+   "en": "A local 'rain shadow' gives Abisko unusually clear skies – the so-called 'blue hole' – perfect for aurora watching.",
+   "sv": "En lokal regnskugga ger Abisko ovanligt klar himmel – det så kallade 'blå hålet' – perfekt för norrskensskådning."
+  },
+  "lat": 68.35,
+  "lon": 18.83
+ },
+ {
+  "id": "se_arctic_circle",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Which Swedish town lies just north of the Arctic Circle and hosts a famous winter market?",
+   "sv": "Vilken svensk ort ligger strax norr om polcirkeln och har en berömd vintermarknad?"
+  },
+  "a": {
+   "en": [
+    "Jokkmokk",
+    "Luleå",
+    "Östersund",
+    "Sundsvall"
+   ],
+   "sv": [
+    "Jokkmokk",
+    "Luleå",
+    "Östersund",
+    "Sundsvall"
+   ]
+  },
+  "fact": {
+   "en": "Jokkmokk's Sami winter market has been held every February for over 400 years.",
+   "sv": "Jokkmokks marknad har hållits varje februari i över 400 år."
+  },
+  "lat": 66.6,
+  "lon": 19.82
+ },
+ {
+  "id": "se_jonkoping",
+  "cat": "cities",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which city lies at the southern tip of Lake Vättern?",
+   "sv": "Vilken stad ligger vid Vätterns sydspets?"
+  },
+  "a": {
+   "en": [
+    "Jönköping",
+    "Linköping",
+    "Karlstad",
+    "Örebro"
+   ],
+   "sv": [
+    "Jönköping",
+    "Linköping",
+    "Karlstad",
+    "Örebro"
+   ]
+  },
+  "fact": {
+   "en": "Jönköping is also the birthplace of the safety match – the town's match factory once supplied the whole world.",
+   "sv": "Jönköping är också tändsticksstaden – fabriken där försåg en gång hela världen med säkerhetständstickor."
+  },
+  "lat": 57.78,
+  "lon": 14.16
+ },
+ {
+  "id": "se_karlstad",
+  "cat": "cities",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which city lies on the northern shore of Lake Vänern, in Värmland?",
+   "sv": "Vilken stad ligger vid Vänerns norra strand, i Värmland?"
+  },
+  "a": {
+   "en": [
+    "Karlstad",
+    "Lidköping",
+    "Vänersborg",
+    "Mariestad"
+   ],
+   "sv": [
+    "Karlstad",
+    "Lidköping",
+    "Vänersborg",
+    "Mariestad"
+   ]
+  },
+  "fact": {
+   "en": "Karlstad calls itself the 'Sunshine City' – its mascot is a smiling sun called 'Sola i Karlstad'.",
+   "sv": "Karlstad kallar sig solstaden – symbolen är den leende 'Sola i Karlstad'."
+  },
+  "lat": 59.38,
+  "lon": 13.5
+ },
+ {
+  "id": "se_malmo_landskap",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "In which Swedish province (landskap) is Malmö?",
+   "sv": "I vilket landskap ligger Malmö?"
+  },
+  "a": {
+   "en": [
+    "Skåne",
+    "Småland",
+    "Halland",
+    "Blekinge"
+   ],
+   "sv": [
+    "Skåne",
+    "Småland",
+    "Halland",
+    "Blekinge"
+   ]
+  },
+  "fact": {
+   "en": "Skåne is Sweden's southernmost province – flat, fertile and famous for its castles, cabbage fields and its very own dialect.",
+   "sv": "Skåne är Sveriges sydligaste landskap – platt, bördigt och känt för sina slott, sina fält och sin egen dialekt."
+  },
+  "lat": 55.6,
+  "lon": 13.0
+ },
+ {
+  "id": "se_kiruna_landskap",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "In which province (landskap) is Kiruna?",
+   "sv": "I vilket landskap ligger Kiruna?"
+  },
+  "a": {
+   "en": [
+    "Lappland",
+    "Norrbotten",
+    "Jämtland",
+    "Härjedalen"
+   ],
+   "sv": [
+    "Lappland",
+    "Norrbotten",
+    "Jämtland",
+    "Härjedalen"
+   ]
+  },
+  "fact": {
+   "en": "Kiruna is in Lappland (the county is Norrbotten). It's Sweden's northernmost town.",
+   "sv": "Kiruna ligger i Lappland (länet heter Norrbotten). Det är Sveriges nordligaste stad."
+  },
+  "lat": 67.85,
+  "lon": 20.22
+ },
+ {
+  "id": "se_luleå_datacenter",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Why have big tech companies built huge data centres near Luleå?",
+   "sv": "Varför har stora teknikföretag byggt enorma datacenter nära Luleå?"
+  },
+  "a": {
+   "en": [
+    "Cold air and cheap hydropower",
+    "Because of volcanoes",
+    "Because it's the EU capital",
+    "Because of oil fields"
+   ],
+   "sv": [
+    "Kall luft och billig vattenkraft",
+    "På grund av vulkaner",
+    "För att det är EU:s huvudstad",
+    "På grund av oljefält"
+   ]
+  },
+  "fact": {
+   "en": "Cold air cools the servers for free, and the Lule River provides plenty of renewable hydroelectric power.",
+   "sv": "Den kalla luften kyler servrarna gratis och Luleälven ger gott om förnybar vattenkraft."
+  },
+  "lat": 65.58,
+  "lon": 22.15
+ },
+ {
+  "id": "se_gotland_ferry",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "From which port south of Stockholm do most ferries to Visby depart?",
+   "sv": "Från vilken hamn söder om Stockholm avgår de flesta färjor till Visby?"
+  },
+  "a": {
+   "en": [
+    "Nynäshamn",
+    "Norrtälje",
+    "Kapellskär",
+    "Trelleborg"
+   ],
+   "sv": [
+    "Nynäshamn",
+    "Norrtälje",
+    "Kapellskär",
+    "Trelleborg"
+   ]
+  },
+  "fact": {
+   "en": "Ferries also leave from Oskarshamn. The crossing from Nynäshamn takes about three hours.",
+   "sv": "Färjor går även från Oskarshamn. Överfarten från Nynäshamn tar cirka tre timmar."
+  },
+  "lat": 58.9,
+  "lon": 17.95
+ },
+ {
+  "id": "se_linnaeus",
+  "cat": "science",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Carl Linnaeus from Sweden is famous for what?",
+   "sv": "Carl von Linné är känd för vad?"
+  },
+  "a": {
+   "en": [
+    "Giving plants and animals scientific names",
+    "Discovering America",
+    "Inventing the telescope",
+    "Mapping the Moon"
+   ],
+   "sv": [
+    "Att ge växter och djur vetenskapliga namn",
+    "Att upptäcka Amerika",
+    "Att uppfinna teleskopet",
+    "Att kartlägga månen"
+   ]
+  },
+  "fact": {
+   "en": "Linnaeus created the two-part naming system – that's why we are 'Homo sapiens'. He named about 12,000 species.",
+   "sv": "Linné skapade det tvådelade namnsystemet – därför heter vi 'Homo sapiens'. Han namngav omkring 12 000 arter."
+  },
+  "lat": 59.86,
+  "lon": 17.63
+ },
+ {
+  "id": "se_king",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Who has been King of Sweden since 1973?",
+   "sv": "Vem har varit Sveriges kung sedan 1973?"
+  },
+  "a": {
+   "en": [
+    "Carl XVI Gustaf",
+    "Gustav V",
+    "Oscar II",
+    "Harald V"
+   ],
+   "sv": [
+    "Carl XVI Gustaf",
+    "Gustav V",
+    "Oscar II",
+    "Harald V"
+   ]
+  },
+  "fact": {
+   "en": "Carl XVI Gustaf is the longest-reigning monarch in Swedish history. Harald V is Norway's king.",
+   "sv": "Carl XVI Gustaf är den monark som regerat längst i Sveriges historia. Harald V är Norges kung."
+  }
+ },
+ {
+  "id": "se_fika",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is a Swedish 'fika'?",
+   "sv": "Vad är en svensk fika?"
+  },
+  "a": {
+   "en": [
+    "A coffee break with something sweet",
+    "A wooden boat",
+    "A winter coat",
+    "A folk dance"
+   ],
+   "sv": [
+    "En kaffepaus med något sött",
+    "En träbåt",
+    "En vinterjacka",
+    "En folkdans"
+   ]
+  },
+  "fact": {
+   "en": "Fika is almost sacred – many workplaces have fixed fika times. It can be both a noun and a verb: 'Ska vi fika?'",
+   "sv": "Fikat är nästan heligt – många arbetsplatser har fasta fikatider. Ordet är både substantiv och verb: 'Ska vi fika?'"
+  }
+ },
+ {
+  "id": "se_klaralven",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Sweden's longest river system flows through Lake Vänern and reaches the sea at Gothenburg. What is it called?",
+   "sv": "Sveriges längsta vattendrag rinner genom Vänern och mynnar vid Göteborg. Vad heter det?"
+  },
+  "a": {
+   "en": [
+    "Klarälven–Göta älv",
+    "Dalälven",
+    "Torne älv",
+    "Ume älv"
+   ],
+   "sv": [
+    "Klarälven–Göta älv",
+    "Dalälven",
+    "Torne älv",
+    "Ume älv"
+   ]
+  },
+  "fact": {
+   "en": "Starting in Norway, the Klarälven–Göta älv system is about {km:720} long. Göta älv also powers the Trollhättan falls and locks.",
+   "sv": "Klarälven–Göta älv börjar i Norge och är cirka {km:720} lång. Göta älv driver även fallen och slussarna i Trollhättan."
+  },
+  "lat": 57.7,
+  "lon": 11.95
+ },
+ {
+  "id": "se_bothnian_bay",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "SE",
+   "FI"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "What is the northernmost part of the Baltic Sea called?",
+   "sv": "Vad heter Östersjöns nordligaste del?"
+  },
+  "a": {
+   "en": [
+    "The Bothnian Bay",
+    "The Gulf of Finland",
+    "The Gulf of Riga",
+    "Kattegat"
+   ],
+   "sv": [
+    "Bottenviken",
+    "Finska viken",
+    "Rigabukten",
+    "Kattegatt"
+   ]
+  },
+  "fact": {
+   "en": "The Bothnian Bay is so low in salt that it freezes over most winters – some years you could, in theory, walk from Luleå to Finland.",
+   "sv": "Bottenviken är så sötvattenrik att den fryser de flesta vintrar – vissa år skulle man i teorin kunna gå från Luleå till Finland."
+  },
+  "lat": 65.0,
+  "lon": 23.0
+ },
+ {
+  "id": "baltic_brackish",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "SE",
+   "FI",
+   "DK",
+   "EE",
+   "LV",
+   "LT",
+   "PL",
+   "DE",
+   "RU"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic",
+   "Baltics"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Why can freshwater fish like pike live in the Baltic Sea?",
+   "sv": "Varför kan sötvattensfiskar som gädda leva i Östersjön?"
+  },
+  "a": {
+   "en": [
+    "Its water is brackish – only slightly salty",
+    "It has no salt at all",
+    "It is connected to the Black Sea",
+    "It is heated by volcanoes"
+   ],
+   "sv": [
+    "Vattnet är bräckt – bara lite salt",
+    "Det finns inget salt alls",
+    "Det har förbindelse med Svarta havet",
+    "Det värms av vulkaner"
+   ]
+  },
+  "fact": {
+   "en": "Hundreds of rivers pour fresh water into the Baltic, and only a narrow gap through Öresund and the Belts lets in salty North Sea water.",
+   "sv": "Hundratals älvar häller sötvatten i Östersjön och bara smala sund – Öresund och Bälten – släpper in salt vatten från Nordsjön."
+  },
+  "lat": 58.0,
+  "lon": 20.0
+ },
+ {
+  "id": "se_gotland_rus",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Which small native horse breed has lived wild in the forests of Gotland since ancient times?",
+   "sv": "Vilken liten inhemsk hästras har levt vilt i Gotlands skogar sedan urminnes tider?"
+  },
+  "a": {
+   "en": [
+    "Gotland russ",
+    "Fjord horse",
+    "Shetland pony",
+    "Icelandic horse"
+   ],
+   "sv": [
+    "Gotlandsruss",
+    "Fjordhäst",
+    "Shetlandsponny",
+    "Islandshäst"
+   ]
+  },
+  "fact": {
+   "en": "The 'russ' is one of Sweden's oldest breeds. A semi-wild herd still roams Lojsta moor in summer.",
+   "sv": "Gotlandsrussen är en av Sveriges äldsta raser. En halvvild flock strövar fortfarande på Lojsta hed om sommaren."
+  },
+  "lat": 57.33,
+  "lon": 18.5
+ },
+ {
+  "id": "se_fjallen_animal",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "SE",
+   "NO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which small rodent in the Scandinavian mountains is famous (wrongly) for 'mass suicide'?",
+   "sv": "Vilken liten gnagare i fjällen är (felaktigt) känd för 'massjälvmord'?"
+  },
+  "a": {
+   "en": [
+    "The Norway lemming",
+    "The red squirrel",
+    "The beaver",
+    "The hedgehog"
+   ],
+   "sv": [
+    "Fjällämmeln",
+    "Ekorren",
+    "Bävern",
+    "Igelkotten"
+   ]
+  },
+  "fact": {
+   "en": "Lemming numbers boom every few years and they migrate in large numbers – but the cliff-jumping myth was largely spread by a staged 1958 nature film.",
+   "sv": "Lämmelstammen exploderar vart tredje–fjärde år och djuren vandrar i stora mängder – men myten om klippsprång spreds till stor del av en arrangerad naturfilm från 1958."
+  }
+ },
+ {
+  "id": "se_moose",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "SE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which large animal, the 'king of the forest', is common in Sweden and appears on many road signs?",
+   "sv": "Vilket stort djur, 'skogens konung', är vanligt i Sverige och syns på många vägskyltar?"
+  },
+  "a": {
+   "en": [
+    "The moose",
+    "The bison",
+    "The camel",
+    "The giraffe"
+   ],
+   "sv": [
+    "Älgen",
+    "Bisonoxen",
+    "Kamelen",
+    "Giraffen"
+   ]
+  },
+  "fact": {
+   "en": "Sweden has hundreds of thousands of moose. Tourists love the yellow moose warning signs so much that some get stolen as souvenirs.",
+   "sv": "Sverige har hundratusentals älgar. Turister älskar de gula älgvarningsskyltarna så mycket att en del blir stulna som souvenirer."
+  }
+ },
+ {
+  "id": "no_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "NO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the capital of Norway?",
+   "sv": "Vilken är Norges huvudstad?"
+  },
+  "a": {
+   "en": [
+    "Oslo",
+    "Bergen",
+    "Trondheim",
+    "Stavanger"
+   ],
+   "sv": [
+    "Oslo",
+    "Bergen",
+    "Trondheim",
+    "Stavanger"
+   ]
+  },
+  "fact": {
+   "en": "Oslo sits at the end of the Oslofjord. Until 1925 it was called Kristiania.",
+   "sv": "Oslo ligger innerst i Oslofjorden. Fram till 1925 hette staden Kristiania."
+  },
+  "lat": 59.91,
+  "lon": 10.75
+ },
+ {
+  "id": "no_kristiania",
+  "cat": "history",
+  "strict": true,
+  "countries": [
+   "NO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "What was Oslo called until 1925?",
+   "sv": "Vad hette Oslo fram till 1925?"
+  },
+  "a": {
+   "en": [
+    "Kristiania",
+    "Nidaros",
+    "Bjørgvin",
+    "Kongsberg"
+   ],
+   "sv": [
+    "Kristiania",
+    "Nidaros",
+    "Bjørgvin",
+    "Kongsberg"
+   ]
+  },
+  "fact": {
+   "en": "Named after King Christian IV, who rebuilt the city after a fire in 1624. Nidaros is the old name of Trondheim.",
+   "sv": "Uppkallad efter kung Kristian IV som byggde upp staden igen efter en brand 1624. Nidaros är Trondheims gamla namn."
+  },
+  "lat": 59.91,
+  "lon": 10.75
+ },
+ {
+  "id": "no_sognefjord",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "NO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is the longest fjord in Norway?",
+   "sv": "Vilken är Norges längsta fjord?"
+  },
+  "a": {
+   "en": [
+    "Sognefjord",
+    "Geirangerfjord",
+    "Oslofjord",
+    "Hardangerfjord"
+   ],
+   "sv": [
+    "Sognefjorden",
+    "Geirangerfjorden",
+    "Oslofjorden",
+    "Hardangerfjorden"
+   ]
+  },
+  "fact": {
+   "en": "Sognefjord stretches about {km:205} inland and is over {m:1300} deep in places – deeper than many seas.",
+   "sv": "Sognefjorden sträcker sig cirka {km:205} in i landet och är på sina ställen över {m:1300} djup – djupare än många hav."
+  },
+  "lat": 61.1,
+  "lon": 6.5
+ },
+ {
+  "id": "no_galdhopiggen",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "NO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "What is the highest mountain in Norway (and in Northern Europe)?",
+   "sv": "Vilket är Norges (och Nordeuropas) högsta berg?"
+  },
+  "a": {
+   "en": [
+    "Galdhøpiggen",
+    "Kebnekaise",
+    "Snøhetta",
+    "Preikestolen"
+   ],
+   "sv": [
+    "Galdhøpiggen",
+    "Kebnekaise",
+    "Snøhetta",
+    "Preikestolen"
+   ]
+  },
+  "fact": {
+   "en": "Galdhøpiggen in Jotunheimen – 'home of the giants' – is about {m:2469} high.",
+   "sv": "Galdhøpiggen i Jotunheimen – 'jättarnas hem' – är cirka {m:2469} högt."
+  },
+  "lat": 61.64,
+  "lon": 8.31
+ },
+ {
+  "id": "no_nordkapp",
+  "cat": "maps",
+  "strict": true,
+  "countries": [
+   "NO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which Norwegian cliff is often called the northernmost point of mainland Europe?",
+   "sv": "Vilken norsk klippa kallas ofta det europeiska fastlandets nordligaste punkt?"
+  },
+  "a": {
+   "en": [
+    "Nordkapp (North Cape)",
+    "Lindesnes",
+    "Preikestolen",
+    "Trolltunga"
+   ],
+   "sv": [
+    "Nordkapp",
+    "Lindesnes",
+    "Preikestolen",
+    "Trolltunga"
+   ]
+  },
+  "fact": {
+   "en": "Sneaky secret: Nordkapp is on an island, and the nearby Knivskjellodden actually reaches a little further north. Tourists still love the globe statue.",
+   "sv": "Hemlighet: Nordkapp ligger på en ö och närbelägna Knivskjellodden når faktiskt lite längre norrut. Turisterna älskar ändå globen på klippan."
+  },
+  "lat": 71.17,
+  "lon": 25.78
+ },
+ {
+  "id": "no_not_eu",
+  "cat": "borders",
+  "strict": true,
+  "countries": [
+   "NO",
+   "SE",
+   "FI",
+   "DK"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic",
+   "EU"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which of these Nordic countries is NOT a member of the EU?",
+   "sv": "Vilket av dessa nordiska länder är INTE medlem i EU?"
+  },
+  "a": {
+   "en": [
+    "Norway",
+    "Sweden",
+    "Finland",
+    "Denmark"
+   ],
+   "sv": [
+    "Norge",
+    "Sverige",
+    "Finland",
+    "Danmark"
+   ]
+  },
+  "fact": {
+   "en": "Norwegians voted no to membership twice, in 1972 and 1994. Iceland is not in the EU either.",
+   "sv": "Norrmännen röstade nej till medlemskap två gånger, 1972 och 1994. Island är inte heller med i EU."
+  }
+ },
+ {
+  "id": "no_neighbour",
+  "cat": "borders",
+  "strict": true,
+  "countries": [
+   "NO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which country does NOT share a land border with Norway?",
+   "sv": "Vilket land har INTE landgräns mot Norge?"
+  },
+  "a": {
+   "en": [
+    "Denmark",
+    "Sweden",
+    "Finland",
+    "Russia"
+   ],
+   "sv": [
+    "Danmark",
+    "Sverige",
+    "Finland",
+    "Ryssland"
+   ]
+  },
+  "fact": {
+   "en": "Norway borders Sweden, Finland and Russia (in the far north near Kirkenes). Denmark is across the Skagerrak.",
+   "sv": "Norge gränsar till Sverige, Finland och Ryssland (längst i norr vid Kirkenes). Danmark ligger på andra sidan Skagerrak."
+  }
+ },
+ {
+  "id": "no_svalbard_bears",
+  "cat": "animals",
+  "strict": true,
+  "countries": [
+   "NO",
+   "SJ"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic",
+   "Arctic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "On the Norwegian Arctic archipelago Svalbard, which animal is said to roughly match humans in number?",
+   "sv": "På den norska ögruppen Svalbard sägs vilket djur ungefär motsvara människorna i antal?"
+  },
+  "a": {
+   "en": [
+    "Polar bears",
+    "Penguins",
+    "Camels",
+    "Kangaroos"
+   ],
+   "sv": [
+    "Isbjörnar",
+    "Pingviner",
+    "Kameler",
+    "Kängurur"
+   ]
+  },
+  "fact": {
+   "en": "Svalbard has a few thousand people and a few thousand polar bears – so people outside town must carry protection. And no, there are no penguins in the Arctic!",
+   "sv": "Svalbard har några tusen invånare och några tusen isbjörnar – så den som lämnar orten måste ha skydd. Och nej, det finns inga pingviner i Arktis!"
+  },
+  "lat": 78.22,
+  "lon": 15.65
+ },
+ {
+  "id": "no_seed_vault",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "NO",
+   "SJ"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic",
+   "Arctic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "What is stored in the Global Seed Vault near Longyearbyen on Svalbard?",
+   "sv": "Vad förvaras i det globala fröbanken vid Longyearbyen på Svalbard?"
+  },
+  "a": {
+   "en": [
+    "Seeds of the world's crops",
+    "Gold reserves",
+    "Frozen mammoths",
+    "Old Viking ships"
+   ],
+   "sv": [
+    "Frön från världens grödor",
+    "Guldreserver",
+    "Frysta mammutar",
+    "Gamla vikingaskepp"
+   ]
+  },
+  "fact": {
+   "en": "More than a million seed samples are kept in permafrost as a backup for humanity – a 'doomsday vault' for plants.",
+   "sv": "Över en miljon fröprover förvaras i permafrosten som reserv för mänskligheten – ett 'domedagsvalv' för växter."
+  },
+  "lat": 78.24,
+  "lon": 15.49
+ },
+ {
+  "id": "no_svalbard_burial",
+  "cat": "oddities",
+  "strict": true,
+  "countries": [
+   "NO",
+   "SJ"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic",
+   "Arctic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Why have burials been banned for decades in Longyearbyen on Svalbard?",
+   "sv": "Varför har begravningar varit förbjudna i årtionden i Longyearbyen på Svalbard?"
+  },
+  "a": {
+   "en": [
+    "Bodies do not decompose in the permafrost",
+    "The ground is too sandy",
+    "There is no priest",
+    "Polar bears dig them up"
+   ],
+   "sv": [
+    "Kroppar bryts inte ned i permafrosten",
+    "Marken är för sandig",
+    "Det finns ingen präst",
+    "Isbjörnar gräver upp dem"
+   ]
+  },
+  "fact": {
+   "en": "Scientists even found traces of the 1918 flu virus in bodies buried there. Seriously ill people are usually flown to mainland Norway.",
+   "sv": "Forskare har till och med hittat spår av spanska sjukan från 1918 i kroppar begravda där. Svårt sjuka flygs i regel till fastlandet."
+  },
+  "lat": 78.22,
+  "lon": 15.65
+ },
+ {
+  "id": "no_bergen",
+  "cat": "cities",
+  "strict": true,
+  "countries": [
+   "NO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which Norwegian city, known for its colourful wharf Bryggen, is also famous for rain?",
+   "sv": "Vilken norsk stad, känd för den färgglada kajen Bryggen, är också känd för regn?"
+  },
+  "a": {
+   "en": [
+    "Bergen",
+    "Oslo",
+    "Tromsø",
+    "Kristiansand"
+   ],
+   "sv": [
+    "Bergen",
+    "Oslo",
+    "Tromsø",
+    "Kristiansand"
+   ]
+  },
+  "fact": {
+   "en": "Bergen gets rain on more than 200 days a year. Locals joke that children are born with umbrellas.",
+   "sv": "Bergen har regn mer än 200 dagar om året. Lokalbefolkningen skämtar om att barnen föds med paraply."
+  },
+  "lat": 60.39,
+  "lon": 5.32
+ },
+ {
+  "id": "no_preikestolen",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "NO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "Preikestolen (Pulpit Rock), a flat cliff {m:604} above a fjord, is near which city?",
+   "sv": "Preikestolen, en platt klippa {m:604} ovanför en fjord, ligger nära vilken stad?"
+  },
+  "a": {
+   "en": [
+    "Stavanger",
+    "Bergen",
+    "Trondheim",
+    "Tromsø"
+   ],
+   "sv": [
+    "Stavanger",
+    "Bergen",
+    "Trondheim",
+    "Tromsø"
+   ]
+  },
+  "fact": {
+   "en": "Preikestolen towers over the Lysefjord and is reached by a hike of a few hours from near Stavanger.",
+   "sv": "Preikestolen tornar upp sig över Lysefjorden och nås via en några timmar lång vandring nära Stavanger."
+  },
+  "lat": 58.99,
+  "lon": 6.19
+ },
+ {
+  "id": "no_winter_olympics",
+  "cat": "sport",
+  "strict": false,
+  "countries": [
+   "NO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which country has won the most medals in Winter Olympic history?",
+   "sv": "Vilket land har vunnit flest medaljer i olympiska vinterspelens historia?"
+  },
+  "a": {
+   "en": [
+    "Norway",
+    "USA",
+    "Russia",
+    "Canada"
+   ],
+   "sv": [
+    "Norge",
+    "USA",
+    "Ryssland",
+    "Kanada"
+   ]
+  },
+  "fact": {
+   "en": "Norway, with about 5.5 million people, tops the all-time table – 'born with skis on their feet' is a national saying.",
+   "sv": "Norge, med cirka 5,5 miljoner invånare, toppar maratontabellen – 'född med skidor på benen' säger man där."
+  }
+ },
+ {
+  "id": "no_amundsen",
+  "cat": "history",
+  "strict": false,
+  "countries": [
+   "NO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Which Norwegian explorer led the first expedition to reach the South Pole, in 1911?",
+   "sv": "Vilken norsk upptäcktsresande ledde den första expeditionen som nådde sydpolen, 1911?"
+  },
+  "a": {
+   "en": [
+    "Roald Amundsen",
+    "Fridtjof Nansen",
+    "Thor Heyerdahl",
+    "Leif Erikson"
+   ],
+   "sv": [
+    "Roald Amundsen",
+    "Fridtjof Nansen",
+    "Thor Heyerdahl",
+    "Leif Eriksson"
+   ]
+  },
+  "fact": {
+   "en": "Amundsen arrived on 14 December 1911, about five weeks before Britain's Robert Scott. Dogs and skis made the difference.",
+   "sv": "Amundsen kom fram den 14 december 1911, ungefär fem veckor före britten Robert Scott. Hundar och skidor gjorde skillnaden."
+  },
+  "lat": -90,
+  "lon": 0
+ },
+ {
+  "id": "no_bouvet",
+  "cat": "oddities",
+  "strict": true,
+  "countries": [
+   "NO"
+  ],
+  "continents": [
+   "Antarctica"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 6,
+  "q": {
+   "en": "Which uninhabited Norwegian island in the South Atlantic is often called the most remote island on Earth?",
+   "sv": "Vilken obebodd norsk ö i Sydatlanten kallas ofta världens mest avlägsna ö?"
+  },
+  "a": {
+   "en": [
+    "Bouvet Island",
+    "Jan Mayen",
+    "Tristan da Cunha",
+    "Peter I Island"
+   ],
+   "sv": [
+    "Bouvetön",
+    "Jan Mayen",
+    "Tristan da Cunha",
+    "Peter I:s ö"
+   ]
+  },
+  "fact": {
+   "en": "The nearest land, Antarctica, is about {km:1700} away. Bouvet is almost completely covered by a glacier.",
+   "sv": "Närmaste land, Antarktis, ligger cirka {km:1700} bort. Bouvetön är nästan helt täckt av en glaciär."
+  },
+  "lat": -54.42,
+  "lon": 3.36
+ },
+ {
+  "id": "no_hurtigruten",
+  "cat": "infrastructure",
+  "strict": true,
+  "countries": [
+   "NO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "The Norwegian coastal ship route Hurtigruten classically runs between Bergen and which northern town?",
+   "sv": "Den norska kustlinjen Hurtigruten går klassiskt mellan Bergen och vilken nordlig ort?"
+  },
+  "a": {
+   "en": [
+    "Kirkenes",
+    "Tromsø",
+    "Narvik",
+    "Hammerfest"
+   ],
+   "sv": [
+    "Kirkenes",
+    "Tromsø",
+    "Narvik",
+    "Hammerfest"
+   ]
+  },
+  "fact": {
+   "en": "The round trip takes about 12 days and calls at around 34 ports – once the lifeline of coastal Norway.",
+   "sv": "Rundturen tar cirka 12 dygn och anlöper ett trettiotal hamnar – en gång livsnerven för kustnorge."
+  },
+  "lat": 69.73,
+  "lon": 30.05
+ },
+ {
+  "id": "no_laerdal",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "NO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "The world's longest road tunnel, the Lærdal Tunnel, is in which country?",
+   "sv": "I vilket land ligger världens längsta vägtunnel, Lærdalstunneln?"
+  },
+  "a": {
+   "en": [
+    "Norway",
+    "Switzerland",
+    "Japan",
+    "Austria"
+   ],
+   "sv": [
+    "Norge",
+    "Schweiz",
+    "Japan",
+    "Österrike"
+   ]
+  },
+  "fact": {
+   "en": "It's about {km:24.5} long. To keep drivers awake it has three big caves lit in blue and yellow, like a sunrise.",
+   "sv": "Den är cirka {km:24.5} lång. För att hålla förarna vakna har den tre stora grottor upplysta i blått och gult, som en soluppgång."
+  },
+  "lat": 61.07,
+  "lon": 7.5
+ },
+ {
+  "id": "no_atlantic_road",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "NO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "The famous 'Atlantic Ocean Road' with its curving bridges is in which country?",
+   "sv": "I vilket land ligger den berömda Atlanterhavsvegen med sina svängda broar?"
+  },
+  "a": {
+   "en": [
+    "Norway",
+    "Ireland",
+    "Iceland",
+    "Portugal"
+   ],
+   "sv": [
+    "Norge",
+    "Irland",
+    "Island",
+    "Portugal"
+   ]
+  },
+  "fact": {
+   "en": "The road hops over small islands for about {km:8}. Its Storseisundet bridge looks like it ends in mid-air from some angles.",
+   "sv": "Vägen hoppar mellan småöar i cirka {km:8}. Storseisundetbron ser från vissa vinklar ut att sluta i tomma luften."
+  },
+  "lat": 63.02,
+  "lon": 7.35
+ },
+ {
+  "id": "no_brunost",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "NO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Norwegian 'brunost' is a sweet, caramel-coloured what?",
+   "sv": "Norsk 'brunost' är en söt, karamellfärgad vad?"
+  },
+  "a": {
+   "en": [
+    "Cheese",
+    "Bread",
+    "Fish",
+    "Beer"
+   ],
+   "sv": [
+    "Ost",
+    "Bröd",
+    "Fisk",
+    "Öl"
+   ]
+  },
+  "fact": {
+   "en": "Brown cheese is made by boiling whey until the sugars caramelise. Norwegians slice it with a 'ostehøvel' – a cheese slicer, itself a Norwegian invention.",
+   "sv": "Brunost görs genom att vassle kokas tills sockret karamelliseras. Den skivas med osthyvel – som för övrigt är en norsk uppfinning."
+  }
+ },
+ {
+  "id": "no_salmon",
+  "cat": "food",
+  "strict": false,
+  "countries": [
+   "NO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Norway is the world's largest producer of which farmed fish?",
+   "sv": "Norge är världens största producent av vilken odlad fisk?"
+  },
+  "a": {
+   "en": [
+    "Atlantic salmon",
+    "Tuna",
+    "Carp",
+    "Tilapia"
+   ],
+   "sv": [
+    "Atlantlax",
+    "Tonfisk",
+    "Karp",
+    "Tilapia"
+   ]
+  },
+  "fact": {
+   "en": "Norway produces more than half of the world's farmed Atlantic salmon, raised in pens along its sheltered fjords.",
+   "sv": "Norge producerar mer än hälften av världens odlade atlantlax, uppfödd i kassar i de skyddade fjordarna."
+  }
+ },
+ {
+  "id": "no_17mai",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "NO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What happens in Norway on 17 May?",
+   "sv": "Vad händer i Norge den 17 maj?"
+  },
+  "a": {
+   "en": [
+    "National Day with children's parades",
+    "Midsummer bonfires",
+    "The first snow festival",
+    "Lucia processions"
+   ],
+   "sv": [
+    "Nationaldag med barnparader",
+    "Midsommareldar",
+    "Första snöfestivalen",
+    "Luciatåg"
+   ]
+  },
+  "fact": {
+   "en": "Constitution Day celebrates the constitution of 1814. Children march with flags, and eating many ice creams is practically compulsory.",
+   "sv": "Grundlagsdagen firar grundlagen från 1814. Barnen tågar med flaggor och att äta massor av glass är nästan obligatoriskt."
+  }
+ },
+ {
+  "id": "no_midnight_sun",
+  "cat": "climate",
+  "strict": true,
+  "countries": [
+   "NO"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "In northern Norway in midsummer, what can you see at midnight?",
+   "sv": "Vad kan man se vid midnatt i norra Norge vid midsommar?"
+  },
+  "a": {
+   "en": [
+    "The sun",
+    "Only stars",
+    "A total eclipse",
+    "Nothing – it's always cloudy"
+   ],
+   "sv": [
+    "Solen",
+    "Bara stjärnor",
+    "En total solförmörkelse",
+    "Ingenting – det är alltid mulet"
+   ]
+  },
+  "fact": {
+   "en": "North of the Arctic Circle the sun doesn't set in summer – and in winter there is a period when it doesn't rise at all (polar night).",
+   "sv": "Norr om polcirkeln går solen inte ned på sommaren – och på vintern finns en period då den inte går upp alls (polarnatt)."
+  },
+  "lat": 69.65,
+  "lon": 18.96
+ },
+ {
+  "id": "dk_capital",
+  "cat": "capitals",
+  "strict": true,
+  "countries": [
+   "DK"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "What is the capital of Denmark?",
+   "sv": "Vilken är Danmarks huvudstad?"
+  },
+  "a": {
+   "en": [
+    "Copenhagen",
+    "Aarhus",
+    "Odense",
+    "Aalborg"
+   ],
+   "sv": [
+    "Köpenhamn",
+    "Århus",
+    "Odense",
+    "Ålborg"
+   ]
+  },
+  "fact": {
+   "en": "Copenhagen means 'merchants' harbour'. Half its commuters ride bicycles – there are more bikes than cars in the city.",
+   "sv": "Köpenhamn betyder 'köpmännens hamn'. Hälften av pendlarna cyklar – det finns fler cyklar än bilar i staden."
+  },
+  "lat": 55.68,
+  "lon": 12.57
+ },
+ {
+  "id": "dk_little_mermaid",
+  "cat": "landmarks",
+  "strict": true,
+  "countries": [
+   "DK"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 1,
+  "q": {
+   "en": "Which famous small statue sits on a rock by the harbour in Copenhagen?",
+   "sv": "Vilken berömd liten staty sitter på en sten vid hamnen i Köpenhamn?"
+  },
+  "a": {
+   "en": [
+    "The Little Mermaid",
+    "The Manneken Pis",
+    "The Statue of Liberty",
+    "The Thinker"
+   ],
+   "sv": [
+    "Den lilla sjöjungfrun",
+    "Manneken Pis",
+    "Frihetsgudinnan",
+    "Tänkaren"
+   ]
+  },
+  "fact": {
+   "en": "Unveiled in 1913 and only about {m:1.25} tall, she is based on Hans Christian Andersen's fairy tale.",
+   "sv": "Hon avtäcktes 1913, är bara cirka {m:1.25} hög och bygger på H.C. Andersens saga."
+  },
+  "lat": 55.693,
+  "lon": 12.599
+ },
+ {
+  "id": "dk_lego",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "DK"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "LEGO was invented in which country?",
+   "sv": "I vilket land uppfanns LEGO?"
+  },
+  "a": {
+   "en": [
+    "Denmark",
+    "Sweden",
+    "Germany",
+    "Switzerland"
+   ],
+   "sv": [
+    "Danmark",
+    "Sverige",
+    "Tyskland",
+    "Schweiz"
+   ]
+  },
+  "fact": {
+   "en": "LEGO comes from 'leg godt' – Danish for 'play well'. The company is in Billund, which also has the original LEGOLAND.",
+   "sv": "LEGO kommer från 'leg godt' – danska för 'lek bra'. Företaget finns i Billund, där också det första LEGOLAND ligger."
+  },
+  "lat": 55.73,
+  "lon": 9.11
+ },
+ {
+  "id": "dk_flag",
+  "cat": "flags",
+  "strict": false,
+  "countries": [
+   "DK"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "Denmark's flag, the Dannebrog, holds which record?",
+   "sv": "Vilket rekord har Danmarks flagga, Dannebrog?"
+  },
+  "a": {
+   "en": [
+    "Oldest national flag still in continuous use",
+    "Largest flag ever made",
+    "Only square national flag",
+    "First flag on the Moon"
+   ],
+   "sv": [
+    "Äldsta nationsflagga i oavbrutet bruk",
+    "Största flagga som gjorts",
+    "Enda kvadratiska nationsflaggan",
+    "Första flaggan på månen"
+   ]
+  },
+  "fact": {
+   "en": "Legend says it fell from the sky during a battle in 1219. Its Nordic cross inspired the flags of Sweden, Norway, Finland and Iceland.",
+   "sv": "Enligt sägnen föll den från himlen under ett slag 1219. Dess nordiska kors inspirerade Sveriges, Norges, Finlands och Islands flaggor."
+  }
+ },
+ {
+  "id": "dk_highest",
+  "cat": "records",
+  "strict": true,
+  "countries": [
+   "DK"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "Roughly how high is Denmark's highest natural point?",
+   "sv": "Ungefär hur hög är Danmarks högsta naturliga punkt?"
+  },
+  "a": {
+   "en": [
+    "About {m:170}",
+    "About {m:17}",
+    "About {m:700}",
+    "About {m:1700}"
+   ],
+   "sv": [
+    "Cirka {m:170}",
+    "Cirka {m:17}",
+    "Cirka {m:700}",
+    "Cirka {m:1700}"
+   ]
+  },
+  "fact": {
+   "en": "Møllehøj in Jutland is only about {m:171}. The famous 'Sky Mountain', Himmelbjerget, is even lower at about {m:147}!",
+   "sv": "Møllehøj på Jylland är bara cirka {m:171}. Det berömda 'Himmelbjerget' är ännu lägre, cirka {m:147}!"
+  },
+  "lat": 56.02,
+  "lon": 9.84,
+  "num": {
+   "value": 171,
+   "unit": "m"
+  }
+ },
+ {
+  "id": "dk_sea_distance",
+  "cat": "oddities",
+  "strict": true,
+  "countries": [
+   "DK"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "What is the furthest you can get from the sea in Denmark?",
+   "sv": "Hur långt från havet kan man som mest komma i Danmark?"
+  },
+  "a": {
+   "en": [
+    "About {km:50}",
+    "About {km:5}",
+    "About {km:200}",
+    "About {km:500}"
+   ],
+   "sv": [
+    "Cirka {km:50}",
+    "Cirka {km:5}",
+    "Cirka {km:200}",
+    "Cirka {km:500}"
+   ]
+  },
+  "fact": {
+   "en": "No point in Denmark is more than about {km:52} from the sea – it's a country of peninsulas and over 400 islands.",
+   "sv": "Ingen plats i Danmark ligger mer än cirka {km:52} från havet – landet består av halvöar och över 400 öar."
+  }
+ },
+ {
+  "id": "dk_jutland",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "DK",
+   "DE"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "What is the name of the peninsula that forms mainland Denmark?",
+   "sv": "Vad heter halvön som utgör Danmarks fastland?"
+  },
+  "a": {
+   "en": [
+    "Jutland",
+    "Zealand",
+    "Scandinavia",
+    "Bornholm"
+   ],
+   "sv": [
+    "Jylland",
+    "Själland",
+    "Skandinavien",
+    "Bornholm"
+   ]
+  },
+  "fact": {
+   "en": "Jutland is the only part of Denmark attached to the European continent – it borders Germany. Copenhagen is on the island of Zealand.",
+   "sv": "Jylland är den enda delen av Danmark som sitter ihop med kontinenten – den gränsar till Tyskland. Köpenhamn ligger på Själland."
+  },
+  "lat": 56.2,
+  "lon": 9.3
+ },
+ {
+  "id": "dk_bornholm",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "DK"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "The Danish island of Bornholm lies in which sea?",
+   "sv": "Den danska ön Bornholm ligger i vilket hav?"
+  },
+  "a": {
+   "en": [
+    "The Baltic Sea",
+    "The North Sea",
+    "The Norwegian Sea",
+    "The Irish Sea"
+   ],
+   "sv": [
+    "Östersjön",
+    "Nordsjön",
+    "Norska havet",
+    "Irländska sjön"
+   ]
+  },
+  "fact": {
+   "en": "Bornholm is closer to Sweden than to the rest of Denmark. It's famous for round churches and smoked herring.",
+   "sv": "Bornholm ligger närmare Sverige än resten av Danmark. Ön är känd för sina rundkyrkor och rökt sill."
+  },
+  "lat": 55.12,
+  "lon": 14.92
+ },
+ {
+  "id": "dk_andersen",
+  "cat": "culture",
+  "strict": false,
+  "countries": [
+   "DK"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 3,
+  "q": {
+   "en": "In which Danish city was Hans Christian Andersen born?",
+   "sv": "I vilken dansk stad föddes H.C. Andersen?"
+  },
+  "a": {
+   "en": [
+    "Odense",
+    "Copenhagen",
+    "Aarhus",
+    "Esbjerg"
+   ],
+   "sv": [
+    "Odense",
+    "Köpenhamn",
+    "Århus",
+    "Esbjerg"
+   ]
+  },
+  "fact": {
+   "en": "Andersen was born in Odense on Funen in 1805. His tales – The Ugly Duckling, The Snow Queen – are among the most translated books ever.",
+   "sv": "Andersen föddes i Odense på Fyn 1805. Hans sagor – Den fula ankungen, Snödrottningen – hör till världens mest översatta."
+  },
+  "lat": 55.4,
+  "lon": 10.39
+ },
+ {
+  "id": "dk_bakken",
+  "cat": "records",
+  "strict": false,
+  "countries": [
+   "DK"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 5,
+  "q": {
+   "en": "The world's oldest operating amusement park is in Denmark. What is it called?",
+   "sv": "Världens äldsta fortfarande öppna nöjespark finns i Danmark. Vad heter den?"
+  },
+  "a": {
+   "en": [
+    "Bakken",
+    "Tivoli",
+    "LEGOLAND",
+    "Liseberg"
+   ],
+   "sv": [
+    "Bakken",
+    "Tivoli",
+    "LEGOLAND",
+    "Liseberg"
+   ]
+  },
+  "fact": {
+   "en": "Dyrehavsbakken north of Copenhagen dates back to 1583. Tivoli (1843) is younger – and Liseberg is in Gothenburg.",
+   "sv": "Dyrehavsbakken norr om Köpenhamn går tillbaka till 1583. Tivoli (1843) är yngre – och Liseberg ligger i Göteborg."
+  },
+  "lat": 55.77,
+  "lon": 12.58
+ },
+ {
+  "id": "dk_skagen",
+  "cat": "physical",
+  "strict": true,
+  "countries": [
+   "DK"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 4,
+  "q": {
+   "en": "At Grenen near Skagen in Denmark, you can watch which two seas meet?",
+   "sv": "Vid Grenen nära Skagen kan man se vilka två hav mötas?"
+  },
+  "a": {
+   "en": [
+    "Skagerrak and Kattegat",
+    "Baltic and North Sea proper",
+    "Atlantic and Arctic",
+    "North Sea and Irish Sea"
+   ],
+   "sv": [
+    "Skagerrak och Kattegatt",
+    "Östersjön och Nordsjön",
+    "Atlanten och Norra ishavet",
+    "Nordsjön och Irländska sjön"
+   ]
+  },
+  "fact": {
+   "en": "At the very tip of Denmark you can stand with one foot in each sea and watch the waves clash.",
+   "sv": "Längst ut på Danmarks spets kan man stå med en fot i varje hav och se vågorna mötas."
+  },
+  "lat": 57.74,
+  "lon": 10.65
+ },
+ {
+  "id": "dk_hygge",
+  "cat": "language",
+  "strict": false,
+  "countries": [
+   "DK"
+  ],
+  "continents": [
+   "Europe"
+  ],
+  "regions": [
+   "EU",
+   "Nordic"
+  ],
+  "difficulty": 2,
+  "q": {
+   "en": "Which Danish word for cosy togetherness, with candles and warm drinks, has spread worldwide?",
+   "sv": "Vilket danskt ord för mysig samvaro med levande ljus och varm dryck har spridit sig över världen?"
+  },
+  "a": {
+   "en": [
+    "Hygge",
+    "Lagom",
+    "Sisu",
+    "Fika"
+   ],
+   "sv": [
+    "Hygge",
+    "Lagom",
+    "Sisu",
+    "Fika"
+   ]
+  },
+  "fact": {
+   "en": "Hygge is Danish. 'Lagom' and 'fika' are Swedish, and 'sisu' (grit) is Finnish.",
+   "sv": "Hygge är danska. 'Lagom' och 'fika' är svenska och 'sisu' (envishet) är finska."
+  }
+ }
+]
