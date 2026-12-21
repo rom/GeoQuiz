@@ -149,6 +149,12 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG"
  },
+ "animals/giraffe": {
+  "artist": "Bjørn Christian Tørrissen",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:GiraffaCamelopardalisTippelskirchi-Masaai-Mara.JPG"
+ },
  "animals/golden_lion_tamarin": {
   "artist": "Daderot",
   "license": "CC0",
@@ -316,6 +322,12 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Raccoon_in_Central_Park_(35264).jpg"
+ },
+ "animals/red_kangaroo": {
+  "artist": "Nrg800",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Red_kangaroo.jpg"
  },
  "animals/red_panda": {
   "artist": "Mathias Appel",
@@ -521,6 +533,12 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Tapa_de_empanadillitas.JPG"
  },
+ "food/escargot": {
+  "artist": "Marianne Casamance",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Escargots_3.jpg"
+ },
  "food/feijoada": {
   "artist": "Adrião",
   "license": "CC BY 3.0",
@@ -568,6 +586,12 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Guacamole_IMGP1271.jpg"
+ },
+ "food/guinness": {
+  "artist": "User Ojw on en.wikipedia",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:GuinnessBeer.jpg"
  },
  "food/haggis": {
   "artist": "Chris Brown",
@@ -893,6 +917,12 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster,_London.jpg"
  },
+ "landmarks/blue_lagoon": {
+  "artist": "Prosthetic Head",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:BlueLagoon_Noface.jpg"
+ },
  "landmarks/borobudur": {
   "artist": "Heri nugroho",
   "license": "CC BY-SA 4.0",
@@ -1109,6 +1139,12 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Hallgrimskirkja_mai_2026.jpg"
  },
+ "landmarks/hassan_ii_mosque": {
+  "artist": "Milamber's portfolio",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sunshine_on_mosque_Hassan_II_in_Casablanca,_Morocco_-_Flickr_-_Milamber%27s_portfolio.jpg"
+ },
  "landmarks/helsinki_cathedral": {
   "artist": "Manster323",
   "license": "CC0",
@@ -1198,6 +1234,12 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "page": "https://commons.wikimedia.org/wiki/File:London-Eye-2009.JPG"
+ },
+ "landmarks/louvre_pyramid": {
+  "artist": "Benh LIEU SONG ( Flickr )",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Louvre_Museum_Wikimedia_Commons.jpg"
  },
  "landmarks/machu_picchu": {
   "artist": "Draceane",
@@ -1348,6 +1390,12 @@
   "license": "CC BY 2.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
   "page": "https://commons.wikimedia.org/wiki/File:RegistanSquare_Samarkand.jpg"
+ },
+ "landmarks/reichstag": {
+  "artist": "Ansgar Koreng",
+  "license": "CC BY-SA 3.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude,_Berlin-Mitte,_170402,_ako.jpg"
  },
  "landmarks/rialto_bridge": {
   "artist": "kallerna",
@@ -1960,6 +2008,12 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:%EB%8B%A5%EC%8A%A4%ED%9B%88%ED%8A%B8(%EB%8B%A8%EB%AA%A8%EC%A2%85)_(Dachshund_(Short)).jpg"
+ },
+ "pictures/dala_horse": {
+  "artist": "Unknown",
+  "license": "Copyrighted free use",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Dalah%C3%A4st_i_avesta.jpg"
  },
  "pictures/dalmatian": {
   "artist": "Bradlien",
