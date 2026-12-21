@@ -8,7 +8,8 @@ copy is saved as WebP in web/img/<dir>/<id>.webp, and the attribution goes to
 web/data/credits.json (keyed "<dir>/<id>").
 
 Only freely licensed images (CC0, public domain, CC BY, CC BY-SA) are kept.
-Existing images are skipped, so the script can be re-run to fill gaps.
+Existing images are skipped, so the script can be re-run to fill gaps. An
+item may name a Commons file in "image" to use instead of the lead image.
 
 The Wikimedia APIs rate-limit hard, so lookups are batched (50 titles per
 request) and every 429 is answered by waiting as long as Retry-After asks.
@@ -41,7 +42,7 @@ SETS = [("landmarks", "landmarks.json"), ("animals", "animals.json"), ("food", "
 UA = "quiz-image-fetch/1.0 (open-source geography quiz; low volume)"
 WIDTH = 560
 BUCKET = 960  # an allowed Wikimedia thumbnail width (https://w.wiki/GHai), scaled down locally
-FREE = re.compile(r"^(cc0|public domain|pd\b|pd-|cc[ -]by(-sa)?([ -]\d|$)|attribution|no restrictions|fal\b|free art|kogl type 1)", re.I)
+FREE = re.compile(r"^(cc0|public domain|pd\b|pd-|cc[ -]by(-sa)?([ -]\d|$)|attribution|no restrictions|fal\b|free art|kogl type 1|copyrighted free use)", re.I)
 
 _last = [0.0]
 
@@ -187,14 +188,15 @@ def main():
         os.makedirs(os.path.dirname(cache_path), exist_ok=True)
         json.dump(cache, open(cache_path, "w", encoding="utf-8"))
 
-    want = sorted({x["wiki"] for _, x in todo} - set(cache["leads"]))
+    want = sorted({x["wiki"] for _, x in todo if not x.get("image")} - set(cache["leads"]))
     if want:
         found = lead_images(want)
         for w in want:
             cache["leads"][w] = found.get(w) or found.get(w.replace("_", " ")) or ""
         keep()
     leads = cache["leads"]
-    files = sorted({f.replace(" ", "_") for f in leads.values() if f} - set(cache["infos"]))
+    pinned = {x["image"].replace(" ", "_") for _, x in todo if x.get("image")}
+    files = sorted(({f.replace(" ", "_") for f in leads.values() if f} | pinned) - set(cache["infos"]))
     if files:
         found = image_info(files)
         for f in files:
@@ -204,7 +206,9 @@ def main():
     print(f"{len(leads)} lead images, {len(infos)} on Commons", flush=True)
     total = 0
     for d, x in todo:
-        f = leads.get(x["wiki"]) or leads.get(x["wiki"].replace("_", " "))
+        # an item can name its Commons file ("image") when the article's lead
+        # image is not free or not a good picture of the subject
+        f = x.get("image") or leads.get(x["wiki"]) or leads.get(x["wiki"].replace("_", " "))
         info = infos.get((f or "").replace(" ", "_"))
         if not info or not info["thumb"]:
             print(f"  - {d}/{x['id']}: no Commons image")

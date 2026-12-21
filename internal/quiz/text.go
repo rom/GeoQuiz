@@ -114,7 +114,7 @@ var templates = map[string]T{
 	"photo_name_vehicles":  {"en": "Vroom! What kind of vehicle is this?", "sv": "Brum brum! Vad är det här för fordon?"},
 	"photo_name_houses":    {"en": "Home sweet home: what is this building called?", "sv": "Borta bra men hemma bäst: vad heter den här byggnaden?"},
 	"photo_name_artefacts": {"en": "From the museum shelf: what is this?", "sv": "Från museihyllan: vad är det här?"},
-	"photo_country":        {"en": "This is {0}. Which country does it come from?", "sv": "Det här är {0}. Vilket land kommer det från?"},
+	"photo_country":        {"en": "{0}! Which country does this come from?", "sv": "{0}! Vilket land kommer det här från?"},
 	"food_country":         {"en": "Which country is {0} from?", "sv": "Vilket land kommer {0} från?"},
 	"food_pic":             {"en": "This delicious thing is a classic of which country?", "sv": "Den här läckerheten är en klassiker från vilket land?"},
 	"animal_where_named":   {"en": "In which country can you meet the {0} in the wild?", "sv": "I vilket land kan man möta {0} i det vilda?"},
