@@ -122,6 +122,7 @@ type Level struct {
 	Kinds      []string `json:"kinds,omitempty"`
 	Count      int      `json:"count"`
 	DiffBoost  int      `json:"diffBoost"`
+	Photos     bool     `json:"photos"` // picture round: every question shows a photo
 	Boss       bool     `json:"boss"`
 	Opponent   string   `json:"opponent,omitempty"`
 	Pass       float64  `json:"pass"` // fraction right needed
@@ -186,7 +187,7 @@ type theme struct {
 }
 
 var themes = []theme{
-	{"warmup", T{"en": "Warm-up", "sv": "Uppvärmning"}, "classic", nil, nil, nil, 8, 0},
+	{"pictures", T{"en": "Picture Round", "sv": "Bildrundan"}, "classic", nil, []string{ModeChoice}, pictureRoundKinds, 8, 0},
 	{"flags", T{"en": "Flags & Shapes", "sv": "Flaggor och former"}, "classic", []string{"flags", "maps"}, []string{ModeChoice}, nil, 10, 0},
 	{"capitals", T{"en": "Capitals & Cities", "sv": "Huvudstäder och städer"}, "classic", []string{"capitals", "cities"}, nil, nil, 10, 0},
 	{"maphunt", T{"en": "Map Hunt", "sv": "Kartjakt"}, "maphunter", nil, []string{ModePin, ModeCountry}, nil, 8, 0},
@@ -196,6 +197,15 @@ var themes = []theme{
 	{"numbers", T{"en": "Guesstimates", "sv": "Gissningar"}, "estimation", nil, []string{ModeNumber}, nil, 6, 0},
 	{"timeattack", T{"en": "Time Attack", "sv": "Tidsjakt"}, "timeattack", nil, nil, nil, 0, 1},
 	{"boss", T{"en": "Boss Duel", "sv": "Bossduell"}, "classic", nil, nil, nil, 12, 1},
+}
+
+// pictureRoundKinds are the question kinds that always show a photo.
+var pictureRoundKinds = []string{
+	"photo_name_science", "photo_name_food", "photo_name_animals", "photo_name_infrastructure",
+	"photo_name_culture", "photo_name_physical", "photo_name_sport",
+	"photo_country_science", "photo_country_food", "photo_country_animals", "photo_country_infrastructure",
+	"photo_country_culture", "photo_country_physical", "photo_country_sport",
+	"landmark_city", "landmark_country", "landmark_name", "animal_where",
 }
 
 var countryCentres = map[string][2]float64{}
@@ -225,6 +235,7 @@ func Levels() []Level {
 				N: w*10 + i + 1, World: w + 1, Theme: th.id, Variant: th.variant,
 				Scope: Scope{Type: s.t, Value: s.v}, Categories: th.cats, Modes: th.modes, Kinds: th.kinds,
 				Count: th.count, DiffBoost: th.boost + w/4, Pass: 0.6, Fallback: worldFallback[w],
+				Photos: th.id == "pictures",
 			}
 			l.ScopeName = ScopeName(l.Scope)
 			l.Name = T{"en": fmt.Sprintf("%s: %s", l.ScopeName["en"], th.name["en"]), "sv": fmt.Sprintf("%s: %s", l.ScopeName["sv"], th.name["sv"])}

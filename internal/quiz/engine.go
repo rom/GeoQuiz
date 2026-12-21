@@ -135,6 +135,7 @@ type Params struct {
 	Seed       uint64   `json:"seed"`
 	Exclude    []string `json:"exclude"` // recently seen question IDs
 	Ramp       bool     `json:"ramp"`    // raise difficulty along the list (millionaire)
+	Photos     bool     `json:"photos"`  // only questions that show a photo (picture rounds)
 }
 
 // Engine generates questions.
@@ -344,6 +345,9 @@ func (e *Engine) Generate(p Params) ([]*Question, error) {
 			}
 		}
 		if q == nil || seen[q.ID] {
+			continue
+		}
+		if p.Photos && (q.Media == nil || q.Media.Kind != "image") {
 			continue
 		}
 		// After many attempts, allow repeats of excluded (but not in this list).

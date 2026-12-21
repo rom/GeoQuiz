@@ -128,7 +128,7 @@ func TestLevels(t *testing.T) {
 		if n == 0 {
 			n = 20
 		}
-		qs, err := e.GenerateWithFallback(Params{Scope: l.Scope, Difficulty: 3 + l.DiffBoost, Categories: l.Categories, Modes: l.Modes, Kinds: l.Kinds, Count: n, Seed: uint64(l.N)}, &l.Fallback)
+		qs, err := e.GenerateWithFallback(Params{Scope: l.Scope, Difficulty: 3 + l.DiffBoost, Categories: l.Categories, Modes: l.Modes, Kinds: l.Kinds, Count: n, Seed: uint64(l.N), Photos: l.Photos}, &l.Fallback)
 		if err != nil || len(qs) < n/2 {
 			t.Errorf("level %d (%s): %d questions, %v", l.N, l.Name["en"], len(qs), err)
 		}
