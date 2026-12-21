@@ -117,13 +117,19 @@ contacted. Add more hosts with `cspExtraConnect` / `cspExtraImg`.
 
 ## Photos
 
-The landmark, animal and food questions can show photos. They are fetched
-once from Wikimedia Commons (free licences only) with:
+The landmark, animal and food questions can show photos, and the photo
+questions (minerals, drinks, baking, pets, vehicles, buildings, artefacts …)
+need them. They are fetched once from Wikimedia Commons (free licences only)
+with:
 
 ```bash
 make images
 ```
 
-which writes `web/img/{landmarks,animals,food}/*.webp` and the attributions
-in `web/data/credits.json`; rebuild afterwards. Without photos, those
-questions name the subject in text instead.
+which writes `web/img/{landmarks,animals,food,pictures}/*.webp` and the
+attributions in `web/data/credits.json`; rebuild afterwards. The repository
+already contains the photos, so this is only needed after adding items.
+Wikimedia rate-limits hard, so the script batches its lookups, waits as long
+as `Retry-After` asks and keeps a cache in `bin/`. Without a photo, landmark,
+animal and food questions name the subject in text, and photo questions for
+that item are skipped.

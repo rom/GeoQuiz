@@ -252,7 +252,15 @@ input[type=text], input[type=search], select { padding: .6rem .9rem; border-radi
 .podium .p .portrait { width: 8rem; height: 8rem; }
 .podium .p .block { width: 9rem; border-radius: .8rem .8rem 0 0; background: var(--accent); color: var(--accent-ink); font-family: var(--font-display); font-size: 1.6rem; display: grid; place-items: center; box-shadow: var(--shadow); }
 .learned { text-align: left; display: grid; gap: .5rem; max-height: 22rem; overflow: auto; }
-.learned li { background: var(--panel2); border-radius: .8rem; padding: .5rem .8rem; list-style: none; }
+.learned li { background: var(--panel2); border-radius: .8rem; padding: .5rem .8rem; list-style: none; display: flex; gap: .7rem; align-items: flex-start; border-left: .35rem solid transparent; }
+.learned li.ok { border-left-color: var(--good); }
+.learned li.no { border-left-color: var(--bad); }
+.learned .mark { flex: none; width: 1.9rem; height: 1.9rem; display: grid; place-items: center; border-radius: 50%; margin-top: .1rem; }
+.learned .mark svg { width: 1.35rem; height: 1.35rem; }
+.learned li.ok .mark { color: var(--good); background: color-mix(in srgb, var(--good) 16%, transparent); }
+.learned li.no .mark { color: var(--bad); background: color-mix(in srgb, var(--bad) 14%, transparent); }
+.learned .ans { font-weight: 800; }
+.learned .who { color: var(--muted); }
 .learned li b { color: var(--accent); }
 table.top10 { width: 100%; border-collapse: collapse; font-size: 1.05rem; }
 .top10 th, .top10 td { padding: .55rem .6rem; text-align: left; border-bottom: 1px solid var(--line); }

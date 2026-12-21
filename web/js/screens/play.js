@@ -588,6 +588,8 @@ export function playScreen(app, params) {
     // verdict
     const ok = myRes ? myRes.correct : anyRight;
     const tm = timedOut && (!myRes || myRes.timeout);
+    // remembered for the results screen's "what you learned" list
+    q.outcome = { ok: !!ok, timeout: !!tm, who: game.mode === 'hotseat' && game.humans.length > 1 ? game.players[me]?.name : null };
     const title = tm ? t('play.timeout') : ok ? t('play.correct') : t('play.wrong');
     let detail = [];
     if (myRes && myRes.distance != null) detail.push(t('play.distance', { d: QuizMap.distanceText(myRes.distance) }));

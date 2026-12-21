@@ -7,6 +7,10 @@ import { characterSVG } from '../characters.js';
 import { store } from '../settings.js';
 import { progressStore } from './home.js';
 
+// green swoosh for a right answer, red cross for a miss
+const SWOOSH = '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 17.5c3.2 1.6 6 4.3 8 7.5C16.5 15.6 22.5 9 29 5" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const CROSS = '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 7l18 18M25 7L7 25" fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round"/></svg>';
+
 export const localScores = store('localscores', []);
 
 export function resultsScreen(app, { game, level, params }) {
@@ -75,8 +79,14 @@ export function resultsScreen(app, { game, level, params }) {
   const facts = game.history.filter((q) => q.reveal && q.reveal.fact).slice(-12);
   if (facts.length) {
     box.append(h('section', { class: 'card' }, h('h3', { class: 'section-title' }, t('result.review')),
-      h('ul', { class: 'learned' }, facts.map((q) => h('li', {}, h('b', {}, L(q.prompt)), h('br'),
-        q.mode === 'choice' ? `✔ ${L(q.options[q.correct].text)} — ` : '', L(q.reveal.fact))))));
+      h('ul', { class: 'learned' }, facts.map((q) => {
+        const o = q.outcome || {};
+        const answer = q.mode === 'choice' ? L(q.options[q.correct].text) : L(q.reveal.answer);
+        return h('li', { class: o.ok ? 'ok' : 'no' },
+          h('span', { class: 'mark', role: 'img', 'aria-label': o.ok ? t('play.correct') : t('play.wrong'), html: o.ok ? SWOOSH : CROSS }),
+          h('div', {}, h('b', {}, L(q.prompt)), o.who ? h('small', { class: 'who' }, ` · ${o.who}`) : '', h('br'),
+            answer && !L(q.reveal.fact).startsWith(answer) ? h('span', { class: 'ans' }, `${answer} — `) : '', L(q.reveal.fact)));
+      }))));
   }
 
   const actions = h('div', { class: 'actions', style: { justifyContent: 'center' } });
