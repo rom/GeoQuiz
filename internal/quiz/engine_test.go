@@ -13,6 +13,19 @@ func testEngine(t *testing.T) *Engine {
 	if err != nil {
 		t.Fatal(err)
 	}
+	// pretend every photo is there, so the picture questions are tested too
+	for _, p := range db.Pictures {
+		p.Image = "/img/pictures/" + p.ID + ".webp"
+	}
+	for _, f := range db.Foods {
+		f.Image = "/img/food/" + f.ID + ".webp"
+	}
+	for _, l := range db.Landmarks {
+		l.Image = "/img/landmarks/" + l.ID + ".webp"
+	}
+	for _, an := range db.Animals {
+		an.Image = "/img/animals/" + an.ID + ".webp"
+	}
 	return New(db)
 }
 

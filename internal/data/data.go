@@ -137,6 +137,34 @@ type Food struct {
 	Image   string `json:"-"`
 }
 
+// Picture is a photo subject for "what is this?" style questions:
+// minerals, drinks, baking, pets, vehicles, houses, artefacts and so on.
+type Picture struct {
+	ID      string   `json:"id"`
+	Cat     string   `json:"cat"`
+	Name    L10n     `json:"name"`
+	Wiki    string   `json:"wiki"`
+	Country string   `json:"country,omitempty"`
+	Ask     []string `json:"ask"`
+	Fame    int      `json:"fame"`
+	Strict  bool     `json:"strict"`
+	Fact    L10n     `json:"fact"`
+	Image   string   `json:"-"`
+}
+
+// Asks reports whether the picture may be used for the given question kind.
+func (p *Picture) Asks(kind string) bool {
+	if len(p.Ask) == 0 {
+		return kind == "name"
+	}
+	for _, k := range p.Ask {
+		if k == kind {
+			return true
+		}
+	}
+	return false
+}
+
 // Currency of a country.
 type Currency struct {
 	Code string `json:"code"`
@@ -194,6 +222,7 @@ type DB struct {
 	Landmarks  []*Landmark
 	Animals    []*Animal
 	Foods      []*Food
+	Pictures   []*Picture
 	Facts      map[string]*CountryFacts
 	Trivia     []*Trivia
 	Images     map[string]string // "landmarks/eiffel_tower" -> served path
@@ -262,6 +291,9 @@ func Load(images map[string]bool) (*DB, error) {
 	if err := opt("curated/foods.json", &db.Foods); err != nil {
 		return nil, err
 	}
+	if err := opt("curated/pictures.json", &db.Pictures); err != nil {
+		return nil, err
+	}
 	if err := opt("curated/countryfacts.json", &db.Facts); err != nil {
 		return nil, err
 	}
@@ -282,6 +314,12 @@ func Load(images map[string]bool) (*DB, error) {
 	}
 	for _, f := range db.Foods {
 		f.Image = img("food", f.ID)
+	}
+	for _, p := range db.Pictures {
+		p.Image = img("pictures", p.ID)
+		if p.Fame == 0 {
+			p.Fame = 2
+		}
 	}
 	names, _ := fs.Glob(files, "curated/trivia_*.json")
 	sort.Strings(names)
@@ -313,6 +351,7 @@ func (db *DB) Stats() map[string]int {
 	return map[string]int{
 		"countries": len(db.Countries), "cities": len(db.Cities), "features": len(db.Features),
 		"landmarks": len(db.Landmarks), "animals": len(db.Animals), "foods": len(db.Foods),
+		"pictures":     len(db.Pictures),
 		"countryFacts": len(db.Facts), "trivia": len(db.Trivia),
 	}
 }

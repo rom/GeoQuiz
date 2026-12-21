@@ -5,7 +5,7 @@ GO      ?= go
 BIN     := bin/geoquiz
 LDFLAGS := -s -w -X main.version=$(VERSION)
 
-.PHONY: all build run test vet check images install clean
+.PHONY: images-missing all build run test vet check images install clean
 
 all: build
 
@@ -27,6 +27,9 @@ check: vet test
 # Fetch freely licensed photos from Wikimedia Commons (needs Pillow).
 images:
 	python3 tools/fetch-images.py
+
+images-missing:
+	python3 tools/fetch-images.py --missing
 
 install: build
 	sudo scripts/install.sh
