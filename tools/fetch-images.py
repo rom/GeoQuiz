@@ -236,8 +236,8 @@ def main():
         credits[f"{d}/{x['id']}"] = {k: info[k] for k in ("artist", "license", "licenseUrl", "page")}
         total += 1
         print(f"  + {d}/{x['id']} ({info['license']})", flush=True)
-        if total % 20 == 0:
-            json.dump(credits, open(cpath, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
+        # saved after every photo, so a stopped run never leaves a photo without its credit
+        json.dump(credits, open(cpath, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
     json.dump(credits, open(cpath, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
     print(f"done: {total} new images")
 

@@ -869,6 +869,108 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
   "page": "https://commons.wikimedia.org/wiki/File:Wiener-Schnitzel02.jpg"
  },
+ "items/composer_abba": {
+  "artist": "AVRO",
+  "license": "CC BY-SA 3.0 nl",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:ABBA_-_TopPop_1974_5.png"
+ },
+ "items/composer_bach": {
+  "artist": "Elias Gottlob Haussmann",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg"
+ },
+ "items/composer_beethoven": {
+  "artist": "Joseph Karl Stieler",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg"
+ },
+ "items/composer_bellman": {
+  "artist": "Per Krafft the Elder",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Carl_Michael_Bellman,_portrayed_by_Per_Krafft_1779.jpg"
+ },
+ "items/composer_berwald": {
+  "artist": "Unknown",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Franz_Berwald_Photo.jpg"
+ },
+ "items/composer_chopin": {
+  "artist": "Louis-Auguste Bisson",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Frederic_Chopin_photo.jpeg"
+ },
+ "items/composer_dvorak": {
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Dvorak.jpg"
+ },
+ "items/composer_grieg": {
+  "artist": "Bergen Public Library Norway from Bergen, Norway",
+  "license": "No restrictions",
+  "licenseUrl": "https://www.flickr.com/commons/usage/",
+  "page": "https://commons.wikimedia.org/wiki/File:Edvard_Grieg_portrait_(cropped).jpg"
+ },
+ "items/composer_mozart": {
+  "artist": "Johann Nepomuk della Croce",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg"
+ },
+ "items/composer_nielsen": {
+  "artist": "Georg Lindstrøm 1866-1923 Restored by Adam Cuerden",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Carl_Nielsen_c._1908_-_Restoration.jpg"
+ },
+ "items/composer_puccini": {
+  "artist": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Giacomo_Puccini_LCCN2005685154_(1)_cropped.jpg"
+ },
+ "items/composer_rachmaninoff": {
+  "artist": "Kubey-Rembrandt Studios",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Sergei_Rachmaninoff,_pianist_(SAYRE_1608)_(restored).jpg"
+ },
+ "items/composer_smetana": {
+  "artist": "Bain News Service, publisher",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Smetana_LCCN2014716851_(cropped).jpg"
+ },
+ "items/composer_strauss": {
+  "artist": "Fritz Luckhardt / Adam Cuerden",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Johann_Strauss_II_by_Fritz_Luckhardt_3-4_crop.jpg"
+ },
+ "items/composer_tchaikovsky": {
+  "artist": "Émile Reutlinger",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Tchaikovsky_by_Reutlinger_(cropped).jpg"
+ },
+ "items/composer_verdi": {
+  "artist": "Ferdinand Mulnier",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Giuseppe_Verdi_by_Ferdinand_Mulnier_BW.jpg"
+ },
+ "items/composer_vivaldi": {
+  "artist": "Unidentified painter",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Vivaldi.jpg"
+ },
  "landmarks/abu_simbel": {
   "artist": "youssef_alam",
   "license": "CC BY 3.0",
