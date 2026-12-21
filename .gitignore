@@ -3,3 +3,4 @@ bin/
 /geoquiz
 *.test
 .DS_Store
+__pycache__/
