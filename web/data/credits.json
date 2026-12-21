@@ -869,17 +869,179 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
   "page": "https://commons.wikimedia.org/wiki/File:Wiener-Schnitzel02.jpg"
  },
+ "items/boat_bangka": {
+  "artist": "Michael",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:LONELY_OUTRIGGER.jpg"
+ },
+ "items/boat_basketboat": {
+  "artist": "Unknown",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Coracles_River_Teifi.jpg"
+ },
+ "items/boat_caballito": {
+  "artist": "Melissa Thereliz from Trujillo, Perú",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Huanchaco.jpg"
+ },
+ "items/boat_coracle": {
+  "artist": "Unknown",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Coracles_River_Teifi.jpg"
+ },
+ "items/boat_dragonboat": {
+  "artist": "Deerpeter",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Drakenboot_Giethoorn.jpg"
+ },
+ "items/boat_felucca": {
+  "artist": "Marc Ryckaert ( MJJR )",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Felucca_R02.jpg"
+ },
+ "items/boat_gondola": {
+  "artist": "Njsmith3",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gondola_Ride.jpg"
+ },
+ "items/boat_gulet": {
+  "artist": "Georges Jansoone ( JoJan",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Turkey.Bodrum023.jpg"
+ },
+ "items/boat_hokulea": {
+  "artist": "Phil Uhl",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hokule%27a.jpg"
+ },
+ "items/boat_jangada": {
+  "artist": "Patrick - Patrick",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Jangada-Tibau.jpg"
+ },
+ "items/boat_junk": {
+  "artist": "Lai Afong",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Guangzhou,_Chinese_Boats_by_Lai_Afong,_c%D0%B0_1880.jpg"
+ },
+ "items/boat_kayak": {
+  "artist": "Simon KB",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mohammad_Abubakar_Durrani_with_Kayak_paddlers_Pakistan_in_snow_training_2012_(Hanna_Lake).jpg"
+ },
+ "items/boat_kettuvallam": {
+  "artist": "Kv Gopalakrishnan",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kerala_Houseboat_(191490747).jpeg"
+ },
+ "items/boat_longtail": {
+  "artist": "kallerna",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Poda_island_beach.jpg"
+ },
+ "items/boat_mokoro": {
+  "artist": "JackyR",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Makoros2.jpg"
+ },
+ "items/boat_narrowboat": {
+  "artist": "RHaworth",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Bugsworth_058069.jpg"
+ },
+ "items/boat_oseberg": {
+  "artist": "Petter Ulleland",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Osebergskipet_2016.jpg"
+ },
+ "items/boat_punt": {
+  "artist": "Renata ( talk )",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:CambridgePunt.jpg"
+ },
+ "items/boat_shikara": {
+  "artist": "Original: Biswarup Ganguly Derivative work: UnpetitproleX",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Shikara_-_Sukhna_Lake_-_Chandigarh_2016-08-07_(edit).jpg"
+ },
+ "items/boat_trajinera": {
+  "artist": "Bgabel",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Trajineras_in_den_Kan%C3%A4len_von_Xochimilco_2003.jpg"
+ },
+ "items/boat_umiak": {
+  "artist": "No machine-readable author provided. Floyd Davidson assumed (based on copyright claims).",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Umiaq_skin_boat.jpg"
+ },
+ "items/boat_vaporetto": {
+  "artist": "Abxbay",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ACTV_31_at_Fondaco_dei_Tedeschi.jpg"
+ },
+ "items/boat_vasa": {
+  "artist": "JavierKohen",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Vasa_from_the_Bow.jpg"
+ },
+ "items/boat_waka": {
+  "artist": "Augustus Earle",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:EarleWarSpeech.jpg"
+ },
  "items/composer_abba": {
   "artist": "AVRO",
   "license": "CC BY-SA 3.0 nl",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
   "page": "https://commons.wikimedia.org/wiki/File:ABBA_-_TopPop_1974_5.png"
  },
+ "items/composer_albeniz": {
+  "artist": "Napoleón",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Isaac_Alb%C3%A9niz,_de_Napoleon.jpg"
+ },
  "items/composer_bach": {
   "artist": "Elias Gottlob Haussmann",
   "license": "Public domain",
   "licenseUrl": "",
   "page": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg"
+ },
+ "items/composer_bartok": {
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Bart%C3%B3k_B%C3%A9la_1927.jpg"
+ },
+ "items/composer_beatles": {
+  "artist": "Dezo Hoffmann, Distributed by Capitol Records",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Beatles_1963_Dezo_Hoffman_Capitol_Records_press_photo_2.jpg"
  },
  "items/composer_beethoven": {
   "artist": "Joseph Karl Stieler",
@@ -905,17 +1067,53 @@
   "licenseUrl": "",
   "page": "https://commons.wikimedia.org/wiki/File:Frederic_Chopin_photo.jpeg"
  },
+ "items/composer_debussy": {
+  "artist": "Adam Cuerden",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Claude_Debussy_by_Atelier_Nadar.jpg"
+ },
  "items/composer_dvorak": {
   "artist": "Unknown author Unknown author",
   "license": "Public domain",
   "licenseUrl": "",
   "page": "https://commons.wikimedia.org/wiki/File:Dvorak.jpg"
  },
+ "items/composer_elgar": {
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Edward_Elgar.jpg"
+ },
+ "items/composer_falla": {
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:ManuelDeFalla.JPG"
+ },
+ "items/composer_gershwin": {
+  "artist": "Carl Van Vechten",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_George_Gershwin_LCCN2004662906.jpg"
+ },
  "items/composer_grieg": {
   "artist": "Bergen Public Library Norway from Bergen, Norway",
   "license": "No restrictions",
   "licenseUrl": "https://www.flickr.com/commons/usage/",
   "page": "https://commons.wikimedia.org/wiki/File:Edvard_Grieg_portrait_(cropped).jpg"
+ },
+ "items/composer_joplin": {
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Scott_Joplin_in_1912.jpg"
+ },
+ "items/composer_liszt": {
+  "artist": "Herman Biow",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Franz_Liszt_by_Herman_Biow-_1843.png"
  },
  "items/composer_mozart": {
   "artist": "Johann Nepomuk della Croce",
@@ -970,6 +1168,1656 @@
   "license": "Public domain",
   "licenseUrl": "",
   "page": "https://commons.wikimedia.org/wiki/File:Vivaldi.jpg"
+ },
+ "items/composer_wagner": {
+  "artist": "Franz Hanfstaengl",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:RichardWagner.jpg"
+ },
+ "items/dance_bharatanatyam": {
+  "artist": "Vivekh 1979",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Murugashankari_Leo.jpg"
+ },
+ "items/dance_capoeira": {
+  "artist": "Johann Moritz Rugendas",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Rugendasroda.jpg"
+ },
+ "items/dance_flamenco": {
+  "artist": "Unknown",
+  "license": "Attribution",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Belen_maya.jpg"
+ },
+ "items/dance_haka": {
+  "artist": "Merrett, Joseph Jenner, 1816-1854.",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:MaoriWardanceKahuroa.jpg"
+ },
+ "items/dance_highland": {
+  "artist": "Lucas Kendall",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aberlour_Highland_Games_2026_(20).jpg"
+ },
+ "items/dance_hula": {
+  "artist": "Ron Ardis",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hula_Kahiko_Hawaii_Volcanoes_National_Park_01.jpg"
+ },
+ "items/dance_irishstep": {
+  "artist": "John Benson",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Trinity_Academy_of_Irish_Dance.jpg"
+ },
+ "items/dance_kathak": {
+  "artist": "Shinjinikulkarni",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kathak_contemporary_03.jpg"
+ },
+ "items/dance_kecak": {
+  "artist": "Rollan Budi from Kuta, Bali,, Indonesia",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kecak_dancers_cliffside_Uluwatu.jpg"
+ },
+ "items/dance_morris": {
+  "artist": "Tim Green from Bradford",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Morris_Dancers,_York_(26579460201).jpg"
+ },
+ "items/dance_tango": {
+  "artist": "Coquimbo58",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tango_dancers_in_Montevideo.png"
+ },
+ "items/dance_tinikling": {
+  "artist": "DELIE M. CAMINS",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:SAYAWIKA_TINIKLING_1.gif"
+ },
+ "items/festival_boryeong": {
+  "artist": "Hypnotica Studios Infinite from Toms River, New Jersey, USA",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mud_Fest_2008_(2679028799).jpg"
+ },
+ "items/festival_busojaras": {
+  "artist": "User:Themightyquill",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Busojaras-Buso_and_Son.jpg"
+ },
+ "items/festival_calgary": {
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Calgary_Stampede_Logo.svg"
+ },
+ "items/festival_diwali": {
+  "artist": "Subharnab Majumdar",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Rangoli_of_Lights.jpg"
+ },
+ "items/festival_fallas": {
+  "artist": "Francesc Fort",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Natura_Mare_(2).jpg"
+ },
+ "items/festival_gion": {
+  "artist": "Stéfan",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Yoiyama_-_The_Gion_Festival_-_July_14,_2008.jpg"
+ },
+ "items/festival_guelaguetza": {
+  "artist": "S Pakhrin from NYC, USA",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Guelaguetza_Festival_2019_(49747768726).jpg"
+ },
+ "items/festival_hanami": {
+  "artist": "Unknown",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Castle_Himeji_sakura02.jpg"
+ },
+ "items/festival_harbin": {
+  "artist": "Original uploader was LiYan at zh.wikipedia",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Harbin_Ice_Festival.jpg"
+ },
+ "items/festival_intiraymi": {
+  "artist": "Cyntia Motta",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Inti_Raymi.jpg"
+ },
+ "items/festival_junkanoo": {
+  "artist": "WikiPedant",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Canoe_Dancers_Jamaica_1975_Dec_ver06.jpg"
+ },
+ "items/festival_kraftskiva": {
+  "artist": "Holger.Ellgaard",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kr%C3%A4ftskiva,_H%C3%A4ringe_slott,_1991.jpg"
+ },
+ "items/festival_loykrathong": {
+  "artist": "John Shedrick from Chiang Mai, Thailand",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Thai_people_setting_their_candle-lit_krathongs_in_the_Ping_river_at_night_during_Loy_Krathong_2015-10_(22715933524).jpg"
+ },
+ "items/festival_lucia": {
+  "artist": "Claudia Gründer",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lucia-13.12.06.jpg"
+ },
+ "items/festival_lumieres": {
+  "artist": "Corentin Eustacchi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:F%C3%AAte_des_Lumi%C3%A8res_(Lyon,_2024,_place_Bellecour).jpg"
+ },
+ "items/festival_muertos": {
+  "artist": "Paolaricaurte",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Catrina_3.jpg"
+ },
+ "items/festival_naadam": {
+  "artist": "Chongkian",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Naadam_Festival_2024_Opening_Ceremony.jpg"
+ },
+ "items/festival_nottinghill": {
+  "artist": "David Sedlecký",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Notting_Hill_Carnival_2018_(3).jpg"
+ },
+ "items/festival_oktoberfest": {
+  "artist": "Heribert Pohl --- Thanks for half a million clicks! from Germering bei München, Bayern",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:O%27zapft_is!_M%C3%BCnchens_5_Jahreszeit_hat_begonnen_-_O%27zapft_is!_Munich_5_season,_the_Oktoberfest_has_begun_(9855483374).jpg"
+ },
+ "items/festival_oruro": {
+  "artist": "Elemaki",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Carnaval_de_Oruro_dia_I_(60).JPG"
+ },
+ "items/festival_palio": {
+  "artist": "Photojournalist Roberto Vicario",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Palio_di_Siena_2008_(2).jpg"
+ },
+ "items/festival_quebec": {
+  "artist": "Stéphane Audet",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Logo_-_Carnaval.png"
+ },
+ "items/festival_riocarnival": {
+  "artist": "Fernando Frazão/Agência Brasil",
+  "license": "CC BY 3.0 br",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Desfile_Portela_2014_(906185).jpg"
+ },
+ "items/festival_sapporo": {
+  "artist": "Materialscientist",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:SapporoFestival8.JPG"
+ },
+ "items/festival_timkat": {
+  "artist": "Jialiang Gao www.peace-on-earth.org",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Gondar_Fasiladas_Bath_Timket.jpg"
+ },
+ "items/festival_trinidad": {
+  "artist": "Jean-Marc /Jo BeLo/Jhon-John from Caracas, Venezuela",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Orange_Carnival_Masqueraders_in_Trinidad.jpg"
+ },
+ "items/festival_uphellyaa": {
+  "artist": "Mike Pennington",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Guisers_at_Uyeasound_Up_Helly_Aa_-_geograph.org.uk_-_1706010.jpg"
+ },
+ "items/festival_venice": {
+  "artist": "Frank Kovalchek from Anchorage, Alaska, USA",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Venice_Carnival_-_Masked_Lovers_(2010).jpg"
+ },
+ "items/metro_moscow": {
+  "artist": "Metro1935",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BC%D0%B5%D1%82%D1%80%D0%BE_%D0%B2_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B5_%D0%B1%D1%80%D0%B5%D0%BD%D0%B4%D0%B0_%D0%BC%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%B0.svg"
+ },
+ "items/metro_stockholm": {
+  "artist": "AleWi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:SL_C30_tekniska_h%C3%B6gskolan_-_20240420_-_25.jpg"
+ },
+ "items/nationalflower_blackiris": {
+  "artist": "Santiago Martín-Bravo",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Iris_nigricans_104379460.jpg"
+ },
+ "items/nationalflower_carnation": {
+  "artist": "草花写真館",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:W_carnation4051.jpg"
+ },
+ "items/nationalflower_cattleya": {
+  "artist": "Arne Larsen (?)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Cattleya_trianae.jpg"
+ },
+ "items/nationalflower_ceibo": {
+  "artist": "O Tupinólogo",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Corticeira,_%C3%A1rvore_s%C3%ADmbolo_de_Bag%C3%A9_-_54941858663_04.jpg"
+ },
+ "items/nationalflower_chaconia": {
+  "artist": "Dick Culbert from Gibsons, B.C., Canada",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Warszewiczia_coccinea,_the_Wild_Poinsettia._(9406929528).jpg"
+ },
+ "items/nationalflower_cherryblossom": {
+  "artist": "TANAKA Juuyoh (田中十洋)",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sakura_and_Moss_Pink_-_%E6%A1%9C(%E3%81%95%E3%81%8F%E3%82%89)%E3%81%A8%E8%8A%9D%E6%A1%9C(%E3%81%97%E3%81%B0%E3%81%96%E3%81%8F%E3%82%89).jpg"
+ },
+ "items/nationalflower_copihue": {
+  "artist": "Eric Hunt",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lapageria_rosea_Strybing.jpg"
+ },
+ "items/nationalflower_cornflower": {
+  "artist": "Orikrin1998",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Centaurea_cyanus_flower_001.jpg"
+ },
+ "items/nationalflower_cyclamen": {
+  "artist": "Hanay",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Yagur_%E2%80%93_Nesher,_the_Green_Path_%E2%80%93_Mount_Carmel_016.JPG"
+ },
+ "items/nationalflower_damaskrose": {
+  "artist": "Mostafameraji",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B1%D8%A7%D8%B3%D9%85_%DA%AF%D9%84%D8%A7%D8%A8%DA%AF%DB%8C%D8%B1%DB%8C_%D8%AF%D8%B1_%D9%82%D9%85%D8%B5%D8%B1_%DA%A9%D8%A7%D8%B4%D8%A7%D9%86_Golabgiri_(%22making_Rosewater%22)_-_Ghamsar-_Kashan-_Iran_19.jpg"
+ },
+ "items/nationalflower_doveorchid": {
+  "artist": "TommyCrash",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Flower_of_the_holy_spirit.jpg"
+ },
+ "items/nationalflower_edelweiss": {
+  "artist": "Böhringer Friedrich",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Alpen_Edelwei%C3%9F,_Leontopodium_alpinum_2.JPG"
+ },
+ "items/nationalflower_flamelily": {
+  "artist": "Macvivo at English Wikipedia ( Original text: Samwise Gamgee )",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Flame_Lily.jpg"
+ },
+ "items/nationalflower_frangipani": {
+  "artist": "Varun Pabrai",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Plumeria_rubra-4.JPG"
+ },
+ "items/nationalflower_giantwaterlily": {
+  "artist": "Bilby",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Victoria_amazonica_edit_1.jpg"
+ },
+ "items/nationalflower_goldenwattle": {
+  "artist": "Melburnian",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Acacia_pycnantha_Golden_Wattle.jpg"
+ },
+ "items/nationalflower_guariamorada": {
+  "artist": "Unknown",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Cattleya_skinneri0.jpg"
+ },
+ "items/nationalflower_heather": {
+  "artist": "Aqwis ( Aqwis )",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:CallunaVulgaris.jpg"
+ },
+ "items/nationalflower_hibiscus": {
+  "artist": "Andy / Andrew Fogg from near Cambridge, UK",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hibiscus_Brilliant.jpg"
+ },
+ "items/nationalflower_izote": {
+  "artist": "H. Zell",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Yucca_gigantea_-_Jard%C3%ADn_Bot%C3%A1nico_Canario_Viera_y_Clavijo_-_Gran_Canaria.jpg"
+ },
+ "items/nationalflower_jasmine": {
+  "artist": "Botanical Magazine",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Jasminum_officinale_-_Bot._Mag._31,_1787.jpg"
+ },
+ "items/nationalflower_kingprotea": {
+  "artist": "S Molteno",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Peninsula_Sandstone_Fynbos_-_KingProtea_-_Table_Mountain.JPG"
+ },
+ "items/nationalflower_kowhai": {
+  "artist": "John Barkla",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sophora_microphylla_-_John_Barkla_-_93710499.jpeg"
+ },
+ "items/nationalflower_lilyofthevalley": {
+  "artist": "Ivar Leidus",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Convallaria_majalis_inflorescence_-_Keila.jpg"
+ },
+ "items/nationalflower_lotus": {
+  "artist": "T.Voekler",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sacred_lotus_Nelumbo_nucifera.jpg"
+ },
+ "items/nationalflower_maltesecentaury": {
+  "artist": "Никитина Оксана",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BB%D0%B5%D0%BE%D1%86%D0%B5%D0%BD%D1%82%D0%B0%D1%83%D1%80%D0%B5%D1%8F_%D0%BC%D0%B0%D0%BB%D1%8C%D1%82%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F.png"
+ },
+ "items/nationalflower_mariposa": {
+  "artist": "NasserHalaweh",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Zingiberaceae_Hedychium_coronarium_1.2.jpg"
+ },
+ "items/nationalflower_mountainavens": {
+  "artist": "Jörg Hempel",
+  "license": "CC BY-SA 3.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Dryas_octopetala_LC0327.jpg"
+ },
+ "items/nationalflower_oxeyedaisy": {
+  "artist": "Photo by and (c)2008 Derek Ramsey ( Ram-Man ). Co-attribution must be given to the Chanticleer Garden.",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Leucanthemum_vulgare_%27Filigran%27_Flower_2200px.jpg"
+ },
+ "items/nationalflower_patuju": {
+  "artist": "User:4conrad",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Heliconia_rostrata_4.jpg"
+ },
+ "items/nationalflower_plumblossom": {
+  "artist": "Kakidai",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Prunus_mume.JPG"
+ },
+ "items/nationalflower_prideofbarbados": {
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Plain_tiger_(Danaus_chrysippus_chrysippus)_on_dwarf_poinciana_(Caesalpinia_pulcherrima_f._rosea).jpg"
+ },
+ "items/nationalflower_rafflesia": {
+  "artist": "LukeTriton",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rafflesia_arnoldii,_Sumatra.jpg"
+ },
+ "items/nationalflower_rhododendron": {
+  "artist": "Ananda Raj Devkota",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lali_Gurans.JPG"
+ },
+ "items/nationalflower_rose": {
+  "artist": "Stan Shebs",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rosa_rubiginosa_1.jpg"
+ },
+ "items/nationalflower_roseofsharon": {
+  "artist": "Eric Kounce TexasRaiser",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hibiscus_Syriacus.JPG"
+ },
+ "items/nationalflower_rue": {
+  "artist": "Plenuska",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Die_Weinraute,_lat._Ruta_graveolens,_Pflanze_mit_den_gelben_Bl%C3%BCten.jpg"
+ },
+ "items/nationalflower_sampaguita": {
+  "artist": "Habib M'henni",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Arabian_jasmin,_Tunisia_2010.jpg"
+ },
+ "items/nationalflower_shamrock": {
+  "artist": "Original: George McFinnigan Vector: Vitaium",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Irish_clover.svg"
+ },
+ "items/nationalflower_treepeony": {
+  "artist": "Aberlin",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%B4%9B%E9%98%B3%E7%89%A1%E4%B8%B9.jpg"
+ },
+ "items/nationalflower_trochetia": {
+  "artist": "This illustration was made by Citron You must credit this : Citron / CC-BY-SA-3.0",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Trochetia_boutoniana_tree.jpg"
+ },
+ "items/nationalflower_tulip": {
+  "artist": "Dina L",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:%D7%A6%D7%91%D7%A2%D7%95%D7%A0%D7%99%D7%9D.JPG"
+ },
+ "items/nationalflower_twinflower": {
+  "artist": "Statskog SF",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Linnaea_borealis,_Altevatn,_Bardu,_Troms,_Norway_1.jpg"
+ },
+ "items/nationalflower_vandamissjoaquim": {
+  "artist": "Calvin Teo .",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:VandaMissJoaquim.jpg"
+ },
+ "items/nationalflower_waterlily": {
+  "artist": "Nguyễn Tấn Phát",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:South_Vietnam%27s_Water_Lily.JPG"
+ },
+ "items/nationalinstrument_alphorn": {
+  "artist": "Harald Fritz",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Musikinstrumenten-Museum_Berlin_-_Alphorn_in_Fis_-_1108187.jpg"
+ },
+ "items/nationalinstrument_angklung": {
+  "artist": "Sulfur at English Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Eight-pitch_Angklung,_Mitchell_Park,_Milwaukee.jpg"
+ },
+ "items/nationalinstrument_baglama": {
+  "artist": "No machine-readable author provided. Arent assumed (based on copyright claims).",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Tamburasaz-Baglamasaz.jpg"
+ },
+ "items/nationalinstrument_balalaika": {
+  "artist": "User:MaGz96",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:3_string_prim_balalaika.png"
+ },
+ "items/nationalinstrument_bandoneon": {
+  "artist": "Jorge Royan",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_Bandoneon_tango_player_-_7435.jpg"
+ },
+ "items/nationalinstrument_bandura": {
+  "artist": "Julianhayda",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bandura_range.tif"
+ },
+ "items/nationalinstrument_berimbau": {
+  "artist": "United States National Museum (Smithsonian Institution), Washington D.C.",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:History_of_Inventions_USNM_41_Angola_Muscial_Bow.jpg"
+ },
+ "items/nationalinstrument_bongo": {
+  "artist": "http://muzyczny.pl",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bongos_Meinl_HB100-NT.jpg"
+ },
+ "items/nationalinstrument_bouzouki": {
+  "artist": "Unknown",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Bouzouki_tetrachordo.jpg"
+ },
+ "items/nationalinstrument_cajon": {
+  "artist": "Luislema",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Homemade_caj%C3%B3n.jpg"
+ },
+ "items/nationalinstrument_charango": {
+  "artist": "Photo taken by Villanueva",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Bolivian_charango_001.jpg"
+ },
+ "items/nationalinstrument_cimbalom": {
+  "artist": "Xylosmygame",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cimbalom_(from_Emil_Richards_Collection).jpg"
+ },
+ "items/nationalinstrument_danbau": {
+  "artist": "Davidlohr Bueso",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Musicians_from_Hanoi.jpg"
+ },
+ "items/nationalinstrument_didgeridoo": {
+  "artist": "Hmarin",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Australiandidgeridoos.jpg"
+ },
+ "items/nationalinstrument_dombra": {
+  "artist": "User:Mizu basyo",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kazakh_Dombra2.png"
+ },
+ "items/nationalinstrument_duduk": {
+  "artist": "Andznakan",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kids_Playing_duduk.jpg"
+ },
+ "items/nationalinstrument_erhu": {
+  "artist": "Unknown author Unknown author",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Erhu_in_the_Mets.jpg"
+ },
+ "items/nationalinstrument_gayageum": {
+  "artist": "국립중앙박물관 e뮤지엄",
+  "license": "KOGL Type 1",
+  "licenseUrl": "http://www.kogl.or.kr/info/licenseType1.do",
+  "page": "https://commons.wikimedia.org/wiki/File:%ED%92%8D%EB%A5%98%EA%B0%80%EC%95%BC%EA%B8%88.jpg"
+ },
+ "items/nationalinstrument_hardangerfiddle": {
+  "artist": "St Cecilia's Hall, University of Edinburgh",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hardanger_Fiddle_-_St_Cecilia%27s_Hall.webm"
+ },
+ "items/nationalinstrument_harp": {
+  "artist": "JackGavin",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Trinity_College_harp,_Dublin,_Ireland,_2017_(cropped2).jpg"
+ },
+ "items/nationalinstrument_kankles": {
+  "artist": "Turaids",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%C4%AEvairias_auk%C5%A1tai%C4%8Di%C5%B3_ir_%C5%BEemai%C4%8Di%C5%B3_kankl%C4%97s_(LNM).jpg"
+ },
+ "items/nationalinstrument_kantele": {
+  "artist": "TheYellowFellow",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Five_string_kanteles.jpg"
+ },
+ "items/nationalinstrument_kora": {
+  "artist": "KannanShanmugamstudio,Main Road,Kollam",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kora_DSC_0355.JPG"
+ },
+ "items/nationalinstrument_koto": {
+  "artist": "Original uploader and author was Smgregory at en.wikipedia",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Japanese_Koto.jpg"
+ },
+ "items/nationalinstrument_mandolin": {
+  "artist": "Angelo Mannello",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Mandolin_MET_DP169023_(2).jpg"
+ },
+ "items/nationalinstrument_mbira": {
+  "artist": "Zanzambira at English Wikipedia",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Ene_mbira.jpg"
+ },
+ "items/nationalinstrument_morinkhuur": {
+  "artist": "Mizu_Basyo",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Morin_Khuur,_Today%27s_North_Mongolian_Style.jpg"
+ },
+ "items/nationalinstrument_nyckelharpa": {
+  "artist": "Karl Gruber",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nyckelharpa_0930_(cropped).jpg"
+ },
+ "items/nationalinstrument_paraguayanharp": {
+  "artist": "Aij",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Paraguayan_harp.jpg"
+ },
+ "items/nationalinstrument_portugueseguitar": {
+  "artist": "TenIslands",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:2_Portuguese_guitars.jpg"
+ },
+ "items/nationalinstrument_spanishguitar": {
+  "artist": "User:Martin Möller",
+  "license": "CC BY-SA 2.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Classical_Guitar_two_views2.png"
+ },
+ "items/nationalinstrument_steelpan": {
+  "artist": "Kip1234",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Steelpan_Instruments_at_Trinidad_and_Tobago_Carnival.jpg"
+ },
+ "items/nationaltree_araguaney": {
+  "artist": "No machine-readable author provided. Fev assumed (based on copyright claims).",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Araguaney.jpg"
+ },
+ "items/nationaltree_banyan": {
+  "artist": "McKay Savage",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Great_banyan_tree_kol.jpg"
+ },
+ "items/nationaltree_baobab": {
+  "artist": "Ferdinand Reus from Arnhem, Holland",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Baobab_and_elephant,_Tanzania.jpg"
+ },
+ "items/nationaltree_bluemahoe": {
+  "artist": "Jamrock1962",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Blue_Mahoe_Tree.JPG"
+ },
+ "items/nationaltree_brazilwood": {
+  "artist": "Der Kolonist",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Caesalpinia-echinata.jpg"
+ },
+ "items/nationaltree_cedaroflebanon": {
+  "artist": "Olivier BEZES",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:C%C3%A8dre_du_Liban_Barouk_2005.jpg"
+ },
+ "items/nationaltree_ceiba": {
+  "artist": "Klaus Schönitzer",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Panguana-Lupuna-2008-2.jpg"
+ },
+ "items/nationaltree_ceylonironwood": {
+  "artist": "Wiki Farazi",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Mesua_ferrea_at_Kepong_Botanical_Garden_20230625_111956.jpg"
+ },
+ "items/nationaltree_cinchona": {
+  "artist": "Forest & Kim Starr",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Starr_020501-0057_Cinchona_pubescens.jpg"
+ },
+ "items/nationaltree_corkoak": {
+  "artist": "Kent Wang from London, United Kingdom",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cork_oak_(28864190188).jpg"
+ },
+ "items/nationaltree_datepalm": {
+  "artist": "Nepenthes",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dates005.jpg"
+ },
+ "items/nationaltree_deodar": {
+  "artist": "Paul Evans from London, United Kingdom",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cedrus_deodara_Manali_2.jpg"
+ },
+ "items/nationaltree_goldenoak": {
+  "artist": "Chneophytou",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Golden_oak.JPG"
+ },
+ "items/nationaltree_guanacaste": {
+  "artist": "Avancari",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%C3%81rbol_de_Guancaste.jpg"
+ },
+ "items/nationaltree_himalayancypress": {
+  "artist": "Steve Hicks from Liverpool, UK",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cupressus_torulosa_Manali-Leh.jpg"
+ },
+ "items/nationaltree_linden": {
+  "artist": "Unknown",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Tilia-cordata2.JPG"
+ },
+ "items/nationaltree_mangotree": {
+  "artist": "Billjones94",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mangoes_(Magnifera_indica)_from_India.jpg"
+ },
+ "items/nationaltree_maple": {
+  "artist": "Superior National Forest",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Acer_saccharum_1-jgreenlee_(5098070608).jpg"
+ },
+ "items/nationaltree_montezumacypress": {
+  "artist": "Luisalvaz",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:El_Sabinal,_Salto_de_los_Salado,_Aguascalientes_51.JPG"
+ },
+ "items/nationaltree_narra": {
+  "artist": "Ping an Chang",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%8D%B0%E5%BA%A6%E7%B4%AB%E6%AA%80_Pterocarpus_indicus_20200807191221_09.jpg"
+ },
+ "items/nationaltree_oak": {
+  "artist": "Unknown",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Quercus_robur.jpg"
+ },
+ "items/nationaltree_olive": {
+  "artist": "en:User:Nickfraser",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Olivesfromjordan.jpg"
+ },
+ "items/nationaltree_royalpalm": {
+  "artist": "Unknown",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Roystonea_regia.jpg"
+ },
+ "items/nationaltree_silverbirch": {
+  "artist": "Percita at Flickr",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Betula_pendula_Finland.jpg"
+ },
+ "items/nationaltree_sugarpalm": {
+  "artist": "Lokeswaran Kaliyappan",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Palymyra_in_Tamil_Nadu.jpg"
+ },
+ "items/painter_afklint": {
+  "artist": "According to Moderna Museet the photographer is unknown",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Hilma_af_Klint,_portrait_photograph_published_in_1901.jpg"
+ },
+ "items/painter_durer": {
+  "artist": "Albrecht Dürer",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:D%C3%BCrer_Alte_Pinakothek.jpg"
+ },
+ "items/painter_edelfelt": {
+  "artist": "Daniel Nyblin",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Daniel_Nyblin_-_Portrait_photograph_of_Albert_Edelfelt_(postcard_version).jpg"
+ },
+ "items/painter_friedrich": {
+  "artist": "Gerhard von Kügelgen",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Gerhard_von_K%C3%BCgelgen_portrait_of_Friedrich.jpg"
+ },
+ "items/painter_gallenkallela": {
+  "artist": "K. O. Lindeqvist (1858–1927)",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Akseli_Gallen-Kallela.jpg"
+ },
+ "items/painter_goya": {
+  "artist": "Vicente López Portaña",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Vicente_L%C3%B3pez_Porta%C3%B1a_-_el_pintor_Francisco_de_Goya.jpg"
+ },
+ "items/painter_hokusai": {
+  "artist": "missing name",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Hokusai_as_an_old_man.jpg"
+ },
+ "items/painter_klimt": {
+  "artist": "Josef Anton Trčka",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Klimt.jpg"
+ },
+ "items/painter_kroyer": {
+  "artist": "Peder Severin Krøyer",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:P_S_Kr%C3%B8yer_1897_-_Selvportr%C3%A6t.jpg"
+ },
+ "items/painter_larsson": {
+  "artist": "Carl Larsson",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Larsson_-_Self_Portrait.jpg"
+ },
+ "items/painter_leonardo": {
+  "artist": "Attributed to Francesco Melzi",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Francesco_Melzi_-_Portrait_of_Leonardo_(colour_correction).png"
+ },
+ "items/painter_liljefors": {
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Bruno_Liljefors.jpg"
+ },
+ "items/painter_michelangelo": {
+  "artist": "Attributed to Daniele da Volterra",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Michelangelo_Daniele_da_Volterra_(dettaglio).jpg"
+ },
+ "items/painter_monet": {
+  "artist": "Nadar",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Claude_Monet_1899_Nadar_crop.jpg"
+ },
+ "items/painter_munch": {
+  "artist": "Unknown author Unknown author",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Edvard_Munch_(cropped).png"
+ },
+ "items/painter_raphael": {
+  "artist": "Raphael",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Raffaello_Sanzio.jpg"
+ },
+ "items/painter_ravivarma": {
+  "artist": "Bhawani Ram",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Ravivarma1b.jpg"
+ },
+ "items/painter_rembrandt": {
+  "artist": "Rembrandt",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg"
+ },
+ "items/painter_renoir": {
+  "artist": "Unknown Unknown Musée d'Orsay, Dist. RMN-Grand Palais / Patrice Schmidt",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Pierre_Auguste_Renoir,_uncropped_image.jpg"
+ },
+ "items/painter_rubens": {
+  "artist": "Peter Paul Rubens",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Self-portrait_-_RH.S.180_-_Rubenshuis_(after_restoration).jpg"
+ },
+ "items/painter_turner": {
+  "artist": "J. M. W. Turner",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Turner_selfportrait_(cropped).jpg"
+ },
+ "items/painter_vangogh": {
+  "artist": "Vincent van Gogh",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_(454045).jpg"
+ },
+ "items/painter_velazquez": {
+  "artist": "Diego Velázquez",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Diego_Vel%C3%A1zquez_Autorretrato_45_x_38_cm_-_Colecci%C3%B3n_Real_Academia_de_Bellas_Artes_de_San_Carlos_-_Museo_de_Bellas_Artes_de_Valencia.jpg"
+ },
+ "items/painter_zorn": {
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Anders_Zorn_1908.jpg"
+ },
+ "items/painting_arnolfini": {
+  "artist": "Jan van Eyck",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Arnolfini_portrait_(1434).jpg"
+ },
+ "items/painting_bargehaulers": {
+  "artist": "Ilya Repin",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Ilia_Efimovich_Repin_(1844-1930)_-_Volga_Boatmen_(1870-1873).jpg"
+ },
+ "items/painting_birthofvenus": {
+  "artist": "Sandro Botticelli",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg"
+ },
+ "items/painting_earthlydelights": {
+  "artist": "Hieronymus Bosch",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Garden_of_earthly_delights.jpg"
+ },
+ "items/painting_grandejatte": {
+  "artist": "Georges Seurat",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:A_Sunday_on_La_Grande_Jatte,_Georges_Seurat,_1884.jpg"
+ },
+ "items/painting_haywain": {
+  "artist": "John Constable",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Constable_-_The_Hay_Wain_(1821).jpg"
+ },
+ "items/painting_hiphurrah": {
+  "artist": "Peder Severin Krøyer",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Hip,_Hip,_Hurrah!_Artists%E2%80%99_Party,_Skagen_(Peder_Severin_Kr%C3%B8yer)_-_Gothenburg_Museum_of_Art_-_F_62.tif"
+ },
+ "items/painting_hunters": {
+  "artist": "Pieter Bruegel the Elder",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg"
+ },
+ "items/painting_impression": {
+  "artist": "Claude Monet",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg"
+ },
+ "items/painting_kiss": {
+  "artist": "Gustav Klimt",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg"
+ },
+ "items/painting_lastsupper": {
+  "artist": "Leonardo da Vinci",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg"
+ },
+ "items/painting_liberty": {
+  "artist": "Eugène Delacroix",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg"
+ },
+ "items/painting_medusa": {
+  "artist": "Théodore Géricault",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg"
+ },
+ "items/painting_meninas": {
+  "artist": "Diego Velázquez",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg"
+ },
+ "items/painting_midvinterblot": {
+  "artist": "Carl Larsson",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Midvinterblot_(Carl_Larsson)_-_Nationalmuseum_-_edited.jpg"
+ },
+ "items/painting_milkmaid": {
+  "artist": "Johannes Vermeer",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.png"
+ },
+ "items/painting_monalisa": {
+  "artist": "Leonardo da Vinci",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg"
+ },
+ "items/painting_nightwatch": {
+  "artist": "Rembrandt",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:La_ronda_de_noche,_por_Rembrandt_van_Rijn.jpg"
+ },
+ "items/painting_ninthwave": {
+  "artist": "Hovhannes Aivazovsky (1817 - 1900) – painter (Russian) Born in Rossiiskaya imperiya, Feodosia. Died in Rossiiskaya imper",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg"
+ },
+ "items/painting_pearlearring": {
+  "artist": "Johannes Vermeer",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg"
+ },
+ "items/painting_qingming": {
+  "artist": "Zhang Zeduan",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Bianjing_city_gate.JPG"
+ },
+ "items/painting_sampo": {
+  "artist": "Akseli Gallen-Kallela",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Sammon_puolustus.jpg"
+ },
+ "items/painting_scream": {
+  "artist": "Edvard Munch",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg"
+ },
+ "items/painting_shearing": {
+  "artist": "Tom Roberts",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Tom_Roberts_-_Shearing_the_rams_-_Google_Art_Project.jpg"
+ },
+ "items/painting_starrynight": {
+  "artist": "Vincent van Gogh",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:VanGogh-starry_night_ballance1.jpg"
+ },
+ "items/painting_thirdofmay": {
+  "artist": "El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_in_Google_Earth.jpg : Francisco de Goya derivative work: Papa Lima Whi",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_thin_black_margin.jpg"
+ },
+ "items/painting_wanderer": {
+  "artist": "Caspar David Friedrich",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg"
+ },
+ "items/painting_whistlersmother": {
+  "artist": "James McNeill Whistler",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Whistlers_Mother_high_res.jpg"
+ },
+ "items/painting_woundedangel": {
+  "artist": "Hugo Simberg",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Wounded_Angel_-_Hugo_Simberg.jpg"
+ },
+ "items/tourism_banff": {
+  "artist": "Gorgo",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Moraine_Lake_17092005.jpg"
+ },
+ "items/tourism_cappadociaballoons": {
+  "artist": "Arian Zwegers from Brussels, Belgium",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cappadocia_balloon_trip,_Ortahisar_Castle_(11893715185).jpg"
+ },
+ "items/tourism_cenotes": {
+  "artist": "Son of Groucho",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cenote_2.jpg"
+ },
+ "items/tourism_cinqueterre": {
+  "artist": "Bruno Rijsman",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cinque_Terre_(Italy,_October_2020)_-_24_(50543603956).jpg"
+ },
+ "items/tourism_cliffsofmoher": {
+  "artist": "Bjørn Christian Tørrissen",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cliffs-Of-Moher-OBriens-From-South.JPG"
+ },
+ "items/tourism_copacabana": {
+  "artist": "[www.flickr.com/photos/26912057@N02/ bisonlux]",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Praia_de_Copacabana_-_Rio_de_Janeiro,_Brasil.jpg"
+ },
+ "items/tourism_floatingmarket": {
+  "artist": "Roberto Faccenda from Canale CN, Italy",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Understanding_the_%22floating_market%22_(15801439261).jpg"
+ },
+ "items/tourism_geirangerfjord": {
+  "artist": "Andreas Trepte",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Geirangerfjord_.jpg"
+ },
+ "items/tourism_gotacanal": {
+  "artist": "Pål-Nils Nilsson",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:G%C3%B6ta_kanal_-_KMB_-_16001000013273.jpg"
+ },
+ "items/tourism_greatbarrierreef": {
+  "artist": "NASA/Kjell Lindgren",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:ISS-45_StoryOfWater,_Great_Barrier_Reef,_Australia.jpg"
+ },
+ "items/tourism_grenen": {
+  "artist": "Martin Olsson (mnemo on en/sv wikipedia and commons, martin@minimum.se).",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Skagen_aka_the_skaw_northmost_point_of_denmark_6th_may_2006.jpg"
+ },
+ "items/tourism_halongbay": {
+  "artist": "Taewangkorea",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_in_2019.jpg"
+ },
+ "items/tourism_incatrail": {
+  "artist": "Unknown",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Incatrail_in_Peru.jpg"
+ },
+ "items/tourism_jemaaelfna": {
+  "artist": "Boris Macek",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Djemaa_el_Fna.jpg"
+ },
+ "items/tourism_keralabackwaters": {
+  "artist": "Augustus Binu : flickr",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:House_Boat_DSW.jpg"
+ },
+ "items/tourism_keukenhof": {
+  "artist": "Urdulife",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:26Y_1599_2.jpg"
+ },
+ "items/tourism_komodo": {
+  "artist": "Adhi Rachdian from Indonesia",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Komodo_dragon_at_Komodo_National_Park.jpg"
+ },
+ "items/tourism_lakedistrict": {
+  "artist": "User:Diliff",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Derwent_Water,_Lake_District,_Cumbria_-_June_2009.jpg"
+ },
+ "items/tourism_liriver": {
+  "artist": "xiquinhosilva",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:87318-Li-River.jpg"
+ },
+ "items/tourism_milfordsound": {
+  "artist": "Maros M r a z ( Maros )",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Milford_Sound_(New_Zealand).JPG"
+ },
+ "items/tourism_monteverde": {
+  "artist": "Haakon S. Krohn",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Monteverde_bosque.jpg"
+ },
+ "items/tourism_okavango": {
+  "artist": "Joachim Huber",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Okavango_Delta,_Botswana1.jpg"
+ },
+ "items/tourism_onsen": {
+  "artist": "Chris 73",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Onsen_in_Nachikatsuura,_Japan.jpg"
+ },
+ "items/tourism_pamukkale": {
+  "artist": "Biologg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pamukkale,_Denizli_2026_68.jpg"
+ },
+ "items/tourism_peritomoreno": {
+  "artist": "Fernando",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Perito_Moreno_Glacier_2023.jpg"
+ },
+ "items/tourism_plitvice": {
+  "artist": "Zysko serhii",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:View_in_Plitvice_Lakes_National_Park.jpg"
+ },
+ "items/tourism_preikestolen": {
+  "artist": "Clementp.fr",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lyse_Fjord_et_Preikestolen.jpg"
+ },
+ "items/tourism_salardeuyuni": {
+  "artist": "Anouchka Unel",
+  "license": "FAL",
+  "licenseUrl": "http://artlibre.org/licence/lal/en",
+  "page": "https://commons.wikimedia.org/wiki/File:Salar_Uyuni_au01.jpg"
+ },
+ "items/tourism_santaclausvillage": {
+  "artist": "Floppyjb",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Santa_Claus_Village.jpg"
+ },
+ "items/tourism_serengetisafari": {
+  "artist": "Bjørn Christian Tørrissen",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Serengeti-Landscape-2012.JPG"
+ },
+ "items/tourism_torresdelpaine": {
+  "artist": "Karen Chan 16 y Miguel.v ( local | logs | global ) (originales), y Jorge Morales Piderit (montaje).",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Torres_del_Paine_y_cuernos_del_Paine,_montaje.jpg"
+ },
+ "items/tourism_verdongorge": {
+  "artist": "kallerna",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Verdon_Gorge_1.jpg"
+ },
+ "items/tourism_wadirum": {
+  "artist": "Daniel Case",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mountain_in_Wadi_Rum,_Jordan.jpg"
+ },
+ "items/tourism_yellowstone": {
+  "artist": "Rhododendrites",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_of_the_Yellowstone_Lower_Falls_(95819p).jpg"
+ },
+ "items/train_acela": {
+  "artist": "4300streetcar",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Northbound_Avelia_Liberty_at_Forest_Hills_on_first_day_of_revenue_service.jpg"
+ },
+ "items/train_arlandaexpress": {
+  "artist": "AleWi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Stockholm_central_station_-_arlanda_express_-_20230916_-_2.jpg"
+ },
+ "items/train_bluetrain": {
+  "artist": "Shine 2010 auf flickr.com",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Blue_Train_passes_through_the_Karoo.jpg"
+ },
+ "items/train_darjeeling": {
+  "artist": "Swapnil1101",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Ministry_of_Railways_India.svg"
+ },
+ "items/train_flam": {
+  "artist": "Karen",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fl%C3%A5msbana.jpg"
+ },
+ "items/train_frecciarossa": {
+  "artist": "Gisorr650",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Frecciarossa_1000_nuova_livrea.jpg"
+ },
+ "items/train_ghan": {
+  "artist": "Tomoyn",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Journey_Beyond_Rail_Ghan_passenger_train.jpg"
+ },
+ "items/train_glacierexpress": {
+  "artist": "Daniel Schwen",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:CH_Landwasser_2.jpg"
+ },
+ "items/train_ice": {
+  "artist": "Sebastian Terfloth User:Sese_Ingolstadt",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ICE_3_Oberhaider-Wald-Tunnel.jpg"
+ },
+ "items/train_ktx": {
+  "artist": "Minseong Kim",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:KTX-Sancheon.jpg"
+ },
+ "items/train_rockymountaineer": {
+  "artist": "Cwojtun",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rocky_Mountaineer_train.jpg"
+ },
+ "items/train_shanghaimaglev": {
+  "artist": "User Alex Needham (own photography) on en.wikipedia",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:A_maglev_train_coming_out,_Pudong_International_Airport,_Shanghai.jpg"
+ },
+ "items/train_shinkansen": {
+  "artist": "Texent",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Shinkansen_map_202405_en.png"
+ },
+ "items/train_tgv": {
+  "artist": "Classical geographer",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:France_TGV.png"
+ },
+ "items/train_trenalasnubes": {
+  "artist": "Ministry of Transport of Argentina",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tren_nubes_trenesarg.jpg"
+ },
+ "items/train_x2000": {
+  "artist": "Officialworks",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:SJ_nya_X_2000_08.jpg"
+ },
+ "items/writer_andersen": {
+  "artist": "Thora Hallager",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:HCA_by_Thora_Hallager_1869_crop.jpg"
+ },
+ "items/writer_cervantes": {
+  "artist": "Attributed to Juan de Jáuregui",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Cervantes_J%C3%A1uregui.jpg"
+ },
+ "items/writer_collodi": {
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Carlo_Collodi.jpg"
+ },
+ "items/writer_conandoyle": {
+  "artist": "Walter Benington",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Arthur_Conan_Doyle_by_Walter_Benington,_1914.png"
+ },
+ "items/writer_dante": {
+  "artist": "Wolfgang Sauber",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bargello_-_Kapelle_Fresko_2a.jpg"
+ },
+ "items/writer_dickens": {
+  "artist": "Jeremiah Gurney",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Dickens_Gurney_head.jpg"
+ },
+ "items/writer_dostoevsky": {
+  "artist": "Vasily Perov",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg"
+ },
+ "items/writer_goethe": {
+  "artist": "Joseph Karl Stieler",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Goethe_(Stieler_1828).jpg"
+ },
+ "items/writer_grimm": {
+  "artist": "Elisabeth Baumann",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Grimm.jpg"
+ },
+ "items/writer_hugo": {
+  "artist": "Étienne Carjat",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg"
+ },
+ "items/writer_ibsen": {
+  "artist": "Henrik Olrik",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Ibsen_by_Olrik.jpg"
+ },
+ "items/writer_kafka": {
+  "artist": "Unknown photographer",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Franz_Kafka,_1923.jpg"
+ },
+ "items/writer_kivi": {
+  "artist": "Unknown",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Aleksis_Kivi.jpg"
+ },
+ "items/writer_lagerlof": {
+  "artist": "Unknown",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Selma_Lagerl%C3%B6f.jpg"
+ },
+ "items/writer_luxun": {
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:LuXun1930.jpg"
+ },
+ "items/writer_machado": {
+  "artist": "Marc Ferrez / Adam Cuerden",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Machado_de_Assis_by_Marc_Ferrez.jpg"
+ },
+ "items/writer_montgomery": {
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:LMM_signed_photo.jpg"
+ },
+ "items/writer_pushkin": {
+  "artist": "Orest Kiprensky",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Orest_Kiprensky_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0_%D0%90.%D0%A1.%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0_-_Google_Art_Project.jpg"
+ },
+ "items/writer_saintexupery": {
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Antoine_de_Saint-Euxpery_(1920).jpg"
+ },
+ "items/writer_shakespeare": {
+  "artist": "Attributed to John Taylor",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:William_Shakespeare_by_John_Taylor,_edited.jpg"
+ },
+ "items/writer_spyri": {
+  "artist": "Unknown photographer Unknown photographer",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Johanna-spyri.jpg"
+ },
+ "items/writer_strindberg": {
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:AugustStrindberg.jpg"
+ },
+ "items/writer_tagore": {
+  "artist": "Georges Chevalier",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:1926_Rabindrath_Tagore.jpg"
+ },
+ "items/writer_tolstoy": {
+  "artist": "Sergei Prokudin-Gorskii",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_1908_Portrait_(3x4_cropped).jpg"
+ },
+ "items/writer_twain": {
+  "artist": "A.F. Bradley, New York",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Mark_Twain_by_AF_Bradley_(cropped_2).jpg"
+ },
+ "items/writer_undset": {
+  "artist": "Aage Remfeldt / Aage Rasmussen (1889-1983)",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Sigrid_Undset_1928.jpg"
+ },
+ "items/writer_verne": {
+  "artist": "Étienne Carjat / Adam Cuerden",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Jules_Verne_by_%C3%89tienne_Carjat.jpg"
  },
  "landmarks/abu_simbel": {
   "artist": "youssef_alam",
