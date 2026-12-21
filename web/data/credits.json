@@ -401,6 +401,24 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "page": "https://commons.wikimedia.org/wiki/File:J%C3%A4rv1.jpg"
  },
+ "food/arepa": {
+  "artist": "Steven Depolo from Grand Rapids, MI, USA",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Arepitas_Food_Macro.jpg"
+ },
+ "food/asado": {
+  "artist": "Unknown",
+  "license": "Attribution",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Asado_2005.jpg"
+ },
+ "food/bacalhau": {
+  "artist": "Karl Ragnar Gjertsen Krg This photo was taken by Karl Ragnar Gjertsen . Please credit this photo Karl Ragnar Gjertsen in",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Klippfisk.jpg"
+ },
  "food/baklava": {
   "artist": "Sakaman",
   "license": "CC BY-SA 4.0",
@@ -419,6 +437,12 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Bobotie,_South_African_dish.jpg"
  },
+ "food/borscht": {
+  "artist": "liz west from Boxborough, MA",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Borscht_served.jpg"
+ },
  "food/brunost": {
   "artist": "Unknown",
   "license": "CC BY-SA 3.0",
@@ -430,6 +454,12 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Butter_Chicken_%26_Butter_Naan_-_Home_-_Chandigarh_-_India_-_0006.jpg"
+ },
+ "food/cevapi": {
+  "artist": "Nenad Stojkovic from Srbija",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Closeup_grilled_Serbian_sausages_(49152328346).jpg"
  },
  "food/ceviche": {
   "artist": "Picanteria karol",
@@ -467,6 +497,12 @@
   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
   "page": "https://commons.wikimedia.org/wiki/File:D%C3%B6ner_kebab_slicing.jpg"
  },
+ "food/empanada": {
+  "artist": "Tamorlan",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tapa_de_empanadillitas.JPG"
+ },
  "food/feijoada": {
   "artist": "Adrião",
   "license": "CC BY 3.0",
@@ -478,6 +514,12 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Fish_and_chips_blackpool.jpg"
+ },
+ "food/fondue": {
+  "artist": "Juliano Mendes",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fondue_dish.jpg"
  },
  "food/goulash": {
   "artist": "Lily15",
@@ -515,6 +557,12 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "page": "https://commons.wikimedia.org/wiki/File:RedDot_Burger.jpg"
  },
+ "food/hangi": {
+  "artist": "Einalem",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hangi_prepare.jpg"
+ },
  "food/injera": {
   "artist": "Artem.G",
   "license": "CC BY-SA 4.0",
@@ -544,6 +592,12 @@
   "license": "Public domain",
   "licenseUrl": "",
   "page": "https://commons.wikimedia.org/wiki/File:Karjalanpiirakka-20060227.jpg"
+ },
+ "food/khachapuri": {
+  "artist": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Old_Tbilisi,_Georgian_khachapuri,_Georgia.jpg"
  },
  "food/kimchi": {
   "artist": "국립국어원",
@@ -575,11 +629,29 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Chai_In_Sakora.jpg"
  },
+ "food/mate": {
+  "artist": "No machine-readable author provided. Jorgealfonso assumed (based on copyright claims).",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Mate_en_calabaza.jpg"
+ },
  "food/moussaka": {
   "artist": "Robert Kindermann aka RobertK",
   "license": "CC BY-SA 2.5",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
   "page": "https://commons.wikimedia.org/wiki/File:MussakasMeMelitsanesKePatates01.JPG"
+ },
+ "food/nasi_goreng": {
+  "artist": "shankar s. from Dubai, united arab emirates",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nasi_Goreng_Kampung_(11967588375).jpg"
+ },
+ "food/nasi_lemak": {
+  "artist": "Meandkancil2020",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nasi_Lemak_dengan_Chili_Nasi_Lemak_dan_Sotong_Pedas,_di_Penang_Summer_Restaurant.jpg"
  },
  "food/pad_thai": {
   "artist": "Takeaway",
@@ -587,11 +659,23 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Phat_Thai_kung_Chang_Khien_street_stall.jpg"
  },
+ "food/pastel_de_nata": {
+  "artist": "Mon Œil",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pasteis_de_Belem.jpg"
+ },
  "food/peking_duck": {
   "artist": "City Foodsters",
   "license": "CC BY 2.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Peking_Duck,_2014_(02).jpg"
+ },
+ "food/pelmeni": {
+  "artist": "Eugene Kim @ Flickr",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pelmeni_Russian.jpg"
  },
  "food/pho": {
   "artist": "SerraKnightz",
@@ -682,6 +766,12 @@
   "license": "CC BY-SA 2.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Tortilla_de_patata_-_San_Sebasti%C3%A1n.jpg"
+ },
+ "food/vegemite": {
+  "artist": "Unknown author Unknown author",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Vegemite_brand_logo.png"
  },
  "food/wiener_schnitzel": {
   "artist": "Kobako",
