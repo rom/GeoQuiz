@@ -110,7 +110,7 @@ var templates = map[string]T{
 	"photo_name_drinks":      {"en": "Cheers! What is in the glass?", "sv": "Skål! Vad är det i glaset?"},
 	"photo_name_baking":      {"en": "Fresh from the oven: what is this called?", "sv": "Nygräddat: vad heter det här?"},
 	"photo_name_animals":     {"en": "Who is this, posing for the camera?", "sv": "Vem är det här som poserar för kameran?"},
-	"photo_name_pets":        {"en": "Good boy or good girl? Name this breed!", "sv": "Vem är en duktig vovve (eller kisse)? Vilken ras är det?"},
+	"photo_name_pets":        {"en": "Cuteness alert! Which pet is this?", "sv": "Gullighetsvarning! Vilket husdjur är det här?"},
 	"photo_name_vehicles":    {"en": "Vroom! What kind of vehicle is this?", "sv": "Brum brum! Vad är det här för fordon?"},
 	"photo_name_houses":      {"en": "Home sweet home: what is this building called?", "sv": "Borta bra men hemma bäst: vad heter den här byggnaden?"},
 	"photo_name_artefacts":   {"en": "From the museum shelf: what is this?", "sv": "Från museihyllan: vad är det här?"},
