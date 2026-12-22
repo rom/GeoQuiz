@@ -4320,7 +4320,8 @@
   },
   "wiki": "Moscow Metro",
   "photo": true,
-  "category": "transport"
+  "category": "transport",
+  "image": "MosMetro_KomsomolskayaKL_img2_asv2018-01.jpg"
  },
  {
   "id": "metro_stockholm",
@@ -5102,7 +5103,8 @@
   },
   "wiki": "Shinkansen",
   "photo": true,
-  "category": "transport"
+  "category": "transport",
+  "image": "Series-N700A-F20.jpg"
  },
  {
   "id": "train_tgv",
@@ -5120,7 +5122,8 @@
   },
   "wiki": "TGV",
   "photo": true,
-  "category": "transport"
+  "category": "transport",
+  "image": "Gare_du_Vert_de_Maisons_DSC_1168_(49644441936).jpg"
  },
  {
   "id": "train_ave",
@@ -5388,7 +5391,8 @@
   },
   "wiki": "Darjeeling Himalayan Railway",
   "photo": true,
-  "category": "transport"
+  "category": "transport",
+  "image": "DHR_792_with_School_Train_05-02-23_02.jpeg"
  },
  {
   "id": "train_ghan",
@@ -6022,7 +6026,8 @@
   },
   "wiki": "Basket boat",
   "photo": true,
-  "category": "transport"
+  "category": "transport",
+  "image": "Da-Nang Vietnam Coracles-01.jpg"
  },
  {
   "id": "boat_mokoro",
