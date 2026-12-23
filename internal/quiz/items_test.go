@@ -100,3 +100,51 @@ func TestClimate(t *testing.T) {
 		t.Errorf("Swedish climate game: %d questions", len(qs))
 	}
 }
+
+func TestMultiScore(t *testing.T) {
+	q := &Question{Mode: ModeMulti, Options: make([]Option, 8), Answers: []int{1, 3, 5}, Pick: 3}
+	all := Score(q, Answer{Picks: []int{5, 1, 3}}, 1, nil)
+	if !all.Correct || all.Points != 170 {
+		t.Errorf("all right: %+v", all)
+	}
+	two := Score(q, Answer{Picks: []int{1, 3, 0}}, 1, nil)
+	if two.Correct || two.Points != 80 {
+		t.Errorf("two right: %+v", two)
+	}
+	// more picks than asked, or the same one twice, do not count extra
+	if r := Score(q, Answer{Picks: []int{1, 1, 0, 2, 3, 5}}, 0, nil); r.Points != 40 {
+		t.Errorf("repeats counted: %+v", r)
+	}
+	if q.Public().Answers != nil {
+		t.Error("Public leaks the answers")
+	}
+}
+
+func TestToplists(t *testing.T) {
+	e := testEngine(t)
+	db := e.db
+	ids := map[string]bool{}
+	for _, tk := range toplistKinds {
+		ids[tk.id] = true
+	}
+	for _, tl := range db.Toplists {
+		if !ids[tl.ID] {
+			t.Errorf("toplist %s has no kind in toplistKinds", tl.ID)
+		}
+		for code := range tl.Values {
+			if db.ByCode[code] == nil {
+				t.Errorf("%s: unknown country %s", tl.ID, code)
+			}
+		}
+		if tl.Prompt["en"] == "" || tl.Prompt["sv"] == "" || tl.Source == "" {
+			t.Errorf("%s: prompt or source missing", tl.ID)
+		}
+	}
+	// Uganda has 5 neighbours and France 8
+	for code, n := range map[string]int{"UG": 5, "FR": 8} {
+		qs, err := e.Generate(Params{Difficulty: 3, Kinds: []string{"border_all"}, Count: 1, Seed: 1, Scope: Scope{Type: "country", Value: code}})
+		if err != nil || len(qs) == 0 || qs[0].Pick != n {
+			t.Errorf("border_all %s: %v %v", code, err, qs)
+		}
+	}
+}

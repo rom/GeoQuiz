@@ -1,0 +1,279 @@
+[
+ {
+  "id": "bananas",
+  "cat": "currency",
+  "unit": "usd",
+  "gap": 1.1,
+  "year": 2024,
+  "source": "OEC / CEPII BACI, export value in US dollars, 2024",
+  "values": {
+   "EC": 4425281155,
+   "CO": 1700853308,
+   "CR": 1674123539,
+   "GT": 1577560615,
+   "PH": 1435036584,
+   "VN": 379788022,
+   "CI": 353288955,
+   "IN": 323407688,
+   "MX": 311152442,
+   "PA": 293467900,
+   "HN": 282935611,
+   "DO": 272908120,
+   "NL": 259955412,
+   "BE": 232495680,
+   "DE": 227103027,
+   "ES": 226324821
+  },
+  "prompt": {
+   "en": "Which {k} countries export the most bananas?",
+   "sv": "Vilka {k} länder exporterar mest bananer?"
+  },
+  "fact": {
+   "en": "Ecuador sells more bananas abroad than the next two countries together.",
+   "sv": "Ecuador säljer mer bananer utomlands än de två nästa länderna tillsammans."
+  }
+ },
+ {
+  "id": "corn",
+  "cat": "currency",
+  "unit": "usd",
+  "gap": 1.1,
+  "year": 2024,
+  "source": "OEC / CEPII BACI, export value in US dollars, 2024",
+  "values": {
+   "US": 10794999125,
+   "BR": 8806049799,
+   "AR": 7375757009,
+   "UA": 5914016351,
+   "FR": 1877113283,
+   "ZA": 991380098,
+   "RO": 841435672,
+   "MM": 797578346,
+   "PL": 738961065,
+   "HU": 710282452,
+   "RS": 692712694,
+   "RU": 491853210,
+   "CA": 488648316,
+   "PY": 410593861,
+   "AT": 315583804,
+   "TR": 308115717
+  },
+  "prompt": {
+   "en": "Which {k} countries export the most corn (maize)?",
+   "sv": "Vilka {k} länder exporterar mest majs?"
+  },
+  "fact": {
+   "en": "Most exported corn feeds animals, not people.",
+   "sv": "Det mesta av den exporterade majsen blir djurfoder, inte människomat."
+  }
+ },
+ {
+  "id": "beer",
+  "cat": "currency",
+  "unit": "usd",
+  "gap": 1.08,
+  "year": 2024,
+  "source": "OEC / CEPII BACI, export value in US dollars, 2024",
+  "values": {
+   "MX": 6804094628,
+   "NL": 1896726357,
+   "BE": 1781756414,
+   "DE": 1261169539,
+   "IE": 565053397,
+   "CN": 517047674,
+   "GB": 468930849,
+   "CZ": 444108039,
+   "ES": 322891443,
+   "US": 321150397,
+   "DK": 310753094,
+   "IT": 307102180,
+   "FR": 307015627,
+   "PL": 292532786,
+   "BR": 224133957,
+   "JP": 168410813
+  },
+  "prompt": {
+   "en": "Which {k} countries export the most beer?",
+   "sv": "Vilka {k} länder exporterar mest öl?"
+  },
+  "fact": {
+   "en": "Mexico is the beer exporter of the world: most of it goes to the USA.",
+   "sv": "Mexiko är världens ölexportör nummer ett – det mesta går till USA."
+  }
+ },
+ {
+  "id": "coffee",
+  "cat": "currency",
+  "unit": "usd",
+  "gap": 1.08,
+  "year": 2024,
+  "source": "OEC / CEPII BACI, export value in US dollars, 2024",
+  "values": {
+   "BR": 11320110616,
+   "VN": 4154295643,
+   "CH": 3940822343,
+   "CO": 3706035299,
+   "DE": 2982898464,
+   "IT": 2745398879,
+   "ID": 1511169551,
+   "ET": 1460355851,
+   "UG": 1357503185,
+   "HN": 1357139635,
+   "PE": 1150237503,
+   "FR": 1125993455,
+   "IN": 1081642891,
+   "NL": 1068074876,
+   "GT": 1027802234,
+   "US": 887084546
+  },
+  "prompt": {
+   "en": "Which {k} countries export the most coffee (by value)?",
+   "sv": "Vilka {k} länder exporterar mest kaffe (i värde)?"
+  },
+  "fact": {
+   "en": "Switzerland and Germany grow no coffee at all: they roast it, pack it in capsules and sell it on.",
+   "sv": "Schweiz och Tyskland odlar inget kaffe alls – de rostar det, packar det i kapslar och säljer det vidare."
+  }
+ },
+ {
+  "id": "skyscrapers",
+  "cat": "records",
+  "unit": "n",
+  "gap": 1.1,
+  "year": 2026,
+  "source": "Wikipedia, List of countries with the most skyscrapers (buildings of 150 m or more, Skyscraper Center), December 2026",
+  "values": {
+   "CN": 3770,
+   "US": 941,
+   "IN": 419,
+   "AE": 376,
+   "MY": 334,
+   "JP": 292,
+   "KR": 282,
+   "TH": 224,
+   "CA": 193,
+   "AU": 175,
+   "RU": 148,
+   "ID": 140,
+   "PH": 133,
+   "VN": 115,
+   "SG": 103
+  },
+  "prompt": {
+   "en": "Which {k} countries have the most skyscrapers (150 m or taller)?",
+   "sv": "Vilka {k} länder har flest skyskrapor (minst 150 m höga)?"
+  },
+  "fact": {
+   "en": "China has about four times as many skyscrapers as the USA.",
+   "sv": "Kina har ungefär fyra gånger så många skyskrapor som USA."
+  }
+ },
+ {
+  "id": "elk",
+  "cat": "animals",
+  "unit": "n",
+  "gap": 1.5,
+  "source": "Wikipedia, Moose (population estimates by country)",
+  "values": {
+   "CA": 750000,
+   "RU": 600000,
+   "SE": 350000,
+   "US": 300000,
+   "NO": 120000,
+   "FI": 115000,
+   "PL": 28000,
+   "LV": 21000,
+   "EE": 9000
+  },
+  "extra": [
+   "DE",
+   "DK",
+   "IS",
+   "GB",
+   "FR"
+  ],
+  "prompt": {
+   "en": "Which {k} countries have the most elk (moose)?",
+   "sv": "Vilka {k} länder har flest älgar?"
+  },
+  "fact": {
+   "en": "Rough estimates: Canada has 500,000–1,000,000 and Sweden 300,000–400,000 in summer. In North America the animal is called moose.",
+   "sv": "Ungefärliga siffror: Kanada har 500 000–1 000 000 och Sverige 300 000–400 000 på sommaren. I Nordamerika heter djuret moose."
+  }
+ },
+ {
+  "id": "reindeer",
+  "cat": "animals",
+  "unit": "",
+  "gap": 1.5,
+  "hideValues": true,
+  "source": "Wikipedia, Reindeer; caribou counted as reindeer",
+  "values": {
+   "RU": 2400000,
+   "CA": 1000000,
+   "US": 450000,
+   "SE": 250000,
+   "NO": 230000,
+   "FI": 200000,
+   "GL": 100000,
+   "MN": 2000
+  },
+  "extra": [
+   "IS",
+   "EE",
+   "DK",
+   "KZ"
+  ],
+  "prompt": {
+   "en": "Which {k} countries have the most reindeer (wild and herded, caribou included)?",
+   "sv": "Vilka {k} länder har flest renar (vilda och tama, karibuer inräknade)?"
+  },
+  "fact": {
+   "en": "Caribou is the North American name for the reindeer. Russia has about 940,000 wild reindeer and even more herded ones; Sweden has about 250,000, all herded by the Sámi.",
+   "sv": "Karibu är det nordamerikanska namnet på renen. Ryssland har cirka 940 000 vilda renar och ännu fler tama; Sverige har cirka 250 000, alla skötta av samerna."
+  }
+ },
+ {
+  "id": "polarbears",
+  "cat": "animals",
+  "unit": "",
+  "ranked": false,
+  "source": "Polar bear range states (the 1973 Agreement on the Conservation of Polar Bears)",
+  "values": {
+   "CA": 1,
+   "RU": 1,
+   "US": 1,
+   "GL": 1,
+   "NO": 1
+  },
+  "names": {
+   "GL": {
+    "en": "Greenland (Denmark)",
+    "sv": "Grönland (Danmark)"
+   },
+   "NO": {
+    "en": "Norway (Svalbard)",
+    "sv": "Norge (Svalbard)"
+   },
+   "US": {
+    "en": "United States (Alaska)",
+    "sv": "USA (Alaska)"
+   }
+  },
+  "extra": [
+   "IS",
+   "FI",
+   "SE",
+   "MN",
+   "KZ"
+  ],
+  "prompt": {
+   "en": "Wild polar bears live in only {k} countries. Which?",
+   "sv": "Vilda isbjörnar finns bara i {k} länder. Vilka?"
+  },
+  "fact": {
+   "en": "About two thirds of the world's polar bears live in Canada. Iceland gets the odd visitor drifting over on sea ice, and Antarctica has none at all.",
+   "sv": "Ungefär två tredjedelar av världens isbjörnar lever i Kanada. Till Island driver det ibland in en björn på havsisen, och i Antarktis finns inga alls."
+  }
+ }
+]

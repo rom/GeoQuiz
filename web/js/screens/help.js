@@ -26,6 +26,7 @@ const SECTIONS = [
 <p>Questions come in four shapes:</p>
 <table>
 <tr><th>🔤 Choice</th><td>Pick one of 3–5 answers. Click, tap or press 1–5.</td></tr>
+<tr><th>☑️ Pick them all</th><td>“Which 5 countries export the most bananas?”, “Name the 8 countries that border France”: tick as many answers as asked (click, tap or press the number keys), then confirm. Every right pick scores; all of them right earns the speed bonus too.</td></tr>
 <tr><th>📍 Pin</th><td>Drop a pin on the map where you think the place is, then confirm. The closer, the more points — within the tolerance circle counts as spot on.</td></tr>
 <tr><th>🗺️ Country</th><td>Click the right country on the map. Labels are hidden until the answer is shown.</td></tr>
 <tr><th>🔢 Estimate</th><td>Guess a number (population, height, length…) with the slider or by typing. Within 10% is perfect; you still score something within a factor of ten.</td></tr>
@@ -39,6 +40,7 @@ const SECTIONS = [
 <p>Frågorna finns i fyra former:</p>
 <table>
 <tr><th>🔤 Flerval</th><td>Välj ett av 3–5 svar. Klicka, tryck eller använd 1–5.</td></tr>
+<tr><th>☑️ Välj alla</th><td>”Vilka 5 länder exporterar mest bananer?”, ”Vilka 8 länder gränsar till Frankrike?”: kryssa i så många svar som efterfrågas (klicka, tryck eller använd sifferknapparna) och bekräfta. Varje rätt val ger poäng; alla rätt ger dessutom snabbhetsbonusen.</td></tr>
 <tr><th>📍 Nål</th><td>Sätt en nål på kartan där du tror att platsen ligger och bekräfta. Ju närmare, desto fler poäng — innanför toleranscirkeln räknas som fullträff.</td></tr>
 <tr><th>🗺️ Land</th><td>Klicka på rätt land på kartan. Namnen är dolda tills svaret visas.</td></tr>
 <tr><th>🔢 Uppskatta</th><td>Gissa ett tal (folkmängd, höjd, längd…) med reglaget eller genom att skriva. Inom 10 % är perfekt; du får poäng ända upp till en faktor tio fel.</td></tr>

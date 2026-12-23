@@ -8,7 +8,8 @@ Owlington and his tiny globe friend Globby.
 ![GeoQuiz home screen](docs/images/home.jpg)
 
 * **Lots of question types** — multiple choice, drop a pin on the map, click
-  the country, estimate a number; flags, outlines, capitals, cities,
+  the country, estimate a number, pick them all ("Which 5 countries export
+  the most bananas?", "Name the 8 countries that border France"); flags, outlines, capitals, cities,
   borders, landscapes, landmarks, population, records and more. Questions are
   generated from the data, so a game rarely repeats: 212 countries, about 2600
   cities, 387 physical features, 126 landmarks, 820 hand-written
@@ -19,6 +20,11 @@ Owlington and his tiny globe friend Globby.
   205 countries, plus summer water temperatures of lakes: "Which city is
   coldest in January?", "When is it warmest in Sydney?", "Guess the July
   average in Stockholm", in °C or °F.
+* **Top lists** — the biggest exporters of bananas, corn, beer and coffee
+  (2024 trade figures), the countries with the most skyscrapers, elk and
+  reindeer, where wild polar bears live, the most populous French-, Spanish-
+  and English-speaking countries, the capitals closest to the poles, and how
+  the world's people are spread over the continents.
 * **Transport, tourism, culture and national facts** — airport codes, flag
   carriers, which metro opened first, famous trains and boats; the most
   visited countries and holiday experiences; composers, painters, paintings

@@ -171,7 +171,7 @@ func genHighlighted(g *gen) *Question {
 	w, h := b[2]-b[0], b[3]-b[1]
 	pad := math.Max(math.Max(w, h)*1.2, 8)
 	q := &Question{ID: "highlighted:" + c.Code, Prompt: tr("highlighted", nil),
-		Map: &MapSpec{BBox: []float64{b[0] - pad, b[1] - pad*0.6, b[2] + pad, b[3] + pad*0.6}, Highlight: []string{c.Code}}}
+		Map: &MapSpec{BBox: []float64{b[0] - pad, b[1] - pad*0.6, b[2] + pad, b[3] + pad*0.6}, Highlight: []string{c.Code}, Color: "red"}}
 	q.Reveal = countryReveal(c)
 	return g.choice(q, countryOpt(c), countryOpts(ds))
 }

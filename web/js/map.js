@@ -160,9 +160,15 @@ export class QuizMap {
     if (this.map.getLayer(layer)) this.map.setFilter(layer, ['in', ['get', 'code'], ['literal', codes || []]]);
   }
 
-  highlight(codes) {
+  // color 'red': when the question says "marked in red", whatever the theme
+  highlight(codes, color) {
     this.setFilter('gq-highlight', codes);
     this.setFilter('gq-highlight-line', codes);
+    if (!this.map || !this.map.getLayer('gq-highlight')) return;
+    const red = color === 'red';
+    this.map.setPaintProperty('gq-highlight', 'fill-color', red ? '#e3262f' : css('--map-highlight', '#ff6b3d'));
+    this.map.setPaintProperty('gq-highlight', 'fill-opacity', red ? 0.75 : 0.55);
+    this.map.setPaintProperty('gq-highlight-line', 'line-color', red ? '#7a0d12' : css('--map-highlight-line', '#b8321a'));
   }
 
   fit(bbox, opts = {}) {

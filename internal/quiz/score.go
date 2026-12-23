@@ -9,6 +9,7 @@ type Answer struct {
 	Lon    *float64 `json:"lon,omitempty"`
 	Code   string   `json:"code,omitempty"`
 	Number *float64 `json:"number,omitempty"`
+	Picks  []int    `json:"picks,omitempty"` // multi
 }
 
 // Result is the outcome of an answer.
@@ -51,6 +52,18 @@ func Score(q *Question, ans Answer, timeLeft float64, centre func(code string) (
 		d := Haversine(la1, lo1, la2, lo2)
 		acc := DistanceAccuracy(d, 500) * 0.6
 		return Result{Distance: math.Round(d), Accuracy: acc, Points: int(math.Round(1000 * acc))}
+	case ModeMulti:
+		hits := MultiHits(q, ans.Picks)
+		if hits == 0 || q.Pick == 0 {
+			return Result{}
+		}
+		acc := float64(hits) / float64(q.Pick)
+		res := Result{Accuracy: acc, Points: int(math.Round(120 * acc))}
+		if hits == q.Pick {
+			res.Correct = true
+			res.Points += int(math.Round(50 * timeLeft))
+		}
+		return res
 	case ModeNumber:
 		if ans.Number == nil || q.Number == nil {
 			return Result{}
@@ -59,6 +72,24 @@ func Score(q *Question, ans Answer, timeLeft float64, centre func(code string) (
 		return Result{Correct: acc >= 0.75, Accuracy: acc, Points: int(math.Round(1000 * acc))}
 	}
 	return Result{}
+}
+
+// MultiHits counts the right options among the first q.Pick distinct picks.
+func MultiHits(q *Question, picks []int) int {
+	seen := map[int]bool{}
+	hits := 0
+	for _, p := range picks {
+		if seen[p] || len(seen) >= q.Pick {
+			continue
+		}
+		seen[p] = true
+		for _, a := range q.Answers {
+			if a == p {
+				hits++
+			}
+		}
+	}
+	return hits
 }
 
 // DistanceAccuracy is 1 within tol and falls to 0 at 10×tol.

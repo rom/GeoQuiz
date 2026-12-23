@@ -221,6 +221,25 @@ type ClimateLake struct {
 	Fact      L10n     `json:"fact"`
 }
 
+// Toplist is one ranking in curated/toplists.json: a value per country
+// (exports, animals, skyscrapers …) for "which N countries have the most"
+// questions.
+type Toplist struct {
+	ID         string             `json:"id"`
+	Cat        string             `json:"cat"`
+	Prompt     L10n               `json:"prompt"` // {k}: how many to pick
+	Unit       string             `json:"unit"`   // usd, n, or "" (values not shown)
+	Gap        float64            `json:"gap"`    // the last one picked must beat the next by this ratio
+	Year       int                `json:"year,omitempty"`
+	Source     string             `json:"source"`
+	Values     map[string]float64 `json:"values"`
+	Extra      []string           `json:"extra,omitempty"`  // plausible wrong answers with no figure
+	Names      map[string]L10n    `json:"names,omitempty"`  // option text instead of the country name
+	Ranked     *bool              `json:"ranked,omitempty"` // false: every listed country is an answer
+	HideValues bool               `json:"hideValues,omitempty"`
+	Fact       L10n               `json:"fact,omitempty"`
+}
+
 // Climate is curated/climate.json (see tools/fetch-climate.py).
 type Climate struct {
 	Countries map[string]float64 `json:"countries"` // yearly mean °C
@@ -288,6 +307,7 @@ type DB struct {
 	Pictures   []*Picture
 	Items      []*Item
 	Climate    Climate
+	Toplists   []*Toplist
 	Facts      map[string]*CountryFacts
 	Trivia     []*Trivia
 	Images     map[string]string // "landmarks/eiffel_tower" -> served path
@@ -360,6 +380,9 @@ func Load(images map[string]bool) (*DB, error) {
 		return nil, err
 	}
 	if err := opt("curated/climate.json", &db.Climate); err != nil {
+		return nil, err
+	}
+	if err := opt("curated/toplists.json", &db.Toplists); err != nil {
 		return nil, err
 	}
 	itemFiles, _ := fs.Glob(files, "curated/items_*.json")

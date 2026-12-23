@@ -28,6 +28,7 @@ const (
 	ModePin     = "pin"     // drop a pin on the map
 	ModeCountry = "country" // click a country on the map
 	ModeNumber  = "number"  // estimate a number
+	ModeMulti   = "multi"   // pick several of the options ("which 5 …?")
 )
 
 // Option is one answer option.
@@ -60,6 +61,7 @@ type MapSpec struct {
 	Highlight []string  `json:"highlight,omitempty"`
 	Markers   []Marker  `json:"markers,omitempty"`
 	Labels    bool      `json:"labels"`
+	Color     string    `json:"color,omitempty"` // highlight colour, when the prompt names it ("red")
 }
 
 // Reveal is what is shown after answering.
@@ -91,6 +93,8 @@ type Question struct {
 	Mode       string     `json:"mode"`
 	Options    []Option   `json:"options,omitempty"`
 	Correct    int        `json:"correct"`
+	Answers    []int      `json:"answers,omitempty"`    // multi: the right options
+	Pick       int        `json:"pick,omitempty"`       // multi: how many to pick
 	Target     *Marker    `json:"target,omitempty"`     // pin answer
 	TargetCode string     `json:"targetCode,omitempty"` // country answer
 	Number     *NumAnswer `json:"number,omitempty"`
@@ -106,6 +110,7 @@ type Question struct {
 func (q *Question) Public() *Question {
 	c := *q
 	c.Correct = -1
+	c.Answers = nil
 	c.Target = nil
 	c.TargetCode = ""
 	if q.Number != nil {
@@ -635,6 +640,44 @@ func (g *gen) choice(q *Question, correct Option, wrong []Option) *Question {
 	return q
 }
 
+// multi builds a "pick all the right ones" question from the right options
+// and the wrong ones, shuffling them.
+func (g *gen) multi(q *Question, right, wrong []Option) *Question {
+	if len(right) < 2 || len(wrong) < 1 {
+		return nil
+	}
+	opts := append(append([]Option{}, right...), wrong...)
+	perm := g.r.Perm(len(opts))
+	q.Options = make([]Option, len(opts))
+	q.Answers = nil
+	for i, p := range perm {
+		q.Options[i] = opts[p]
+		if p < len(right) {
+			q.Answers = append(q.Answers, i)
+		}
+	}
+	q.Pick = len(right)
+	q.Correct = -1
+	q.Mode = ModeMulti
+	if q.Reveal.Answer == nil {
+		names := make([]T, len(right))
+		for i, o := range right {
+			names[i] = o.Text
+		}
+		q.Reveal.Answer = joinT(names)
+	}
+	return q
+}
+
+// nWrong is how many wrong options a multi question with k right ones gets.
+func nWrong(d, k int) int {
+	n := []int{2, 3, 3, 4, 4, 5}[clampD(d)-1]
+	if k+n > 12 {
+		n = 12 - k
+	}
+	return n
+}
+
 func (g *gen) finish(q *Question) {
 	if q.Difficulty == 0 {
 		q.Difficulty = g.d
@@ -643,6 +686,9 @@ func (g *gen) finish(q *Question) {
 		q.TimeLimit = TimeLimit(g.d)
 		if q.Mode == ModePin || q.Mode == ModeCountry || q.Mode == ModeNumber {
 			q.TimeLimit += 5
+		}
+		if q.Mode == ModeMulti {
+			q.TimeLimit += 5 + 3*q.Pick
 		}
 	}
 	if q.Points == 0 {
