@@ -13,7 +13,12 @@ const CROSS = '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 7l18 18M2
 
 export const localScores = store('localscores', []);
 
-export function resultsScreen(app, { game, level, params }) {
+// "shown" is what app.show got; it comes back when the language changes, and then
+// nothing is saved or celebrated again.
+export function resultsScreen(app, shown) {
+  const { game, level, params } = shown;
+  const again = !!shown.records;
+  shown.records ||= []; // new places on the top 10: { name, n }
   const ranked = game.ranking();
   const meta = app.meta;
   const diff = meta.difficulties.find((d) => d.level === game.difficulty);
@@ -55,7 +60,10 @@ export function resultsScreen(app, { game, level, params }) {
   // high scores for humans
   const recordLine = h('div', { class: 'pts' });
   box.append(recordLine);
-  if (!game.demo) {
+  const showRecord = (r) => recordLine.append(h('div', {}, `🏆 ${r.name}: ${t('result.newRecord', { n: r.n })}`));
+  shown.records.forEach(showRecord);
+  shown.showRecord = showRecord; // the line on screen now
+  if (!game.demo && !again) {
     const variant = level ? 'campaign' : game.v.id;
     const mode = game.mode;
     for (const p of game.players.filter((x) => x.human && x.score > 0)) {
@@ -67,7 +75,8 @@ export function resultsScreen(app, { game, level, params }) {
       localScores.set(ls.slice(0, 50));
       api.addHighscore(entry).then((r) => {
         if (r.rank > 0) {
-          recordLine.append(h('div', {}, `🏆 ${p.name}: ${t('result.newRecord', { n: r.rank })}`));
+          shown.records.push({ name: p.name, n: r.rank });
+          shown.showRecord(shown.records.at(-1));
           app.sfx('fanfare');
           confetti(90);
         }
@@ -102,8 +111,9 @@ export function resultsScreen(app, { game, level, params }) {
   box.append(actions);
 
   return {
-    el, music,
+    el, music, params: shown,
     mounted() {
+      if (again) return;
       if ((lr && lr.passed) || (!lr && ranked[0].human)) confetti(70);
       el.querySelector('#again')?.focus();
       if (level && lr.passed && level.n === 100 && app.current) {

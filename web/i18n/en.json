@@ -242,5 +242,14 @@
  "cat.tourism": "Tourism",
  "credit.photo": "Photo",
  "credit.map": "Map data",
- "common.back": "Back"
+ "common.back": "Back",
+ "setup.explorer": "Explorer",
+ "online.error.noRoom": "There is no room with that code.",
+ "online.error.full": "The room is full.",
+ "online.error.tooMany": "Too many rooms right now. Try again later.",
+ "online.error.notHost": "Only the host can do that.",
+ "online.error.notPlayer": "You are not a player in this room.",
+ "online.error.notNow": "That is not possible right now.",
+ "online.error.nameTaken": "That name is taken in this room.",
+ "online.error.slow": "Slow down a little and try again."
 }

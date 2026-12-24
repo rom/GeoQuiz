@@ -20,6 +20,13 @@ export async function loadLanguages() {
 
 export function getLang() { return lang; }
 
+/** The language to start in: the player's saved choice, the first of the
+ *  browser's languages the game has, the server's default, English. */
+export function firstLanguage(saved, server, wanted = navigator.languages || [navigator.language]) {
+  const known = (l) => LANGS.map((x) => x.code).find((x) => x === String(l || '').toLowerCase().split('-')[0]);
+  return known(saved) || wanted.map(known).find(Boolean) || known(server) || 'en';
+}
+
 export function setLang(code) {
   if (!dicts[code]) code = 'en';
   lang = code;

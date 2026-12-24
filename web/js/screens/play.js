@@ -186,7 +186,7 @@ export function playScreen(app, params) {
     return new Promise((resolve) => {
       phase = 'pass';
       renderBoard();
-      const close = app.modal(h('div', { class: 'pass' },
+      const close = app.modal(() => h('div', { class: 'pass' },
         h('p', {}, t('play.passTo')), h('div', { class: 'who' }, p.name),
         h('button', { class: 'btn big', type: 'button', onclick: () => { close(); } }, t('play.ready'))), { onClose: resolve });
       app.sfx('whoosh');
@@ -692,7 +692,7 @@ export function playScreen(app, params) {
     paused = true;
     pausedAt = performance.now();
     app.sfx('click');
-    app.modal(h('div', { class: 'pass' }, h('h2', {}, '⏸ ', t('play.pause')),
+    app.modal(() => h('div', { class: 'pass' }, h('h2', {}, '⏸ ', t('play.pause')),
       h('button', { class: 'btn big', type: 'button', onclick: () => closeP() }, t('play.resume')),
       h('button', { class: 'btn secondary', type: 'button', onclick: () => { closeP(); alive = false; app.show(params.level ? 'campaign' : 'home'); } }, t('play.quit'))),
     { onClose: () => resume() });
@@ -795,7 +795,7 @@ export function playScreen(app, params) {
   function timeAttackRules() {
     return new Promise((resolve) => {
       const n = game.timeLeft || game.v.timeTotal || 90;
-      const close = app.modal(h('div', { class: 'pass rules' }, h('h2', {}, '⏱ ', t('play.taTitle')),
+      const close = app.modal(() => h('div', { class: 'pass rules' }, h('h2', {}, '⏱ ', t('play.taTitle')),
         h('p', {}, h('b', {}, t('play.taRules', { n }))),
         h('p', {}, t('play.taBonus')),
         h('p', {}, t('play.taAuto')),
@@ -807,7 +807,7 @@ export function playScreen(app, params) {
   function chooseJoker(p) {
     return new Promise((resolve) => {
       let choice = 3;
-      const close = app.modal(h('div', { class: 'pass' }, h('h2', {}, `🃏 ${p.name}`), h('p', {}, t('play.joker')),
+      const close = app.modal(() => h('div', { class: 'pass' }, h('h2', {}, `🃏 ${p.name}`), h('p', {}, t('play.joker')),
         h('div', { class: 'segs', style: { justifyContent: 'center' } }, PUB_ROUNDS.map((r, i) => h('button', { class: 'seg', type: 'button', onclick: () => { choice = i; close(); } }, `${i + 1}. ${t(r.key)}`)))),
       { onClose: () => resolve(choice) });
     });
