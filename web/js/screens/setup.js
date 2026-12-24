@@ -79,7 +79,7 @@ export function setupScreen(app, params) {
     if (st.mode === 'solo') {
       return h('div', { class: 'players-list', style: { marginTop: '.8rem' } },
         h('div', { class: 'row' }, h('label', {}, t('setup.yourName')),
-          h('input', { type: 'text', maxlength: 20, value: st.name, placeholder: 'Explorer', oninput: (e) => { st.name = e.target.value; } })));
+          h('input', { type: 'text', maxlength: 20, value: st.name, placeholder: t('setup.explorer'), oninput: (e) => { st.name = e.target.value; } })));
     }
     if (st.mode === 'cpu') {
       const box = h('div', { class: 'opp' });
@@ -95,7 +95,7 @@ export function setupScreen(app, params) {
       }
       return h('div', { class: 'grid', style: { marginTop: '.8rem' } },
         h('div', { class: 'players-list' }, h('div', { class: 'row' }, h('label', {}, t('setup.yourName')),
-          h('input', { type: 'text', maxlength: 20, value: st.name, placeholder: 'Explorer', oninput: (e) => { st.name = e.target.value; } }))),
+          h('input', { type: 'text', maxlength: 20, value: st.name, placeholder: t('setup.explorer'), oninput: (e) => { st.name = e.target.value; } }))),
         h('h3', { class: 'section-title' }, t('setup.opponents')), box);
     }
     // hotseat / buzzer: names
@@ -181,7 +181,7 @@ export function setupScreen(app, params) {
   }
 
   render();
-  return { el, params, music: 'lobby', onKey(action) { if (action === 'confirm') { start(); return true; } return false; } };
+  return { el, params, music: 'lobby', relang: render, onKey(action) { if (action === 'confirm') { start(); return true; } return false; } };
 }
 
 export function keyName(code) {

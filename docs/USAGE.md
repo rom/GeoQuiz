@@ -29,7 +29,7 @@ typos are caught at start-up.
 | `-tls-cert FILE`, `-tls-key FILE` | | enable HTTPS (reloaded on `SIGHUP`) |
 | `-trust-proxy`, `-trust-proxy-headers` | off | trust `X-Forwarded-For` (reverse proxy, arcade launcher) |
 | `-log-level L` | `info` | `debug`, `info`, `warn`, `error` |
-| `-lang en\|sv` | `en` | default language when the browser gives no hint |
+| `-lang en\|sv` | `en` | language for browsers that prefer neither |
 | `-units metric\|imperial` | `metric` | default units for new players |
 | `-demo` | off | every client starts in demo (attract) mode |
 | `-map-provider P` | `openfreemap` | `openfreemap`, `protomaps`, `osm`, `custom`, `offline` |
@@ -92,7 +92,8 @@ See `deploy/geoquiz.json.example` for every key.
 * **Play online** — create a room or join one with its code.
 * **Top 10**, **Demo**, **Settings**, and **?** for the built-in help.
 
-The flags at the top switch between English and Swedish at any time.
+The flags in the top right corner switch between English and Swedish on every
+screen, but not while a question or a film is on.
 
 ### Variants
 

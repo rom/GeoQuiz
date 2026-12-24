@@ -50,7 +50,7 @@ Owlington and his tiny globe friend Globby.
 * **Play with others** — against computer characters, pass-and-play on one
   device, a buzzer party on one keyboard, or online rooms across phones and
   computers.
-* **English and Swedish** (flags at the top), metric or imperial units.
+* **English and Swedish** (flags in the top right corner), metric or imperial units.
 * **Characters, cutscenes and music** — detailed animated SVG characters,
   short animated films, a procedurally composed tune for every level and
   sound effects; no downloads needed.

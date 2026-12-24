@@ -109,7 +109,7 @@ export function helpScreen(app, params = {}) {
   const article = h('article', { tabindex: '-1' });
   const root = h('div', { class: 'help' }, nav, article);
   const el = params.inModal ? h('div', {}, h('h2', {}, '❓ ', t('help.title')), root)
-    : h('div', { class: 'screen' }, h('h2', { style: { fontSize: '2.2rem' } }, '❓ ', t('help.title')), root,
+    : h('div', { class: 'screen' }, h('h2', { style: { fontSize: '2.2rem' } }, '❓ ', h('span', { 'data-i18n': 'help.title' })), root,
       h('div', { class: 'actions' }, h('button', { class: 'btn', type: 'button', onclick: () => app.show('home') }, '← ', t('common.back'))));
   let cur = params.section || 'intro';
 

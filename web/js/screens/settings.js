@@ -1,6 +1,6 @@
 // Settings: language, units, look, map, sound, keys and game defaults.
 import { h, clear, toast } from '../dom.js';
-import { t, L, LANGS, setLang } from '../i18n.js';
+import { t, L, LANGS, getLang, setLang } from '../i18n.js';
 import { settings, saveSettings, resetSettings, THEMES, DEFAULT_KEYS, forgetRecent } from '../settings.js';
 import { keyName } from './setup.js';
 
@@ -18,7 +18,7 @@ export function settingsScreen(app) {
 
   const row = (label, control) => h('div', { class: 'row' }, h('label', {}, label), control);
   const segs = (key, opts, after) => h('div', { class: 'segs' }, opts.map(([v, label]) => h('button', {
-    class: `seg ${settings[key] === v ? 'on' : ''}`, type: 'button',
+    class: `seg ${(key === 'lang' ? getLang() : settings[key]) === v ? 'on' : ''}`, type: 'button',
     onclick: () => { saveSettings({ [key]: v }); app.sfx('select'); if (after) after(v); render(); },
   }, label)));
   const toggle = (key) => h('label', { class: 'switch' }, h('input', { type: 'checkbox', checked: !!settings[key], onchange: (e) => { saveSettings({ [key]: e.target.checked }); app.sfx('click'); } }));
@@ -73,7 +73,7 @@ export function settingsScreen(app) {
       h('div', { class: 'tools' },
         h('button', { class: 'btn secondary', type: 'button', onclick: () => { forgetRecent(); toast(t('settings.saved')); } }, t('settings.clearRecent')),
         h('button', { class: 'btn secondary', type: 'button', onclick: () => { if (confirm(t('campaign.resetConfirm'))) { localStorage.removeItem('geoquiz.campaign.v1'); localStorage.removeItem('geoquiz.seenworlds.v1'); toast(t('settings.saved')); } } }, t('campaign.reset')),
-        h('button', { class: 'btn bad', type: 'button', onclick: () => { resetSettings(); setLang(settings.lang); render(); } }, t('settings.resetAll'))))));
+        h('button', { class: 'btn bad', type: 'button', onclick: () => { resetSettings(); setLang(getLang()); render(); } }, t('settings.resetAll'))))));
 
     root.append(h('div', { class: 'actions' }, h('button', { class: 'btn', type: 'button', onclick: () => app.show('home') }, '✔ ', t('common.ok'))));
   }

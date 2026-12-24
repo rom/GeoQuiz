@@ -123,7 +123,7 @@
  "campaign.progress": "{n} av 100 nivåer · {s} stjärnor",
  "campaign.reset": "Nollställ framsteg",
  "campaign.resetConfirm": "Vill du verkligen nollställa framstegen i Världsturnén?",
- "top10.title": "Hall of Fame — Topp 10",
+ "top10.title": "Hedersgalleri — topp 10",
  "top10.empty": "Inga resultat än. Bli först!",
  "top10.name": "Namn",
  "top10.score": "Poäng",
@@ -242,5 +242,14 @@
  "cat.tourism": "Turism",
  "credit.photo": "Foto",
  "credit.map": "Kartdata",
- "common.back": "Tillbaka"
+ "common.back": "Tillbaka",
+ "setup.explorer": "Upptäckare",
+ "online.error.noRoom": "Det finns inget rum med den koden.",
+ "online.error.full": "Rummet är fullt.",
+ "online.error.tooMany": "För många rum just nu. Försök igen senare.",
+ "online.error.notHost": "Bara värden kan göra det.",
+ "online.error.notPlayer": "Du är inte med i det här rummet.",
+ "online.error.notNow": "Det går inte just nu.",
+ "online.error.nameTaken": "Namnet är upptaget i det här rummet.",
+ "online.error.slow": "Ta det lite lugnare och försök igen."
 }

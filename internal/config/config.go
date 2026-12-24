@@ -195,7 +195,7 @@ func Load(args []string, stderr io.Writer) (Config, Action, error) {
 	fs.BoolVar(&cfg.TrustProxy, "trust-proxy", cfg.TrustProxy, "trust X-Forwarded-For from the peer (behind a reverse proxy or the arcade launcher)")
 	fs.BoolVar(&cfg.TrustProxy, "trust-proxy-headers", cfg.TrustProxy, "alias of -trust-proxy")
 	fs.StringVar(&cfg.LogLevel, "log-level", cfg.LogLevel, "debug, info, warn or error")
-	fs.StringVar(&cfg.DefaultLang, "lang", cfg.DefaultLang, "default language: en or sv")
+	fs.StringVar(&cfg.DefaultLang, "lang", cfg.DefaultLang, "language for browsers that prefer neither: en or sv")
 	fs.StringVar(&cfg.Units, "units", cfg.Units, "default units: metric or imperial")
 	fs.BoolVar(&cfg.Demo, "demo", cfg.Demo, "start the client in demo (attract) mode")
 	fs.StringVar(&cfg.MapProvider, "map-provider", cfg.MapProvider, "map tiles: "+strings.Join(MapProviders, ", "))

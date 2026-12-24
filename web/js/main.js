@@ -1,11 +1,12 @@
 // GeoQuiz client entry point: boot, screen router, global keys, language
 // flags, sound, themes and the arcade launcher integration.
 import { api } from './api.js';
-import { LANGS, loadLanguages, setLang, getLang, t, translateDom, onLangChange } from './i18n.js';
+import { LANGS, loadLanguages, firstLanguage, setLang, getLang, t, translateDom, onLangChange } from './i18n.js';
 import { settings, saveSettings, onSettings } from './settings.js';
 import { h, $, clear, flagURL } from './dom.js';
 import { AudioEngine } from './audio.js';
 import { QuizMap } from './map.js';
+import { mountFlags, showFlags } from './langflags.js';
 import { framed, exitToArcade } from './arcade.js';
 import { homeScreen } from './screens/home.js';
 import { setupScreen } from './screens/setup.js';
@@ -59,15 +60,19 @@ const app = {
   sfx(name) { this.audio.sfx(name); },
   exit() { exitToArcade(this.cfg && this.cfg.arcade); },
   canExit() { return framed || !!(this.cfg && this.cfg.arcade); },
+  // content() builds what the dialog shows, again after a change of language
   modal(content, { onClose, wide } = {}) {
     const close = () => { ov.remove(); document.removeEventListener('keydown', esc, true); if (onClose) onClose(); };
     const esc = (e) => { if (e.code === settings.keys.pause || e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); close(); } };
     const ov = h('div', { class: 'overlay', onclick: (e) => { if (e.target === ov) close(); } },
-      h('div', { class: `modal ${wide ? 'wide' : ''}`, role: 'dialog', 'aria-modal': 'true' },
-        h('button', { class: 'iconbtn close', type: 'button', 'aria-label': t('common.close'), onclick: close }, '✕'), content));
+      h('div', { class: `modal ${wide ? 'wide' : ''}`, role: 'dialog', 'aria-modal': 'true' }));
+    ov.fill = () => {
+      clear(ov.firstChild).append(h('button', { class: 'iconbtn close', type: 'button', 'aria-label': t('common.close'), onclick: close }, '✕'), content());
+      translateDom(ov);
+    };
+    ov.fill();
     document.body.append(ov);
     document.addEventListener('keydown', esc, true);
-    translateDom(ov);
     return close;
   },
 };
@@ -81,19 +86,6 @@ function applyLook() {
   html.style.setProperty('--scale', String(settings.textScale || 1));
   if (settings.accent) html.style.setProperty('--accent', settings.accent);
   else html.style.removeProperty('--accent');
-}
-
-function renderFlags() {
-  const box = $('#flags');
-  clear(box);
-  for (const l of LANGS) {
-    const code = l.code === 'en' ? 'gb' : 'se';
-    box.append(h('button', {
-      class: `flagbtn ${getLang() === l.code ? 'on' : ''}`, type: 'button', title: l.name, 'aria-label': l.name,
-      'aria-pressed': String(getLang() === l.code),
-      onclick: () => { saveSettings({ lang: l.code }); setLang(l.code); app.sfx('click'); },
-    }, h('img', { src: flagURL(code), alt: '' })));
-  }
 }
 
 function soundIcon() { $('#btn-sound').textContent = settings.muted ? '🔇' : '🔊'; }
@@ -129,7 +121,7 @@ function onKey(e) {
   if (app.current && app.current.onKey && app.current.onKey(action, e)) { e.preventDefault(); return; }
   switch (action) {
     case 'mute': saveSettings({ muted: !settings.muted }); e.preventDefault(); break;
-    case 'help': app.modal(helpScreen(app, { inModal: true }).el, { wide: true }); e.preventDefault(); break;
+    case 'help': app.modal(() => helpScreen(app, { inModal: true }).el, { wide: true }); e.preventDefault(); break;
     case 'fullscreen': toggleFullscreen(); e.preventDefault(); break;
     case 'pause':
       if (app.name !== 'home') { app.sfx('back'); app.back(); e.preventDefault(); }
@@ -144,26 +136,28 @@ async function boot() {
   try {
     [cfg, app.meta] = await Promise.all([api.config(), api.meta()]);
   } catch (e) {
-    $('#screen').textContent = `GeoQuiz could not reach its server: ${e.message}`;
+    $('#screen').textContent = `GeoQuiz could not reach its server · GeoQuiz når inte sin server: ${e.message}`;
     return;
   }
   app.cfg = cfg;
-  if (!settings.lang) {
-    const nav = (navigator.language || '').toLowerCase();
-    settings.lang = nav.startsWith('sv') ? 'sv' : (cfg.defaultLang || 'en');
-  }
   if (!settings.units) settings.units = cfg.units || 'metric';
   saveSettings();
-  setLang(settings.lang);
-  renderFlags();
+  setLang(firstLanguage(settings.lang, cfg.defaultLang)); // an automatic choice is not saved
+  mountFlags({
+    names: Object.fromEntries(LANGS.map((l) => [l.code, l.name])),
+    draw: (l) => h('img', { src: flagURL(l === 'en' ? 'gb' : 'se'), alt: '' }),
+    current: getLang, onChange: onLangChange,
+    pick: (l) => { saveSettings({ lang: l }); setLang(l); app.sfx('click'); },
+  });
+  showFlags(true); // css/flags.css hides them during questions and films
   translateDom();
   applyAudio();
   onLangChange(() => {
-    renderFlags();
     translateDom();
     // re-render the current screen in the new language
     if (app.current && app.current.relang) app.current.relang();
     else if (app.name && !['play', 'online', 'cutscene'].includes(app.name)) app.show(app.name, app.current?.params || {});
+    for (const ov of document.querySelectorAll('.overlay')) ov.fill();
   });
   onSettings((s, patch) => {
     if ('theme' in patch || 'reduceMotion' in patch || 'textScale' in patch || 'accent' in patch) applyLook();
@@ -172,7 +166,7 @@ async function boot() {
 
   $('#logo').addEventListener('click', () => { app.sfx('back'); app.show('home'); });
   $('#btn-sound').addEventListener('click', () => { app.audio.unlock(); saveSettings({ muted: !settings.muted }); });
-  $('#btn-help').addEventListener('click', () => { app.sfx('click'); app.modal(helpScreen(app, { inModal: true }).el, { wide: true }); });
+  $('#btn-help').addEventListener('click', () => { app.sfx('click'); app.modal(() => helpScreen(app, { inModal: true }).el, { wide: true }); });
   $('#btn-settings').addEventListener('click', () => { app.sfx('click'); app.show('settings'); });
   $('#btn-full').addEventListener('click', toggleFullscreen);
   document.addEventListener('keydown', onKey);

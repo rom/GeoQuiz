@@ -11,7 +11,7 @@ GeoQuiz runs on its own, and it also fits the
 | a health check | `GET /healthz` or `GET /api/health` |
 | a high-score list | `GET /api/highscores?variant=all&difficulty=all` → `{"entries":[{name, score, date, variant, difficulty, …}]}` |
 | a "round over" signal | `POST /api/highscores` when a game ends |
-| the arcade's language | the bridge writes `lang` into `localStorage["geoquiz.settings.v1"]`; GeoQuiz otherwise follows `navigator.language` (Swedish for `sv`, else English) |
+| the arcade's language | the bridge writes `lang` into `localStorage["geoquiz.settings.v1"]`; GeoQuiz otherwise takes the first of `navigator.languages` it has, then the server's `defaultLang`, then English |
 | leaving the game | hold Esc (handled by the launcher's bridge), or **Back to the arcade** in the menu, which posts `{source: "arcade-bridge", type: "exit"}` to the parent frame |
 | key mapping | arrows, Enter (start/confirm), Esc (back), digits 1–5 for answers |
 

@@ -415,7 +415,7 @@ class Stage {
     const root = document.createElement('div');
     root.className = `cs-root cs-scene-${sceneId}${this.aspect < 1 ? ' cs-portrait' : ''}`;
     root.setAttribute('role', 'dialog');
-    root.setAttribute('aria-label', 'Cutscene');
+    root.setAttribute('aria-label', this.lang === 'sv' ? 'Film' : 'Cutscene');
     root.innerHTML = `
       <svg class="cs-stage" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs></defs><g class="cs-world"></g><g class="cs-screen"></g></svg>
       <div class="cs-vignette"></div>

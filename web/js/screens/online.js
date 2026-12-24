@@ -13,6 +13,13 @@ import { multiBox, revealMulti } from '../multi.js';
 const SESSION = 'geoquiz.room';
 const AVATARS = CHARACTERS.filter((c) => c.role !== 'boss').map((c) => c.id);
 
+// What the server says when it refuses (internal/rooms), as text keys.
+const PROBLEMS = {
+  'no such room': 'noRoom', 'the room is full': 'full', 'too many rooms, try again later': 'tooMany', 'only the host can do that': 'notHost',
+  'not a player in this room': 'notPlayer', 'not possible right now': 'notNow', 'that name is taken in this room': 'nameTaken', 'slow down': 'slow',
+};
+const problem = (e) => (PROBLEMS[e.message] ? t(`online.error.${PROBLEMS[e.message]}`) : t('common.error', { e: e.message }));
+
 export function onlineScreen(app, params = {}) {
   const root = h('div', { class: 'lobby' });
   const el = h('div', { class: 'screen online' }, root);
@@ -57,12 +64,12 @@ export function onlineScreen(app, params = {}) {
       try {
         const r = await api.createRoom({ name: getName(), avatar, settings: { variant: 'classic', difficulty: settings.difficulty || 3, scope: { type: 'world', value: '' }, strict: !!settings.strict, count: 10 } });
         connect(r);
-      } catch (e) { toast(e.message, 'bad'); app.sfx('wrong'); }
+      } catch (e) { toast(problem(e), 'bad'); app.sfx('wrong'); }
     };
     const join = async () => {
       const c = code.value.trim();
       if (c.length < 4) { code.focus(); return; }
-      try { connect(await api.joinRoom(c, { name: getName(), avatar })); } catch (e) { toast(e.message, 'bad'); app.sfx('wrong'); }
+      try { connect(await api.joinRoom(c, { name: getName(), avatar })); } catch (e) { toast(problem(e), 'bad'); app.sfx('wrong'); }
     };
     root.append(h('h2', { style: { fontSize: '2.2rem' } }, '🌐 ', t('online.title')),
       err ? h('div', { class: 'card bad' }, err) : '',
@@ -112,7 +119,7 @@ export function onlineScreen(app, params = {}) {
   }
 
   async function action(name, body = {}) {
-    try { return await api.roomAction(me.code, name, { token: me.token, ...body }); } catch (e) { toast(e.message, 'bad'); return null; }
+    try { return await api.roomAction(me.code, name, { token: me.token, ...body }); } catch (e) { toast(problem(e), 'bad'); return null; }
   }
 
   const isHost = () => state && me && state.host === me.playerId;
@@ -358,7 +365,7 @@ export function onlineScreen(app, params = {}) {
     if (isHost()) setTimeout(() => revealBox.querySelector('#nextbtn')?.focus({ preventScroll: true }), 50);
   }
 
-  function finished() {
+  function finished(again) {
     stopTimer();
     ui = null;
     root.classList.remove('playing');
@@ -366,7 +373,7 @@ export function onlineScreen(app, params = {}) {
     clear(root);
     const ps = [...state.players].sort((a, b) => b.score - a.score);
     const meWon = ps[0] && ps[0].id === me.playerId;
-    if (meWon) { app.sfx('fanfare'); confetti(90); } else app.sfx('applause');
+    if (again) { /* only another language */ } else if (meWon) { app.sfx('fanfare'); confetti(90); } else app.sfx('applause');
     root.append(h('h2', { style: { fontSize: '2.4rem', textAlign: 'center' } }, '🏆 ', ps[0] ? ps[0].name : ''),
       h('div', { class: 'podium' }, ps.slice(0, 3).map((p, i) => h('div', { class: `step s${i + 1}` },
         h('div', { class: 'pav', html: p.avatar ? characterSVG(p.avatar, { mood: i === 0 ? 'celebrate' : 'happy' }) : '' }),
@@ -407,6 +414,11 @@ export function onlineScreen(app, params = {}) {
   return {
     el, params, music: 'lobby',
     mounted() { begin(); },
+    relang() { // a question changes with the next one
+      if (!me) entry();
+      else if (state?.state === 'lobby') lobby();
+      else if (state?.state === 'finished') finished(true);
+    },
     onKey(action, e) {
       if (!state || state.state !== 'question' || !ui) {
         if (action === 'pause' && me) { leave(); return true; }
