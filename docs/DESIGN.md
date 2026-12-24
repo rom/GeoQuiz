@@ -48,7 +48,7 @@ Questions are not stored as a fixed list. Each generator (`gens_geo.go`,
 `gens_physical.go`, `gens_mixed.go`) builds a question from the data on
 demand, so the same dataset yields tens of thousands of different questions:
 "capital of X", "which of these is furthest north", "click on X", "how high
-is Y", "which animal does not live in Z", "what is this?" over a photo and so on — about 125 generated kinds in all.
+is Y", "which animal does not live in Z", "what is this?" over a photo and so on — about 140 generated kinds in all, in five answer modes (choice, pin, country, number and multi: pick all the right ones).
 Hand-written trivia adds facts that cannot be generated.
 
 A request carries:

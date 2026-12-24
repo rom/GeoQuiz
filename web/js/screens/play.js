@@ -7,6 +7,7 @@ import { Game, grade, cpuAnswer, LADDER, SAFE, PUB_ROUNDS } from '../game.js';
 import { shapeSVG, QuizMap } from '../map.js';
 import { characterSVG, mountCharacter, CHARACTERS } from '../characters.js';
 import { keyName } from './setup.js';
+import { multiBox, revealMulti } from '../multi.js';
 
 const CAT_ICONS = { capitals: '🏛️', borders: '🧱', physical: '⛰️', climate: '🌦️', population: '👥', cities: '🏙️', landmarks: '🗽', records: '🏆',
   infrastructure: '🚄', history: '📜', culture: '🎭', language: '🗣️', currency: '💰', food: '🍲', animals: '🦒', sport: '⚽', science: '🔬',
@@ -213,7 +214,7 @@ export function playScreen(app, params) {
     if (q.mode === 'pin' || q.mode === 'country' || (q.map && !q.media)) {
       showMedia('map');
       map.fit(q.map && q.map.bbox, { padding: 20 });
-      if (q.map && q.map.highlight) map.highlight(q.map.highlight);
+      if (q.map && q.map.highlight) map.highlight(q.map.highlight, q.map.color);
     } else if (q.media) {
       showMedia('media');
       clear(media);
@@ -239,6 +240,7 @@ export function playScreen(app, params) {
     // answers
     const answerer = currentAnswerer();
     if (q.mode === 'choice') renderOptions();
+    else if (q.mode === 'multi') answerBox.multi = multiBox(answerBox, q, { onConfirm: (picks) => humanAnswer({ picks }), onToggle: () => app.sfx('pin') });
     else if (q.mode === 'number') renderNumber();
     else renderMapAnswer();
 
@@ -281,6 +283,7 @@ export function playScreen(app, params) {
 
   function previewAuto(ans) {
     if (q.mode === 'pin' && ans.lat != null) map.placePin(ans.lat, ans.lon);
+    if (q.mode === 'multi' && ans.picks) answerBox.multi?.show(ans.picks);
     if (q.mode === 'number' && pending !== undefined) { /* slider jumps on reveal */ }
   }
 
@@ -376,8 +379,13 @@ export function playScreen(app, params) {
   }
 
   function removeWrong(n) {
-    const wrong = shuffle([...answerBox.querySelectorAll('.opt')].filter((b) => Number(b.dataset.i) !== q.correct && !b.classList.contains('gone')));
-    wrong.slice(0, n).forEach((b) => b.classList.add('gone'));
+    const isRight = (i) => (q.mode === 'multi' ? q.answers.includes(i) : i === q.correct);
+    const wrong = shuffle([...answerBox.querySelectorAll('.opt')].filter((b) => !isRight(Number(b.dataset.i)) && !b.classList.contains('gone')));
+    wrong.slice(0, n).forEach((b) => {
+      const i = Number(b.dataset.i);
+      if (answerBox.multi && answerBox.multi.picks.includes(i)) answerBox.multi.toggle(i);
+      b.classList.add('gone');
+    });
   }
 
   function audience() {
@@ -423,6 +431,7 @@ export function playScreen(app, params) {
     const btn = tools.querySelector('#hintbtn');
     if (btn) { btn.disabled = true; btn.lastChild.textContent = t('play.hints', { n: p.hints }); }
     if (q.mode === 'choice') removeWrong(q.options.length > 3 ? 2 : 1);
+    else if (q.mode === 'multi') removeWrong(Math.max(1, Math.ceil((q.options.length - q.pick) / 2)));
     else if (q.mode === 'pin') {
       if (q.reveal && q.reveal.highlight && q.reveal.highlight.length) map.highlight(q.reveal.highlight.slice(0, 1));
       const tg = q.target;
@@ -576,6 +585,11 @@ export function playScreen(app, params) {
       }
     }
 
+    if (q.mode === 'multi') {
+      const a = answers.get(me);
+      revealMulti(answerBox, q, a && a.ans ? a.ans.picks : []);
+    }
+
     // map reveal
     const r = q.reveal || {};
     const hasMap = q.mode === 'pin' || q.mode === 'country' || (r.bbox && r.bbox.length) || (r.markers && r.markers.length) || (r.highlight && r.highlight.length);
@@ -606,6 +620,7 @@ export function playScreen(app, params) {
       const p = game.players[me];
       if (p && p.streak >= 3 && game.v.scoring === 'standard') detail.push(t('play.streak', { n: p.streak, m: p.streak >= 5 ? 2 : 1.5 }));
     }
+    if (q.mode === 'multi' && myRes && !myRes.timeout) detail.unshift(t('play.hits', { c: myRes.hits || 0, n: q.pick }));
     if (q.mode === 'number') {
       const a = answers.get(me);
       if (a && a.ans) detail.unshift(`${t('play.yourGuess')}: ${fmtNum(a.ans.number)}`);
@@ -694,15 +709,24 @@ export function playScreen(app, params) {
     if (ov) new MutationObserver((_, obs) => { if (!document.body.contains(ov)) { obs.disconnect(); resume(); } }).observe(document.body, { childList: true });
   }
 
+  // pick questions can have up to 12 options: digits 6–9 work too
+  function multiKey(i) {
+    const b = answerBox.querySelector(`.opt[data-i="${i}"]`);
+    if (b && !b.disabled && !b.classList.contains('gone')) answerBox.multi?.toggle(i);
+  }
+
   // ---- keys ----
   function onKey(action, e) {
     if (demo) { app.demo.stop(); return true; }
+    const digit = /^(?:Digit|Numpad)([6-9])$/.exec(e && e.code || '');
+    if (digit && !action && phase === 'asking' && q && q.mode === 'multi') { multiKey(Number(digit[1]) - 1); return true; }
     if (phase === 'buzzing' && game.mode === 'buzzer') {
       const bi = game.players.findIndex((p) => settings.keys[`buzz${p.buzz}`] === e.code);
       if (bi >= 0 && buzzer.player == null) { buzz(bi); return true; }
     }
     if (action && action.startsWith('answer') && (phase === 'asking' || (phase === 'buzzing' && buzzer && buzzer.player != null))) {
       const i = Number(action.slice(6)) - 1;
+      if (q.mode === 'multi') { multiKey(i); return true; }
       if (q.mode === 'choice' && i < q.options.length) {
         const b = answerBox.querySelector(`.opt[data-i="${i}"]`);
         if (b && !b.disabled && !b.classList.contains('gone')) humanAnswer({ choice: i });
@@ -711,6 +735,10 @@ export function playScreen(app, params) {
     }
     if (action === 'confirm') {
       if (phase === 'reveal') { afterReveal(); return true; }
+      if (q && q.mode === 'multi' && phase === 'asking') {
+        if (answerBox.multi && answerBox.multi.picks.length === q.pick) { answerBox.multi.submit(); return true; }
+        return false; // Enter on a focused option ticks it
+      }
       if (q && q.mode !== 'choice' && pending) { humanAnswer(pending); return true; }
       return false; // let a focused button handle Enter
     }
@@ -720,7 +748,7 @@ export function playScreen(app, params) {
     if (q && q.mode === 'number' && phase === 'asking' && (action === 'left' || action === 'right')) {
       answerBox.stepNumber?.(action === 'left' ? -1 : 1); return true;
     }
-    if (phase === 'asking' && q && q.mode === 'choice' && ['up', 'down', 'left', 'right'].includes(action)) {
+    if (phase === 'asking' && q && (q.mode === 'choice' || q.mode === 'multi') && ['up', 'down', 'left', 'right'].includes(action)) {
       const btns = [...answerBox.querySelectorAll('.opt:not(.gone)')];
       const i = btns.indexOf(document.activeElement);
       const d = action === 'down' || action === 'right' ? 1 : -1;

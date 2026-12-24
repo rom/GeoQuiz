@@ -74,11 +74,12 @@ export function fmtUnit(unit, v) {
     case 'pop': case 'people': return fmtPop(v);
     case 'year': return String(Math.round(v));
     case 'n': case 'none': return fmtNumber(v, 1);
+    case 'usd': return lang === 'sv' ? `${fmtPop(v)} dollar` : `$${fmtPop(v)}`;
   }
   return fmtNumber(v);
 }
 
-const tokenRe = /\{(km2|km|m|c|kmh|kg|pop|n):(-?[0-9.eE+]+)\}/g;
+const tokenRe = /\{(km2|km|m|c|kmh|kg|pop|usd|n):(-?[0-9.eE+]+)\}/g;
 export function fmt(s) {
   return String(s).replace(tokenRe, (_, u, v) => fmtUnit(u, v));
 }

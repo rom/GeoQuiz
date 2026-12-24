@@ -3,6 +3,7 @@
 import { api } from './api.js';
 import { haversine } from './map.js';
 import { recentIds, rememberIds, settings } from './settings.js';
+import { multiHits } from './multi.js';
 
 export const LADDER = [100, 200, 300, 500, 1000, 2000, 4000, 8000, 16000, 32000, 64000, 125000, 250000, 500000, 1000000];
 export const SAFE = [4, 9]; // indexes of the safe havens (steps 5 and 10)
@@ -58,6 +59,13 @@ export function grade(q, ans, timeLeft, centres) {
       const acc = distanceAccuracy(d, 500) * 0.6;
       return { correct: false, accuracy: acc, distance: d, points: Math.round(1000 * acc) };
     }
+    case 'multi': {
+      const hits = multiHits(q, ans.picks);
+      if (!hits || !q.pick) return { correct: false, points: 0, accuracy: 0 };
+      const acc = hits / q.pick;
+      const all = hits === q.pick;
+      return { correct: all, accuracy: acc, hits, points: Math.round(120 * acc) + (all ? Math.round(50 * timeLeft) : 0) };
+    }
     case 'number': {
       const acc = numberAccuracy(ans.number, q.number.value, q.number.unit);
       return { correct: acc >= 0.75, accuracy: acc, points: Math.round(1000 * acc) };
@@ -86,6 +94,17 @@ export function cpuAnswer(cpu, q, diffMul, centres, neighbours) {
         const wrong = q.options.map((_, i) => i).filter((i) => i !== q.correct);
         ans = { choice: wrong[Math.floor(Math.random() * wrong.length)] };
       }
+      break;
+    }
+    case 'multi': {
+      // a wrong computer player swaps one or two of the right ones for wrong ones
+      const picks = [...q.answers];
+      const wrong = q.options.map((_, i) => i).filter((i) => !q.answers.includes(i));
+      if (!right) {
+        const n = Math.min(wrong.length, Math.random() < cpu.skill ? 1 : 2);
+        for (let k = 0; k < n; k++) picks.splice(Math.floor(Math.random() * picks.length), 1, wrong.splice(Math.floor(Math.random() * wrong.length), 1)[0]);
+      }
+      ans = { picks };
       break;
     }
     case 'pin': {

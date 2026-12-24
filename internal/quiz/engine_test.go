@@ -70,6 +70,20 @@ func checkQuestion(t *testing.T, q *Question) {
 		if q.Number == nil || q.Number.Max <= q.Number.Min {
 			t.Errorf("%s: bad number", q.ID)
 		}
+	case ModeMulti:
+		if q.Pick < 2 || len(q.Answers) != q.Pick || len(q.Options) <= q.Pick || len(q.Options) > 12 {
+			t.Errorf("%s: bad multi: pick %d, answers %v, %d options", q.ID, q.Pick, q.Answers, len(q.Options))
+		}
+		seen := map[string]bool{}
+		for _, o := range q.Options {
+			if seen[o.Text["en"]] || o.Text["en"] == "" || o.Text["sv"] == "" {
+				t.Errorf("%s: duplicate or empty option %q", q.ID, o.Text["en"])
+			}
+			seen[o.Text["en"]] = true
+		}
+		if strings.Contains(q.Prompt["en"], "{") || strings.Contains(q.Prompt["sv"], "{") {
+			t.Errorf("%s: unfilled prompt %q", q.ID, q.Prompt["en"])
+		}
 	default:
 		t.Errorf("%s: unknown mode %q", q.ID, q.Mode)
 	}

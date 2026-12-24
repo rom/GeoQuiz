@@ -352,3 +352,17 @@ html.reduce-motion *, html.reduce-motion *::before, html.reduce-motion *::after 
 .theme-sample i { flex: 1; }
 .home .stage .char-host .char-bubble { translate: -30% 0; max-width: min(19em, 40vw); }
 .home .stage .char-host .char-bubble::before, .home .stage .char-host .char-bubble::after { left: 30%; }
+
+/* pick-them-all questions */
+.pickhead { display: flex; align-items: center; gap: .4rem; flex-wrap: wrap; font-family: var(--font-display); margin-bottom: .5rem; }
+.pickhead .pickcount { margin-left: auto; font-family: inherit; font-size: .9rem; opacity: .8; }
+.options.multi .opt { position: relative; }
+.options.multi .opt .tick { margin-left: auto; width: 1.6rem; height: 1.6rem; border-radius: .45rem; display: grid; place-items: center;
+  border: 2px solid color-mix(in srgb, var(--ink) 30%, transparent); color: transparent; font-weight: 700; flex: none; }
+.options.multi .opt .who { margin-left: .3rem; }
+.options.multi .opt.picked { outline: .25rem solid var(--accent); }
+.options.multi .opt.picked .tick { background: var(--accent); border-color: var(--accent); color: var(--accent-ink, #fff); }
+.options.multi .opt.right .tick, .options.multi .opt.wrong .tick { border-color: rgba(255,255,255,.6); color: #fff; background: transparent; }
+.opt.missed { outline: .25rem dashed var(--good); }
+.opt.missed .tick { border-color: var(--good); }
+.pickrow { display: flex; justify-content: center; margin-top: .6rem; }

@@ -8,6 +8,7 @@ import { settings, saveSettings } from '../settings.js';
 import { api } from '../api.js';
 import { QuizMap, shapeSVG } from '../map.js';
 import { CHARACTERS, characterSVG } from '../characters.js';
+import { multiBox, revealMulti } from '../multi.js';
 
 const SESSION = 'geoquiz.room';
 const AVATARS = CHARACTERS.filter((c) => c.role !== 'boss').map((c) => c.id);
@@ -240,7 +241,7 @@ export function onlineScreen(app, params = {}) {
     if (q.mode === 'pin' || q.mode === 'country' || (q.map && !q.media)) {
       showMedia('map');
       map.fit(q.map && q.map.bbox, { padding: 20 });
-      if (q.map && q.map.highlight) map.highlight(q.map.highlight);
+      if (q.map && q.map.highlight) map.highlight(q.map.highlight, q.map.color);
     } else {
       showMedia('media');
       clear(media);
@@ -254,6 +255,8 @@ export function onlineScreen(app, params = {}) {
       answers.append(h('div', { class: `options ${flags ? 'flags' : ''}` }, q.options.map((o, i) => h('button', {
         class: `opt ${o.flag ? 'flagopt' : ''}`, type: 'button', dataset: { i }, onclick: () => send({ choice: i }),
       }, h('span', { class: 'k' }, i + 1), o.flag ? h('img', { class: 'oflag', src: flagURL(o.flag), alt: `${i + 1}` }) : h('span', {}, L(o.text)), h('span', { class: 'who' })))));
+    } else if (q.mode === 'multi') {
+      answers.multi = multiBox(answers, q, { onConfirm: (picks) => send({ picks }), onToggle: () => app.sfx('pin') });
     } else if (q.mode === 'number') {
       const n = q.number;
       const lo = n.hintMin || n.min;
@@ -339,6 +342,7 @@ export function onlineScreen(app, params = {}) {
         }
       }
     }
+    if (q.mode === 'multi') revealMulti(answers, q, myAnswer && myAnswer.picks);
     const ok = !!(res && res.correct);
     const answerText = q.mode === 'choice' ? L(q.options[q.correct].text) : L(r.answer) || (q.number ? fmtNum(q.number.unit, q.number.value) : '');
     const detail = [];
@@ -408,6 +412,13 @@ export function onlineScreen(app, params = {}) {
         if (action === 'pause' && me) { leave(); return true; }
         return false;
       }
+      const digit = /^(?:Digit|Numpad)([1-9])$/.exec(e && e.code || '');
+      if (state.question.mode === 'multi' && ((action && action.startsWith('answer')) || digit)) {
+        const i = action && action.startsWith('answer') ? Number(action.slice(6)) - 1 : Number(digit[1]) - 1;
+        if (i < state.question.options.length) ui.answers.multi?.toggle(i);
+        return true;
+      }
+      if (action === 'confirm' && state.question.mode === 'multi' && ui.answers.multi?.picks.length === state.question.pick) { ui.answers.multi.submit(); return true; }
       if (action && action.startsWith('answer') && state.question.mode === 'choice') {
         const i = Number(action.slice(6)) - 1;
         if (i < state.question.options.length) { send({ choice: i }); return true; }

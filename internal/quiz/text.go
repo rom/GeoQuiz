@@ -95,8 +95,8 @@ var templates = map[string]T{
 	"flag_of":        {"en": "Whose flag is this?", "sv": "Vems flagga är det här?"},
 	"flag_pick":      {"en": "Which one is the flag of {0}?", "sv": "Vilken är flaggan för {0}?"},
 	"shape_of":       {"en": "Which country has this shape?", "sv": "Vilket land har den här formen?"},
-	"highlighted":    {"en": "Which country is highlighted on the map?", "sv": "Vilket land är markerat på kartan?"},
-	"locate_country": {"en": "Click on {0} on the map!", "sv": "Klicka på {0} på kartan!"},
+	"highlighted":    {"en": "Which country is marked in red?", "sv": "Vilket land är markerat med rött?"},
+	"locate_country": {"en": "Where is {0} on the map? Click on it!", "sv": "Var ligger {0} på kartan? Klicka på landet!"},
 	"fact_country":   {"en": "{0} lies in {1}. Area: {km2:%d}. Population: about {pop:%d}.", "sv": "{0} ligger i {1}. Yta: {km2:%d}. Invånare: cirka {pop:%d}."},
 	// cities
 	"locate_city":  {"en": "Where is {0} ({1})? Drop a pin!", "sv": "Var ligger {0} ({1})? Sätt en nål!"},
@@ -207,6 +207,16 @@ var templates = map[string]T{
 	"fact_generic":           {"en": "{0}", "sv": "{0}"},
 	"and":                    {"en": "and", "sv": "och"},
 	"none_listed":            {"en": "none", "sv": "inga"},
+
+	// pick-them-all questions (gens_top.go); {k} is how many to pick
+	"top_language_pop":   {"en": "Which {k} countries with {0} as an official language have the most people?", "sv": "Vilka {k} länder med {0} som officiellt språk har flest invånare?"},
+	"top_north_capitals": {"en": "Which {k} capitals are closest to the North Pole?", "sv": "Vilka {k} huvudstäder ligger närmast Nordpolen?"},
+	"top_south_capitals": {"en": "Which {k} capitals are closest to the South Pole?", "sv": "Vilka {k} huvudstäder ligger närmast Sydpolen?"},
+	"fact_nuuk":          {"en": "Nuuk in Greenland lies even further north (64.2° N), but Greenland belongs to the Kingdom of Denmark.", "sv": "Nuuk på Grönland ligger ännu längre norrut (64,2° N), men Grönland hör till kungariket Danmark."},
+	"border_all":         {"en": "Name the {1} countries that border {0}!", "sv": "Vilka {1} länder gränsar till {0}?"},
+	"region_pop_est":     {"en": "How many people live in {0}?", "sv": "Hur många människor bor i {0}?"},
+	"fact_region_pop":    {"en": "{0}: about {1} people. The whole world: about {2}.", "sv": "{0}: cirka {1} människor. Hela världen: cirka {2}."},
+	"region_pop_share":   {"en": "About what share of the world's people live in {0}?", "sv": "Ungefär hur stor del av världens befolkning bor i {0}?"},
 }
 
 var continentNames = map[string]T{
